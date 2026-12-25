@@ -1,0 +1,9 @@
+{
+  "name": "3satsu-demo-nayami",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist/nayami",
+    "not_found_handling": "404-page"
+  }
+}

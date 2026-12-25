@@ -1,0 +1,5 @@
+[
+  {"id":"toi","host":"3satsu.com","name":"その問いに、3冊。","eyebrow":"問いからはじまる読書","headline":"時間を忘れるって、どういうこと？","description":"身近な問いを入り口に、読む本を3冊選ぶ。","theme":"時間と心","route":"questions","books":["momo","sense","time"]},
+  {"id":"ehon","host":"ehon.3satsu.com","name":"その子に、3冊。","eyebrow":"えほんの選書室","headline":"いっしょに、ページをめくる時間。","description":"子どもとの暮らしに、絵本を3冊。","theme":"親子で楽しむ時間","route":"themes","books":["kuttsuita","guri","hotcake"]},
+  {"id":"nayami","host":"nayami.3satsu.com","name":"その悩みに、3冊。","eyebrow":"悩みからはじまる読書","headline":"自分の時間がないと感じるとき。","description":"いまの気持ちに寄り添う本を3冊。","theme":"自分らしさ","route":"worries","books":["momo","boku","courage"]}
+]

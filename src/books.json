@@ -1,0 +1,10 @@
+{
+  "momo":{"title":"モモ","author":"ミヒャエル・エンデ","label":"物語","color":"#b7c3b2"},
+  "sense":{"title":"センス・オブ・ワンダー","author":"レイチェル・カーソン","label":"自然・エッセイ","color":"#d6bc82"},
+  "time":{"title":"自分の時間へ","author":"長田弘","label":"エッセイ","color":"#9caeac"},
+  "kuttsuita":{"title":"くっついた","author":"三浦太郎","label":"絵本","color":"#ebbaa5"},
+  "guri":{"title":"ぐりとぐら","author":"なかがわりえこ・おおむらゆりこ","label":"絵本","color":"#d9c878"},
+  "hotcake":{"title":"しろくまちゃんのほっとけーき","author":"わかやまけん","label":"絵本","color":"#e7a86c"},
+  "boku":{"title":"ぼくを探しに","author":"シェル・シルヴァスタイン","label":"物語","color":"#d5d0c0"},
+  "courage":{"title":"嫌われる勇気","author":"岸見一郎・古賀史健","label":"心理・哲学","color":"#b8b4aa"}
+}
