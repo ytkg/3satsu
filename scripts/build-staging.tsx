@@ -1,6 +1,14 @@
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync, rmSync, existsSync } from "node:fs";
+import {
+  readFileSync,
+  writeFileSync,
+  mkdirSync,
+  copyFileSync,
+  rmSync,
+  existsSync,
+  readdirSync,
+} from "node:fs";
 import { dirname, join, resolve, sep } from "node:path";
 import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
@@ -49,6 +57,7 @@ const all = Object.fromEntries(siteKeys.map((site) => [site, adaptSite(snapshot,
   SiteData
 >;
 const routeManifest: Record<string, string[]> = {};
+const allToiPaths: string[] = [];
 const renderedPages: { site: SiteKey; file: string }[] = [];
 const coCredits = new Map([
   ["向田邦子・向田和子", ["向田邦子", "向田和子"]],
@@ -122,6 +131,7 @@ function writePage(
   );
   renderedPages.push({ site, file });
   if (indexable) (routeManifest[site] ??= []).push(path);
+  if (site === "toi") allToiPaths.push(path);
 }
 function baseAssets(site: SiteKey) {
   const dir = join(outRoot, site);
@@ -264,6 +274,10 @@ for (const site of siteKeys) {
   const data = all[site];
   baseAssets(site);
   copyCovers(site, data);
+  if (site === "toi") {
+    mkdirSync(join(outRoot, site, "assets"), { recursive: true });
+    copyFileSync(join(toi, "assets/ogp.png"), join(outRoot, site, "assets/ogp.png"));
+  }
   writePage(site, "/", undefined, <Home data={data} />, {
     "@context": "https://schema.org",
     "@type": "WebSite",
@@ -463,6 +477,35 @@ for (const site of siteKeys) {
       </>,
     );
   }
+  if (site === "toi") {
+    for (const dir of ["questions", "books", "authors", "tags", "about", "features"]) {
+      for (const file of readdirSync(join(toi, dir), { recursive: true })) {
+        if (!file.endsWith("index.html")) continue;
+        const path = "/" + join(dir, file).replace(/index\.html$/, "");
+        if (existsSync(outputFile(site, path))) continue;
+        const oldHtml = readFileSync(join(toi, dir, file), "utf8");
+        assert.ok(
+          oldHtml.includes("この問いの選書を見直し中です。") &&
+            oldHtml.includes('name="robots" content="noindex"'),
+          "Missing legacy page " + path,
+        );
+        writePage(
+          site,
+          path,
+          "選書を見直し中",
+          <>
+            <h1 className="text-2xl font-bold">この問いの選書を見直し中です。</h1>
+            <p className="my-4">現在とり上げている問いは、問い一覧からご覧ください。</p>
+            <a href="/questions/" className="underline">
+              問い一覧へ戻る
+            </a>
+          </>,
+          undefined,
+          false,
+        );
+      }
+    }
+  }
   const routes = routeManifest[site],
     origin = "https://" + siteInfo[site].host;
   writeFileSync(
@@ -488,6 +531,8 @@ for (const site of siteKeys) {
   );
 }
 baseAssets("hub");
+mkdirSync(join(outRoot, "hub", "assets"), { recursive: true });
+copyFileSync(join(toi, "assets/ogp.png"), join(outRoot, "hub", "assets/ogp.png"));
 mkdirSync(join(outRoot, "hub", "icons"), { recursive: true });
 for (const site of siteKeys)
   copyFileSync("src/favicons/" + site + ".png", join(outRoot, "hub", "icons", site + ".png"));
@@ -505,7 +550,7 @@ writeFileSync(join(outRoot, "route-manifest.json"), JSON.stringify(routeManifest
 writeFileSync(
   join(outRoot, "redirect-plan.json"),
   JSON.stringify(
-    routeManifest.toi
+    allToiPaths
       .filter((p) => p !== "/")
       .map((path) => ({
         from: "https://3satsu.com" + path,

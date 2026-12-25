@@ -20,7 +20,7 @@ export default defineConfig({
     },
   },
   test: {
-    include: ["check.test.ts", "scripts/**/*.test.ts", "src/**/*.test.ts"],
+    include: ["check.test.ts", "scripts/**/*.test.ts", "src/**/*.test.ts", "src/**/*.test.tsx"],
     environment: "node",
   },
 });

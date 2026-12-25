@@ -80,7 +80,21 @@ export function Layout({
         <meta property="og:url" content={canonical} />
         <meta property="og:site_name" content={config.name} />
         <meta property="og:type" content="website" />
-        <meta name="twitter:card" content="summary" />
+        {site === "toi" ? (
+          <>
+            <meta property="og:image" content={"https://" + config.host + "/assets/ogp.png"} />
+            <meta property="og:image:type" content="image/png" />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
+            <meta
+              property="og:image:alt"
+              content="その問いに、3冊。 ふと立ち止まった問いに、角度の違う本を3冊。"
+            />
+            <meta name="twitter:card" content="summary_large_image" />
+          </>
+        ) : (
+          <meta name="twitter:card" content="summary" />
+        )}
         <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
         <link rel="stylesheet" href="/style.css" />
         <script defer src="/mast-scroll.js" />
