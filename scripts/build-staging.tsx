@@ -59,19 +59,27 @@ const coCredits = new Map([
 ]);
 function authorsOf(book: Book) {
   return [
-    ...new Set(
-      book.author.split("／").flatMap((part) => {
-        const n = part
-          .trim()
-          .replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説)$/, "");
-        return coCredits.get(n) ?? [n];
-      }),
-    ),
-  ].map((name) => ({
-    name,
-    id: createHash("sha256").update(name.normalize("NFC")).digest("hex").slice(0, 10),
-  }));
+    ...new Map(
+      book.author
+        .split("／")
+        .flatMap((part) => {
+          const match = part
+            .trim()
+            .match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|写真)$/);
+          const name = part
+            .trim()
+            .replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|写真)$/, "");
+          return (coCredits.get(name) ?? [name]).map((n) => ({
+            name: n,
+            role: match?.[1],
+            id: createHash("sha256").update(n.normalize("NFC")).digest("hex").slice(0, 10),
+          }));
+        })
+        .map((a) => [a.id, a]),
+    ).values(),
+  ];
 }
+
 function outputFile(site: SiteKey, path: string) {
   assert.ok(
     path.startsWith("/") && !path.includes("..") && !path.includes("\\"),
@@ -181,6 +189,7 @@ function themeSchema(data: SiteData, t: Theme) {
         description: p.reason,
         item: {
           "@type": "Book",
+          "@id": base + "/books/" + p.legacyId + "/#book",
           name: data.bookById.get(p.legacyId)!.title,
           isbn: p.isbn,
           url: base + "/books/" + p.legacyId + "/",
@@ -191,9 +200,32 @@ function themeSchema(data: SiteData, t: Theme) {
 }
 function bookSchema(site: SiteId, b: Book) {
   const base = "https://" + siteInfo[site].host;
+  const credits: Record<string, unknown[]> = {};
+  if (site === "toi")
+    for (const a of authorsOf(b)) {
+      const properties = (
+        {
+          訳: ["translator"],
+          編: ["editor"],
+          編訳: ["editor", "translator"],
+          監訳: ["contributor"],
+          絵: ["illustrator"],
+          写真: ["contributor"],
+        } as Record<string, string[]>
+      )[a.role ?? ""] ?? ["author"];
+      for (const property of properties)
+        (credits[property] ??= []).push({
+          "@type": "Person",
+          name: a.name,
+          url: base + "/authors/" + a.id + "/",
+        });
+    }
   return {
     "@context": "https://schema.org",
     "@type": "Book",
+    "@id": base + "/books/" + b.id + "/#book",
+    ...credits,
+    ...(site === "nayami" ? { author: b.author } : {}),
     name: b.title,
     description: [b.title, b.author, b.publisher, all[site].introductions?.[b.id]]
       .filter(Boolean)
@@ -324,7 +356,25 @@ for (const site of siteKeys) {
         site,
         "/authors/" + id + "/",
         a.name,
-        <Books data={data} books={a.books} title={a.name} />,
+        <>
+          <Books data={data} books={a.books} title={a.name} />
+          <section className="mt-10">
+            <h2 className="text-2xl font-bold mb-4">この著者の本が登場する問い</h2>
+            <ul className="space-y-3">
+              {data.themes
+                .filter((t) =>
+                  t.sets.some((s) => s.picks.some((p) => a.books.some((b) => b.id === p.legacyId))),
+                )
+                .map((t) => (
+                  <li key={t.id}>
+                    <a className="underline" href={t.path}>
+                      {t.title}
+                    </a>
+                  </li>
+                ))}
+            </ul>
+          </section>
+        </>,
       );
     const tags = data.tags!;
     for (const mode of ["questions", "books"] as const) {

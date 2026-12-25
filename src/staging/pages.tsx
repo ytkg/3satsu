@@ -43,6 +43,29 @@ export function Layout({
   const config = siteInfo[site],
     full = title ? title + "｜" + config.name : config.name,
     canonical = "https://" + config.host + path;
+  const parent =
+    path.startsWith("/books/") && path !== "/books/"
+      ? [site === "ehon" ? "絵本の一覧" : "本の一覧", "/books/"]
+      : path.startsWith("/authors/") && path !== "/authors/"
+        ? ["著者から探す", "/authors/"]
+        : path.startsWith("/questions/") && path !== "/questions/"
+          ? ["問いを探す", "/questions/"]
+          : undefined;
+  const breadcrumbs =
+    title && path !== "/"
+      ? {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [[config.name, "/"], ...(parent ? [parent] : []), [title, path]].map(
+            ([name, href], i) => ({
+              "@type": "ListItem",
+              position: i + 1,
+              name,
+              item: "https://" + config.host + href,
+            }),
+          ),
+        }
+      : undefined;
   return (
     <html lang="ja">
       <head>
@@ -56,11 +79,14 @@ export function Layout({
         <meta property="og:description" content={description ?? config.description} />
         <meta property="og:url" content={canonical} />
         <meta property="og:site_name" content={config.name} />
+        <meta property="og:type" content="website" />
+        <meta name="twitter:card" content="summary" />
         <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
         <link rel="stylesheet" href="/style.css" />
         <script defer src="/mast-scroll.js" />
         <script defer src="/ui.js" />
         {structured ? <JSONLD value={structured} /> : null}
+        {breadcrumbs && <JSONLD value={breadcrumbs} />}
       </head>
       <body className={"site-" + site}>
         <a href="#main" className="sr-only focus:not-sr-only">
@@ -196,6 +222,8 @@ function BookMeta({ book }: { book: Book }) {
   return (
     <p className="text-xs opacity-80">
       {[
+        book.raw.metadata.format,
+        book.published ? book.published.replaceAll("-", "/") : undefined,
         book.pages ? book.pages + "ページ" : undefined,
         book.price ? "定価 " + book.price.toLocaleString("ja-JP") + "円（税込）" : undefined,
         "ISBN " + book.isbn,
@@ -405,6 +433,7 @@ function ThemeList({
 }
 export function Home({ data }: { data: SiteData }) {
   const c = siteInfo[data.site],
+    featured = data.themes.find((t) => t.id === data.recent?.featured?.id),
     recent =
       data.recent?.ids
         .map((id) => data.themes.find((t) => t.id === id))
@@ -437,6 +466,13 @@ export function Home({ data }: { data: SiteData }) {
           {data.themes.length}テーマ ・ {data.books.length}冊
         </p>
       </section>
+      {featured && (
+        <section className="mt-8">
+          <h2 className={sectionHeading}>今日の問い</h2>
+          <p className="mt-3 mb-3 text-sm leading-relaxed">{data.recent?.featured?.teaser}</p>
+          <ThemeCard data={data} theme={featured} />
+        </section>
+      )}
       {recent.length > 0 && (
         <section className="mt-8">
           <h2 className={sectionHeading}>新着の問い</h2>
@@ -563,9 +599,14 @@ export function Books({
     <>
       <h1 className={heading}>{title}</h1>
       {favorites ? (
-        <p className="mt-3" data-favorite-status>
-          保存した本
-        </p>
+        <>
+          <p className="mt-3" data-favorite-status aria-live="polite">
+            保存した本
+          </p>
+          <button type="button" hidden data-import-favorites className={button + " mt-4"}>
+            旧サイトの読みたい本を引き継ぐ
+          </button>
+        </>
       ) : (
         <p className="mt-3">{books.length}冊から探す。</p>
       )}
@@ -642,6 +683,18 @@ export function BookDetail({
         <div>
           <Cover book={book} />
           <p className="text-xs opacity-70 mt-2">{book.credit}</p>
+          {book.cover.startsWith("https://") &&
+            typeof (book.raw.cover.googleBooks as { url?: unknown } | undefined)?.url ===
+              "string" && (
+              <a
+                className={link + " text-xs"}
+                href={(book.raw.cover.googleBooks as { url: string }).url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Google Booksで書影を見る ↗
+              </a>
+            )}
         </div>
         <div>
           <p className="text-accent text-sm font-semibold">BOOK</p>
@@ -650,6 +703,20 @@ export function BookDetail({
             {book.author} ／ {book.publisher}
           </p>
           <BookMeta book={book} />
+          <p className="text-xs mt-2">
+            <a
+              className={link}
+              href={
+                typeof book.raw.metadata.source === "string"
+                  ? book.raw.metadata.source
+                  : book.source
+              }
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              書誌情報の出典 ↗
+            </a>
+          </p>
           {authorLinks && (
             <div className="flex flex-wrap gap-2 mt-3">
               {authorLinks.map((a) => (
@@ -780,6 +847,16 @@ export function Hub({ counts }: { counts: Record<string, { themes: number; books
           何を読もうか迷ったら。気になる入り口から、本との出会いを。
         </p>
       </section>
+      <p className="mb-5">
+        <a
+          hidden
+          data-export-favorites
+          className={link}
+          href="https://toi.3satsu.com/books/reading-list/"
+        >
+          以前の「読みたい本」を引き継ぐ
+        </a>
+      </p>
       <div className="grid gap-5 md:grid-cols-3">
         {siteKeys.map((s) => (
           <a

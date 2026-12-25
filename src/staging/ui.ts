@@ -1,3 +1,9 @@
+import {
+  favoriteKey as key,
+  importFavorites,
+  transferFragment,
+  validFavorites,
+} from "./favorites.ts";
 const normalize = (v: string) => v.normalize("NFKC").toLowerCase().replace(/\s+/g, "");
 const filterRoot = document.querySelector<HTMLElement>("[data-filter-root]");
 if (filterRoot) {
@@ -67,11 +73,10 @@ if (filterRoot) {
   });
   update();
 }
-const key = "3satsu:reading-list";
 function readFavorites(): string[] {
   try {
     const v: unknown = JSON.parse(localStorage.getItem(key) ?? "[]");
-    return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : [];
+    return validFavorites(v);
   } catch {
     return [];
   }
@@ -105,6 +110,41 @@ for (const b of document.querySelectorAll<HTMLButtonElement>("[data-favorite]"))
     syncFavorites();
   });
 syncFavorites();
+// Old and new origins cannot read each other's localStorage; the user carries IDs in a URL fragment.
+const exportButton = document.querySelector<HTMLAnchorElement>("[data-export-favorites]");
+if (exportButton) {
+  const ids = readFavorites();
+  if (ids.length) {
+    exportButton.href = exportButton.href + transferFragment(ids);
+    exportButton.hidden = false;
+  }
+}
+const importButton = document.querySelector<HTMLButtonElement>("[data-import-favorites]");
+if (importButton) {
+  const catalog = new Set(
+    [...document.querySelectorAll<HTMLElement>("[data-favorite-item]")].map(
+      (e) => e.dataset.favoriteItem!,
+    ),
+  );
+  const incoming = importFavorites(location.hash, catalog);
+  if (incoming.length) {
+    importButton.hidden = false;
+    importButton.textContent = `旧サイトの読みたい本 ${incoming.length}冊を引き継ぐ`;
+    importButton.addEventListener("click", () => {
+      try {
+        localStorage.setItem(key, JSON.stringify([...new Set([...readFavorites(), ...incoming])]));
+      } catch {
+        importButton.textContent = "このブラウザでは保存できません。再試行してください。";
+        return;
+      }
+      history.replaceState(null, "", location.pathname + location.search);
+      importButton.hidden = true;
+      syncFavorites();
+    });
+  }
+}
+window.addEventListener("storage", syncFavorites);
+window.addEventListener("pageshow", syncFavorites);
 document.querySelector<HTMLButtonElement>("[data-random]")?.addEventListener("click", () => {
   const links = [...document.querySelectorAll<HTMLAnchorElement>("[data-random-link]")];
   if (links.length) location.href = links[Math.floor(Math.random() * links.length)].href;
