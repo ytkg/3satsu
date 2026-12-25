@@ -1,6 +1,8 @@
+import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vitest/config";
 
 export default defineConfig({
+  plugins: [tailwindcss()],
   build: {
     outDir: "dist/assets",
     emptyOutDir: true,
@@ -8,6 +10,8 @@ export default defineConfig({
       input: {
         "mast-scroll": "src/mast-scroll.ts",
         style: "src/style.css",
+        "staging-style": "src/staging/style.css",
+        "staging-ui": "src/staging/ui.ts",
       },
       output: {
         entryFileNames: "[name].js",
@@ -16,7 +20,7 @@ export default defineConfig({
     },
   },
   test: {
-    include: ["check.test.ts", "scripts/**/*.test.ts"],
+    include: ["check.test.ts", "scripts/**/*.test.ts", "src/**/*.test.ts"],
     environment: "node",
   },
 });

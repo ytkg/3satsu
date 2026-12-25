@@ -1,0 +1,107 @@
+@import "tailwindcss";
+@source "./";
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-accent: var(--accent);
+  --color-line: var(--line);
+  --color-panel: var(--panel);
+}
+:root {
+  --paper: #faf8f2;
+  --ink: #282522;
+  --accent: #8e352b;
+  --line: #ded6cd;
+  --panel: #fffdf7;
+}
+body.site-ehon {
+  --paper: #fff9ec;
+  --ink: #254c42;
+  --accent: #285d50;
+  --line: #ded5c0;
+  --panel: #fffdf7;
+}
+body.site-nayami {
+  --paper: #f8f7f4;
+  --ink: #242424;
+  --accent: #242424;
+  --line: #d7d5d1;
+  --panel: #fff;
+}
+body.site-hub {
+  --paper: #faf9f6;
+  --ink: #242424;
+  --accent: #8e352b;
+  --line: #dedbd2;
+  --panel: #fff;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: system-ui, -apple-system, "Hiragino Sans", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+.site-nayami h1,
+.site-nayami h2 {
+  font-family: Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
+}
+.mast {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  transition: transform 0.2s;
+  background: var(--paper);
+}
+.mast-scroll {
+  scroll-padding-top: var(--mast-height, 72px);
+}
+.mast-scroll .mast.is-tucked:not(:focus-within) {
+  transform: translateY(-100%);
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+[hidden] {
+  display: none !important;
+}
+[aria-pressed="true"] {
+  background: var(--accent);
+  color: white;
+}
+.site-ehon .theme-card {
+  border-radius: 1.25rem;
+}
+.site-nayami .theme-card,
+.site-nayami .selection-card {
+  border-radius: 0;
+}
+.cover-frame {
+  background: color-mix(in srgb, var(--line) 45%, var(--paper));
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .mast {
+    transition: none;
+  }
+}
+
+.hub-toi {
+  --accent: #8e352b;
+  --panel: #faf8f2;
+}
+.hub-ehon {
+  --accent: #285d50;
+  --panel: #fff9ec;
+}
+.hub-nayami {
+  --accent: #242424;
+  --panel: #f8f7f4;
+}

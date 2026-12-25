@@ -1,0 +1,496 @@
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, rmSync, existsSync } from "node:fs";
+import { dirname, join, resolve, sep } from "node:path";
+import { createHash } from "node:crypto";
+import assert from "node:assert/strict";
+import {
+  adaptSite,
+  siteInfo,
+  siteKeys,
+  type Snapshot,
+  type SiteData,
+  type SiteKey,
+  type Book,
+  type Theme,
+} from "../src/staging/model.ts";
+import {
+  Layout,
+  Home,
+  Hub,
+  ThemeDetail,
+  Books,
+  BookDetail,
+  Directory,
+  Questions,
+  About,
+} from "../src/staging/pages.tsx";
+import type { ReactNode } from "react";
+import type { SiteId } from "./snapshot-types.ts";
+
+const [snapshotDir, toi, ehon, nayami] = process.argv.slice(2);
+if (!snapshotDir || !toi || !ehon || !nayami)
+  throw new Error("Usage: npm run build:staging -- SNAPSHOT_DIR TOI_REPO EHON_REPO NAYAMI_REPO");
+const read = <K extends keyof Snapshot>(name: K): Snapshot[K] =>
+  JSON.parse(readFileSync(join(snapshotDir, name + ".json"), "utf8")) as Snapshot[K];
+const snapshot: Snapshot = {
+  schemaVersion: read("schemaVersion"),
+  books: read("books"),
+  sites: read("sites"),
+  conflicts: read("conflicts"),
+};
+assert.equal(snapshot.schemaVersion, 1);
+const roots = { toi, ehon, nayami },
+  outRoot = resolve("dist/staging");
+rmSync(outRoot, { recursive: true, force: true });
+mkdirSync(outRoot, { recursive: true });
+const all = Object.fromEntries(siteKeys.map((site) => [site, adaptSite(snapshot, site)])) as Record<
+  SiteId,
+  SiteData
+>;
+const routeManifest: Record<string, string[]> = {};
+const renderedPages: { site: SiteKey; file: string }[] = [];
+const coCredits = new Map([
+  ["向田邦子・向田和子", ["向田邦子", "向田和子"]],
+  ["角田光代・芳川泰久", ["角田光代", "芳川泰久"]],
+  ["本田創・高山英男・吉村生・三土たつお", ["本田創", "高山英男", "吉村生", "三土たつお"]],
+  ["三浦篤、森村泰昌", ["三浦篤", "森村泰昌"]],
+  ["角田光代・河野丈洋", ["角田光代", "河野丈洋"]],
+]);
+function authorsOf(book: Book) {
+  return [
+    ...new Set(
+      book.author.split("／").flatMap((part) => {
+        const n = part
+          .trim()
+          .replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説)$/, "");
+        return coCredits.get(n) ?? [n];
+      }),
+    ),
+  ].map((name) => ({
+    name,
+    id: createHash("sha256").update(name.normalize("NFC")).digest("hex").slice(0, 10),
+  }));
+}
+function outputFile(site: SiteKey, path: string) {
+  assert.ok(
+    path.startsWith("/") && !path.includes("..") && !path.includes("\\"),
+    "Invalid path " + path,
+  );
+  return join(outRoot, site, path.endsWith("/") ? path.slice(1) + "index.html" : path.slice(1));
+}
+const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+function writePage(
+  site: SiteKey,
+  path: string,
+  title: string | undefined,
+  content: ReactNode,
+  structured?: Record<string, unknown>,
+  indexable = true,
+) {
+  const file = outputFile(site, path);
+  assert.ok(!existsSync(file), "Duplicate route " + site + path);
+  mkdirSync(dirname(file), { recursive: true });
+  writeFileSync(
+    file,
+    "<!doctype html>" +
+      renderToStaticMarkup(
+        <Layout
+          site={site}
+          path={path}
+          title={title}
+          description={
+            typeof structured?.description === "string"
+              ? structured.description
+              : title
+                ? title + "を紹介します。" + siteInfo[site].description
+                : undefined
+          }
+          structured={structured}
+        >
+          {content}
+        </Layout>,
+      ),
+  );
+  renderedPages.push({ site, file });
+  if (indexable) (routeManifest[site] ??= []).push(path);
+}
+function baseAssets(site: SiteKey) {
+  const dir = join(outRoot, site);
+  mkdirSync(dir, { recursive: true });
+  copyFileSync("dist/assets/staging-style.css", join(dir, "style.css"));
+  copyFileSync("dist/assets/staging-ui.js", join(dir, "ui.js"));
+  copyFileSync("dist/assets/mast-scroll.js", join(dir, "mast-scroll.js"));
+  copyFileSync(
+    "src/favicons/" + (site === "hub" ? "toi" : site) + ".png",
+    join(dir, "favicon.png"),
+  );
+  writeFileSync(join(dir, "robots.txt"), "User-agent: *\nDisallow: /\n");
+  writeFileSync(join(dir, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n");
+  writeFileSync(
+    join(dir, "404.html"),
+    "<!doctype html><html lang=ja><meta charset=utf-8><meta name=robots content=noindex><title>ページがありません</title><h1>ページがありません</h1><a href='/'>ホームへ</a></html>",
+  );
+}
+function copyCovers(site: SiteId, data: SiteData) {
+  const root = resolve(roots[site]);
+  const coverRoot =
+    site === "toi"
+      ? join(root, "covers")
+      : site === "ehon"
+        ? join(root, "assets")
+        : join(root, "assets/covers");
+  const dest = join(outRoot, site, "covers");
+  mkdirSync(dest, { recursive: true });
+  for (const b of data.books) {
+    if (b.cover.startsWith("https://")) continue;
+    const value = b.raw.cover.file ?? b.raw.entry.cover;
+    assert.equal(typeof value, "string", "Missing cover file " + b.id);
+    const from = resolve(coverRoot, value as string);
+    assert.ok(from.startsWith(coverRoot + sep), "Cover leaves asset root");
+    const bytes = readFileSync(from);
+    if (b.raw.cover.sha256)
+      assert.equal(
+        createHash("sha256").update(bytes).digest("hex"),
+        b.raw.cover.sha256,
+        "Unverified cover " + b.id,
+      );
+    copyFileSync(from, join(outRoot, site, b.cover.slice(1)));
+  }
+}
+function themeSchema(data: SiteData, t: Theme) {
+  const base = "https://" + siteInfo[data.site].host;
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: t.title,
+    description: [
+      t.title,
+      t.intro,
+      ...t.sets[0].picks.map((p) => data.bookById.get(p.legacyId)!.title),
+    ]
+      .filter(Boolean)
+      .join("。"),
+    url: base + t.path,
+    mainEntity: t.sets.map((set) => ({
+      "@type": "ItemList",
+      numberOfItems: 3,
+      itemListElement: set.picks.map((p, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        description: p.reason,
+        item: {
+          "@type": "Book",
+          name: data.bookById.get(p.legacyId)!.title,
+          isbn: p.isbn,
+          url: base + "/books/" + p.legacyId + "/",
+        },
+      })),
+    })),
+  };
+}
+function bookSchema(site: SiteId, b: Book) {
+  const base = "https://" + siteInfo[site].host;
+  return {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    name: b.title,
+    description: [b.title, b.author, b.publisher, all[site].introductions?.[b.id]]
+      .filter(Boolean)
+      .join("。"),
+    datePublished: b.published,
+    url: base + "/books/" + b.id + "/",
+    isbn: b.isbn,
+    creditText: b.author,
+    publisher: { "@type": "Organization", name: b.publisher },
+    image: b.cover.startsWith("https://") ? b.cover : base + b.cover,
+    numberOfPages: b.pages,
+    sameAs: b.source,
+  };
+}
+const features = [
+  {
+    id: "city-water",
+    title: "水のあとを歩く",
+    text: "雨がやんだ道、地図から消えた川、橋の向こう。水そのものより、水が通ったあとの街を見に行く特集です。",
+    ids: ["street-after-rain", "buried-river", "address-of-a-bridge"],
+  },
+  {
+    id: "changing-eyes",
+    title: "目のつけどころ",
+    text: "美術館の説明を読む順番と、道ばたの虫の名前。ものは同じでも、何を知っているかで風景がどこまで変わるのか考えます。",
+    ids: ["picture-before-caption", "076", "wild-seed-in-pot"],
+  },
+  {
+    id: "so-far-so-near",
+    title: "遠くにある、近いもの",
+    text: "車窓の町と、久しく会っていない友達。歩ける距離や会った回数だけでは測れない近さを、三つの問いから考えます。",
+    ids: ["town-from-window", "023", "river-without-bridge"],
+  },
+];
+for (const site of siteKeys) {
+  const data = all[site];
+  baseAssets(site);
+  copyCovers(site, data);
+  writePage(site, "/", undefined, <Home data={data} />, {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: siteInfo[site].name,
+    url: "https://" + siteInfo[site].host + "/",
+  });
+  writePage(
+    site,
+    site === "nayami" ? "/about.html" : "/about/",
+    "このサイトについて",
+    <About data={data} />,
+  );
+  writePage(site, "/books/", "本の一覧", <Books data={data} />);
+  for (const t of data.themes)
+    writePage(site, t.path, t.title, <ThemeDetail data={data} theme={t} />, themeSchema(data, t));
+  for (const b of data.books)
+    writePage(
+      site,
+      "/books/" + b.id + "/",
+      b.title,
+      <BookDetail data={data} book={b} authorLinks={site === "toi" ? authorsOf(b) : undefined} />,
+      bookSchema(site, b),
+    );
+  if (site === "toi") {
+    writePage(
+      site,
+      "/books/reading-list/",
+      "読みたい本",
+      <Books data={data} title="読みたい本" favorites />,
+      undefined,
+      false,
+    );
+    writePage(
+      site,
+      "/questions/",
+      "問いを探す",
+      <Questions data={data} themes={data.themes} title="問いを探す" />,
+    );
+    const groups = snapshot.sites.toi.groups;
+    for (const g of groups) {
+      const themes = data.themes.filter((t) => t.categoryId === g.id);
+      for (let i = 0; i < Math.ceil(themes.length / 24); i++) {
+        const path = "/questions/categories/" + g.id + "/" + (i ? "page/" + (i + 1) + "/" : "");
+        const links = Array.from({ length: Math.ceil(themes.length / 24) }, (_, n) => ({
+          label: "" + (n + 1),
+          href: "/questions/categories/" + g.id + "/" + (n ? "page/" + (n + 1) + "/" : ""),
+        }));
+        writePage(
+          site,
+          path,
+          g.title,
+          <>
+            <nav aria-label="ページ送り" className="flex gap-3 mb-4">
+              {links.map((l) => (
+                <a className="underline" href={l.href} key={l.href}>
+                  {l.label}ページ
+                </a>
+              ))}
+            </nav>
+            <Questions data={data} themes={themes.slice(i * 24, (i + 1) * 24)} title={g.title} />
+          </>,
+        );
+      }
+    }
+    const authorMap = new Map<string, { name: string; books: Book[] }>();
+    for (const b of data.books)
+      for (const a of authorsOf(b)) {
+        const x = authorMap.get(a.id) ?? { name: a.name, books: [] };
+        assert.equal(x.name, a.name);
+        x.books.push(b);
+        authorMap.set(a.id, x);
+      }
+    writePage(
+      site,
+      "/authors/",
+      "著者・翻訳者",
+      <Directory
+        title="著者・翻訳者"
+        items={[...authorMap]
+          .sort((a, b) => a[1].name.localeCompare(b[1].name, "ja"))
+          .map(([id, a]) => ({
+            label: a.name,
+            href: "/authors/" + id + "/",
+            count: a.books.length,
+          }))}
+      />,
+    );
+    for (const [id, a] of authorMap)
+      writePage(
+        site,
+        "/authors/" + id + "/",
+        a.name,
+        <Books data={data} books={a.books} title={a.name} />,
+      );
+    const tags = data.tags!;
+    for (const mode of ["questions", "books"] as const) {
+      const entries = Object.entries(tags.labels)
+        .map(([id, label]) => ({
+          id,
+          label,
+          count:
+            mode === "questions"
+              ? data.themes.filter((t) => t.tags?.includes(id)).length
+              : data.books.filter((b) => tags.books[b.id]?.includes(id)).length,
+        }))
+        .filter((x) => x.count);
+      writePage(
+        site,
+        "/tags/" + mode + "/",
+        "タグから" + (mode === "questions" ? "問い" : "本") + "を探す",
+        <Directory
+          title={"タグから" + (mode === "questions" ? "問い" : "本") + "を探す"}
+          items={entries.map((t) => ({
+            label: t.label,
+            href: "/tags/" + mode + "/" + t.id + "/",
+            count: t.count,
+          }))}
+        />,
+      );
+      for (const t of entries)
+        writePage(
+          site,
+          "/tags/" + mode + "/" + t.id + "/",
+          t.label,
+          mode === "questions" ? (
+            <Questions
+              data={data}
+              themes={data.themes.filter((q) => q.tags?.includes(t.id))}
+              title={t.label}
+            />
+          ) : (
+            <Books
+              data={data}
+              books={data.books.filter((b) => tags.books[b.id]?.includes(t.id))}
+              title={t.label}
+            />
+          ),
+        );
+    }
+    for (const [id, label] of Object.entries(tags.labels))
+      writePage(
+        site,
+        "/tags/" + id + "/",
+        label,
+        <Directory
+          title={label}
+          items={[
+            { label: "問いを探す", href: "/tags/questions/" + id + "/" },
+            { label: "本を探す", href: "/tags/books/" + id + "/" },
+          ].filter((x) => existsSync(outputFile(site, x.href)))}
+        />,
+        undefined,
+        false,
+      );
+    writePage(
+      site,
+      "/features/",
+      "特集",
+      <>
+        <h1 className="text-4xl font-bold mb-8">特集</h1>
+        {features.map((f) => (
+          <section key={f.id} id={f.id} className="mb-8 border border-line bg-panel rounded-lg p-5">
+            <h2 className="text-xl font-bold">{f.title}</h2>
+            <p className="my-3">{f.text}</p>
+            <ul className="space-y-2">
+              {f.ids.map((id) => {
+                const t = data.themes.find((t) => t.id === id);
+                return t ? (
+                  <li key={id}>
+                    <a className="underline" href={t.path}>
+                      {t.title}
+                    </a>
+                  </li>
+                ) : null;
+              })}
+            </ul>
+          </section>
+        ))}
+      </>,
+    );
+  }
+  const routes = routeManifest[site],
+    origin = "https://" + siteInfo[site].host;
+  writeFileSync(
+    join(outRoot, site, "sitemap.xml"),
+    '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+      routes.map((p) => "<url><loc>" + xml(origin + p) + "</loc></url>").join("") +
+      "</urlset>",
+  );
+  const old = readFileSync(
+    join(roots[site], site === "toi" ? "sitemap.xml" : "docs/sitemap.xml"),
+    "utf8",
+  );
+  const previous = [...old.matchAll(/<loc>([^<]+)<\/loc>/g)].map((x) => new URL(x[1]).pathname);
+  const missing = previous.filter((p) => !routes.includes(p)),
+    extra = routes.filter((p) => !previous.includes(p));
+  if (missing.length || extra.length)
+    throw new Error(site + " route mismatch " + JSON.stringify({ missing, extra }));
+  console.log(
+    site,
+    data.themes.length + " themes",
+    data.books.length + " books",
+    routes.length + " legacy URLs matched",
+  );
+}
+baseAssets("hub");
+mkdirSync(join(outRoot, "hub", "icons"), { recursive: true });
+for (const site of siteKeys)
+  copyFileSync("src/favicons/" + site + ".png", join(outRoot, "hub", "icons", site + ".png"));
+writePage(
+  "hub",
+  "/",
+  undefined,
+  <Hub
+    counts={Object.fromEntries(
+      siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
+    )}
+  />,
+);
+writeFileSync(join(outRoot, "route-manifest.json"), JSON.stringify(routeManifest, null, 2) + "\n");
+writeFileSync(
+  join(outRoot, "redirect-plan.json"),
+  JSON.stringify(
+    routeManifest.toi
+      .filter((p) => p !== "/")
+      .map((path) => ({
+        from: "https://3satsu.com" + path,
+        to: "https://toi.3satsu.com" + path,
+        status: 301,
+      })),
+    null,
+    2,
+  ) + "\n",
+);
+let checkedLinks = 0;
+for (const { site, file } of renderedPages) {
+  const html = readFileSync(file, "utf8");
+  for (const match of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
+    const url = match[1];
+    if (url.startsWith("//")) continue;
+    const path = new URL(url, "https://local.invalid").pathname;
+    const destination = join(
+      outRoot,
+      site,
+      path.slice(1),
+      ...(path.endsWith("/") ? ["index.html"] : []),
+    );
+    assert.ok(existsSync(destination), "Broken link " + site + " " + file + " -> " + path);
+    checkedLinks++;
+  }
+  assert.ok(
+    html.includes('name="robots" content="noindex,nofollow"'),
+    "Staging page missing noindex " + file,
+  );
+}
+console.log(
+  renderedPages.length +
+    " rendered HTML pages; " +
+    checkedLinks +
+    " local links and assets verified",
+);
+console.log("Hub generated; preview only. No production DNS or deploy changes.");

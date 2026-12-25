@@ -72,3 +72,22 @@ node --import tsx scripts/import-snapshots.ts /path/to/toi-to-3satsu /path/to/eh
 - 各ページの正規URL、書影の出典・利用条件、アフィリエイト表記、構造化データ、サイトマップを維持。
 - 検討中の構成は `3satsu.com` を入口にし、問いを `toi.3satsu.com` とする。従来の個別URLは同じパスへ301転送する計画。DNS・本番切替は未実施。
 - 実データを取り込んだ各画面と旧サイトの表示・スマホ操作・URLの一致を検証してから公開する。
+
+## 実データを使った統合版プレビュー
+
+サイトごとの配色・探し方を維持したReact UIをTailwind CSSで構築する。既存リポジトリから最新のJSONと許諾済み書影を読み込む（本番データ・書影を新リポジトリへ自動コミットしない）。
+
+```sh
+node --import tsx scripts/import-snapshots.ts /path/to/toi /path/to/ehon /path/to/nayami /tmp/3satsu-import
+npm run build:staging -- /tmp/3satsu-import /path/to/toi /path/to/ehon /path/to/nayami
+npm exec -- vite preview --outDir dist/staging/hub
+npm exec -- vite preview --outDir dist/staging/toi
+npm exec -- vite preview --outDir dist/staging/ehon
+npm exec -- vite preview --outDir dist/staging/nayami
+```
+
+- 3サイト・入口を個別に生成。旧サイトの公開サイトマップと生成ルートを全件比較し、欠落・追加があればビルドを停止する。
+- 書影の元ファイルとハッシュを確認してコピー。元のAmazonリンク・対象外出版社・電子書籍検索リンクを維持する。
+- `dist/staging/route-manifest.json` は確認用URL一覧、`redirect-plan.json` は旧問いのURLから新サブドメインへの移行案。実際のDNS・リダイレクトは変更しない。
+- ステージングにはnoindex・robotsのDisallowを設定。本番切替まで検索エンジンに公開しない。
+- 旧問いサイトの読みたい本はブラウザに保存される。ドメイン変更時には利用者の保存データの移行導線が必要。

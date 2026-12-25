@@ -11,9 +11,11 @@
     "typecheck": "tsc --noEmit",
     "preview:toi": "vite preview --outDir dist/toi",
     "preview:ehon": "vite preview --outDir dist/ehon",
-    "preview:nayami": "vite preview --outDir dist/nayami"
+    "preview:nayami": "vite preview --outDir dist/nayami",
+    "build:staging": "vite build && node --import tsx scripts/build-staging.tsx"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
@@ -21,6 +23,7 @@
     "oxlint": "1.99.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
     "tsx": "4.23.16",
     "typescript": "7.1.2",
     "vite": "8.4.6",

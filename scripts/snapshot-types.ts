@@ -79,6 +79,9 @@ export interface EhonCollection extends LegacyFields {
   id: string;
   title: string;
   ages: string[];
+  category?: string;
+  subcategory?: string;
+  intro?: string;
   books: SelectionInput[];
 }
 export interface NayamiTheme extends LegacyFields {
@@ -86,6 +89,7 @@ export interface NayamiTheme extends LegacyFields {
   category: string;
   subcategory: string;
   title: string;
+  aliases?: string[];
   goals: Partial<Record<Goal, SelectionInput[]>>;
 }
 export interface Publication {
