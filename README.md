@@ -20,9 +20,13 @@ Node.js 22以上。依存はこのリポジトリ内だけに導入する。
 
 ```sh
 npm ci
+npm run lint
+npm run format:check
 npm run build
 npm test
 ```
+
+整形は `npm run format`。Oxlint（React・アクセシビリティ）と Oxfmt は開発依存として固定し、GitHub Actions でも lint・format・build・test を実行する。
 
 `dist/toi/`、`dist/ehon/`、`dist/nayami/` を生成。
 
