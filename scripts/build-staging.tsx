@@ -58,8 +58,15 @@ const all = Object.fromEntries(siteKeys.map((site) => [site, adaptSite(snapshot,
 >;
 const routeManifest: Record<string, string[]> = {};
 const allToiPaths: string[] = [];
+const legacyCoverPaths: Record<SiteId, Set<string>> = {
+  toi: new Set(),
+  ehon: new Set(),
+  nayami: new Set(),
+};
 const renderedPages: { site: SiteKey; file: string }[] = [];
 const coCredits = new Map([
+  ["向坂くじら・柳原浩紀", ["向坂くじら", "柳原浩紀"]],
+  ["山下玲子・有馬明恵", ["山下玲子", "有馬明恵"]],
   ["向田邦子・向田和子", ["向田邦子", "向田和子"]],
   ["角田光代・芳川泰久", ["角田光代", "芳川泰久"]],
   ["本田創・高山英男・吉村生・三土たつお", ["本田創", "高山英男", "吉村生", "三土たつお"]],
@@ -143,6 +150,8 @@ function baseAssets(site: SiteKey) {
     "src/favicons/" + (site === "hub" ? "toi" : site) + ".png",
     join(dir, "favicon.png"),
   );
+  mkdirSync(join(dir, "assets"), { recursive: true });
+  copyFileSync(join(dir, "favicon.png"), join(dir, "assets/favicon.png"));
   writeFileSync(join(dir, "robots.txt"), "User-agent: *\nDisallow: /\n");
   writeFileSync(join(dir, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n");
   writeFileSync(
@@ -174,6 +183,26 @@ function copyCovers(site: SiteId, data: SiteData) {
         "Unverified cover " + b.id,
       );
     copyFileSync(from, join(outRoot, site, b.cover.slice(1)));
+    const legacyRoot = site === "toi" ? root : join(root, "docs");
+    const legacyPaths =
+      site === "toi"
+        ? ["covers/" + value, "covers/editorial/" + value, "covers/thumbs/" + value]
+        : [site === "ehon" ? "assets/" + value : "assets/covers/" + value];
+    for (const path of legacyPaths) {
+      const legacy = resolve(legacyRoot, path);
+      assert.ok(legacy.startsWith(legacyRoot + sep), "Cover alias leaves public root");
+      if (!existsSync(legacy)) continue;
+      const target = join(outRoot, site, path);
+      const original = readFileSync(legacy);
+      if (existsSync(target))
+        assert.deepEqual(readFileSync(target), original, "Conflicting cover alias " + path);
+      else {
+        mkdirSync(dirname(target), { recursive: true });
+        copyFileSync(legacy, target);
+      }
+      assert.deepEqual(readFileSync(target), original, "Changed legacy cover " + path);
+      legacyCoverPaths[site].add("/" + path);
+    }
   }
 }
 function themeSchema(data: SiteData, t: Theme) {
@@ -217,6 +246,11 @@ function bookSchema(site: SiteId, b: Book) {
         {
           訳: ["translator"],
           編: ["editor"],
+          編著: ["author", "editor"],
+          責任編集: ["editor"],
+          解説: ["contributor"],
+          監修: ["contributor"],
+          構成: ["contributor"],
           編訳: ["editor", "translator"],
           監訳: ["contributor"],
           絵: ["illustrator"],
@@ -523,6 +557,25 @@ for (const site of siteKeys) {
     extra = routes.filter((p) => !previous.includes(p));
   if (missing.length || extra.length)
     throw new Error(site + " route mismatch " + JSON.stringify({ missing, extra }));
+  const publicRoot = site === "toi" ? roots[site] : join(roots[site], "docs");
+  const oldHost = site === "toi" ? "3satsu.com" : siteInfo[site].host;
+  for (const path of previous) {
+    const file = join(publicRoot, path.slice(1), ...(path.endsWith("/") ? ["index.html"] : []));
+    const html = readFileSync(file, "utf8");
+    for (const match of html.matchAll(/(?:src|srcset|href|content)="([^"]*covers\/[^"]*)"/g)) {
+      for (const candidate of match[1].split(",")) {
+        const url = new URL(candidate.trim().split(/\s+/)[0], "https://" + oldHost + path);
+        if (
+          url.host === oldHost &&
+          (url.pathname.startsWith("/covers/") || url.pathname.startsWith("/assets/covers/"))
+        )
+          assert.ok(
+            legacyCoverPaths[site].has(url.pathname),
+            "Missing legacy cover " + site + url.pathname,
+          );
+      }
+    }
+  }
   console.log(
     site,
     data.themes.length + " themes",
@@ -560,6 +613,30 @@ writeFileSync(
     null,
     2,
   ) + "\n",
+);
+writeFileSync(
+  join(outRoot, "legacy-cover-manifest.json"),
+  JSON.stringify(
+    Object.fromEntries(siteKeys.map((site) => [site, [...legacyCoverPaths[site]].sort()])),
+    null,
+    2,
+  ) + "\n",
+);
+writeFileSync(
+  join(outRoot, "asset-redirect-plan.json"),
+  JSON.stringify(
+    [...legacyCoverPaths.toi].sort().map((path) => ({
+      from: "https://3satsu.com" + path,
+      to: "https://toi.3satsu.com" + path,
+      status: 301,
+    })),
+    null,
+    2,
+  ) + "\n",
+);
+console.log(
+  "Legacy cover aliases:",
+  siteKeys.map((site) => site + " " + legacyCoverPaths[site].size).join(", "),
 );
 let checkedLinks = 0;
 for (const { site, file } of renderedPages) {
