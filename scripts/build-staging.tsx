@@ -8,6 +8,7 @@ import {
   rmSync,
   existsSync,
   readdirSync,
+  statSync,
 } from "node:fs";
 import { dirname, join, resolve, sep } from "node:path";
 import { createHash } from "node:crypto";
@@ -154,6 +155,9 @@ function baseAssets(site: SiteKey) {
   copyFileSync(join(dir, "favicon.png"), join(dir, "assets/favicon.png"));
   writeFileSync(join(dir, "robots.txt"), "User-agent: *\nDisallow: /\n");
   writeFileSync(join(dir, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n");
+  // The old Nayami canonical is a literal .html URL, unlike directory-index routes.
+  if (site === "nayami")
+    writeFileSync(join(dir, "_redirects"), "/about.html /about 200\n/about /about.html 301\n");
   writeFileSync(
     join(dir, "404.html"),
     "<!doctype html><html lang=ja><meta charset=utf-8><meta name=robots content=noindex><title>ページがありません</title><h1>ページがありません</h1><a href='/'>ホームへ</a></html>",
@@ -665,4 +669,42 @@ console.log(
     checkedLinks +
     " local links and assets verified",
 );
+const inventory = [...siteKeys, "hub"].map((site) => {
+  const dir = join(outRoot, site);
+  const files = readdirSync(dir, { recursive: true })
+    .map((name) => statSync(join(dir, name)))
+    .filter((entry) => entry.isFile());
+  const maxBytes = Math.max(...files.map((entry) => entry.size));
+  // Conservative Free-plan limits; count even the two special configuration files.
+  assert.ok(
+    files.length <= 20_000 && maxBytes <= 25 * 1024 * 1024,
+    "Free-plan asset limit exceeded for " + site,
+  );
+  writeFileSync(
+    join(outRoot, "wrangler." + site + ".json"),
+    JSON.stringify(
+      {
+        name: "3satsu-stage-" + site,
+        compatibility_date: "2026-10-19",
+        workers_dev: false,
+        preview_urls: false,
+        assets: {
+          directory: "./" + site,
+          html_handling: "auto-trailing-slash",
+          not_found_handling: "404-page",
+        },
+      },
+      null,
+      2,
+    ) + "\n",
+  );
+  return {
+    site,
+    files: files.length,
+    maxBytes,
+    totalBytes: files.reduce((bytes, entry) => bytes + entry.size, 0),
+  };
+});
+writeFileSync(join(outRoot, "asset-inventory.json"), JSON.stringify(inventory, null, 2) + "\n");
+console.log("Cloudflare Free-plan asset inventory:", inventory);
 console.log("Hub generated; preview only. No production DNS or deploy changes.");

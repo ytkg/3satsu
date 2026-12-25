@@ -91,3 +91,10 @@ npm exec -- vite preview --outDir dist/staging/nayami
 - `dist/staging/route-manifest.json` は確認用URL一覧、`redirect-plan.json` は旧問いのURLから新サブドメインへの移行案。実際のDNS・リダイレクトは変更しない。
 - ステージングにはnoindex・robotsのDisallowを設定。本番切替まで検索エンジンに公開しない。
 - 旧問いサイトの読みたい本はブラウザに保存される。ドメイン変更時は新しい総合入口で旧サイトの保存済みIDを検出し、引き継ぎリンクから新しい問いサイトに移行できる。URLフラグメントでIDのみを渡し、確認操作後に存在するIDを既存の保存データへマージする。送信先サーバーにはフラグメントが送られない。
+
+
+### Cloudflare ルーティングのローカル検証
+
+実データを使うステージング生成時に `dist/staging/wrangler.{hub,toi,ehon,nayami}.json` を出力する。これらは `wrangler dev --local --config dist/staging/wrangler.nayami.json` などで検証するための設定で、公開URL・独自ドメイン・Workerコードは含めない。実データの外部プレビューは公開先・アフィリエイト登録を確認するまでは行わない。悩みの既存 `/about.html` は200で維持し、`/about` は301で旧正規URLへ戻す。その他のディレクトリ型URLはCloudflareのtrailing-slash処理を使用し、未存在ページは404を返す。
+
+[Cloudflare Static Assetsの料金](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)では静的アセットのリクエスト・保存は無料。Freeプランの[上限](https://developers.cloudflare.com/workers/platform/limits/)は1 Workerにつき20,000ファイル、1ファイル25 MiB。ステージングビルドはこの上限を検査し、サイト別のファイル数・最大サイズ・総容量を `asset-inventory.json` に記録する。本番のDNS・転送設定は別工程とする。
