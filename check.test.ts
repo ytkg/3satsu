@@ -1,9 +1,9 @@
-import test from "node:test";
+import { test } from "vitest";
 import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
-const sites = JSON.parse(readFileSync("src/sites.json"));
+import { allSites as sites, type Site } from "./src/data.ts";
 const suffix = process.env.PREVIEW_SUFFIX || "";
-const hostFor = (s) => (suffix ? "3satsu-demo-" + s.id + "." + suffix : s.host);
+const hostFor = (s: Site) => (suffix ? "3satsu-demo-" + s.id + "." + suffix : s.host);
 for (const site of sites)
   test(site.id, () => {
     const p = "dist/" + site.id,
@@ -32,7 +32,13 @@ for (const site of sites)
       readFileSync("src/favicons/" + site.id + ".png"),
     );
     assert.ok(readFileSync(p + "/index.html", "utf8").includes('href="/favicon.png"'));
-    assert.ok(existsSync(p + "/mast-scroll.js"));
+    assert.deepEqual(
+      readFileSync(p + "/mast-scroll.js"),
+      readFileSync("dist/assets/mast-scroll.js"),
+    );
+    assert.deepEqual(readFileSync(p + "/style.css"), readFileSync("dist/assets/style.css"));
+    assert.ok(readFileSync(p + "/index.html", "utf8").includes('src="/mast-scroll.js"'));
+    assert.ok(readFileSync(p + "/index.html", "utf8").includes('href="/style.css"'));
     const sitemap = readFileSync(p + "/sitemap.xml", "utf8");
     assert.equal((sitemap.match(/<loc>/g) || []).length, paths.length);
     assert.ok(readFileSync(p + "/robots.txt", "utf8").includes("https://" + host + "/sitemap.xml"));
@@ -40,7 +46,7 @@ for (const site of sites)
       readFileSync(p + "/_headers", "utf8").trim(),
       "/*\n  X-Robots-Tag: noindex, nofollow",
     );
-    const config = JSON.parse(readFileSync("wrangler." + site.id + ".json"));
+    const config = JSON.parse(readFileSync("wrangler." + site.id + ".json", "utf8"));
     assert.equal(config.assets.directory, "./" + p);
     assert.equal(config.workers_dev, true);
     assert.ok(!config.main && !config.routes);

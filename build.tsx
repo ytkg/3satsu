@@ -1,7 +1,7 @@
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { mkdirSync, writeFileSync, copyFileSync } from "node:fs";
-import { App, allSites, demoHost } from "./src/App.jsx";
+import { App, allSites, demoHost } from "./src/App.tsx";
 const suffix = process.env.PREVIEW_SUFFIX || "";
 for (const site of allSites) {
   const out = "dist/" + site.id;
@@ -18,8 +18,8 @@ for (const site of allSites) {
       "<!doctype html>" + renderToStaticMarkup(<App site={site} path={path} suffix={suffix} />),
     );
   }
-  copyFileSync("src/style.css", out + "/style.css");
-  copyFileSync("src/mast-scroll.js", out + "/mast-scroll.js");
+  copyFileSync("dist/assets/style.css", out + "/style.css");
+  copyFileSync("dist/assets/mast-scroll.js", out + "/mast-scroll.js");
   copyFileSync("src/favicons/" + site.id + ".png", out + "/favicon.png");
   writeFileSync(
     out + "/sitemap.xml",

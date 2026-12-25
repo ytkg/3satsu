@@ -1,5 +1,6 @@
 import React from "react";
-export function Header({ site, themePath }) {
+import type { Book, Site } from "./data.ts";
+export function Header({ site, themePath }: { site: Site; themePath: string }) {
   return (
     <header className="header mast">
       <a className="brand" href="/">
@@ -12,7 +13,15 @@ export function Header({ site, themePath }) {
     </header>
   );
 }
-export function Footer({ site, sisters, hrefFor }) {
+export function Footer({
+  site,
+  sisters,
+  hrefFor,
+}: {
+  site: Site;
+  sisters: Site[];
+  hrefFor: (site: Site) => string | null;
+}) {
   return (
     <footer>
       <a className="brand" href="/">
@@ -22,7 +31,7 @@ export function Footer({ site, sisters, hrefFor }) {
       <nav className="sisters" aria-label="姉妹サイト">
         {sisters.map((s) =>
           hrefFor(s) ? (
-            <a key={s.id} href={hrefFor(s)}>
+            <a key={s.id} href={hrefFor(s) ?? undefined}>
               {s.name} ↗
             </a>
           ) : (
@@ -33,7 +42,7 @@ export function Footer({ site, sisters, hrefFor }) {
     </footer>
   );
 }
-export function BookCard({ id, index, book }) {
+export function BookCard({ id, index, book }: { id: string; index: number; book: Book }) {
   return (
     <article className="book-card">
       <a className="book" href={"/books/" + id + "/"} aria-label={book.title + "の詳細"}>

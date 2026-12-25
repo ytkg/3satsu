@@ -3,17 +3,27 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node --import tsx build.jsx",
-    "test": "node --test check.mjs scripts/import-snapshots.test.mjs",
+    "build": "vite build && node --import tsx build.tsx",
+    "test": "vitest run",
     "lint": "oxlint --react-plugin --jsx-a11y-plugin --deny-warnings .",
-    "format": "oxfmt --write src scripts build.jsx check.mjs package.json .oxfmtrc.json .github/workflows/ci.yml",
-    "format:check": "oxfmt --check src scripts build.jsx check.mjs package.json .oxfmtrc.json .github/workflows/ci.yml"
+    "format": "oxfmt --write src scripts build.tsx check.test.ts vite.config.ts tsconfig.json package.json .oxfmtrc.json .github/workflows/ci.yml",
+    "format:check": "oxfmt --check src scripts build.tsx check.test.ts vite.config.ts tsconfig.json package.json .oxfmtrc.json .github/workflows/ci.yml",
+    "typecheck": "tsc --noEmit",
+    "preview:toi": "vite preview --outDir dist/toi",
+    "preview:ehon": "vite preview --outDir dist/ehon",
+    "preview:nayami": "vite preview --outDir dist/nayami"
   },
   "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
     "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tsx": "4.23.16"
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }

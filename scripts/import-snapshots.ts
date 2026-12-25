@@ -3,43 +3,69 @@ import { readFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { strict as assert } from "node:assert";
+import type {
+  BookMetadata,
+  Cover,
+  EhonBook,
+  EhonCollection,
+  Edition,
+  EditionFields,
+  LegacyBook,
+  MetadataConflict,
+  NayamiBook,
+  NayamiTheme,
+  Publication,
+  Selection,
+  SelectionInput,
+  SiteId,
+  ToiGroup,
+  ToiSelections,
+} from "./snapshot-types.ts";
 
-export function isbn13(value) {
+export function isbn13(value: unknown) {
   const isbn = String(value ?? "").replace(/[\s-]/gu, "");
   assert.match(isbn, /^97[89]\d{10}$/, "ISBN-13 is required");
   const checksum = [...isbn].reduce((sum, d, i) => sum + Number(d) * (i % 2 ? 3 : 1), 0);
   assert.equal(checksum % 10, 0, "Invalid ISBN-13: " + isbn);
   return isbn;
 }
-const read = (root, name) => JSON.parse(readFileSync(join(root, "data", name + ".json"), "utf8"));
-const first = (...values) => values.find((v) => v !== undefined && v !== null && v !== "");
-const normalizeText = (v) =>
-  typeof v === "string" ? v.normalize("NFKC").replace(/\s+/gu, "").trim() : v;
-const compare = (a, b) => normalizeText(a) === normalizeText(b);
+const read = <T>(root: string, name: string): T =>
+  JSON.parse(readFileSync(join(root, "data", name + ".json"), "utf8")) as T;
+const first = <T>(...values: (T | undefined | null)[]): T | undefined | null =>
+  values.find((v) => v !== undefined && v !== null && v !== "");
 
-export function importSnapshots({ toi, ehon, nayami }) {
-  const books = {},
-    sites = {},
-    conflicts = [];
-  function add(site, id, entry, cover, meta) {
+const normalizeText = (v: unknown) =>
+  typeof v === "string" ? v.normalize("NFKC").replace(/\s+/gu, "").trim() : v;
+const compare = (a: unknown, b: unknown) => normalizeText(a) === normalizeText(b);
+
+export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>) {
+  const books: Record<string, Edition> = {};
+  const conflicts: MetadataConflict[] = [];
+  function add(
+    site: SiteId,
+    id: string,
+    entry: LegacyBook,
+    cover: Cover,
+    meta: BookMetadata,
+  ): string {
     const isbn = isbn13(first(meta.isbn, meta.isbn13));
-    const common = {
+    const common: EditionFields = {
       isbn,
       title: entry.title,
-      author: first(entry.author, entry.credit),
-      publisher: first(cover.publisher, entry.publisher),
-      pages: first(meta.pages, entry.pages),
-      priceYen: entry.price_yen,
+      author: first(entry.author, entry.credit) ?? undefined,
+      publisher: first(cover.publisher, entry.publisher) ?? undefined,
+      pages: first(meta.pages, entry.pages) ?? undefined,
+      priceYen: entry.price_yen ?? undefined,
       published: meta.published,
       format: meta.format,
     };
     assert.ok(common.title && common.author && common.publisher, site + " incomplete: " + id);
     books[isbn] ??= { isbn, editions: {}, sources: {} };
     const book = books[isbn];
-    book.sources[site] ??= {};
-    assert.ok(!book.sources[site][id], "Repeated ID " + site + "/" + id);
+    const sources = (book.sources[site] ??= {});
+    assert.ok(!sources[id], "Repeated ID " + site + "/" + id);
     // Keep the original metadata, credit, rights and exact cover source separate per legacy entry.
-    book.sources[site][id] = { entry, cover, metadata: meta };
+    sources[id] = { entry, cover, metadata: meta };
     for (const [field, value] of Object.entries(common)) {
       if (value == null) continue;
       if (book.editions[field] === undefined) book.editions[field] = value;
@@ -55,7 +81,7 @@ export function importSnapshots({ toi, ehon, nayami }) {
     }
     return isbn;
   }
-  function selections(items, map) {
+  function selections(items: SelectionInput[], map: Record<string, string>): Selection[] {
     assert.equal(items.length, 3, "A selection must contain three books");
     const result = items.map((entry) => {
       const legacyId = Array.isArray(entry) ? entry[0] : entry.book;
@@ -67,17 +93,17 @@ export function importSnapshots({ toi, ehon, nayami }) {
     assert.equal(new Set(result.map((e) => e.isbn)).size, 3, "Duplicate edition within selection");
     return result;
   }
-  {
-    const source = read(toi, "selections"),
-      covers = read(toi, "covers"),
-      metadata = read(toi, "book-metadata");
+  const toiSite = (() => {
+    const source = read<ToiSelections>(toi, "selections"),
+      covers = read<Record<string, Cover>>(toi, "covers"),
+      metadata = read<Record<string, BookMetadata>>(toi, "book-metadata");
     const bookIdMap = Object.fromEntries(
       Object.entries(source.books).map(([id, b]) => [
         id,
         add("toi", id, b, covers[id], metadata[id]),
       ]),
     );
-    const groups = read(toi, "questions").map((group) => ({
+    const groups = read<ToiGroup[]>(toi, "questions").map((group) => ({
       ...group,
       questions: group.questions.map((q) => ({
         ...q,
@@ -85,7 +111,7 @@ export function importSnapshots({ toi, ehon, nayami }) {
         selection: source.questions[q.id] ? selections(source.questions[q.id], bookIdMap) : null,
       })),
     }));
-    sites.toi = {
+    const result = {
       bookIdMap,
       groups,
       tags: read(toi, "tags"),
@@ -98,9 +124,10 @@ export function importSnapshots({ toi, ehon, nayami }) {
       groups.flatMap((g) => g.questions).filter((q) => q.selection).length,
       Object.keys(source.questions).length,
     );
-  }
-  {
-    const source = read(ehon, "books");
+    return result;
+  })();
+  const ehonSite = (() => {
+    const source = read<EhonBook[]>(ehon, "books");
     const bookIdMap = Object.fromEntries(
       source.map((b) => [
         b.id,
@@ -122,12 +149,12 @@ export function importSnapshots({ toi, ehon, nayami }) {
         ),
       ]),
     );
-    const collections = read(ehon, "collections").map((t) => ({
+    const collections = read<EhonCollection[]>(ehon, "collections").map((t) => ({
       ...t,
       path: "/sets/" + t.id + "/",
       selection: selections(t.books, bookIdMap),
     }));
-    sites.ehon = {
+    return {
       bookIdMap,
       collections,
       coverPolicy: read(ehon, "cover-policy"),
@@ -135,16 +162,16 @@ export function importSnapshots({ toi, ehon, nayami }) {
       legacyOrigin: "https://ehon.3satsu.com",
       route: "/sets/",
     };
-  }
-  {
-    const source = read(nayami, "books"),
-      publication = read(nayami, "publication"),
-      introductions = read(nayami, "book-introductions");
+  })();
+  const nayamiSite = (() => {
+    const source = read<Record<string, NayamiBook>>(nayami, "books"),
+      publication = read<Publication[]>(nayami, "publication"),
+      introductions = read<Record<string, string>>(nayami, "book-introductions");
     const bookIdMap = Object.fromEntries(
       Object.entries(source).map(([id, b]) => [id, add("nayami", id, b, b.cover, b.metadata)]),
     );
     const visible = new Map(publication.map((t) => [t.id, t.goals]));
-    const themes = read(nayami, "selections").map((t) => ({
+    const themes = read<NayamiTheme[]>(nayami, "selections").map((t) => ({
       ...t,
       path: "/themes/" + t.id + "/",
       publishedGoals: visible.get(t.id) ?? [],
@@ -158,7 +185,7 @@ export function importSnapshots({ toi, ehon, nayami }) {
       ),
       "Publication manifest mismatch",
     );
-    sites.nayami = {
+    return {
       bookIdMap,
       themes,
       publication,
@@ -169,12 +196,18 @@ export function importSnapshots({ toi, ehon, nayami }) {
       legacyOrigin: "https://nayami.3satsu.com",
       route: "/themes/",
     };
-  }
-  return { schemaVersion: 1, books, sites, conflicts };
+  })();
+  return {
+    schemaVersion: 1,
+    books,
+    sites: { toi: toiSite, ehon: ehonSite, nayami: nayamiSite },
+    conflicts,
+  };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const [toi, ehon, nayami, out] = process.argv.slice(2);
-  if (!out) throw Error("Usage: node scripts/import-snapshots.mjs TOI EHON NAYAMI OUTPUT_DIR");
+  if (!toi || !ehon || !nayami || !out)
+    throw Error("Usage: node --import tsx scripts/import-snapshots.ts TOI EHON NAYAMI OUTPUT_DIR");
   const stage = importSnapshots({ toi, ehon, nayami });
   mkdirSync(out, { recursive: true });
   for (const [key, value] of Object.entries(stage))

@@ -1,15 +1,13 @@
 import React from "react";
-import { Header, Footer, BookCard } from "./components.jsx";
-import books from "./books.json" with { type: "json" };
-import sites from "./sites.json" with { type: "json" };
-export const allSites = sites;
-export const catalog = books;
-export const demoHost = (site, suffix) =>
+import { Header, Footer, BookCard } from "./components.tsx";
+import { allSites, getBook, type Site } from "./data.ts";
+export { allSites, catalog } from "./data.ts";
+export const demoHost = (site: Site, suffix: string) =>
   suffix ? "3satsu-demo-" + site.id + "." + suffix : site.host;
-export function App({ site, path, suffix }) {
+export function App({ site, path, suffix }: { site: Site; path: string; suffix: string }) {
   const isBook = path.startsWith("/books/");
   const bookId = isBook ? path.split("/")[2] : null;
-  const book = isBook ? books[bookId] : null;
+  const book = bookId ? getBook(bookId) : null;
   const themePath = "/" + site.route + "/sample/";
   const origin = "https://" + demoHost(site, suffix);
   return (
@@ -62,7 +60,7 @@ export function App({ site, path, suffix }) {
                 </div>
                 <div className="books">
                   {site.books.map((id, i) => (
-                    <BookCard key={id} id={id} book={books[id]} index={i} />
+                    <BookCard key={id} id={id} book={getBook(id)} index={i} />
                   ))}
                 </div>
                 <p className="note">書影は検証用の文字組みです。正式な選書・書影ではありません。</p>
@@ -79,7 +77,7 @@ export function App({ site, path, suffix }) {
         </main>
         <Footer
           site={site}
-          sisters={sites.filter((s) => s.id !== site.id)}
+          sisters={allSites.filter((s) => s.id !== site.id)}
           hrefFor={(s) => (suffix ? "https://" + demoHost(s, suffix) + "/" : null)}
         />
       </body>

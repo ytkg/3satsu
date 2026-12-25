@@ -4,15 +4,15 @@
 
 ## 構成
 
-- `src/App.jsx`：各サイトのページ構成
+- `src/App.tsx`：各サイトのページ構成
 - `src/books.json`：検証用書籍カタログ
 - `src/sites.json`：各サイトの名称・テーマ・現在のドメイン・サンプル選書
-- `src/components.jsx`：共通Header・Footer・BookCard
+- `src/components.tsx`：共通Header・Footer・BookCard
 - `src/favicons/`：サイトごとの共通形状・配色のファビコン
-- `scripts/import-snapshots.mjs`：既存3サイトのJSONをISBN単位の共通書誌・サイト別選書データに整理
+- `scripts/import-snapshots.ts`：既存3サイトのJSONをISBN単位の共通書誌・サイト別選書データに整理
 - `src/style.css`：共通CSSとサイト別テーマ
-- `build.jsx`：静的HTML、robots、sitemap、Cloudflare設定を生成
-- `check.mjs`：各サイトのURL、メタ情報、独立性、デプロイ設定のテスト
+- `build.tsx`：静的HTML、robots、sitemap、Cloudflare設定を生成
+- `check.test.ts`：各サイトのURL、メタ情報、独立性、デプロイ設定のテスト
 
 ## 開発
 
@@ -22,11 +22,14 @@ Node.js 22以上。依存はこのリポジトリ内だけに導入する。
 npm ci
 npm run lint
 npm run format:check
+npm run typecheck
 npm run build
 npm test
 ```
 
-整形は `npm run format`。Oxlint（React・アクセシビリティ）と Oxfmt は開発依存として固定し、GitHub Actions でも lint・format・build・test を実行する。
+整形は `npm run format`。Oxlint（React・アクセシビリティ）と Oxfmt は開発依存として固定し、GitHub Actions でも lint・format・typecheck・build・test を実行する。
+
+TypeScript（strict）で開発し、Viteでブラウザ用JS・CSSをビルド、Vitestで静的ページとデータ取り込みを検証する。各サイトは `npm run preview:toi` のように個別プレビューできる。
 
 `dist/toi/`、`dist/ehon/`、`dist/nayami/` を生成。
 
@@ -52,7 +55,7 @@ wrangler deploy --config wrangler.nayami.json --temporary
 選書が一通り完了してから本番を切り替える。現在は本番サイトを変更しない。既存の各リポジトリから読み取り専用でデータを取り込み、ステージングに出力する。
 
 ```sh
-node scripts/import-snapshots.mjs /path/to/toi-to-3satsu /path/to/ehon-3satsu /path/to/nayami-3satsu /tmp/3satsu-import
+node --import tsx scripts/import-snapshots.ts /path/to/toi-to-3satsu /path/to/ehon-3satsu /path/to/nayami-3satsu /tmp/3satsu-import
 ```
 
 - `books.json`：ISBN-13ごとの書誌マスター。元のID・書誌・書影の許諾情報もサイト別に保全する。

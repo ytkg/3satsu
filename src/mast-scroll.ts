@@ -1,14 +1,14 @@
 (() => {
-  const mast = document.querySelector(".mast");
+  const mast = document.querySelector<HTMLElement>(".mast");
   if (!mast) return;
   const root = document.documentElement;
   const position = () =>
     Math.max(0, Math.min(window.scrollY, root.scrollHeight - window.innerHeight));
-  let height;
-  let edge;
-  let tucked;
+  let height = 0;
+  let edge = 0;
+  let tucked: boolean | undefined;
   let pending = false;
-  const setTucked = (next) => {
+  const setTucked = (next: boolean) => {
     if (next === tucked) return;
     tucked = next;
     mast.classList.toggle("is-tucked", next);
