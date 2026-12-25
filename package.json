@@ -1,1 +1,1 @@
-{"name":"3satsu","private":true,"type":"module","scripts":{"build":"node --import tsx build.jsx","test":"node --test check.mjs"},"devDependencies":{"react":"19.3.1","react-dom":"19.3.1","tsx":"4.23.16"}}
+{"name":"3satsu","private":true,"type":"module","scripts":{"build":"node --import tsx build.jsx","test":"node --test check.mjs scripts/import-snapshots.test.mjs"},"devDependencies":{"react":"19.3.1","react-dom":"19.3.1","tsx":"4.23.16"}}

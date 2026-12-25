@@ -4,9 +4,12 @@
 
 ## 構成
 
-- `src/App.jsx`：サイト共通のReactコンポーネント
-- `src/books.json`：共通書籍カタログ（ISBN等は本番移行時に設計）
-- `src/sites.json`：各サイトの名称・テーマ・公開予定ドメイン・選書
+- `src/App.jsx`：各サイトのページ構成
+- `src/books.json`：検証用書籍カタログ
+- `src/sites.json`：各サイトの名称・テーマ・現在のドメイン・サンプル選書
+- `src/components.jsx`：共通Header・Footer・BookCard
+- `src/favicons/`：サイトごとの共通形状・配色のファビコン
+- `scripts/import-snapshots.mjs`：既存3サイトのJSONをISBN単位の共通書誌・サイト別選書データに整理
 - `src/style.css`：共通CSSとサイト別テーマ
 - `build.jsx`：静的HTML、robots、sitemap、Cloudflare設定を生成
 - `check.mjs`：各サイトのURL、メタ情報、独立性、デプロイ設定のテスト
@@ -38,3 +41,27 @@ wrangler deploy --config wrangler.nayami.json --temporary
 ```
 
 一時アカウントは60分限定。認証済みのCloudflareアカウントでは `--temporary` を使わず、対象アカウントと公開先を確認して別途デプロイする。本番切替・検索登録は未実施。
+
+
+## 本番移行の準備
+
+選書が一通り完了してから本番を切り替える。現在は本番サイトを変更しない。既存の各リポジトリから読み取り専用でデータを取り込み、ステージングに出力する。
+
+```sh
+node scripts/import-snapshots.mjs /path/to/toi-to-3satsu /path/to/ehon-3satsu /path/to/nayami-3satsu /tmp/3satsu-import
+```
+
+- `books.json`：ISBN-13ごとの書誌マスター。元のID・書誌・書影の許諾情報もサイト別に保全する。
+- `sites.json`：問い・絵本・悩みごとのテーマ、選書と理由、元URLのID対応。悩みは公開済み目的と下書きを区別する。
+- `conflicts.json`：同一ISBNで異なる書誌項目は統合前に確認する。機械的に上書きしない。
+- `schemaVersion.json`：インポート形式のバージョン。
+
+### 移植時の確認事項（未実装）
+
+- ヘッダー・フッター・書籍カード、リンク、半固定ヘッダーを共通化し、配色や各サイトの個性は維持。
+- 問い：問いの分類・タグ・検索・お気に入り・著者・書籍・日次の問い。
+- 絵本：年齢・テーマ・小分類・件数・検索・贈りもの・既存カード。
+- 悩み：カテゴリ・悩み・目的・選書理由・公開済みセット。
+- 各ページの正規URL、書影の出典・利用条件、アフィリエイト表記、構造化データ、サイトマップを維持。
+- 検討中の構成は `3satsu.com` を入口にし、問いを `toi.3satsu.com` とする。従来の個別URLは同じパスへ301転送する計画。DNS・本番切替は未実施。
+- 実データを取り込んだ各画面と旧サイトの表示・スマホ操作・URLの一致を検証してから公開する。

@@ -12,6 +12,8 @@ for(const site of allSites){
   writeFileSync(out+path+"index.html","<!doctype html>"+renderToStaticMarkup(<App site={site} path={path} suffix={suffix}/>));
  }
  copyFileSync("src/style.css",out+"/style.css");
+ copyFileSync("src/mast-scroll.js",out+"/mast-scroll.js");
+ copyFileSync("src/favicons/"+site.id+".png",out+"/favicon.png");
  writeFileSync(out+"/sitemap.xml",'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>"<url><loc>https://"+host+p+"</loc></url>").join("")+"</urlset>");
  writeFileSync(out+"/robots.txt","User-agent: *\nAllow: /\nSitemap: https://"+host+"/sitemap.xml\n");
  writeFileSync(out+"/_headers","/*\n  X-Robots-Tag: noindex, nofollow\n");

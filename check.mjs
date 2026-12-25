@@ -18,6 +18,9 @@ for(const site of sites) test(site.id,()=>{
   assert.ok(!existsSync(p+"/"+other.route+"/sample/"));
   if(suffix) assert.ok(readFileSync(p+"/index.html","utf8").includes("https://"+hostFor(other)+"/"));
  }
+ assert.deepEqual(readFileSync(p+"/favicon.png"),readFileSync("src/favicons/"+site.id+".png"));
+ assert.ok(readFileSync(p+"/index.html","utf8").includes('href="/favicon.png"'));
+ assert.ok(existsSync(p+"/mast-scroll.js"));
  const sitemap=readFileSync(p+"/sitemap.xml","utf8");
  assert.equal((sitemap.match(/<loc>/g)||[]).length,paths.length);
  assert.ok(readFileSync(p+"/robots.txt","utf8").includes("https://"+host+"/sitemap.xml"));
