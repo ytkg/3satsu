@@ -36,6 +36,7 @@ import {
 } from "../src/staging/pages.tsx";
 import type { ReactNode } from "react";
 import type { SiteId } from "./snapshot-types.ts";
+import { legacyMetadata } from "./legacy-metadata.ts";
 
 const [snapshotDir, toi, ehon, nayami] = process.argv.slice(2);
 if (!snapshotDir || !toi || !ehon || !nayami)
@@ -116,6 +117,20 @@ function writePage(
   const file = outputFile(site, path);
   assert.ok(!existsSync(file), "Duplicate route " + site + path);
   mkdirSync(dirname(file), { recursive: true });
+  const oldFile =
+    site === "hub"
+      ? undefined
+      : join(
+          roots[site],
+          site === "toi" ? "" : "docs",
+          path.slice(1),
+          ...(path.endsWith("/") ? ["index.html"] : []),
+        );
+  const legacy =
+    oldFile && existsSync(oldFile) ? legacyMetadata(readFileSync(oldFile, "utf8")) : undefined;
+  if (site !== "hub" && indexable) {
+    assert.ok(legacy?.title && legacy.description, "Missing legacy metadata " + site + path);
+  }
   writeFileSync(
     file,
     "<!doctype html>" +
@@ -124,6 +139,7 @@ function writePage(
           site={site}
           path={path}
           title={title}
+          legacy={legacy}
           description={
             typeof structured?.description === "string"
               ? structured.description
@@ -566,6 +582,13 @@ for (const site of siteKeys) {
   for (const path of previous) {
     const file = join(publicRoot, path.slice(1), ...(path.endsWith("/") ? ["index.html"] : []));
     const html = readFileSync(file, "utf8");
+    const oldMeta = legacyMetadata(html);
+    const newMeta = legacyMetadata(readFileSync(outputFile(site, path), "utf8"));
+    assert.equal(newMeta.title, oldMeta.title, "Title changed " + site + path);
+    assert.equal(newMeta.description, oldMeta.description, "Description changed " + site + path);
+    if (oldMeta.ogTitle) assert.equal(newMeta.ogTitle, oldMeta.ogTitle);
+    if (oldMeta.ogDescription) assert.equal(newMeta.ogDescription, oldMeta.ogDescription);
+    if (oldMeta.themeColor) assert.equal(newMeta.themeColor, oldMeta.themeColor);
     for (const match of html.matchAll(/(?:src|srcset|href|content)="([^"]*covers\/[^"]*)"/g)) {
       for (const candidate of match[1].split(",")) {
         const url = new URL(candidate.trim().split(/\s+/)[0], "https://" + oldHost + path);

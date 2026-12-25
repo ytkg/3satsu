@@ -9,6 +9,7 @@ import {
   type Theme,
   type Book,
 } from "./model.ts";
+import type { LegacyMetadata } from "../../scripts/legacy-metadata.ts";
 import type { Selection } from "../../scripts/snapshot-types.ts";
 
 const shell = "mx-auto max-w-6xl px-4 sm:px-7";
@@ -32,6 +33,7 @@ export function Layout({
   description,
   children,
   structured,
+  legacy,
 }: {
   site: SiteKey;
   path: string;
@@ -39,9 +41,11 @@ export function Layout({
   description?: string;
   children: ReactNode;
   structured?: unknown;
+  legacy?: LegacyMetadata;
 }) {
   const config = siteInfo[site],
-    full = title ? title + "｜" + config.name : config.name,
+    full = legacy?.title || (title ? title + "｜" + config.name : config.name),
+    summary = legacy?.description ?? description ?? config.description,
     canonical = "https://" + config.host + path;
   const parent =
     path.startsWith("/books/") && path !== "/books/"
@@ -73,10 +77,11 @@ export function Layout({
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content="noindex,nofollow" />
         <title>{full}</title>
-        <meta name="description" content={description ?? config.description} />
+        <meta name="description" content={summary} />
+        {legacy?.themeColor && <meta name="theme-color" content={legacy.themeColor} />}
         <link rel="canonical" href={canonical} />
-        <meta property="og:title" content={full} />
-        <meta property="og:description" content={description ?? config.description} />
+        <meta property="og:title" content={legacy?.ogTitle ?? full} />
+        <meta property="og:description" content={legacy?.ogDescription ?? summary} />
         <meta property="og:url" content={canonical} />
         <meta property="og:site_name" content={config.name} />
         <meta property="og:type" content="website" />
