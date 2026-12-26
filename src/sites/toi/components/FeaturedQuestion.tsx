@@ -1,6 +1,5 @@
 import type { SiteData } from "../../../lib/model.ts";
-import { heading } from "../../../components/styles.ts";
-import { link } from "../../../components/styles.ts";
+import { heading, button } from "../../../components/styles.ts";
 import { Cover } from "../../../components/Cover.tsx";
 export function FeaturedQuestion({ data }: { data: SiteData }) {
   const featured = data.themes.find((t) => t.id === data.recent?.featured?.id) ?? data.themes[0];
@@ -15,7 +14,7 @@ export function FeaturedQuestion({ data }: { data: SiteData }) {
             <p className="editorial-kicker">今日の問い</p>
             <h1 className={heading + " lead-title mt-2"}>{featured.title}</h1>
             <p className="mt-4 editorial-copy">{data.recent?.featured?.teaser}</p>
-            <a className={link + " mt-4 inline-block font-medium"} href={featured.path}>
+            <a className={button + " mt-4"} href={featured.path}>
               問いと3冊を読む →
             </a>
           </div>

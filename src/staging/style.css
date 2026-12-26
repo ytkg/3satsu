@@ -20,6 +20,23 @@
   --line: #ded6cd;
   --panel: #fffdf7;
 }
+body.site-toi {
+  --accent: #92523f;
+}
+body.site-toi main .editorial-lead {
+  background: #f3e7dd;
+  border-top: 3px solid var(--accent);
+  padding-inline: clamp(16px, 3vw, 28px);
+}
+body.site-toi main .section-title {
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: 10px;
+}
+body.site-toi main .editorial-kicker,
+body.site-toi main .editorial-row .editorial-meta > span,
+body.site-toi main [data-discovery] .editorial-meta {
+  color: var(--accent);
+}
 body.site-ehon {
   --paper: #fff9ec;
   --ink: #29443d;
