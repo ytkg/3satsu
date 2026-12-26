@@ -69,6 +69,25 @@ test("writer search finds readings and works; detail links return to the correct
   expect(book).toContain('href="/authors/wataya-risa/"');
   expect(book).not.toContain("#undefined");
   expect(renderToStaticMarkup(<About data={data} />)).toContain(
-    "この検証版のAmazonリンクには紹介料が発生しません",
+    "Amazonへの紹介リンクを掲載しています",
   );
+});
+
+test("public author details use the verified ISBN affiliate link and disclose the relationship", () => {
+  const data = authorData(true);
+  const preview = authorData();
+  for (const b of data.books) {
+    expect(b.amazon).toBe(preview.bookById.get(b.id)!.amazon + "?tag=ytkg04-22");
+  }
+  const theme = data.themes.find((t) => t.id === "wataya-risa")!;
+  const html = renderToStaticMarkup(
+    <Layout site="author" path={theme.path} title={theme.title} indexable>
+      <ThemeDetail data={data} theme={theme} />
+    </Layout>,
+  );
+  expect(html).toContain('name="robots" content="index,follow"');
+  expect(html).toContain("tag=ytkg04-22");
+  expect(html).toContain('rel="sponsored noopener noreferrer"');
+  expect(html).toContain("紹介料が入ることがあります");
+  expect(html).toContain("Amazonのアソシエイトとして");
 });

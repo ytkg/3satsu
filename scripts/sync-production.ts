@@ -6,12 +6,12 @@ import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { siteInfo, catalogSites } from "../src/sites/config.ts";
 
-const sites = [...catalogSites, "apex"] as const;
+const sites = [...catalogSites, "author", "apex"] as const;
 type Site = (typeof sites)[number];
 const [toi, ehon, nayami, deployFlag] = process.argv.slice(2);
 assert.ok(
   toi && ehon && nayami,
-  "Usage: npm run sync:production -- TOI EHON NAYAMI [--deploy=toi,ehon,nayami,apex]",
+  "Usage: npm run sync:production -- TOI EHON NAYAMI [--deploy=toi,ehon,nayami,author,apex]",
 );
 const deploy = deployFlag ? deployFlag.replace(/^--deploy=/, "").split(",") : [];
 assert.ok(
@@ -58,7 +58,11 @@ try {
     revisions[site] = git(repo, "rev-parse", "FETCH_HEAD");
   }
   const sourceFor = (s: Site) =>
-    s === "apex" ? catalogSites.map((c) => revisions[c]).join(":") : revisions[s];
+    s === "author"
+      ? code
+      : s === "apex"
+        ? catalogSites.map((c) => revisions[c]).join(":")
+        : revisions[s];
   const pending = deploy.filter((s) => {
     const site = s as Site;
     return state[site]?.code !== code || state[site]?.source !== sourceFor(site);
@@ -148,11 +152,17 @@ async function verifyProduction(site: Site) {
   await verify("/robots.txt", "robots.txt");
   await verify("/sitemap.xml", "sitemap.xml");
   if (site !== "apex") {
-    const theme = routes[site].find((p) => /^\/(questions|themes|sets)\/.+\/$/.test(p));
+    const theme = routes[site].find((p) => /^\/(questions|themes|sets|authors)\/.+\/$/.test(p));
     const book = routes[site].find((p) => /^\/books\/.+\/$/.test(p));
-    assert.ok(theme && book && aliases[site].length);
+    assert.ok(theme && book);
     for (const path of [theme, book]) await verify(path, path.slice(1) + "index.html");
-    const cover = aliases[site][0];
+    const cover =
+      site === "author"
+        ? readFileSync(join(dir, book.slice(1) + "index.html"), "utf8").match(
+            /src="(\/covers\/[^"]+)"/,
+          )?.[1]
+        : aliases[site][0];
+    assert.ok(cover);
     await verify(cover, cover.slice(1));
   }
   console.log("Verified live " + origin);

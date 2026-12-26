@@ -1,7 +1,7 @@
 import catalog from "../data/catalog.json" with { type: "json" };
-import type { Book, SiteData, Theme } from "../../../lib/model.ts";
+import { amazonForIsbn, type Book, type SiteData, type Theme } from "../../../lib/model.ts";
 
-export function authorData(): SiteData {
+export function authorData(affiliate = false): SiteData {
   const books: Book[] = catalog.books.map((b) => ({
     id: b.isbn,
     isbn: b.isbn,
@@ -11,7 +11,7 @@ export function authorData(): SiteData {
     cover: "/covers/" + b.cover,
     credit: b.credit,
     source: b.source,
-    amazon: b.amazon,
+    amazon: affiliate ? amazonForIsbn(b.isbn) : b.amazon,
     pages: b.pages ?? undefined,
     published: b.published ?? undefined,
     raw: {

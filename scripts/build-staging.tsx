@@ -73,7 +73,6 @@ export function buildSites(
   const all = Object.fromEntries(
     siteKeys.map((site) => [site, adaptSite(snapshot, site)]),
   ) as Record<SiteId, SiteData>;
-  const buildAuthor = !production;
   const routeManifest: Record<string, string[]> = {};
   const legacyCoverPaths: Record<SiteId, Set<string>> = {
     toi: new Set(),
@@ -500,8 +499,8 @@ export function buildSites(
       routes.length + " legacy URLs matched",
     );
   }
-  const author = authorData();
-  if (buildAuthor) {
+  const author = authorData(production);
+  {
     const data = author;
     baseAssets("author");
     mkdirSync(join(outRoot, "author/covers"), { recursive: true });
@@ -523,7 +522,13 @@ export function buildSites(
         <SharedThemeDetail data={data} theme={t} />,
         themeSchema(data, t),
       );
-      const cards = visibleSelectionCards(readFileSync(outputFile("author", t.path), "utf8"));
+      const html = readFileSync(outputFile("author", t.path), "utf8");
+      const cards = visibleSelectionCards(html);
+      assert.deepEqual(
+        amazonDestinations(html),
+        t.sets[0].picks.map((p) => data.bookById.get(p.legacyId)!.amazon!).sort(),
+      );
+      checkedPurchasePages++;
       assert.equal(cards.length, 3);
       for (const [i, pick] of t.sets[0].picks.entries()) {
         assert.ok(cards[i].includes(pick.reason));
@@ -531,7 +536,7 @@ export function buildSites(
         checkedSelectionCards++;
       }
     }
-    for (const b of data.books)
+    for (const b of data.books) {
       writePage(
         "author",
         "/books/" + b.id + "/",
@@ -539,6 +544,10 @@ export function buildSites(
         <BookDetail data={data} book={b} />,
         bookSchema("author", b),
       );
+      const html = readFileSync(outputFile("author", "/books/" + b.id + "/"), "utf8");
+      assert.deepEqual(amazonDestinations(html), [b.amazon]);
+      checkedPurchasePages++;
+    }
     writeFileSync(
       join(outRoot, "author/sitemap.xml"),
       '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
@@ -621,7 +630,7 @@ export function buildSites(
       checkedLinks +
       " local links and assets verified",
   );
-  const inventory = [...siteKeys, "apex", ...(buildAuthor ? ["author"] : [])].map((site) => {
+  const inventory = [...siteKeys, "apex", "author"].map((site) => {
     const dir = join(outRoot, site);
     const files = readdirSync(dir, { recursive: true, encoding: "utf8" })
       .map((name) => statSync(join(dir, name)))
@@ -636,11 +645,17 @@ export function buildSites(
       join(outRoot, "wrangler." + site + ".json"),
       JSON.stringify(
         {
-          name: "3satsu-" + (production ? "" : "stage-") + site,
+          // Keep the existing author Worker attached to its custom domain during promotion.
+          name:
+            site === "author"
+              ? production
+                ? "3satsu-stage-author"
+                : "3satsu-preview-author"
+              : "3satsu-" + (production ? "" : "stage-") + site,
           compatibility_date: "2026-10-19",
           workers_dev: site === "author" && !production,
           preview_urls: false,
-          ...(production || site === "author"
+          ...(production
             ? {
                 routes: (site === "apex"
                   ? ["3satsu.com", "www.3satsu.com"]

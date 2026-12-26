@@ -1,7 +1,7 @@
 import type { SiteConfig } from "../types.ts";
 
 export const config: SiteConfig = {
-  enabled: false,
+  enabled: true,
   name: "その作家を、3冊で。",
   host: "author.3satsu.com",
   label: "作家からはじまる読書",

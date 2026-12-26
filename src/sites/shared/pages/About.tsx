@@ -1,5 +1,5 @@
 import { type SiteData } from "../../../lib/model.ts";
-import { siteInfo, siteKeys } from "../../config.ts";
+import { siteInfo, linkedSiteKeys } from "../../config.ts";
 import { heading, sectionHeading, link } from "../../../components/styles.ts";
 
 export function About({ data }: { data: SiteData }) {
@@ -53,11 +53,16 @@ export function About({ data }: { data: SiteData }) {
       )}
       <h2 className={sectionHeading}>姉妹サイト</h2>
       <ul className="space-y-3">
-        {siteKeys
+        {linkedSiteKeys
           .filter((site) => site !== data.site)
           .map((site) => (
             <li key={site}>
-              <a className={link} href={"https://" + siteInfo[site].host + "/"}>
+              <a
+                className={link}
+                href={"https://" + siteInfo[site].host + "/"}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 {siteInfo[site].name}
               </a>
               <p className="text-sm mt-1">{siteInfo[site].description}</p>

@@ -11,6 +11,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { registerRoutes } from "../src/sites/toi/lib/routes.tsx";
 import { buildSites } from "./build-staging.tsx";
 import { siteInfo } from "../src/sites/config.ts";
+import { authorData } from "../src/sites/author/lib/catalog.ts";
 import type { SiteId } from "../src/lib/snapshot.ts";
 
 test("ISBN-13 normalization preserves editions and rejects bad checksums", () => {
@@ -361,8 +362,17 @@ test("site build preflight preserves all four sites, legacy routes, affiliates a
     const file = (name: string) => readFileSync(join(output, name), "utf8");
     const preflight = JSON.parse(file("migration-preflight.json"));
     assert.equal(preflight.productionReady, true);
-    assert.equal(preflight.checkedSelectionCards, 9);
-    assert.equal(preflight.checkedPurchasePages, 12);
+    const writerData = authorData();
+    assert.equal(preflight.checkedSelectionCards, 9 + writerData.themes.length * 3);
+    assert.equal(
+      preflight.checkedPurchasePages,
+      12 + writerData.themes.length + writerData.books.length,
+    );
+    assert.match(file("author/authors/wataya-risa/index.html"), /tag=ytkg04-22/);
+    assert.match(file("author/robots.txt"), /Allow: \//);
+    assert.deepEqual(JSON.parse(file("wrangler.author.json")).routes, [
+      { pattern: "author.3satsu.com", custom_domain: true },
+    ]);
     assert.match(file("toi/questions/q/index.html"), /旧タイトル/);
     assert.match(file("toi/books/old/index.html"), /0;url=\/books\/a\//);
     assert.match(file("toi/questions/draft/index.html"), /noindex,nofollow/);
@@ -380,6 +390,8 @@ test("site build preflight preserves all four sites, legacy routes, affiliates a
     assert.match(file("toi/index.html"), /noindex,nofollow/);
     assert.equal(JSON.parse(file("migration-preflight.json")).productionReady, false);
     assert.equal(JSON.parse(file("wrangler.toi.json")).routes, undefined);
+    assert.equal(JSON.parse(file("wrangler.author.json")).routes, undefined);
+    assert.doesNotMatch(file("author/authors/wataya-risa/index.html"), /tag=ytkg04-22/);
   } finally {
     f.cleanup();
   }
