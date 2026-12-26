@@ -28,6 +28,10 @@ body.site-toi main .editorial-lead {
   border-top: 3px solid var(--accent);
   padding-inline: clamp(16px, 3vw, 28px);
 }
+body.site-toi main .theme-card {
+  --panel: #f0e7db;
+  --line: #d7cbbd;
+}
 body.site-toi main .section-title {
   border-inline-start: 3px solid var(--accent);
   padding-inline-start: 10px;
