@@ -5,7 +5,6 @@ export function Home({ data }: { data: SiteData }) {
   return (
     <>
       <IllustratedHero
-        label="えほんの選書室"
         title={
           <>
             きょう読む絵本を、
