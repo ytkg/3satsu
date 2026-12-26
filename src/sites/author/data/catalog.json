@@ -383,6 +383,126 @@
           "reason": "母が長年残したレシピノートをもとに、料理と家族の食卓を振り返る。使い勝手や見た目だけではない、暮らしに受け継がれる記憶を読む。"
         }
       ]
+    },
+    {
+      "id": "ako-mari",
+      "name": "阿古真理",
+      "reading": "あこまり",
+      "category": "暮らし・エッセイ",
+      "intro": "食文化と暮らしの歴史を研究し、食卓や家族のあり方を社会の変化と結びつけて考える作家。身近な料理から生活の歴史、家族の関係へ。",
+      "picks": [
+        {
+          "isbn": "9784480434050",
+          "label": "最初の1冊",
+          "reason": "昭和の映画や平成のドラマ、漫画に登場する食卓から、家庭料理の変化をたどる。食べものを手がかりに時代を読み解く阿古真理の視点に触れられる。"
+        },
+        {
+          "isbn": "9784582544794",
+          "label": "暮らしの歴史",
+          "reason": "住宅や道具、台所仕事の変化を百年の時間で見つめる。いつも使うキッチンが、家族の生活や社会の変化を映す場所だとわかってくる。"
+        },
+        {
+          "isbn": "9784480864673",
+          "label": "別の一面",
+          "reason": "母と娘の関係にまつわる対立を、家事や結婚、女性に求められた役割から考える。個人の気持ちだけでは説明できない家族の問題を歴史とともに読む。"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-jun",
+      "name": "鈴木純",
+      "reading": "すずきじゅん",
+      "category": "写真絵本・自然",
+      "intro": "街の身近な植物を観察する植物ガイド・写真家。いつもの道ばたから、種が生まれる時間、冬の木々へと視野を広げる。",
+      "picks": [
+        {
+          "isbn": "9784893097293",
+          "label": "最初の1冊",
+          "reason": "道ばたのシロツメクサを近くから撮った写真絵本。一つの身近な植物をじっくり見ることで、見慣れた景色の中にある形や命の不思議に気づける。"
+        },
+        {
+          "isbn": "9784844137764",
+          "label": "じっくり観察する",
+          "reason": "野菜が種から芽を出し、花をつけ、再び種を残す姿を六年かけて追った写真集。店で見る野菜の外側にある長い時間を知る。"
+        },
+        {
+          "isbn": "9784893097590",
+          "label": "違う季節へ",
+          "reason": "冬の木々についた小さな冬芽をクローズアップした写真絵本。葉が落ちて静かな季節にも、新しい葉や花の準備が進んでいることを知る。"
+        }
+      ]
+    },
+    {
+      "id": "saito-takashi",
+      "name": "齋藤孝",
+      "reading": "さいとうたかし",
+      "category": "教養・評論",
+      "intro": "言葉や読書、コミュニケーションを通して、人が学び続ける方法を考える教育学者。話す力、思考の道具、人生の時間を扱う3冊。",
+      "picks": [
+        {
+          "isbn": "9784480687555",
+          "label": "最初の1冊",
+          "reason": "話し方だけでなく、人の話から何を受け取るかを日常の会話を通して考える。対話を自分ひとりの力ではなく、相手と一緒につくるものとして捉えられる。"
+        },
+        {
+          "isbn": "9784480071606",
+          "label": "考える力",
+          "reason": "聞いたことを写すだけでなく、理解した内容や発想を深めるメモの方法を扱う。読書や会議で得た情報を自分で考える材料に変えるために。"
+        },
+        {
+          "isbn": "9784791630387",
+          "label": "違う一面",
+          "reason": "六十代からの時間をどう使うか、旅することや人を支援することなど28の課題を提案する。技能を学ぶ本とは違う、人生を楽しむための実践的な視点。"
+        }
+      ]
+    },
+    {
+      "id": "nishimura-yoshiaki",
+      "name": "西村佳哲",
+      "reading": "にしむらよしあき",
+      "category": "教養・評論",
+      "intro": "仕事と生活の関係を、働く人やさまざまな活動の現場から考えるデザイン研究者。働き方、人との関係、暮らしの場へと読む3冊。",
+      "picks": [
+        {
+          "isbn": "9784480425577",
+          "label": "最初の1冊",
+          "reason": "デザイナーやパン職人などの仕事の現場を訪ね、事業の結果だけでなく、どう働くかを考える。職業を選ぶ以前の、自分の仕事との向き合い方を見直せる。"
+        },
+        {
+          "isbn": "9784480432032",
+          "label": "人と働くこと",
+          "reason": "ワークショップや会議の現場を手がかりに、集まった人々の力をいかす関わり方を探る。自分で仕事をつくる視点から、共同で活動する視点へ広げたい。"
+        },
+        {
+          "isbn": "9784480436634",
+          "label": "違う一面",
+          "reason": "ランドスケープ・デザイナー田瀬理夫の仕事から、土地や生活空間、人と人の関係をつなぎ直すデザインを考察する。働き方と暮らしの場のつながりに目を向ける。"
+        }
+      ]
+    },
+    {
+      "id": "enomoto-hiroaki",
+      "name": "榎本博明",
+      "reading": "えのもとひろあき",
+      "category": "教養・評論",
+      "intro": "人間関係や自分への評価など、身近な心の動きを心理学から考える書き手。対人不安、孤独、自分を肯定するという三つの角度から読む。",
+      "picks": [
+        {
+          "isbn": "9784480689979",
+          "label": "最初の1冊",
+          "reason": "人と会う前の緊張や、友だちづきあいで疲れてしまう心理を解説する。自分を責めるよりも、なぜ人との関わりで不安が生まれるか考える入り口に。"
+        },
+        {
+          "isbn": "9784480683755",
+          "label": "孤独を考える",
+          "reason": "さみしさを孤独と自立の関係から捉え直す。人に囲まれていても感じるさみしさや、ひとりでいることの意味を考えるために読みたい。"
+        },
+        {
+          "isbn": "9784480685193",
+          "label": "違う視点",
+          "reason": "自己肯定感はいつも高くなければならないのか、という疑問から出発する本。自分への評価を無理に変えるより、自己理解と他者との関係を見直す視点を得られる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -1153,6 +1273,246 @@
       "pages": 192,
       "format": "文庫判",
       "amazon": "https://www.amazon.co.jp/dp/4480437010"
+    },
+    {
+      "isbn": "9784480434050",
+      "title": "昭和の洋食 平成のカフェ飯 ——家庭料理の８０年",
+      "author": "阿古真理",
+      "publisher": "筑摩書房",
+      "cover": "9784480434050.jpg",
+      "credit": "阿古真理『昭和の洋食 平成のカフェ飯 ——家庭料理の８０年』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480434050/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434050.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "fe66d90b6fb6f8d38a2649dc7d8e51731494485f6530aa17ea00979b27084833",
+      "published": "2017-02-08",
+      "pages": 368,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480434054"
+    },
+    {
+      "isbn": "9784582544794",
+      "title": "日本の台所とキッチン一〇〇年物語",
+      "author": "阿古真理 著",
+      "publisher": "平凡社",
+      "cover": "9784582544794.jpg",
+      "credit": "阿古真理 著『日本の台所とキッチン一〇〇年物語』（平凡社刊）",
+      "source": "https://www.heibonsha.co.jp/book/b645410.html",
+      "coverSource": "https://www.heibonsha.co.jp/images/book/645410.jpg",
+      "rights": "https://www.heibonsha.co.jp/news/n65270.html",
+      "sha256": "bcb6055e664826a8c8e3200074585d4fc265047c083e6c69ece0e31b95757503",
+      "published": "2024-06",
+      "pages": 385,
+      "format": "4-6",
+      "amazon": "https://www.amazon.co.jp/dp/4582544797"
+    },
+    {
+      "isbn": "9784480864673",
+      "title": "母と娘はなぜ対立するのか ——女性をとりまく家族と社会",
+      "author": "阿古真理",
+      "publisher": "筑摩書房",
+      "cover": "9784480864673.jpg",
+      "credit": "阿古真理『母と娘はなぜ対立するのか ——女性をとりまく家族と社会』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480864673/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480864673.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "ac8f45978a1ee2161731a45a9c815e6c86a689c583cb410ee0ae011635da224c",
+      "published": "2019-09-17",
+      "pages": 256,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/4480864679"
+    },
+    {
+      "isbn": "9784893097293",
+      "title": "シロツメクサはともだち",
+      "author": "鈴木純",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893097293.jpg",
+      "credit": "鈴木純『シロツメクサはともだち』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893097293/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893097293-820x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "2cb105520b34061a6070309f1f1dac0b894fa020c41f4cbbe9b3bd6f061957f5",
+      "published": "2024-03",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893097296"
+    },
+    {
+      "isbn": "9784844137764",
+      "title": "種から種へ 命つながるお野菜の一生",
+      "author": "鈴木純 文・写真",
+      "publisher": "雷鳥社",
+      "cover": "9784844137764.jpg",
+      "credit": "鈴木純 文・写真『種から種へ 命つながるお野菜の一生』（雷鳥社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784844137764",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784844137764_600.jpg?lastupdated=2023-05-12T16%3A11%3A44%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "1f452e0279a51f6ca45553838456a9d5cf3099af9afdffa60d93193519020a16",
+      "published": "2021-06-22",
+      "pages": 304,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/484413776X"
+    },
+    {
+      "isbn": "9784893097590",
+      "title": "ふゆめのやくそく",
+      "author": "鈴木純",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893097590.jpg",
+      "credit": "鈴木純『ふゆめのやくそく』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893097590/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/09/9784893097590-833x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "a39afeb7cc8b20aa816c947cc7a8884ef4da4e279089ead08bcbc0baa848f607",
+      "published": "2026-10",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893097598"
+    },
+    {
+      "isbn": "9784480687555",
+      "title": "話し上手 聞き上手",
+      "author": "齋藤孝",
+      "publisher": "筑摩書房",
+      "cover": "9784480687555.jpg",
+      "credit": "齋藤孝『話し上手 聞き上手』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480687555/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480687555.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6e2432eb4ee7016af8373fcd34e369811a522c402e0ce14bff3b1abb95bffa78",
+      "published": "2007-02-05",
+      "pages": 176,
+      "format": "新書判",
+      "amazon": "https://www.amazon.co.jp/dp/4480687556"
+    },
+    {
+      "isbn": "9784480071606",
+      "title": "思考を鍛えるメモ力",
+      "author": "齋藤孝",
+      "publisher": "筑摩書房",
+      "cover": "9784480071606.jpg",
+      "credit": "齋藤孝『思考を鍛えるメモ力』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480071606/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480071606.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "1727b909660ea33a542538312b3bf3ac1fba7dcca9829d552f985c20a1058c64",
+      "published": "2018-07-05",
+      "pages": 224,
+      "format": "新書判",
+      "amazon": "https://www.amazon.co.jp/dp/4480071601"
+    },
+    {
+      "isbn": "9784791630387",
+      "title": "60代ミッション",
+      "author": "齋藤孝／著",
+      "publisher": "西東社",
+      "cover": "9784791630387.jpg",
+      "credit": "齋藤孝／著『60代ミッション』（西東社刊）",
+      "source": "https://www.seitosha.co.jp/book/9784791630387/",
+      "coverSource": "https://www.seitosha.co.jp/cover/9784791630387.jpg",
+      "rights": "https://www.seitosha.co.jp/copyright/",
+      "sha256": "df38ff8f7db9d605d53113fb9a417cd1d2a0f84196c796415ad6e87d93505916",
+      "published": "2020-12-21",
+      "pages": 224,
+      "format": "A5",
+      "amazon": "https://www.amazon.co.jp/dp/4791630386"
+    },
+    {
+      "isbn": "9784480425577",
+      "title": "自分の仕事をつくる",
+      "author": "西村佳哲",
+      "publisher": "筑摩書房",
+      "cover": "9784480425577.jpg",
+      "credit": "西村佳哲『自分の仕事をつくる』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480425577/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480425577.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "736f597a53bf74415068d55abf0b0c670446b2bc76be93a8aeddb005d4862e55",
+      "published": "2009-02-10",
+      "pages": 336,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480425578"
+    },
+    {
+      "isbn": "9784480432032",
+      "title": "かかわり方のまなび方",
+      "author": "西村佳哲",
+      "publisher": "筑摩書房",
+      "cover": "9784480432032.jpg",
+      "credit": "西村佳哲『かかわり方のまなび方』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480432032/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480432032.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "18ab8f020d2edbd5b3e2b93fd4655c89ee7759bb0df91cc4daef92e99d10c44e",
+      "published": "2014-10-08",
+      "pages": 384,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480432035"
+    },
+    {
+      "isbn": "9784480436634",
+      "title": "ひとの居場所をつくる ——ランドスケープ・デザイナー田瀬理夫さんの話をつうじて",
+      "author": "西村佳哲",
+      "publisher": "筑摩書房",
+      "cover": "9784480436634.jpg",
+      "credit": "西村佳哲『ひとの居場所をつくる ——ランドスケープ・デザイナー田瀬理夫さんの話をつうじて』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436634/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436634.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "422af255e148869c974fb411f165f339f0de5484376537f7d3b9511619353f9f",
+      "published": "2020-05-11",
+      "pages": 288,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480436634"
+    },
+    {
+      "isbn": "9784480689979",
+      "title": "「対人不安」って何だろう？ ——友だちづきあいに疲れる心理",
+      "author": "榎本博明",
+      "publisher": "筑摩書房",
+      "cover": "9784480689979.jpg",
+      "credit": "榎本博明『「対人不安」って何だろう？ ——友だちづきあいに疲れる心理』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689979/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480689979.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "07ecbcbd3bd348161be0accef128e48250d269699b76251e5b07ba11e2cfaf1e",
+      "published": "2018-02-05",
+      "pages": 176,
+      "format": "新書判",
+      "amazon": "https://www.amazon.co.jp/dp/4480689974"
+    },
+    {
+      "isbn": "9784480683755",
+      "title": "「さみしさ」の力 ——孤独と自立の心理学",
+      "author": "榎本博明",
+      "publisher": "筑摩書房",
+      "cover": "9784480683755.jpg",
+      "credit": "榎本博明『「さみしさ」の力 ——孤独と自立の心理学』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480683755/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480683755.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "bdf1f7c389204d6976709650cc5e8e2adbfce2590c79149ab3f59d00056b351a",
+      "published": "2020-05-07",
+      "pages": 160,
+      "format": "新書判",
+      "amazon": "https://www.amazon.co.jp/dp/4480683755"
+    },
+    {
+      "isbn": "9784480685193",
+      "title": "自己肯定感は高くないとダメなのか",
+      "author": "榎本博明",
+      "publisher": "筑摩書房",
+      "cover": "9784480685193.jpg",
+      "credit": "榎本博明『自己肯定感は高くないとダメなのか』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685193/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685193.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "49d01ba28dd1fc055e1fa45667ff5d540cf6f032259c75ac226cf067d5b22592",
+      "published": "2025-03-06",
+      "pages": 192,
+      "format": "新書判",
+      "amazon": "https://www.amazon.co.jp/dp/4480685197"
     }
   ]
 }
