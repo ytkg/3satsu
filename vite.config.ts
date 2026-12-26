@@ -22,5 +22,11 @@ export default defineConfig({
   test: {
     include: ["scripts/**/*.test.ts", "src/**/*.test.ts", "src/**/*.test.tsx"],
     environment: "node",
+    coverage: {
+      provider: "v8",
+      include: ["src/**/*.{ts,tsx}", "scripts/**/*.{ts,tsx}"],
+      exclude: ["**/*.test.{ts,tsx}", "scripts/coverage-badge.ts"],
+      reporter: ["text", "json-summary", "html"],
+    },
   },
 });

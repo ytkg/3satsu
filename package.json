@@ -15,13 +15,15 @@
     "build:staging": "vite build && node --import tsx scripts/build-staging.tsx",
     "build:production": "vite build && node --import tsx scripts/build-staging.tsx --production",
     "sync:production": "node --import tsx scripts/sync-production.ts",
-    "preview:apex": "vite preview --outDir dist/staging/apex"
+    "preview:apex": "vite preview --outDir dist/staging/apex",
+    "test:coverage": "vitest run --coverage"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
     "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
     "react": "19.3.1",
