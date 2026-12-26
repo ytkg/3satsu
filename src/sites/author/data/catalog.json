@@ -575,6 +575,102 @@
           "reason": "詩人の父として子どもたちに向けて二十年にわたり書いた四十五の詩。生きるうえでの問いを平易な言葉に託した作品から、散文とは違った長田弘の声に出会える。"
         }
       ]
+    },
+    {
+      "id": "miyabe-miyuki",
+      "name": "宮部みゆき",
+      "reading": "みやべみゆき",
+      "category": "小説",
+      "intro": "現代社会の問題を描くミステリーから、超常的な力を持つ人々の物語、江戸の人情話まで、人の心の機微を描く小説家。三つの異なる世界から入る。",
+      "picks": [
+        {
+          "isbn": "9784101369181",
+          "label": "最初の1冊",
+          "reason": "婚約者が姿を消した謎を刑事が追ううちに、カード社会と多重債務の問題が見えてくる。個人の小さな選択と社会の構造が結びつくミステリー。"
+        },
+        {
+          "isbn": "9784101369143",
+          "label": "違う一面",
+          "reason": "雑誌記者が他人の心を読めるという少年と出会ったことから始まる長編。超常的な力を持つことが人の関係や生き方をどう変えるかを考えさせる物語。"
+        },
+        {
+          "isbn": "9784101369150",
+          "label": "時代小説から",
+          "reason": "江戸の本所七不思議を題材にした短編集。不思議な噂や出来事の裏にある人々の想いをたどり、宮部みゆきの物語の幅を味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "gomi-taro",
+      "name": "五味太郎",
+      "reading": "ごみたろう",
+      "category": "絵本",
+      "intro": "子どもの自由な発想や身近なものの面白さを、独特の絵と言葉で描く絵本作家。音、観察、問いを楽しむ3冊。",
+      "picks": [
+        {
+          "isbn": "9784871105262",
+          "label": "声に出して",
+          "reason": "ペンギンたちがいろいろなものを鳴らす絵本。絵を見ながらどんな音がするか想像し、声や手の動きでも楽しめる。"
+        },
+        {
+          "isbn": "9784871100649",
+          "label": "よく見てみる",
+          "reason": "大切なおもちゃの片方を落として探しに戻る男の子の物語。道に落ちているものや人々の様子など、探す過程そのものが楽しい。"
+        },
+        {
+          "isbn": "9784893094919",
+          "label": "違う一面",
+          "reason": "絵を手がかりに正解のない質問へ答えていく絵本。答えが違っても面白いと感じられる、五味太郎の自由な視点に出会える。"
+        }
+      ]
+    },
+    {
+      "id": "miura-taro",
+      "name": "三浦太郎",
+      "reading": "みうらたろう",
+      "category": "絵本",
+      "intro": "身近な物のかたちや繰り返し、親子の遊びをわかりやすい絵で表現する絵本作家。年齢や関心に応じて楽しめる3冊。",
+      "picks": [
+        {
+          "isbn": "9784772101820",
+          "label": "赤ちゃんから",
+          "reason": "散らばっている鳥や車がページをめくると並ぶ絵本。繰り返しのことばと図形の変化を通して、小さい子も参加して楽しめる。"
+        },
+        {
+          "isbn": "9784772102285",
+          "label": "親子で読む",
+          "reason": "ゴリラの父と子が木陰で体を使って遊ぶ物語。関西弁のやりとりを読みながら、親子で一緒に動いて遊びたくなる。"
+        },
+        {
+          "isbn": "9784772102049",
+          "label": "想像を広げる",
+          "reason": "砂場の男の子が工事車両になったつもりで大きな城を作ろうとする。日常の遊びが壮大な工事現場に変わる想像力を味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "suzuki-noritake",
+      "name": "鈴木のりたけ",
+      "reading": "すずきのりたけ",
+      "category": "絵本",
+      "intro": "身近な物の意外な姿や、普段は見えない世界を細かい絵やユーモアで描く絵本作家。物語、観察、参加型の3冊。",
+      "picks": [
+        {
+          "isbn": "9784893096104",
+          "label": "最初の1冊",
+          "reason": "ケチャップが出る不思議な体の主人公が、居場所を探す物語。笑いのある奇妙な設定から、人それぞれの持ち味について考えられる。"
+        },
+        {
+          "isbn": "9784893094612",
+          "label": "じっくり眺める",
+          "reason": "九つの職業の仕事場を細かく描き、道具や仕事の流れを紹介する絵本。じっくり絵を眺めて、普段は見られない人々の仕事を発見できる。"
+        },
+        {
+          "isbn": "9784893096463",
+          "label": "遊びながら読む",
+          "reason": "本をおでこに当て、博物館にあるさまざまな展示物になりきる絵本。読者が体を使って絵に参加する、作家の遊び心を楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -1729,6 +1825,198 @@
       "pages": 176,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4794974663"
+    },
+    {
+      "isbn": "9784101369181",
+      "title": "火車",
+      "author": "宮部みゆき",
+      "publisher": "新潮社",
+      "cover": "9784101369181.jpg",
+      "credit": "宮部みゆき『火車』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/136918/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136918/136918_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c152d84d78739742b276caaaf7acd1abe692ce71fedccc17c183adc9a99b3573",
+      "published": "1998-01-30",
+      "pages": 704,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101369186"
+    },
+    {
+      "isbn": "9784101369143",
+      "title": "龍は眠る",
+      "author": "宮部みゆき",
+      "publisher": "新潮社",
+      "cover": "9784101369143.jpg",
+      "credit": "宮部みゆき『龍は眠る』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/136914/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136914/136914_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "66fefaecd8b76492858d225fb0a90ac72acb9d8e2b3c7c7f1f4773646203ec19",
+      "published": "1995-01-30",
+      "pages": 640,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101369143"
+    },
+    {
+      "isbn": "9784101369150",
+      "title": "本所深川ふしぎ草紙",
+      "author": "宮部みゆき",
+      "publisher": "新潮社",
+      "cover": "9784101369150.jpg",
+      "credit": "宮部みゆき『本所深川ふしぎ草紙』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/136915/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136915/136915_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "639c96c7879e5e7b7c3009fcffd26020b39d4aa0c2e1554a88bf39f765e0bec9",
+      "published": "1995-08-30",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101369151"
+    },
+    {
+      "isbn": "9784871105262",
+      "title": "ならしている",
+      "author": "五味太郎・作",
+      "publisher": "絵本館",
+      "cover": "9784871105262.png",
+      "credit": "五味太郎・作『ならしている』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/526/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2025/05/526.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "bf2b2717b513af75b4f6e57476cd6dda41e87e0e24b750f8cf8f88a63c9fd3cd",
+      "published": "2025-06-20",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871105261"
+    },
+    {
+      "isbn": "9784871100649",
+      "title": "おっと　おとしもの",
+      "author": "五味太郎・作",
+      "publisher": "絵本館",
+      "cover": "9784871100649.png",
+      "credit": "五味太郎・作『おっと　おとしもの』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/064/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2005/01/064.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "88b744b7bc6add7222e9cf67d1131a14a1b9cd26d22be0666b54a9aa47f400a9",
+      "published": "2005-01-01",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871100642"
+    },
+    {
+      "isbn": "9784893094919",
+      "title": "質問絵本",
+      "author": "五味太郎",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893094919.jpg",
+      "credit": "五味太郎『質問絵本』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893094919/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/09/9784893094919-1024x962.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "859f9fc0c0e7d380279e61797bd7835290f7147dea58a23ab959be1cd8311997",
+      "published": "2010-02-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893094912"
+    },
+    {
+      "isbn": "9784772101820",
+      "title": "なーらんだ",
+      "author": "三浦太郎 作",
+      "publisher": "こぐま社",
+      "cover": "9784772101820.jpg",
+      "credit": "三浦太郎 作『なーらんだ』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/191/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/4188c224d596631ca66da666fd0a4ba28760d9d5.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "08cf0085677dd2ad9e4acb09cfc3736f413b4479890d21b742891fbe4906df5d",
+      "published": "2006-09-01",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772101829"
+    },
+    {
+      "isbn": "9784772102285",
+      "title": "ゴリラのおとうちゃん",
+      "author": "三浦太郎 作",
+      "publisher": "こぐま社",
+      "cover": "9784772102285.jpg",
+      "credit": "三浦太郎 作『ゴリラのおとうちゃん』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/329/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/18d6621124bbb40bd5e68d6e18d6abcc2079d2ec.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "1b4a48dd5b0d32b254c3b151a556900e6b2e3c7a9a71ce627b2fdc3b07e4ec73",
+      "published": "2015-08-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772102280"
+    },
+    {
+      "isbn": "9784772102049",
+      "title": "ぼくはブルドーザー！",
+      "author": "三浦太郎 作",
+      "publisher": "こぐま社",
+      "cover": "9784772102049.jpg",
+      "credit": "三浦太郎 作『ぼくはブルドーザー！』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/231/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/fc088c520c7a163a5baa49ddc6a721f94b4e1390.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "22b1ae6a8abd14fca7d46bbb31be45e4df9c46005e55c8f30351d106319319c1",
+      "published": "2011-11-01",
+      "pages": 36,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772102043"
+    },
+    {
+      "isbn": "9784893096104",
+      "title": "ケチャップマン",
+      "author": "鈴木のりたけ",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096104.jpg",
+      "credit": "鈴木のりたけ『ケチャップマン』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096104/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096104-1024x821.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "626d4def730fe7b3a8203c51bc7c896b870fc305ae602447cedd6d8e8c17be92",
+      "published": "2015-11-12",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096109"
+    },
+    {
+      "isbn": "9784893094612",
+      "title": "しごとば",
+      "author": "鈴木のりたけ",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893094612.jpg",
+      "credit": "鈴木のりたけ『しごとば』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893094612/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893094612-792x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "425c1275d75f05b174a59ac0a14a7b70cfcdcd19e0499624273da74aaa1dee4b",
+      "published": "2009-03-01",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893094610"
+    },
+    {
+      "isbn": "9784893096463",
+      "title": "おでこはめえほん② はくぶつかん",
+      "author": "鈴木のりたけ",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096463.png",
+      "credit": "鈴木のりたけ『おでこはめえほん② はくぶつかん』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096463/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096463-919x1024.png",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "d989f6c8185047a744ec674b19e34d0da9372504deb5bc686607f1f65e96dcba",
+      "published": "2018-06-22",
+      "pages": 22,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/489309646X"
     }
   ]
 }
