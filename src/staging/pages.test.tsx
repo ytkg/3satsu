@@ -85,3 +85,94 @@ test("purchase destination and visible card audit ignores duplicate links and me
   );
   expect(visibleSelectionCards(html)[0]).not.toContain("見えない理由");
 });
+
+import { BookCard } from "../components/BookCard.tsx";
+import { ThemeCard } from "../components/ThemeCard.tsx";
+import { Filter } from "../components/Filter.tsx";
+import { ThemeDetail } from "./pages/ThemeDetail.tsx";
+import { Questions } from "./pages/Questions.tsx";
+import type { Book, SiteData, Theme } from "./model.ts";
+
+const sampleBook: Book = {
+  id: "book",
+  isbn: "9784005010110",
+  title: "本の名前",
+  author: "著者",
+  publisher: "出版社",
+  cover: "/covers/a.jpg",
+  credit: "本の出典",
+  source: "https://example.com/book",
+  raw: { entry: { title: "本の名前" }, cover: { file: "a.jpg" }, metadata: {} },
+};
+const picks = Array.from({ length: 3 }, () => ({
+  legacyId: "book",
+  isbn: sampleBook.isbn,
+  reason: "選定理由",
+}));
+function siteFixture(site: SiteData["site"]): SiteData {
+  const theme: Theme = {
+    id: "a",
+    path: site === "toi" ? "/questions/a/" : "/themes/a/",
+    title: "悩み・問い",
+    category: "カテゴリ",
+    categoryId: "category",
+    ages: site === "ehon" ? ["0〜1歳"] : undefined,
+    sets:
+      site === "nayami"
+        ? [
+            { goal: "change", picks },
+            { goal: "rest", picks },
+          ]
+        : [{ picks }],
+  };
+  return {
+    site,
+    books: [sampleBook],
+    bookById: new Map([[sampleBook.id, sampleBook]]),
+    themes: [theme],
+  };
+}
+test("the same card surface is used across all sites, while the card content is site-specific", () => {
+  const fixtures = (["toi", "ehon", "nayami"] as const).map(siteFixture);
+  const classes = fixtures.map(
+    (data) =>
+      renderToStaticMarkup(<BookCard data={data} book={sampleBook} />).match(
+        /<article class="([^"]+)"/,
+      )?.[1],
+  );
+  expect(new Set(classes).size).toBe(1);
+  expect(classes[0]).toContain("ui-card");
+  for (const data of fixtures) {
+    const html = renderToStaticMarkup(<ThemeCard data={data} theme={data.themes[0]} />);
+    expect(html).toContain('class="theme-card ui-card"');
+    expect(html.includes("data-goal-preview")).toBe(data.site === "ehon");
+  }
+});
+test("picture-book age chips and worry goal switches use shared controls", () => {
+  const chips = renderToStaticMarkup(
+    <Filter
+      field="age"
+      label="年齢"
+      options={[{ value: "0〜1歳", label: "0〜1歳" }]}
+      mode="chips"
+    />,
+  );
+  expect(chips).toContain('class="ui-chip"');
+  expect(chips).toContain('data-filter-value="0〜1歳"');
+  const data = siteFixture("nayami");
+  const html = renderToStaticMarkup(<ThemeDetail data={data} theme={data.themes[0]} />);
+  expect(html).toContain('data-goal-choice="change"');
+  expect(html).toContain('data-goal-choice="rest"');
+  expect(html).toContain('data-goal-panel="change"');
+  expect(html).toContain('data-goal-panel="rest"');
+  expect(visibleSelectionCards(html)).toHaveLength(6);
+});
+test("Toi retains the category entry and a distinct search-results list", () => {
+  const data = siteFixture("toi");
+  const html = renderToStaticMarkup(
+    <Questions data={data} themes={data.themes} title="問いを探す" />,
+  );
+  expect(html).toContain("data-category-list");
+  expect(html).toContain('href="/questions/categories/category/"');
+  expect(html).toContain("data-search-results");
+});

@@ -82,6 +82,9 @@ export interface EhonCollection extends LegacyFields {
   category?: string;
   subcategory?: string;
   intro?: string;
+  color?: string;
+  icon?: string;
+  theme?: string;
   books: SelectionInput[];
 }
 export interface NayamiTheme extends LegacyFields {

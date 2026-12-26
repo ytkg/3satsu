@@ -74,6 +74,9 @@ export interface Theme {
   categoryId?: string;
   subcategory?: string;
   intro?: string;
+  tone?: string;
+  icon?: string;
+  topic?: string;
   ages?: string[];
   tags?: string[];
   aliases?: string[];
@@ -194,6 +197,9 @@ export function adaptSite(snapshot: Snapshot, site: SiteId): SiteData {
       category: String(t.category),
       subcategory: str(t.subcategory),
       intro: str(t.intro),
+      tone: str(t.color),
+      icon: str(t.icon),
+      topic: str(t.theme),
       ages: t.ages,
       sets: [{ picks: t.selection }],
     }));

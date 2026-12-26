@@ -1,5 +1,7 @@
 import React from "react";
-import { Header, Footer, BookCard } from "./components.tsx";
+import { Header } from "./components/demo/Header.tsx";
+import { Footer } from "./components/demo/Footer.tsx";
+import { BookCard } from "./components/demo/BookCard.tsx";
 import { allSites, getBook, type Site } from "./data.ts";
 export { allSites, catalog } from "./data.ts";
 export const demoHost = (site: Site, suffix: string) =>

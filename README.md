@@ -7,7 +7,8 @@
 - `src/App.tsx`：各サイトのページ構成
 - `src/books.json`：検証用書籍カタログ
 - `src/sites.json`：各サイトの名称・テーマ・現在のドメイン・サンプル選書
-- `src/components.tsx`：共通Header・Footer・BookCard
+- `src/components/`：共通UI。Header、Footer、BookCard、ThemeCard、Filter等を1コンポーネント1ファイルで管理（初期の構成検証は `demo/` に分離）
+- `src/staging/pages/`：各ページの構成。サイト固有の導線は維持し、共通コンポーネントを利用
 - `src/favicons/`：サイトごとの共通形状・配色のファビコン
 - `scripts/import-snapshots.ts`：既存3サイトのJSONをISBN単位の共通書誌・サイト別選書データに整理
 - `src/style.css`：共通CSSとサイト別テーマ

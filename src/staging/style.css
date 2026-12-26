@@ -1,5 +1,7 @@
 @import "tailwindcss";
 @source "./";
+@source "../components";
+
 @theme inline {
   --color-paper: var(--paper);
   --color-ink: var(--ink);
@@ -74,15 +76,85 @@ select:focus-visible {
   background: var(--accent);
   color: white;
 }
-.site-ehon .theme-card {
-  border-radius: 1.25rem;
+/* Shared component tokens. Site themes only change color and typography. */
+:root {
+  --ui-radius: 8px;
+  --ui-control-radius: 8px;
+  --ui-cover-radius: 4px;
+  --ui-padding: 16px;
+  --ui-spacious-padding: 24px;
 }
-.site-nayami .theme-card,
-.site-nayami .selection-card {
-  border-radius: 0;
+.ui-card {
+  border: 1px solid var(--line);
+  border-radius: var(--ui-radius);
+  background: var(--panel);
+  padding: var(--ui-padding);
+}
+.ui-card-spacious {
+  padding: var(--ui-spacious-padding);
+}
+.ui-control,
+.ui-action,
+.ui-chip {
+  border: 1px solid var(--line);
+  border-radius: var(--ui-control-radius);
+  background: var(--panel);
+  color: var(--ink);
+}
+.ui-control {
+  min-height: 44px;
+  padding: 8px 12px;
+  min-width: 0;
+}
+.ui-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ui-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+.ui-action:hover,
+.ui-chip:hover {
+  border-color: var(--accent);
+}
+.ui-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 5px 10px;
+  font-size: 0.8125rem;
+}
+button.ui-chip {
+  min-height: 40px;
+  cursor: pointer;
+}
+.ui-chip[aria-pressed="true"],
+.ui-action[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+.ui-chip:disabled {
+  opacity: 0.45;
+  cursor: default;
 }
 .cover-frame {
+  border-radius: var(--ui-cover-radius);
   background: color-mix(in srgb, var(--line) 45%, var(--paper));
+}
+@media (min-width: 640px) {
+  :root {
+    --ui-padding: 20px;
+    --ui-spacious-padding: 32px;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -104,4 +176,38 @@ select:focus-visible {
 .hub-nayami {
   --accent: #242424;
   --panel: #f8f7f4;
+}
+/* Brand-specific art and palette are not component geometry. */
+[data-tone="lilac"] {
+  --panel: #e9e2f2;
+}
+[data-tone="yellow"] {
+  --panel: #f9e5b1;
+}
+[data-tone="peach"] {
+  --panel: #f5d9cd;
+}
+[data-tone="mint"] {
+  --panel: #dbe9d8;
+}
+[data-tone="sky"] {
+  --panel: #dceaf0;
+}
+.goal-choice {
+  cursor: pointer;
+}
+.goal-choice[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+}
+.goal-choice[aria-pressed="true"] > span:first-child {
+  color: white;
+}
+.goal-choice:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.theme-card [data-goal-preview] .cover-frame {
+  background: color-mix(in srgb, var(--panel) 60%, white);
 }

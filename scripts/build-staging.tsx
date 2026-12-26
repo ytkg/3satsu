@@ -37,6 +37,7 @@ import {
   About,
 } from "../src/staging/pages.tsx";
 import type { ReactNode } from "react";
+import { features } from "../src/staging/features.ts";
 import type { SiteId } from "./snapshot-types.ts";
 import {
   legacyMetadata,
@@ -204,6 +205,13 @@ function baseAssets(site: SiteKey) {
   );
   mkdirSync(join(dir, "assets"), { recursive: true });
   copyFileSync(join(dir, "favicon.png"), join(dir, "assets/favicon.png"));
+  if (site === "ehon" || site === "nayami")
+    copyFileSync("src/staging/art/" + site + "-hero.svg", join(dir, "assets/hero.svg"));
+  if (site === "ehon") {
+    mkdirSync(join(dir, "assets/theme-icons"), { recursive: true });
+    for (const file of readdirSync("src/staging/art/ehon"))
+      copyFileSync(join("src/staging/art/ehon", file), join(dir, "assets/theme-icons", file));
+  }
   writeFileSync(join(dir, "robots.txt"), "User-agent: *\nDisallow: /\n");
   writeFileSync(join(dir, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n");
   // The old Nayami canonical is a literal .html URL, unlike directory-index routes.
@@ -340,26 +348,7 @@ function bookSchema(site: SiteId, b: Book) {
     sameAs: b.source,
   };
 }
-const features = [
-  {
-    id: "city-water",
-    title: "水のあとを歩く",
-    text: "雨がやんだ道、地図から消えた川、橋の向こう。水そのものより、水が通ったあとの街を見に行く特集です。",
-    ids: ["street-after-rain", "buried-river", "address-of-a-bridge"],
-  },
-  {
-    id: "changing-eyes",
-    title: "目のつけどころ",
-    text: "美術館の説明を読む順番と、道ばたの虫の名前。ものは同じでも、何を知っているかで風景がどこまで変わるのか考えます。",
-    ids: ["picture-before-caption", "076", "wild-seed-in-pot"],
-  },
-  {
-    id: "so-far-so-near",
-    title: "遠くにある、近いもの",
-    text: "車窓の町と、久しく会っていない友達。歩ける距離や会った回数だけでは測れない近さを、三つの問いから考えます。",
-    ids: ["town-from-window", "023", "river-without-bridge"],
-  },
-];
+
 for (const site of siteKeys) {
   const data = all[site];
   baseAssets(site);
@@ -367,6 +356,8 @@ for (const site of siteKeys) {
   if (site === "toi") {
     mkdirSync(join(outRoot, site, "assets"), { recursive: true });
     copyFileSync(join(toi, "assets/ogp.png"), join(outRoot, site, "assets/ogp.png"));
+    for (const asset of ["river-walk.png", "magnifier.png", "street-house.png"])
+      copyFileSync(join(toi, "assets", asset), join(outRoot, site, "assets", asset));
   }
   writePage(site, "/", undefined, <Home data={data} />, {
     "@context": "https://schema.org",
@@ -547,7 +538,7 @@ for (const site of siteKeys) {
       <>
         <h1 className="text-4xl font-bold mb-8">特集</h1>
         {features.map((f) => (
-          <section key={f.id} id={f.id} className="mb-8 border border-line bg-panel rounded-lg p-5">
+          <section key={f.id} id={f.id} className="ui-card mb-8">
             <h2 className="text-xl font-bold">{f.title}</h2>
             <p className="my-3">{f.text}</p>
             <ul className="space-y-2">
