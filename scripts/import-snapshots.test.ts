@@ -1,13 +1,17 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, readFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
+import { execFileSync } from "node:child_process";
 import { isbn13, importSnapshots, assertSnapshotMatchesSources } from "./import-snapshots.ts";
 import { legacyLocalRedirect } from "./legacy-metadata.ts";
 import { adaptSite, searchText } from "../src/lib/model.ts";
 import { renderToStaticMarkup } from "react-dom/server";
 import { registerRoutes } from "../src/sites/toi/lib/routes.tsx";
+import { buildSites } from "./build-staging.tsx";
+import { siteInfo } from "../src/sites/config.ts";
+import type { SiteId } from "../src/lib/snapshot.ts";
 
 test("ISBN-13 normalization preserves editions and rejects bad checksums", () => {
   assert.equal(isbn13("978-4-00-501011-0"), "9784005010110");
@@ -105,6 +109,7 @@ function fixture() {
   }
   writeFiles();
   return {
+    root,
     roots,
     files,
     writeFiles,
@@ -246,6 +251,124 @@ test("Toi archive registers pagination, author and tag routes without exposing u
     assert.match(pages.get("/tags/questions/life/")!.html, /同じタグの本を見る/);
     assert.match(pages.get("/tags/books/life/")!.html, /サンプルa/);
     assert.equal(pages.get("/tags/life/")!.indexable, false);
+  } finally {
+    f.cleanup();
+  }
+});
+
+test("site build preflight preserves all four sites, legacy routes, affiliates and indexing", () => {
+  const f = fixture();
+  try {
+    const snapshot = importSnapshots(f.roots);
+    const sites = ["toi", "ehon", "nayami"] as const;
+    const write = (site: SiteId, name: string, body: string) => {
+      const file = join(f.roots[site], site === "toi" ? "" : "docs", name);
+      mkdirSync(dirname(file), { recursive: true });
+      writeFileSync(file, body);
+    };
+    for (const site of sites) {
+      const data = adaptSite(snapshot, site);
+      const paths = new Map<string, string[]>();
+      paths.set("/", []);
+      paths.set(siteInfo[site].aboutPath!, []);
+      paths.set("/books/", []);
+      for (const t of data.themes)
+        paths.set(
+          t.path,
+          t.sets.flatMap((set) =>
+            set.picks.flatMap((pick) => {
+              const amazon = data.bookById.get(pick.legacyId)?.amazon;
+              return amazon ? [amazon] : [];
+            }),
+          ),
+        );
+      for (const b of data.books) {
+        paths.set("/books/" + b.id + "/", b.amazon ? [b.amazon] : []);
+        const cover = String(b.raw.cover.file ?? b.raw.entry.cover);
+        const prefix = site === "toi" ? "covers/" : site === "ehon" ? "assets/" : "assets/covers/";
+        write(site, prefix + cover, "synthetic cover");
+      }
+      if (site === "toi") {
+        const registered = new Set<string>();
+        registerRoutes({
+          snapshot,
+          data,
+          writePage: (path, _title, _content, _schema, indexable = true) => {
+            registered.add(path);
+            if (indexable) paths.set(path, []);
+          },
+          routeExists: (path) => registered.has(path),
+        });
+        for (const name of ["ogp.png", "river-walk.png", "magnifier.png", "street-house.png"])
+          write(site, "assets/" + name, "synthetic asset");
+        write(
+          site,
+          "books/old/index.html",
+          '<head><meta name="robots" content="noindex"><link rel="canonical" href="https://toi.3satsu.com/books/a/"><meta http-equiv="refresh" content="0;url=/books/a/"></head>',
+        );
+        write(
+          site,
+          "questions/draft/index.html",
+          '<head><meta name="robots" content="noindex"></head>この問いの選書を見直し中です。',
+        );
+      }
+      for (const [path, links] of paths) {
+        write(
+          site,
+          path.slice(1) + (path.endsWith("/") ? "index.html" : ""),
+          '<head><title>旧タイトル</title><meta name="description" content="旧説明"></head>' +
+            links.map((url) => '<a href="' + url + '">購入</a>').join(""),
+        );
+      }
+      write(
+        site,
+        "sitemap.xml",
+        "<urlset>" +
+          [...paths.keys()]
+            .map((path) => "<url><loc>https://" + siteInfo[site].host + path + "</loc></url>")
+            .join("") +
+          "</urlset>",
+      );
+      const git = (...args: string[]) =>
+        execFileSync("git", ["-C", f.roots[site], ...args], { stdio: "pipe" });
+      git("init", "-q");
+      git("add", ".");
+      git(
+        "-c",
+        "user.name=Fixture",
+        "-c",
+        "user.email=fixture@example.invalid",
+        "commit",
+        "-qm",
+        "fixture",
+      );
+    }
+    if (!existsSync("dist/assets/staging-ui.js"))
+      execFileSync(process.execPath, ["node_modules/vite/bin/vite.js", "build"], { stdio: "pipe" });
+    const output = join(f.root, "output");
+    buildSites(snapshot, f.roots, true, output);
+    const file = (name: string) => readFileSync(join(output, name), "utf8");
+    const preflight = JSON.parse(file("migration-preflight.json"));
+    assert.equal(preflight.productionReady, true);
+    assert.equal(preflight.checkedSelectionCards, 9);
+    assert.equal(preflight.checkedPurchasePages, 12);
+    assert.match(file("toi/questions/q/index.html"), /旧タイトル/);
+    assert.match(file("toi/books/old/index.html"), /0;url=\/books\/a\//);
+    assert.match(file("toi/questions/draft/index.html"), /noindex,nofollow/);
+    assert.doesNotMatch(file("toi/sitemap.xml"), /draft|books\/old/);
+    assert.match(file("ehon/sets/set/index.html"), /tag=ytkg04-22/);
+    assert.equal(file("ehon/assets/covers/a.jpg"), "synthetic cover");
+    assert.match(file("nayami/about.html"), /index,follow/);
+    assert.match(file("apex/index.html"), /https:\/\/toi\.3satsu\.com\//);
+    assert.deepEqual(JSON.parse(file("wrangler.apex.json")).routes, [
+      { pattern: "3satsu.com", custom_domain: true },
+      { pattern: "www.3satsu.com", custom_domain: true },
+    ]);
+    buildSites(snapshot, f.roots, false, output);
+    assert.match(file("toi/robots.txt"), /Disallow: \//);
+    assert.match(file("toi/index.html"), /noindex,nofollow/);
+    assert.equal(JSON.parse(file("migration-preflight.json")).productionReady, false);
+    assert.equal(JSON.parse(file("wrangler.toi.json")).routes, undefined);
   } finally {
     f.cleanup();
   }
