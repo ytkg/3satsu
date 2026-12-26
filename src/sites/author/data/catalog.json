@@ -143,6 +143,30 @@
           "reason": "夫婦で歩いた長い年月を振り返る。暮らしの小さな記憶から、他者と時間を重ねることについて考えられる。"
         }
       ]
+    },
+    {
+      "id": "ishida-ira",
+      "name": "石田衣良",
+      "reading": "いしだいら",
+      "category": "小説",
+      "intro": "『池袋ウエストゲートパーク』でデビューし、『4TEEN』で直木賞を受賞。都市で暮らす若者の青春から、大人の恋や仕事の悩みまで、時代の空気を映す物語を描く。",
+      "picks": [
+        {
+          "isbn": "9784101250519",
+          "label": "最初の1冊",
+          "reason": "東京・月島で暮らす中学2年生4人の、友情や戸惑いを描いた直木賞受賞作。少年たちが日々の冒険を重ねる姿から、街と人の関係を生き生きと描く石田衣良の魅力に触れられる。"
+        },
+        {
+          "isbn": "9784101250526",
+          "label": "違う一面",
+          "reason": "年下の男性と出会った版画家の恋を描く。若者を主人公とした物語とは対照的に、人生を重ねた人の揺れる感情に寄り添う恋愛小説として読みたい。"
+        },
+        {
+          "isbn": "9784101250601",
+          "label": "現代を描く1冊",
+          "reason": "非正規雇用で働く二人の慎ましい暮らしに、正社員登用の知らせが変化をもたらす。恋愛を通じて、働き方や生活格差によって変わる人間関係を描く一冊。"
+        }
+      ]
     }
   ],
   "books": [
@@ -433,6 +457,54 @@
       "pages": 224,
       "format": "文庫判",
       "amazon": "https://www.amazon.co.jp/dp/448043223X"
+    },
+    {
+      "isbn": "9784101250519",
+      "title": "4TEEN",
+      "author": "石田衣良",
+      "publisher": "新潮社",
+      "cover": "9784101250519.jpg",
+      "credit": "石田衣良『4TEEN』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125051/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125051/125051_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "75b954af0a884ac18ffb9b3a449cf2642320c2bb2fafd7fc7f355e368ed52bbf",
+      "published": "2005-11-27",
+      "pages": 336,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101250510"
+    },
+    {
+      "isbn": "9784101250526",
+      "title": "眠れぬ真珠",
+      "author": "石田衣良",
+      "publisher": "新潮社",
+      "cover": "9784101250526.jpg",
+      "credit": "石田衣良『眠れぬ真珠』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125052/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125052/125052_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a108eb4943cec676dcbf84e4b841cc2053ffaf4fc074b6a77fb964956fbc42e9",
+      "published": "2008-11-27",
+      "pages": 368,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101250529"
+    },
+    {
+      "isbn": "9784101250601",
+      "title": "清く貧しく美しく",
+      "author": "石田衣良",
+      "publisher": "新潮社",
+      "cover": "9784101250601.jpg",
+      "credit": "石田衣良『清く貧しく美しく』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125060/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125060/125060_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "155f0c76e8568cc421426b6352837795e9546b23b526cfee92dbb39db88e735b",
+      "published": "2022-10-28",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410125060X"
     }
   ]
 }
