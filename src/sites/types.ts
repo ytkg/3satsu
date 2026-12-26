@@ -10,7 +10,6 @@ export interface SiteConfig {
   label: string;
   description: string;
   nav: readonly (readonly [string, string])[];
-  secondaryNav?: readonly (readonly [string, string])[];
   bookListLabel: string;
   aboutPath?: string;
   goalChoices?: boolean;

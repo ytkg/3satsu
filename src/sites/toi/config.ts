@@ -9,7 +9,6 @@ export const config: SiteConfig = {
     ["問いを探す", "/#find"],
     ["本の一覧", "/books/"],
   ],
-  secondaryNav: [["著者から探す", "/authors/"]],
   bookListLabel: "本の一覧",
   aboutPath: "/about/",
   themeAction: "問いと3冊を読む",

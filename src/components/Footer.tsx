@@ -11,15 +11,6 @@ export function Footer({ site }: { site: SiteKey }) {
             {config.name}
           </a>
           <p className="mt-2 text-sm">{config.description}</p>
-          {config.secondaryNav && (
-            <nav aria-label="その他のページ" className="flex gap-4 flex-wrap mt-3 text-sm">
-              {config.secondaryNav.map(([label, href]) => (
-                <a key={href} href={href} className={link}>
-                  {label}
-                </a>
-              ))}
-            </nav>
-          )}
           {config.aboutPath && (
             <a className={link + " mt-3 block text-sm"} href={config.aboutPath}>
               このサイトについて

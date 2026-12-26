@@ -191,7 +191,7 @@ test("Toi masthead keeps two primary destinations and brand mark, without favori
   expect(h).not.toContain('href="/authors/"');
   expect(h).not.toContain('href="/features/"');
   const f = renderToStaticMarkup(<Footer site="toi" />);
-  expect(f).toContain('href="/authors/"');
+  expect(f).not.toContain('href="/authors/"');
   expect(f).not.toContain('href="/features/"');
 });
 
@@ -210,6 +210,7 @@ test("Toi home offers category filtering and browsing; Nayami home offers discov
   expect(t).toContain("data-query");
   expect(t.match(/id="find"/g)).toHaveLength(1);
   expect(t).toContain('href="/questions/"');
+  expect(t).toContain('href="/authors/"');
   const n = renderToStaticMarkup(<NayamiHome data={siteFixture("nayami")} />);
   expect(n).toContain('aria-label="たとえば、こんな悩み"');
   expect(n).toContain('data-discovery-group="カテゴリ"');
