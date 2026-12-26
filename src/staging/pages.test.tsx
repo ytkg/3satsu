@@ -354,6 +354,7 @@ test("worry book lookup identifies the correct reading goal; Ehon metadata is no
   expect(lookup).toContain('href="/themes/a/#rest"');
   expect(lookup).not.toContain("少し休みたい");
   expect(lookup).not.toContain("ui-chip");
+  expect(lookup).toContain("grid md:grid-cols-2 md:gap-x-8");
   expect(lookup).not.toContain('href="/themes/a/#change"');
   const ehon = siteFixture("ehon");
   const special = {

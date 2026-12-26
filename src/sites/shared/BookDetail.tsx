@@ -119,7 +119,11 @@ export function BookDetail({
             ))}
           </div>
         ) : (
-          <ul className="divide-y divide-line">
+          <ul
+            className={
+              data.site === "nayami" ? "grid md:grid-cols-2 md:gap-x-8" : "divide-y divide-line"
+            }
+          >
             {related.map((t) => {
               const sets = t.sets.filter((set) =>
                 set.picks.some((pick) => pick.legacyId === book.id),
@@ -132,7 +136,10 @@ export function BookDetail({
                   ? lead.slice(0, sentenceEnd)
                   : lead;
               return (
-                <li key={t.id} className="py-4">
+                <li
+                  key={t.id}
+                  className={data.site === "nayami" ? "py-4 border-b border-line min-w-0" : "py-4"}
+                >
                   <a
                     className={link + " item-title"}
                     href={
