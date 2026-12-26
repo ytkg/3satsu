@@ -11,14 +11,9 @@ export function Header({ site }: { site: SiteKey }) {
           {config.name}
         </a>
         <nav aria-label="サイト内" className="site-nav">
-          {config.nav.map(([label, href, short]) => (
+          {config.nav.map(([label, href]) => (
             <a key={href} href={href} className="hover:underline" aria-label={label}>
-              <span className="nav-label-full">{label}</span>
-              {short && (
-                <span aria-hidden="true" className="nav-label-short">
-                  {short}
-                </span>
-              )}
+              {label}
             </a>
           ))}
           {config.favorites && (

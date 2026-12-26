@@ -481,17 +481,14 @@ button.ui-chip {
   justify-content: center;
   color: var(--accent);
 }
-.nav-label-short {
-  display: none;
-}
 @media (max-width: 480px) {
   .site-mast-inner {
-    padding-block: 8px;
+    padding: 8px 14px;
     gap: 8px;
     min-height: 60px;
   }
   .site-brand {
-    font-size: 1.04rem;
+    font-size: 1.02rem;
     gap: 5px;
   }
   .site-brand img {
@@ -500,35 +497,32 @@ button.ui-chip {
   }
   .site-nav {
     gap: 10px;
-  }
-  .site-nav a:has(.nav-label-short) .nav-label-full {
-    display: none;
-  }
-  .site-nav .nav-label-short {
-    display: inline;
-  }
-  .site-nav a:not(.nav-heart) {
-    min-width: 32px;
-    justify-content: center;
+    font-size: 0.81rem;
   }
   .site-nav .nav-heart {
-    width: 36px;
+    width: 32px;
+  }
+}
+/* The logotype remains readable even on the smallest phones. Its decorative
+   mark is dispensable here; keep the full navigation labels instead. */
+@media (max-width: 410px) {
+  .site-brand img {
+    display: none;
   }
 }
 @media (max-width: 359px) {
   .site-mast-inner {
-    padding-inline: 12px;
+    padding-inline: 10px;
     gap: 6px;
   }
   .site-brand {
-    font-size: 0.98rem;
-    gap: 4px;
-  }
-  .site-brand img {
-    width: 22px;
-    height: 22px;
+    font-size: 0.9rem;
   }
   .site-nav {
     gap: 6px;
+    font-size: 0.75rem;
+  }
+  .site-nav .nav-heart {
+    width: 30px;
   }
 }

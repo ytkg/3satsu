@@ -182,6 +182,9 @@ import { Footer } from "../components/Footer.tsx";
 test("Toi masthead keeps two primary destinations and the accessible reading-list heart", () => {
   const h = renderToStaticMarkup(<Header site="toi" />);
   expect(h).toContain('aria-label="問いを探す"');
+  expect(h).toContain(">問いを探す</a>");
+  expect(h).toContain(">本の一覧</a>");
+  expect(h).not.toContain("nav-label-short");
   expect(h).toContain('aria-label="本の一覧"');
   expect(h).toContain('aria-label="読みたい本"');
   expect(h).toContain('href="/books/reading-list/"');

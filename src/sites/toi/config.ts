@@ -7,8 +7,8 @@ export const config: SiteConfig = {
   label: "問いからはじまる読書",
   description: "日々の小さな問いから、読む本を3冊。",
   nav: [
-    ["問いを探す", "/questions/", "問い"],
-    ["本の一覧", "/books/", "本"],
+    ["問いを探す", "/questions/"],
+    ["本の一覧", "/books/"],
   ],
   secondaryNav: [
     ["著者から探す", "/authors/"],

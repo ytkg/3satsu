@@ -6,8 +6,8 @@ export const config: SiteConfig = {
   label: "えほんの選書室",
   description: "年齢や好きなこと、今日の気分から絵本を3冊。",
   nav: [
-    ["絵本を探す", "/#find", "絵本"],
-    ["絵本の一覧", "/books/", "一覧"],
+    ["絵本を探す", "/#find"],
+    ["絵本の一覧", "/books/"],
   ],
   bookListLabel: "絵本の一覧",
   aboutPath: "/about/",
