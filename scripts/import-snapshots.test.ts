@@ -158,3 +158,25 @@ test("rejects a snapshot that no longer matches the source revisions", () => {
     f.cleanup();
   }
 });
+
+import { legacyLocalRedirect } from "./legacy-metadata.ts";
+test("only matching local non-indexable legacy aliases are migrated", () => {
+  const path = "/authors/old/";
+  const origin = "https://3satsu.com";
+  const html =
+    '<head><meta name="robots" content="noindex"><link rel="canonical" href="https://3satsu.com/books/isbn-123/"><meta http-equiv="refresh" content="0;url=../../books/isbn-123/"></head>';
+  assert.equal(legacyLocalRedirect(html, path, origin), "/books/isbn-123/");
+  assert.equal(
+    legacyLocalRedirect(html.replaceAll(origin, "https://outside.invalid"), path, origin),
+    undefined,
+  );
+  assert.equal(legacyLocalRedirect(html.replace("noindex", "index"), path, origin), undefined);
+  assert.equal(
+    legacyLocalRedirect(
+      html.replace("0;url=../../books/isbn-123/", "0;url=../../authors/old/"),
+      path,
+      origin,
+    ),
+    undefined,
+  );
+});

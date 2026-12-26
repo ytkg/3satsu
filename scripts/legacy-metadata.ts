@@ -64,3 +64,23 @@ export function visibleSelectionCards(html: string) {
     ),
   ].map((match) => decode(match[1].replace(/<[^>]*>/g, "")));
 }
+
+// Only accept generated same-origin, directory-index aliases with a matching canonical.
+export function legacyLocalRedirect(html: string, path: string, origin: string) {
+  const head = html.split(/<\/head>/i, 1)[0];
+  if (!head.includes('name="robots" content="noindex"')) return undefined;
+  const refresh = head.match(/<meta http-equiv="refresh" content="0;url=([^"]+)">/i)?.[1];
+  const canonical = head.match(/<link rel="canonical" href="([^"]+)">/i)?.[1];
+  if (!refresh || !canonical) return undefined;
+  const destination = new URL(decode(refresh), origin + path);
+  if (
+    destination.origin !== origin ||
+    destination.href !== decode(canonical) ||
+    destination.pathname === path ||
+    !/^\/(?:[a-z0-9-]+\/)+$/.test(destination.pathname) ||
+    destination.search ||
+    destination.hash
+  )
+    return undefined;
+  return destination.pathname;
+}

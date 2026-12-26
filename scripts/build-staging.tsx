@@ -43,6 +43,7 @@ import {
   legacyStructuredData,
   amazonDestinations,
   visibleSelectionCards,
+  legacyLocalRedirect,
 } from "./legacy-metadata.ts";
 
 const [snapshotDir, toi, ehon, nayami] = process.argv.slice(2);
@@ -98,6 +99,7 @@ const coCredits = new Map([
   ["角田光代・芳川泰久", ["角田光代", "芳川泰久"]],
   ["本田創・高山英男・吉村生・三土たつお", ["本田創", "高山英男", "吉村生", "三土たつお"]],
   ["三浦篤、森村泰昌", ["三浦篤", "森村泰昌"]],
+  ["ジェス・ベイカー、ロッド・ヴィンセント", ["ジェス・ベイカー", "ロッド・ヴィンセント"]],
   ["角田光代・河野丈洋", ["角田光代", "河野丈洋"]],
 ]);
 function authorsOf(book: Book) {
@@ -108,10 +110,10 @@ function authorsOf(book: Book) {
         .flatMap((part) => {
           const match = part
             .trim()
-            .match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|写真)$/);
+            .match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/);
           const name = part
             .trim()
-            .replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|写真)$/, "");
+            .replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/, "");
           return (coCredits.get(name) ?? [name]).map((n) => ({
             name: n,
             role: match?.[1],
@@ -308,6 +310,7 @@ function bookSchema(site: SiteId, b: Book) {
           監訳: ["contributor"],
           絵: ["illustrator"],
           写真: ["contributor"],
+          "文・写真": ["author", "contributor"],
         } as Record<string, string[]>
       )[a.role ?? ""] ?? ["author"];
       for (const property of properties)
@@ -571,6 +574,23 @@ for (const site of siteKeys) {
         const path = "/" + join(dir, file).replace(/index\.html$/, "");
         if (existsSync(outputFile(site, path))) continue;
         const oldHtml = readFileSync(join(toi, dir, file), "utf8");
+        const aliasTarget = legacyLocalRedirect(oldHtml, path, "https://3satsu.com");
+        if (aliasTarget) {
+          assert.ok(
+            existsSync(outputFile(site, aliasTarget)),
+            "Legacy redirect target missing " + path,
+          );
+          const file = outputFile(site, path);
+          mkdirSync(dirname(file), { recursive: true });
+          const canonical = "https://" + siteInfo[site].host + aliasTarget;
+          writeFileSync(
+            file,
+            `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0;url=${aliasTarget}"><title>ページを移動しました</title></head><body><a href="${aliasTarget}">新しいページへ</a></body></html>\n`,
+          );
+          renderedPages.push({ site, file });
+          allToiPaths.push(path);
+          continue;
+        }
         assert.ok(
           oldHtml.includes("この問いの選書を見直し中です。") &&
             oldHtml.includes('name="robots" content="noindex"'),
