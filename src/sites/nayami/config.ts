@@ -7,8 +7,8 @@ export const config: SiteConfig = {
   label: "悩みからはじまる読書",
   description: "悩みと今の気持ちに合わせて、読む本を3冊。",
   nav: [
-    ["悩みを探す", "/#find"],
-    ["本の一覧", "/books/"],
+    ["悩みを探す", "/#find", "悩み"],
+    ["本の一覧", "/books/", "本"],
   ],
   bookListLabel: "本の一覧",
   aboutPath: "/about.html",

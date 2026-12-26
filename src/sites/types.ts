@@ -9,7 +9,8 @@ export interface SiteConfig {
   host: string;
   label: string;
   description: string;
-  nav: readonly (readonly [string, string])[];
+  nav: readonly (readonly [string, string, string?])[];
+  secondaryNav?: readonly (readonly [string, string])[];
   bookListLabel: string;
   aboutPath?: string;
   favorites?: boolean;

@@ -176,3 +176,18 @@ test("Toi retains the category entry and a distinct search-results list", () => 
   expect(html).toContain('href="/questions/categories/category/"');
   expect(html).toContain("data-search-results");
 });
+
+import { Header } from "../components/Header.tsx";
+import { Footer } from "../components/Footer.tsx";
+test("Toi masthead keeps two primary destinations and the accessible reading-list heart", () => {
+  const h = renderToStaticMarkup(<Header site="toi" />);
+  expect(h).toContain('aria-label="問いを探す"');
+  expect(h).toContain('aria-label="本の一覧"');
+  expect(h).toContain('aria-label="読みたい本"');
+  expect(h).toContain('href="/books/reading-list/"');
+  expect(h).not.toContain('href="/authors/"');
+  expect(h).not.toContain('href="/features/"');
+  const f = renderToStaticMarkup(<Footer site="toi" />);
+  expect(f).toContain('href="/authors/"');
+  expect(f).toContain('href="/features/"');
+});
