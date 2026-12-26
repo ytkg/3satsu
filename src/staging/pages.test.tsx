@@ -200,9 +200,9 @@ import { Home as EhonHome } from "../sites/ehon/Home.tsx";
 import { Home as NayamiHome } from "../sites/nayami/Home.tsx";
 test("Ehon home offers theme discovery before filtering", () => {
   const h = renderToStaticMarkup(<EhonHome data={siteFixture("ehon")} />);
-  expect(h).toContain('aria-label="たとえば、こんな絵本"');
+  expect(h).toContain('aria-label="たとえば、こんなテーマ"');
   expect(h).toContain("ランダムなテーマ");
-  expect(h.indexOf('aria-label="たとえば、こんな絵本"')).toBeLessThan(h.indexOf('id="find"'));
+  expect(h.indexOf('aria-label="たとえば、こんなテーマ"')).toBeLessThan(h.indexOf('id="find"'));
   expect(h).not.toContain("えほんの選書室");
 });
 test("Toi home offers category filtering and browsing; Nayami home offers discovery before filtering", () => {

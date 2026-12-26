@@ -25,7 +25,7 @@ export function Home({ data }: { data: SiteData }) {
         action="絵本を探す"
         caption="いっしょに、ページをめくる時間。"
       />
-      <Discovery data={data} title="たとえば、こんな絵本" randomLabel="ランダムなテーマ" />
+      <Discovery data={data} title="たとえば、こんなテーマ" randomLabel="ランダムなテーマ" />
       <ThemeList data={data} title="どんな絵本を探している？" />
     </>
   );
