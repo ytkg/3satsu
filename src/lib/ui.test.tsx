@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { Home as NayamiHome } from "../sites/nayami/pages/Home.tsx";
 import { ThemeDetail } from "../sites/nayami/pages/ThemeDetail.tsx";
 import { Questions } from "../sites/toi/pages/Questions.tsx";
+import { Home as ToiHome } from "../sites/toi/pages/Home.tsx";
 import { Books } from "../sites/shared/pages/Books.tsx";
 import type { Book, SiteData, Theme } from "./model.ts";
 
@@ -182,4 +183,65 @@ test("Nayami detail restores the URL goal and keeps the selected panel on hash c
   history.replaceState(null, "", "/themes/0/#unknown");
   window.dispatchEvent(new Event("hashchange"));
   expect(element("[data-goal-panel=change]").hidden).toBe(false);
+});
+
+test("legacy category and question anchors still land on the appropriate archive page", async () => {
+  const data = fixture("toi");
+  history.replaceState(null, "", "/questions/#work");
+  document.body.innerHTML = renderToStaticMarkup(
+    <Questions data={data} themes={data.themes} title="問いを探す" />,
+  );
+  const replace = vi.spyOn(location, "replace").mockImplementation(() => {});
+  await import("./ui.ts");
+  expect(replace).toHaveBeenLastCalledWith(
+    new URL("/questions/categories/work/", location.href).href,
+  );
+  history.replaceState(null, "", "/questions/#q-29");
+  window.dispatchEvent(new Event("hashchange"));
+  expect(replace).toHaveBeenLastCalledWith("/questions/categories/life/#q-29");
+});
+
+test.each(["work", "q-29"])(
+  "old home anchor #%s is redirected without changing the new home filters",
+  async (hash) => {
+    const data = fixture("toi");
+    history.replaceState(null, "", "/#" + hash);
+    document.body.className = "site-toi";
+    document.body.innerHTML = renderToStaticMarkup(<ToiHome data={data} />);
+    const replace = vi.spyOn(location, "replace").mockImplementation(() => {});
+    await import("./ui.ts");
+    expect(replace).toHaveBeenCalledWith("/questions/#" + hash);
+  },
+);
+
+test("random discovery opens one of the published themes", async () => {
+  const data = fixture("nayami");
+  document.body.innerHTML = renderToStaticMarkup(<NayamiHome data={data} />);
+  const destinations = [...document.querySelectorAll<HTMLAnchorElement>("[data-random-link]")].map(
+    (link) => link.href,
+  );
+  const navigate = vi.spyOn(location, "href", "set").mockImplementation(() => {});
+  await import("./ui.ts");
+  vi.spyOn(Math, "random").mockReturnValue(0.99);
+  element("[data-random]").click();
+  expect(navigate).toHaveBeenCalledWith(destinations.at(-1));
+});
+
+test("book links still reveal the target when browser storage is unavailable", async () => {
+  const data = fixture("toi");
+  history.replaceState(null, "", "/books/#book-book-2");
+  const getItem = vi.fn(() => {
+    throw new DOMException("Storage blocked", "SecurityError");
+  });
+  vi.stubGlobal("sessionStorage", { getItem });
+  document.body.innerHTML = renderToStaticMarkup(<Books data={data} />);
+  const scroll = vi.spyOn(HTMLElement.prototype, "scrollIntoView").mockImplementation(() => {});
+  vi.stubGlobal("requestAnimationFrame", (callback: FrameRequestCallback) => {
+    callback(0);
+    return 1;
+  });
+  await import("./ui.ts");
+  expect(getItem).toHaveBeenCalledWith("3satsu:book-filter");
+  expect(element("#book-book-2").hidden).toBe(false);
+  expect(scroll).toHaveBeenCalledWith({ block: "center" });
 });

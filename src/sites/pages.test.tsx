@@ -247,6 +247,7 @@ test("Ehon home offers theme discovery before filtering", () => {
 test("Toi home offers category filtering and browsing; Nayami home offers discovery before filtering", () => {
   const toi = siteFixture("toi");
   toi.tags = { labels: { rest: "休む" }, books: {}, questions: {} };
+  toi.themes[0].tags = ["rest"];
   const t = renderToStaticMarkup(<ToiHome data={toi} />);
   expect(t).toContain('aria-label="たとえば、こんな問い"');
   expect(t).toContain('src="/assets/hero.svg"');
@@ -262,6 +263,9 @@ test("Toi home offers category filtering and browsing; Nayami home offers discov
   expect(t.match(/id="find"/g)).toHaveLength(1);
   expect(t).toContain('href="/questions/"');
   expect(t).toContain('href="/authors/"');
+  expect(t).toContain('href="/tags/questions/rest/"');
+  expect(t).toContain("少し休みたい");
+  expect(t).not.toContain("どこかへ出かけたい");
   const n = renderToStaticMarkup(<NayamiHome data={siteFixture("nayami")} />);
   expect(n).toContain('aria-label="たとえば、こんな悩み"');
   expect(n).toContain('data-discovery-group="カテゴリ"');
@@ -416,4 +420,26 @@ test("each actual site has its own canonical domain and the same base assets", (
     expect(html).toContain('src="/ui.js"');
     expect(html).not.toContain("workers.dev");
   }
+});
+
+test("related questions fall back to the same category if there are no shared tags or books", () => {
+  const data = siteFixture("toi");
+  const current = { ...data.themes[0], tags: ["rest"] };
+  const sameCategory = { ...current, id: "same-category", tags: ["travel"], sets: [] };
+  const unrelated = { ...sameCategory, id: "unrelated", categoryId: "other" };
+  data.themes = [current, unrelated, sameCategory];
+  expect(recommendQuestions(data, current).map((theme) => theme.id)).toEqual([sameCategory.id]);
+});
+
+test("related picture-book themes include matching ages even across different categories", () => {
+  const data = siteFixture("ehon");
+  const theme = data.themes[0];
+  data.themes.push(
+    { ...theme, id: "matching-age", path: "/themes/matching-age/", category: "別のテーマ" },
+    { ...theme, id: "older", path: "/themes/older/", category: "別のテーマ", ages: ["4〜6歳"] },
+  );
+  const detail = renderToStaticMarkup(<SharedThemeDetail data={data} theme={theme} />);
+  expect(detail).toContain("こんな3冊も");
+  expect(detail).toContain('href="/themes/matching-age/"');
+  expect(detail).not.toContain('href="/themes/older/"');
 });

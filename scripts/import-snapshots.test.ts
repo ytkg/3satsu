@@ -222,6 +222,10 @@ test("Toi archive registers pagination, author and tag routes without exposing u
   try {
     const snapshot = importSnapshots(f.roots);
     const data = adaptSite(snapshot, "toi");
+    // A writer with multiple works needs title-level reverse links on the author page.
+    data.books[1].author = data.books[0].author;
+    data.tags!.books.b = ["reading"];
+    data.tags!.labels.reading = "読書";
     const original = data.themes[0];
     data.themes = Array.from({ length: 25 }, (_, i) => ({
       ...original,
@@ -247,7 +251,14 @@ test("Toi archive registers pagination, author and tag routes without exposing u
     assert.doesNotMatch(second, /問い 23/);
     assert.match(first, /href="\/questions\/categories\/group\/page\/2\/"/);
     assert.match(pages.get("/authors/")!.html, /著者a/);
-    assert.equal([...pages.keys()].filter((p) => /^\/authors\/[a-f0-9]{10}\/$/.test(p)).length, 3);
+    const authorPages = [...pages].filter(([p]) => /^\/authors\/[a-f0-9]{10}\/$/.test(p));
+    assert.equal(authorPages.length, 2);
+    const author = authorPages.find(([, page]) => page.html.includes("サンプルa、サンプルb"));
+    assert.ok(author);
+    assert.match(author[1].html, /この著者の本が登場する問い/);
+    assert.doesNotMatch(author[1].html, /サンプルc/);
+    assert.match(pages.get("/tags/books/reading/")!.html, /サンプルb/);
+    assert.ok(!pages.has("/tags/questions/reading/"));
     assert.match(pages.get("/tags/questions/life/")!.html, /同じタグの本を見る/);
     assert.match(pages.get("/tags/books/life/")!.html, /サンプルa/);
     assert.equal(pages.get("/tags/life/")!.indexable, false);

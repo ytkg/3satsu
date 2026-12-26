@@ -38,6 +38,14 @@ test("mast hides on downward scrolling, returns on upward scrolling, and resets 
     expect(mast.classList.contains("is-tucked")).toBe(false);
     scroll(0);
     expect(mast.classList.contains("is-tucked")).toBe(false);
+    // A page restored from the browser back/forward cache can have a different scroll position.
+    const restored = Object.assign(new Event("pageshow"), { persisted: true });
+    y = 180;
+    window.dispatchEvent(restored);
+    expect(mast.classList.contains("is-tucked")).toBe(true);
+    y = 0;
+    window.dispatchEvent(restored);
+    expect(mast.classList.contains("is-tucked")).toBe(false);
   } finally {
     for (const [type, listener] of add.mock.calls) window.removeEventListener(type, listener);
   }
