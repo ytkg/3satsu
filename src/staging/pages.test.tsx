@@ -194,3 +194,22 @@ test("Toi masthead keeps two primary destinations and brand mark, without favori
   expect(f).toContain('href="/authors/"');
   expect(f).not.toContain('href="/features/"');
 });
+
+import { Home as ToiHome } from "../sites/toi/Home.tsx";
+import { Home as NayamiHome } from "../sites/nayami/Home.tsx";
+test("Toi home offers category filtering and browsing; Nayami home offers discovery before filtering", () => {
+  const toi = siteFixture("toi");
+  toi.tags = { labels: { rest: "休む" }, books: {}, questions: {} };
+  const t = renderToStaticMarkup(<ToiHome data={toi} />);
+  expect(t).toContain('aria-label="たとえば、こんな問い"');
+  expect(t).toContain('data-filter="category"');
+  expect(t).toContain('data-filter="tag"');
+  expect(t).toContain("data-query");
+  expect(t.match(/id="find"/g)).toHaveLength(1);
+  expect(t).toContain('href="/questions/"');
+  const n = renderToStaticMarkup(<NayamiHome data={siteFixture("nayami")} />);
+  expect(n).toContain('aria-label="たとえば、こんな悩み"');
+  expect(n).toContain('data-discovery-group="カテゴリ"');
+  expect(n).toContain("data-random");
+  expect(n).toContain('data-filter="goal"');
+});

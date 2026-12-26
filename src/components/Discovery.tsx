@@ -1,12 +1,20 @@
-import type { SiteData } from "../../../lib/model.ts";
-import { sectionHeading } from "../../../components/styles.ts";
-import { Cover } from "../../../components/Cover.tsx";
-export function Discovery({ data }: { data: SiteData }) {
+import type { SiteData } from "../lib/model.ts";
+import { sectionHeading } from "./styles.ts";
+import { Cover } from "./Cover.tsx";
+export function Discovery({
+  data,
+  title,
+  randomLabel,
+}: {
+  data: SiteData;
+  title: string;
+  randomLabel: string;
+}) {
   const groups = [...new Set(data.themes.map((t) => t.category))];
   return (
     <>
-      <section className="mt-10" aria-label="たとえば、こんな問い">
-        <h2 className={sectionHeading + " mb-4"}>たとえば、こんな問い</h2>
+      <section className="mt-10" aria-label={title}>
+        <h2 className={sectionHeading + " mb-4"}>{title}</h2>
         <div className="editorial-list grid" data-discovery>
           {groups.map((group, g) =>
             data.themes
@@ -37,7 +45,7 @@ export function Discovery({ data }: { data: SiteData }) {
           )}
         </div>
         <button type="button" data-random className="editorial-link mt-4 text-sm text-accent">
-          ランダムな問い
+          {randomLabel}
         </button>
       </section>
     </>

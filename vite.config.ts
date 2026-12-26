@@ -12,7 +12,6 @@ export default defineConfig({
         style: "src/style.css",
         "staging-style": "src/staging/style.css",
         "staging-ui": "src/lib/ui.ts",
-        "staging-toi": "src/sites/toi/lib/ui.ts",
         "staging-nayami": "src/sites/nayami/lib/ui.ts",
       },
       output: {

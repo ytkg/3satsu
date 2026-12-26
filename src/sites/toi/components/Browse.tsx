@@ -14,7 +14,7 @@ export function Browse({ data }: { data: SiteData }) {
   ];
   return (
     <>
-      <section className="mt-10" id="find">
+      <section className="mt-10">
         <h2 className={sectionHeading + " mb-4"} id="archive">
           探す
         </h2>
@@ -23,7 +23,7 @@ export function Browse({ data }: { data: SiteData }) {
             <h3 className="item-title mb-3">一覧</h3>
             <ul className="divide-y divide-line">
               {[
-                ["問いを探す", "/questions/", "言葉・カテゴリー"],
+                ["カテゴリーから探す", "/questions/", "問いのカテゴリー一覧"],
                 ["本から探す", "/books/", "書名や著者から"],
                 ["著者から探す", "/authors/", "著者・編訳者別の本"],
                 ["タグから問いを探す", "/tags/questions/", "テーマ別の問い"],

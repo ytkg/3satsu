@@ -1,13 +1,12 @@
 import type { SiteConfig } from "../types.ts";
 export const config: SiteConfig = {
   enabled: true,
-  clientScript: "staging-toi.js",
   name: "その問いに、3冊。",
   host: "toi.3satsu.com",
   label: "問いからはじまる読書",
   description: "日々の小さな問いから、読む本を3冊。",
   nav: [
-    ["問いを探す", "/questions/"],
+    ["問いを探す", "/#find"],
     ["本の一覧", "/books/"],
   ],
   secondaryNav: [["著者から探す", "/authors/"]],
