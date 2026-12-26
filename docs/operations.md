@@ -17,14 +17,14 @@ npm run preview:nayami
 
 ## 本番同期
 
-現行の本番は `3satsu.com` と `www.3satsu.com` が `3satsu-apex`、各サブドメインが `3satsu-toi`、`3satsu-ehon`、`3satsu-nayami`。
+現行の本番は `3satsu.com` と `www.3satsu.com` が `3satsu-apex`、各サブドメインが `3satsu-toi`、`3satsu-ehon`、`3satsu-nayami`。作家サイト `author.3satsu.com` は既存の `3satsu-stage-author` Workerを本番に昇格して配信する。
 
 ```sh
 # 最新の公開mainを取得して生成・検証のみ
 npm run sync:production -- /path/to/toi /path/to/ehon /path/to/nayami
 
 # 認証済みWranglerで本番へ（既存ドメインの通常更新のみ）
-WRANGLER_BIN=/path/to/existing/wrangler npm run sync:production -- /path/to/toi /path/to/ehon /path/to/nayami --deploy=toi,ehon,nayami,apex
+WRANGLER_BIN=/path/to/existing/wrangler npm run sync:production -- /path/to/toi /path/to/ehon /path/to/nayami --deploy=toi,ehon,nayami,author,apex
 ```
 
 最新の公開mainを独立した一時worktreeから取り込み、未コミットの編集を混ぜない。入力のリビジョン、元データとの整合性、URL、書影のハッシュ、選書理由、購入リンク、構造化データ、サイトマップと無料枠上限を検証。出力は `dist/production/<site>`。Wrangler設定はビルドから生成し、手で変更しない。
