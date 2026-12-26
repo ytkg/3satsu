@@ -440,3 +440,24 @@ button.ui-chip {
 .favorite-action:hover {
   opacity: 0.8;
 }
+
+.page-title,
+.section-title {
+  text-wrap: balance;
+}
+@media (min-width: 640px) {
+  .selection-card {
+    grid-template-rows: auto 1fr;
+    row-gap: 10px;
+  }
+  .selection-cover {
+    grid-row: 1 / span 2;
+    align-self: start;
+  }
+  .selection-heading {
+    grid-column: 2;
+  }
+  .selection-copy {
+    grid-column: 2;
+  }
+}

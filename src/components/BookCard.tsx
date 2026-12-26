@@ -8,10 +8,10 @@ import { Purchase } from "./Purchase.tsx";
 export function BookCard({ data, book, pick }: { data: SiteData; book: Book; pick?: Selection }) {
   return (
     <article className="selection-card ui-card grid grid-cols-[minmax(0,100px)_1fr] sm:grid-cols-[160px_1fr] gap-4 sm:gap-6">
-      <div className="min-w-0">
+      <div className="selection-cover min-w-0">
         <Cover book={book} />
       </div>
-      <div className="min-w-0">
+      <div className="selection-heading min-w-0">
         {pick?.label && <p className="editorial-kicker mb-1">{pick.label}</p>}
         <h2 className="item-title book-title">
           <a href={"/books/" + book.id + "/"} className="hover:underline">
@@ -23,7 +23,7 @@ export function BookCard({ data, book, pick }: { data: SiteData; book: Book; pic
         </p>
         <BookMeta book={book} />
       </div>
-      <div className="col-span-2 min-w-0">
+      <div className="selection-copy col-span-2 min-w-0">
         {(pick?.reason || data.introductions?.[book.id]) && (
           <p className="editorial-copy">
             {[data.introductions?.[book.id], pick?.reason].filter(Boolean).join("")}
