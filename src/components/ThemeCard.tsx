@@ -1,4 +1,6 @@
 import { siteInfo, searchText, type SiteData, type Theme } from "../lib/model.ts";
+import { goals } from "../lib/model.ts";
+import { categoryPage } from "../sites/toi/lib/recommendations.ts";
 import { Cover } from "./Cover.tsx";
 
 export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
@@ -6,6 +8,10 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
   return (
     <article
       className="theme-card ui-card"
+      id={data.site === "toi" ? "q-" + theme.id : undefined}
+      data-category-path={
+        data.site === "toi" && theme.categoryId ? categoryPage(data, theme) : undefined
+      }
       data-tone={theme.tone}
       data-filter-card
       data-search={searchText(data, theme)}
@@ -15,12 +21,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
       data-goal={theme.sets.map((s) => s.goal ?? "").join("|")}
       data-tag={theme.tags?.join("|") ?? ""}
     >
-      <a
-        className="block hover:opacity-90"
-        href={theme.path}
-        data-random-link
-        data-theme-path={theme.path}
-      >
+      <a className="card-link" href={theme.path} data-random-link data-theme-path={theme.path}>
         <div className="flex items-center justify-between gap-2">
           <p className="editorial-kicker">
             {theme.topic ?? [theme.category, theme.subcategory].filter(Boolean).join(" / ")}
@@ -34,7 +35,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
             />
           )}
         </div>
-        <h3 className="item-title mt-2">{theme.title}</h3>
+        <h3 className="item-title card-link-title mt-2">{theme.title}</h3>
         {theme.ages && (
           <div className="flex flex-wrap gap-1 mt-2">
             {theme.ages.map((a) => (
@@ -44,8 +45,20 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
             ))}
           </div>
         )}
-        {config.showGoalCount && theme.sets.length > 1 && (
-          <p className="text-sm mt-3 opacity-70">{theme.sets.length}つの読書の目的から</p>
+        {config.showGoalCount && (
+          <p
+            className="text-sm mt-3 opacity-70"
+            data-goal-caption
+            data-default-caption={
+              theme.sets.length > 1
+                ? theme.sets.length + "つの読書の目的から"
+                : goals[theme.sets[0]?.goal ?? ""]
+            }
+          >
+            {theme.sets.length > 1
+              ? theme.sets.length + "つの読書の目的から"
+              : goals[theme.sets[0]?.goal ?? ""]}
+          </p>
         )}
         {config.showThemeCovers &&
           theme.sets.map((set, i) => (

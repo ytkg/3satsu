@@ -244,3 +244,85 @@ test("every site uses the same charcoal footer component", () => {
     expect(renderToStaticMarkup(<Footer site={site} />)).toContain('class="site-footer"');
   }
 });
+
+import { Books } from "../sites/shared/Books.tsx";
+import { BookDetail } from "../sites/shared/BookDetail.tsx";
+import { ThemeDetail as SharedThemeDetail } from "../sites/shared/ThemeDetail.tsx";
+import { About } from "../sites/shared/About.tsx";
+import { matchesSearch } from "../lib/search.ts";
+import { recommendQuestions, categoryPage } from "../sites/toi/lib/recommendations.ts";
+
+test("search restores Japanese kana equivalence and independent multi-word matching", () => {
+  expect(matchesSearch("カタカナ 時間、暮らしと本", "かたかな 暮らし")).toBe(true);
+  expect(matchesSearch("カタカナ 時間、暮らしと本", "時間 未掲載")).toBe(false);
+  expect(matchesSearch("ＡＢＣ", "abc")).toBe(true);
+});
+
+test("Toi old anchored reverse lookup and book/author/tag navigation remain possible", () => {
+  const data = siteFixture("toi");
+  data.tags = { labels: { rest: "休む" }, books: { book: ["rest"] }, questions: { a: ["rest"] } };
+  data.themes[0].tags = ["rest"];
+  const books = renderToStaticMarkup(<Books data={data} />);
+  expect(books).toContain('id="book-book"');
+  expect(books).toContain('href="/authors/"');
+  expect(books).toContain('href="/tags/books/"');
+  expect(books).toContain("1の問い");
+  const detail = renderToStaticMarkup(<BookDetail data={data} book={sampleBook} />);
+  expect(detail).toContain('href="/questions/a/#selection-book"');
+  expect(detail).toContain('href="/books/#book-book"');
+  expect(detail).toContain("選定理由");
+  expect(detail).toContain("w-full max-w-[220px]");
+  const themeDetail = renderToStaticMarkup(
+    <SharedThemeDetail data={data} theme={data.themes[0]} />,
+  );
+  expect(themeDetail).toContain('id="selection-book"');
+  expect(themeDetail).toContain('href="/questions/#q-a"');
+  const archive = renderToStaticMarkup(
+    <Questions data={data} themes={data.themes} title="問いを探す" />,
+  );
+  expect(archive).toContain('id="q-a"');
+  expect(archive).toContain('data-category-path="/questions/categories/category/"');
+});
+
+test("related questions rank tags/books and keep a cross-category bridge", () => {
+  const data = siteFixture("toi");
+  const current = { ...data.themes[0], tags: ["rest"] };
+  const adjacent = Array.from({ length: 3 }, (_, i) => ({ ...current, id: "local-" + i }));
+  const bridge = { ...current, id: "bridge", categoryId: "other" };
+  data.themes = [current, ...adjacent, bridge];
+  expect(recommendQuestions(data, current).map((t) => t.id)).toEqual([
+    "local-0",
+    "local-1",
+    "bridge",
+  ]);
+  data.themes = Array.from({ length: 25 }, (_, i) => ({ ...current, id: String(i) }));
+  expect(categoryPage(data, data.themes[24])).toBe("/questions/categories/category/page/2/");
+});
+
+test("worry book lookup identifies the correct reading goal; Ehon metadata is not lost", () => {
+  const nayami = siteFixture("nayami");
+  const another = { ...sampleBook, id: "other" };
+  nayami.bookById.set(another.id, another);
+  nayami.themes[0].sets[0].picks = picks.map((p) => ({ ...p, legacyId: another.id }));
+  const lookup = renderToStaticMarkup(<BookDetail data={nayami} book={sampleBook} />);
+  expect(lookup).toContain('href="/themes/a/#rest"');
+  expect(lookup).toContain("少し休みたい");
+  expect(lookup).not.toContain('href="/themes/a/#change"');
+  const ehon = siteFixture("ehon");
+  const special = {
+    ...sampleBook,
+    raw: {
+      ...sampleBook.raw,
+      entry: { ...sampleBook.raw.entry, page_format: "アコーディオン式" },
+      metadata: { metadata_checked: "2026-12-26", pages_source: "https://example.com/pages" },
+    },
+  };
+  const detail = renderToStaticMarkup(<BookDetail data={ehon} book={special} />);
+  expect(detail).toContain("アコーディオン式");
+  expect(detail).toContain("2026-12-26");
+  expect(detail).toContain("ページ数の出典");
+  const setDetail = renderToStaticMarkup(<SharedThemeDetail data={ehon} theme={ehon.themes[0]} />);
+  expect(setDetail).toContain("年齢はこの選書の目安");
+  expect(setDetail).toContain('aria-label="1冊目"');
+  expect(renderToStaticMarkup(<About data={nayami} />)).toContain("専門家、公的な相談先");
+});

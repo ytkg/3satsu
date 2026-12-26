@@ -14,7 +14,7 @@ export function IllustratedHero({
   caption?: string;
 }) {
   return (
-    <section className="illustrated-hero grid gap-5 md:grid-cols-2 md:gap-12 items-center pb-7 border-b border-line">
+    <section className="illustrated-hero grid gap-3 md:grid-cols-2 md:gap-12 items-center pb-5 md:pb-7 border-b border-line">
       <div>
         {label && <p className="editorial-kicker">{label}</p>}
         <h1 className={heading + " hero-title mt-3"}>{title}</h1>
@@ -27,7 +27,7 @@ export function IllustratedHero({
       </div>
       <div className="text-center">
         <img
-          className="mx-auto w-full max-w-md object-contain max-h-60"
+          className="mx-auto w-full max-w-xs md:max-w-md object-contain max-h-44 md:max-h-60"
           src="/assets/hero.svg"
           alt=""
         />

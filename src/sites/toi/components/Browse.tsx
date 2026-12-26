@@ -11,6 +11,7 @@ export function Browse({ data }: { data: SiteData }) {
     ["daily-records", "今日のことを残したい", "日記と小さな記録"],
     ["food-memories", "あの味を思い出したい", "食べものに残る記憶"],
     ["reading-again", "本を読み返したい", "前とは違うところに気づく"],
+    ["career-choices", "働き方を見直したい", "仕事を選ぶ、続ける、変える"],
   ];
   return (
     <>
@@ -30,8 +31,8 @@ export function Browse({ data }: { data: SiteData }) {
                 ["タグから本を探す", "/tags/books/", "テーマ別の本"],
               ].map(([name, href, desc]) => (
                 <li key={href}>
-                  <a href={href} className="block py-3 hover:underline">
-                    <span className="font-medium">{name}</span>
+                  <a href={href} className="card-link py-3">
+                    <span className="card-link-title font-medium">{name}</span>
                     <span className="block text-xs opacity-70">{desc}</span>
                   </a>
                 </li>
@@ -45,8 +46,8 @@ export function Browse({ data }: { data: SiteData }) {
                 .filter(([id]) => data.themes.some((t) => t.tags?.includes(id)))
                 .map(([id, name, desc]) => (
                   <li key={id}>
-                    <a href={"/tags/questions/" + id + "/"} className="block py-3 hover:underline">
-                      <span className="font-medium">{name}</span>
+                    <a href={"/tags/questions/" + id + "/"} className="card-link py-3">
+                      <span className="card-link-title font-medium">{name}</span>
                       <span className="block text-xs opacity-70">{desc}</span>
                     </a>
                   </li>

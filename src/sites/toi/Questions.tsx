@@ -1,5 +1,8 @@
+import { SearchClear } from "../../components/SearchClear.tsx";
+import { ListFeedback } from "../../components/ListFeedback.tsx";
+import { SearchInput } from "../../components/SearchInput.tsx";
 import { type SiteData, type Theme } from "../../lib/model.ts";
-import { heading, link, button } from "../../components/styles.ts";
+import { heading, link } from "../../components/styles.ts";
 import { ThemeCard } from "../../components/ThemeCard.tsx";
 import { ThemeList } from "../../components/ThemeList.tsx";
 
@@ -24,16 +27,15 @@ export function Questions({
   return (
     <>
       <h1 className={heading}>{title}</h1>
-      <section className="mt-6" id="archive" data-filter-root data-category-index>
-        <label className="block text-sm font-semibold">
-          問いの言葉で検索
-          <input
-            className="ui-control block mt-2 w-full"
-            type="search"
-            data-query
-            placeholder="例：時間、暮らし"
-          />
-        </label>
+      <section
+        className="mt-6"
+        id="archive"
+        data-filter-root
+        data-category-index
+        data-list-kind="questions"
+      >
+        <SearchInput label="問いの言葉で検索" placeholder="例：時間、暮らし" className="" />
+        <SearchClear className="mt-2" />
         <div className="flex justify-between items-center my-4">
           <p data-count data-unit="問" aria-live="polite">
             {themes.length}問
@@ -46,10 +48,11 @@ export function Questions({
           {groups.map(([id, label]) => (
             <a
               key={id}
+              id={id}
               href={"/questions/categories/" + id + "/"}
-              className="ui-card flex justify-between items-center hover:underline"
+              className="ui-card card-link flex justify-between items-center"
             >
-              <strong>{label}</strong>
+              <strong className="card-link-title">{label}</strong>
               <span className="text-sm opacity-75">
                 {themes.filter((t) => t.categoryId === id).length}問
               </span>
@@ -61,12 +64,7 @@ export function Questions({
             <ThemeCard key={t.id} data={data} theme={t} />
           ))}
         </div>
-        <p data-empty hidden className="my-5">
-          見つかりませんでした。
-        </p>
-        <button type="button" className={button + " mt-4"} data-more hidden>
-          もっと見る
-        </button>
+        <ListFeedback emptyMessage="見つかりませんでした。" />
       </section>
     </>
   );

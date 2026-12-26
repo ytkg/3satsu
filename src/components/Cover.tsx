@@ -4,7 +4,7 @@ export function Cover({ book, small = false }: { book: Book; small?: boolean }) 
   return (
     <div
       className={
-        "cover-frame flex items-center justify-center " +
+        "cover-frame flex items-center justify-center w-full " +
         (small ? "aspect-[3/4] p-2" : "aspect-[3/4] max-h-72 p-3")
       }
     >

@@ -1,5 +1,5 @@
-import { siteInfo, type SiteData } from "../../lib/model.ts";
-import { heading, sectionHeading } from "../../components/styles.ts";
+import { siteInfo, siteKeys, type SiteData } from "../../lib/model.ts";
+import { heading, sectionHeading, link } from "../../components/styles.ts";
 
 export function About({ data }: { data: SiteData }) {
   return (
@@ -8,14 +8,54 @@ export function About({ data }: { data: SiteData }) {
       <p>{siteInfo[data.site].description}</p>
       <h2 className={sectionHeading}>選書について</h2>
       <p>3冊は順位ではなく、それぞれ違う視点から本と出会うための組み合わせです。</p>
+      {data.site === "toi" && (
+        <p>
+          出版社などの公開情報をもとに、問いごとに異なる視点で考えられる3冊を選び、その理由を添えています。紹介文は読了レビューではありません。
+        </p>
+      )}
+      {data.site === "ehon" && (
+        <p>年齢表示は選書の目安であり、すべての子どもに同じ本が合うという意味ではありません。</p>
+      )}
+      {data.site === "nayami" && (
+        <p>
+          同じ悩みでも、状況を変えたい日、気持ちを整理したい日、少し休みたい日があります。本は解決を約束するものではありません。危険を感じたり、生活に支障があるときは、身近な人や専門家、公的な相談先に相談してください。
+        </p>
+      )}
       <h2 className={sectionHeading}>書誌・書影について</h2>
       <p>
         書誌情報と書影は版元ドットコムまたは出版社の公開情報を確認し、利用条件に従って掲載しています。書影は加工せず、書名・著者・発行元を併記しています。定価や書誌情報は確認時点のものです。
       </p>
+      {data.site === "toi" && (
+        <p>
+          一部の書影はGoogle
+          Booksから提供される画像を使用しています。書誌情報は不明な項目を省略し、価格・在庫は購入先でご確認ください。
+        </p>
+      )}
+      {data.site === "ehon" && (
+        <p>
+          書影は各出版社・著作権者に帰属します。表紙以外のイラスト・本文は転載していません。サイトの装飾イラストは独自のものです。掲載定価は確認時点の出版社情報で、実際の販売価格ではありません。
+        </p>
+      )}
       <h2 className={sectionHeading}>アフィリエイトについて</h2>
       <p>
         Amazonへの紹介リンクを掲載しています。リンクを経由して商品を購入されると、紹介料を受け取る場合があります。
       </p>
+      {data.site === "nayami" && (
+        <p>選書は紹介料と切り離して行います。専門的な相談や治療を代替するものではありません。</p>
+      )}
+      <h2 className={sectionHeading}>姉妹サイト</h2>
+      <ul className="space-y-3">
+        {siteKeys
+          .filter((site) => site !== data.site)
+          .map((site) => (
+            <li key={site}>
+              <a className={link} href={"https://" + siteInfo[site].host + "/"}>
+                {siteInfo[site].name}
+              </a>
+              <p className="text-sm mt-1">{siteInfo[site].description}</p>
+            </li>
+          ))}
+      </ul>
     </article>
   );
 }

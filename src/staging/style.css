@@ -112,12 +112,46 @@ body {
   line-height: 1.6;
 }
 .editorial-link {
-  text-underline-offset: 0.22em;
+  color: var(--accent);
+  text-underline-offset: 0.2em;
   text-decoration: underline;
-  text-decoration-color: var(--line);
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 1px;
 }
 .editorial-link:hover {
-  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+}
+.card-link {
+  cursor: pointer;
+}
+.card-link:not(.flex, .apex-entry) {
+  display: block;
+}
+.card-link-title {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.card-link:hover .card-link-title,
+.card-link:focus-visible .card-link-title {
+  text-decoration-thickness: 2px;
+}
+.ui-card:has(> .card-link):hover,
+.ui-card:has(> .card-link):focus-within,
+a.ui-card.card-link:hover {
+  border-color: var(--accent);
+}
+article.ui-card:has(> a.card-link) {
+  padding: 0;
+}
+article.ui-card > a.card-link {
+  padding: var(--ui-padding);
+  height: 100%;
+}
+a.ui-chip {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
 }
 .editorial-lead {
   border-top: 1px solid var(--line);
@@ -487,4 +521,36 @@ button.ui-chip {
   --line: #8c8981;
   background: #292927;
   color: var(--ink);
+}
+
+/* Keep age choices balanced on narrow screens and book metadata readable. */
+[data-filter-group="age"] {
+  container-type: inline-size;
+}
+@container (max-width: 348px) {
+  [data-filter-group="age"] fieldset {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  [data-filter-group="age"] .ui-chip {
+    justify-content: center;
+  }
+}
+@media (max-width: 479px) {
+  article.book-list-card > a.card-link {
+    padding: 10px;
+  }
+}
+@media (min-width: 1024px) {
+  .book-list-card .cover-frame {
+    max-width: 156px;
+    margin-inline: auto;
+  }
+  .book-list-card h2 {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .book-list-card h2 + p {
+    font-size: 0.8125rem;
+  }
 }

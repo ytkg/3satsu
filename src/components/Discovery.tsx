@@ -24,7 +24,7 @@ export function Discovery({
                 return (
                   <a
                     key={t.id}
-                    className="editorial-row flex items-center gap-4"
+                    className="editorial-row card-link flex items-center gap-4"
                     data-discovery-group={group}
                     data-random-link
                     hidden={g >= 3 || i !== 0}
@@ -37,7 +37,7 @@ export function Discovery({
                     )}
                     <div>
                       <p className="editorial-meta text-accent">{group}</p>
-                      <p className="mt-1 editorial-title">{t.title}</p>
+                      <p className="mt-1 editorial-title card-link-title">{t.title}</p>
                     </div>
                   </a>
                 );

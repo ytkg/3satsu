@@ -5,11 +5,11 @@ export function SiteCard({ s, counts }: { s: SiteId; counts: { themes: number; b
   return (
     <a
       href={"https://" + info.host + "/"}
-      className={"apex-card apex-" + s + " editorial-row apex-entry"}
+      className={"apex-card apex-" + s + " editorial-row apex-entry card-link"}
     >
       <img src={"/icons/" + s + ".png"} alt="" width="48" height="48" className="apex-icon" />
       <div>
-        <h2 className="item-title apex-name">{info.name}</h2>
+        <h2 className="item-title apex-name card-link-title">{info.name}</h2>
         <p className="editorial-copy mt-1">{info.description}</p>
         <p className="editorial-meta mt-1">
           {counts.themes}テーマ・{counts.books}冊

@@ -12,7 +12,7 @@ export function RecentQuestions({ data }: { data: SiteData }) {
         <ul className="editorial-list grid sm:grid-cols-2">
           {recent.map((t) => (
             <li key={t.id}>
-              <a href={t.path} className="editorial-row block h-full">
+              <a href={t.path} className="editorial-row card-link h-full">
                 <span className="editorial-meta flex items-baseline justify-between gap-3 mb-1">
                   <span>{t.category}</span>
                   {data.recent?.dates[t.id] && (
@@ -21,7 +21,7 @@ export function RecentQuestions({ data }: { data: SiteData }) {
                     </time>
                   )}
                 </span>
-                <span className="editorial-title">{t.title}</span>
+                <span className="editorial-title card-link-title">{t.title}</span>
               </a>
             </li>
           ))}

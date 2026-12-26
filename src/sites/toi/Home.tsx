@@ -14,7 +14,7 @@ export function Home({ data }: { data: SiteData }) {
       <Discovery data={data} title="たとえば、こんな問い" randomLabel="ランダムな問い" />
       <ThemeList data={data} title="問いを探す" />
       <Browse data={data} />
-      <section className="mt-10">
+      <section className="mt-10" id="about">
         <h2 className={sectionHeading}>このサイトについて</h2>
         <p className="mt-3 leading-relaxed">
           すぐに答えを出さなくてもいい問いを、角度の違う3冊から考えるための選書帖です。

@@ -12,7 +12,7 @@ export function Header({ site }: { site: SiteKey }) {
         </a>
         <nav aria-label="サイト内" className="site-nav">
           {config.nav.map(([label, href]) => (
-            <a key={href} href={href} className="hover:underline" aria-label={label}>
+            <a key={href} href={href} className="editorial-link" aria-label={label}>
               {label}
             </a>
           ))}

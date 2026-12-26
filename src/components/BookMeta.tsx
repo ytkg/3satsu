@@ -6,7 +6,7 @@ export function BookMeta({ book }: { book: Book }) {
       {[
         book.raw.metadata.format,
         book.published ? book.published.replaceAll("-", "/") : undefined,
-        book.pages ? book.pages + "ページ" : undefined,
+        book.pages ? book.pages + "ページ" : book.raw.entry.page_format,
         book.price ? "定価 " + book.price.toLocaleString("ja-JP") + "円（税込）" : undefined,
         "ISBN " + book.isbn,
       ]

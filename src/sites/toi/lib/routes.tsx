@@ -4,6 +4,7 @@ import type { SiteRouteContext } from "../../types.ts";
 import { Books } from "../../shared/Books.tsx";
 import { Directory } from "../../shared/Directory.tsx";
 import { Questions } from "../Questions.tsx";
+import { Breadcrumb } from "../../../components/Breadcrumb.tsx";
 import { authorsOf } from "./authors.ts";
 export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteRouteContext) {
   writePage(
@@ -24,14 +25,25 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
         path,
         g.title,
         <>
+          <p className="text-sm mb-3">
+            全{themes.length}問のうち {i * 24 + 1}〜{Math.min((i + 1) * 24, themes.length)}問
+          </p>
           <nav aria-label="ページ送り" className="flex gap-3 mb-4">
             {links.map((l) => (
-              <a className="underline" href={l.href} key={l.href}>
+              <a
+                className="editorial-link"
+                href={l.href}
+                key={l.href}
+                aria-current={l.href === path ? "page" : undefined}
+              >
                 {l.label}ページ
               </a>
             ))}
           </nav>
           <Questions data={data} themes={themes.slice(i * 24, (i + 1) * 24)} title={g.title} />
+          <a className="editorial-link inline-block mt-6" href="/questions/">
+            カテゴリー一覧へ戻る
+          </a>
         </>,
       );
     }
@@ -47,23 +59,29 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
   writePage(
     "/authors/",
     "著者・翻訳者",
-    <Directory
-      title="著者・翻訳者"
-      items={[...authorMap]
-        .sort((a, b) => a[1].name.localeCompare(b[1].name, "ja"))
-        .map(([id, a]) => ({
-          label: a.name,
-          href: "/authors/" + id + "/",
-          count: a.books.length,
-        }))}
-    />,
+    <>
+      <Directory
+        title="著者・翻訳者"
+        items={[...authorMap]
+          .sort((a, b) => a[1].name.localeCompare(b[1].name, "ja"))
+          .map(([id, a]) => ({
+            label: a.name,
+            href: "/authors/" + id + "/",
+            count: a.books.length,
+          }))}
+      />
+      <a className="editorial-link inline-block mt-6" href="/books/">
+        本から探す
+      </a>
+    </>,
   );
   for (const [id, a] of authorMap)
     writePage(
       "/authors/" + id + "/",
       a.name,
       <>
-        <Books data={data} books={a.books} title={a.name} />
+        <Breadcrumb parent={["著者から探す", "/authors/"]} title={a.name} />
+        <Books data={data} books={a.books} title={a.name} listNavigation={false} />
         <section className="mt-10">
           <h2 className="text-2xl font-bold mb-4">この著者の本が登場する問い</h2>
           <ul className="space-y-3">
@@ -73,13 +91,25 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
               )
               .map((t) => (
                 <li key={t.id}>
-                  <a className="underline" href={t.path}>
+                  <a className="editorial-link" href={t.path}>
                     {t.title}
                   </a>
+                  {a.books.length > 1 && (
+                    <p className="text-xs mt-1 opacity-75">
+                      {t.sets
+                        .flatMap((set) => set.picks)
+                        .filter((pick) => a.books.some((book) => book.id === pick.legacyId))
+                        .map((pick) => data.bookById.get(pick.legacyId)?.title)
+                        .join("、")}
+                    </p>
+                  )}
                 </li>
               ))}
           </ul>
         </section>
+        <a className="editorial-link inline-block mt-6" href="/authors/">
+          ← 著者一覧へ戻る
+        </a>
       </>,
     );
   const tags = data.tags!;
@@ -93,36 +123,58 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
             ? data.themes.filter((t) => t.tags?.includes(id)).length
             : data.books.filter((b) => tags.books[b.id]?.includes(id)).length,
       }))
-      .filter((x) => x.count);
+      .filter((x) => x.count)
+      .sort((a, b) => a.label.localeCompare(b.label, "ja"));
+    const alternate = mode === "questions" ? "books" : "questions";
+    const alternateLabel = mode === "questions" ? "本" : "問い";
     writePage(
       "/tags/" + mode + "/",
       "タグから" + (mode === "questions" ? "問い" : "本") + "を探す",
-      <Directory
-        title={"タグから" + (mode === "questions" ? "問い" : "本") + "を探す"}
-        items={entries.map((t) => ({
-          label: t.label,
-          href: "/tags/" + mode + "/" + t.id + "/",
-          count: t.count,
-        }))}
-      />,
+      <>
+        <a href={"/tags/" + alternate + "/"} className="editorial-link inline-block mb-4">
+          タグから{alternateLabel}を探す
+        </a>
+        <Directory
+          title={"タグから" + (mode === "questions" ? "問い" : "本") + "を探す"}
+          items={entries.map((t) => ({
+            label: t.label,
+            href: "/tags/" + mode + "/" + t.id + "/",
+            count: t.count,
+          }))}
+        />
+      </>,
     );
     for (const t of entries)
       writePage(
         "/tags/" + mode + "/" + t.id + "/",
         t.label,
-        mode === "questions" ? (
-          <Questions
-            data={data}
-            themes={data.themes.filter((q) => q.tags?.includes(t.id))}
-            title={t.label}
-          />
-        ) : (
-          <Books
-            data={data}
-            books={data.books.filter((b) => tags.books[b.id]?.includes(t.id))}
-            title={t.label}
-          />
-        ),
+        <>
+          <nav aria-label="タグの探し方" className="flex gap-4 flex-wrap mb-4 text-sm">
+            <a className="editorial-link" href={"/tags/" + mode + "/"}>
+              タグ一覧へ戻る
+            </a>
+            {(alternate === "books"
+              ? data.books.some((b) => tags.books[b.id]?.includes(t.id))
+              : data.themes.some((q) => q.tags?.includes(t.id))) && (
+              <a className="editorial-link" href={"/tags/" + alternate + "/" + t.id + "/"}>
+                同じタグの{alternateLabel}を見る
+              </a>
+            )}
+          </nav>
+          {mode === "questions" ? (
+            <Questions
+              data={data}
+              themes={data.themes.filter((q) => q.tags?.includes(t.id))}
+              title={t.label}
+            />
+          ) : (
+            <Books
+              data={data}
+              books={data.books.filter((b) => tags.books[b.id]?.includes(t.id))}
+              title={t.label}
+            />
+          )}
+        </>,
       );
   }
   for (const [id, label] of Object.entries(tags.labels))
@@ -132,8 +184,8 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
       <Directory
         title={label}
         items={[
-          { label: "問いを探す", href: "/tags/questions/" + id + "/" },
-          { label: "本を探す", href: "/tags/books/" + id + "/" },
+          { label: "問いを探す", href: "/tags/questions/" + id + "/", id: "tag-questions" },
+          { label: "本を探す", href: "/tags/books/" + id + "/", id: "tag-books" },
         ].filter((x) => routeExists(x.href))}
       />,
       undefined,

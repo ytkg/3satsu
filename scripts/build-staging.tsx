@@ -502,6 +502,7 @@ writePage(
   "/",
   undefined,
   <Apex
+    legacyCategories={snapshot.sites.toi.groups.map((group) => group.id)}
     counts={Object.fromEntries(
       siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
     )}

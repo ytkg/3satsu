@@ -1,6 +1,8 @@
+import { SearchClear } from "./SearchClear.tsx";
+import { ListFeedback } from "./ListFeedback.tsx";
 import type { ReactNode } from "react";
 import { siteInfo, goals, type SiteData, type Theme } from "../lib/model.ts";
-import { sectionHeading, button } from "./styles.ts";
+import { sectionHeading } from "./styles.ts";
 import { Filter, type Option } from "./Filter.tsx";
 import { ThemeCard } from "./ThemeCard.tsx";
 import { SearchInput } from "./SearchInput.tsx";
@@ -20,7 +22,12 @@ export function ThemeList({
   const config = siteInfo[data.site];
   const search = <SearchInput label={config.searchLabel} placeholder={config.searchPlaceholder} />;
   return (
-    <section id="find" className="mt-10" data-filter-root>
+    <section
+      id="find"
+      className="mt-10"
+      data-filter-root
+      data-list-kind={data.site === "toi" && title === "問いを探す" ? "questions" : undefined}
+    >
       {title && <h2 className={sectionHeading + " mb-4"}>{title}</h2>}
       {config.filterIntro && <p className="mb-4 opacity-80">{config.filterIntro}</p>}
       <div className={"filter-panel grid gap-4 " + config.filterGrid}>
@@ -65,6 +72,7 @@ export function ThemeList({
           />
         )}
         {!config.searchFirst && search}
+        <SearchClear className="mt-2" />
       </div>
       <div className="my-4 flex items-center justify-between gap-2">
         <p data-count data-unit={config.themeUnit} className="font-semibold" aria-live="polite">
@@ -78,12 +86,7 @@ export function ThemeList({
           <ThemeCard key={t.id} data={data} theme={t} />
         ))}
       </div>
-      <p data-empty hidden className="py-10 text-center">
-        条件に合うテーマが見つかりませんでした。
-      </p>
-      <button type="button" data-more hidden className={button + " mx-auto mt-6 block"}>
-        もっと見る
-      </button>
+      <ListFeedback emptyMessage="条件に合うテーマが見つかりませんでした。" />
     </section>
   );
 }

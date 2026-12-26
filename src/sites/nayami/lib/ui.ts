@@ -15,6 +15,8 @@ if (goalChoices.length && goalPanels.length) {
   }
   for (const b of goalChoices)
     b.addEventListener("click", () => selectGoal(b.dataset.goalChoice ?? "", true));
-  window.addEventListener("hashchange", () => selectGoal(location.hash.slice(1)));
-  selectGoal(location.hash.slice(1));
+  const goalFromUrl = () =>
+    location.hash.slice(1) || new URLSearchParams(location.search).get("goal") || "";
+  window.addEventListener("hashchange", () => selectGoal(goalFromUrl()));
+  selectGoal(goalFromUrl());
 }
