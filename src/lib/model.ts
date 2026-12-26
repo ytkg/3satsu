@@ -2,50 +2,7 @@ import type { importSnapshots } from "../../scripts/import-snapshots.ts";
 import type { Edition, Selection, SiteId, SourceRecord } from "../../scripts/snapshot-types.ts";
 
 export type Snapshot = ReturnType<typeof importSnapshots>;
-export type SiteKey = SiteId | "hub";
-export const siteInfo = {
-  hub: {
-    name: "3冊。",
-    host: "3satsu.com",
-    label: "本と出会う入口",
-    description: "その問いに、その子に、その悩みに。あなたの今に、本を3冊。",
-    nav: [],
-  },
-  toi: {
-    name: "その問いに、3冊。",
-    host: "toi.3satsu.com",
-    label: "問いからはじまる読書",
-    description: "日々の小さな問いから、読む本を3冊。",
-    nav: [
-      ["問いを探す", "/questions/"],
-      ["本の一覧", "/books/"],
-      ["著者", "/authors/"],
-      ["特集", "/features/"],
-      ["読みたい本", "/books/reading-list/"],
-    ],
-  },
-  ehon: {
-    name: "その子に、3冊。",
-    host: "ehon.3satsu.com",
-    label: "えほんの選書室",
-    description: "年齢や好きなこと、今日の気分から絵本を3冊。",
-    nav: [
-      ["絵本を探す", "/#find"],
-      ["絵本の一覧", "/books/"],
-    ],
-  },
-  nayami: {
-    name: "その悩みに、3冊。",
-    host: "nayami.3satsu.com",
-    label: "悩みからはじまる読書",
-    description: "悩みと今の気持ちに合わせて、読む本を3冊。",
-    nav: [
-      ["悩みを探す", "/#find"],
-      ["本の一覧", "/books/"],
-    ],
-  },
-} as const;
-export const siteKeys = ["toi", "ehon", "nayami"] as const;
+export { siteInfo, siteKeys, type SiteKey } from "../sites/config.ts";
 export const goals: Record<string, string> = {
   change: "状況を変えたい",
   understand: "気持ちを整理したい",

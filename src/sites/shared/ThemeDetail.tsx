@@ -1,21 +1,26 @@
-import { goals, type SiteData, type Theme } from "../model.ts";
+import { siteInfo, goals, type SiteData, type Theme } from "../../lib/model.ts";
 import { heading, sectionHeading, link } from "../../components/styles.ts";
 import { BookCard } from "../../components/BookCard.tsx";
-import { GoalChoice } from "../../components/GoalChoice.tsx";
+import type { ReactNode } from "react";
 import { ThemeCard } from "../../components/ThemeCard.tsx";
 
-export function ThemeDetail({ data, theme }: { data: SiteData; theme: Theme }) {
+export function ThemeDetail({
+  data,
+  theme,
+  goalPicker,
+}: {
+  data: SiteData;
+  theme: Theme;
+  goalPicker?: ReactNode;
+}) {
+  const config = siteInfo[data.site];
   const related = data.themes
     .filter((t) => t.id !== theme.id && t.category === theme.category)
     .slice(0, 3);
   return (
     <>
-      <a className={link + " text-sm"} href={data.site === "toi" ? "/questions/" : "/#find"}>
-        {data.site === "toi"
-          ? "← 問いを探す"
-          : data.site === "nayami"
-            ? "← 悩みを探す"
-            : "← テーマ一覧へ"}
+      <a className={link + " text-sm"} href={config.themeBack.href}>
+        ← {config.themeBack.label}
       </a>
       <section className="ui-card ui-card-spacious mt-4 mb-8" data-tone={theme.tone}>
         <div className="flex items-start justify-between gap-4">
@@ -25,7 +30,7 @@ export function ThemeDetail({ data, theme }: { data: SiteData; theme: Theme }) {
             </p>
             <h1 className={heading + " mt-3"}>{theme.title}</h1>
           </div>
-          {data.site === "ehon" && theme.icon && (
+          {config.themeIcons && theme.icon && (
             <img
               className="w-20 shrink-0"
               src={"/assets/theme-icons/" + theme.icon + ".svg"}
@@ -45,22 +50,13 @@ export function ThemeDetail({ data, theme }: { data: SiteData; theme: Theme }) {
           </nav>
         )}
       </section>
-      {data.site === "nayami" && (
-        <section className="mb-6">
-          <h2 className="mb-3 font-semibold">今、この悩みとどう向き合いたいですか。</h2>
-          <fieldset className="grid gap-3 sm:grid-cols-3" aria-label="読書の目的">
-            {theme.sets.map((s, i) => (
-              <GoalChoice key={s.goal} value={s.goal!} index={i} active={i === 0} />
-            ))}
-          </fieldset>
-        </section>
-      )}
+      {goalPicker}
       {theme.sets.map((s, i) => (
         <section
           key={s.goal ?? i}
           id={s.goal}
           className="my-8"
-          data-goal-panel={data.site === "nayami" ? s.goal : undefined}
+          data-goal-panel={config.goalChoices ? s.goal : undefined}
         >
           <h2 className={sectionHeading + " mb-4"}>
             {s.goal ? goals[s.goal] + "ときの3冊" : "選んだ3冊"}

@@ -1,4 +1,4 @@
-import { type SiteData, type Book } from "../model.ts";
+import { type SiteData, type Book } from "../../lib/model.ts";
 import { heading, button } from "../../components/styles.ts";
 import { Cover } from "../../components/Cover.tsx";
 import { Favorite } from "../../components/Favorite.tsx";

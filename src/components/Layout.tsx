@@ -1,4 +1,4 @@
-import { siteInfo, type SiteKey } from "../staging/model.ts";
+import { siteInfo, type SiteKey } from "../lib/model.ts";
 import type { ReactNode } from "react";
 import type { LegacyMetadata } from "../../scripts/legacy-metadata.ts";
 import { shell } from "./styles.ts";
@@ -31,7 +31,7 @@ export function Layout({
     canonical = "https://" + config.host + path;
   const parent =
     path.startsWith("/books/") && path !== "/books/"
-      ? [site === "ehon" ? "絵本の一覧" : "本の一覧", "/books/"]
+      ? [config.bookListLabel, "/books/"]
       : path.startsWith("/authors/") && path !== "/authors/"
         ? ["著者から探す", "/authors/"]
         : path.startsWith("/questions/") && path !== "/questions/"
@@ -67,16 +67,13 @@ export function Layout({
         <meta property="og:url" content={canonical} />
         <meta property="og:site_name" content={config.name} />
         <meta property="og:type" content="website" />
-        {site === "toi" ? (
+        {config.shareImageAlt ? (
           <>
             <meta property="og:image" content={"https://" + config.host + "/assets/ogp.png"} />
             <meta property="og:image:type" content="image/png" />
             <meta property="og:image:width" content="1200" />
             <meta property="og:image:height" content="630" />
-            <meta
-              property="og:image:alt"
-              content="その問いに、3冊。 ふと立ち止まった問いに、角度の違う本を3冊。"
-            />
+            <meta property="og:image:alt" content={config.shareImageAlt} />
             <meta name="twitter:card" content="summary_large_image" />
           </>
         ) : (
@@ -86,6 +83,7 @@ export function Layout({
         <link rel="stylesheet" href="/style.css" />
         <script defer src="/mast-scroll.js" />
         <script defer src="/ui.js" />
+        {config.clientScript && <script type="module" src={"/" + config.clientScript} />}
         {legacySchema.length ? (
           legacySchema.map((value, index) => <JSONLD key={index} value={value} />)
         ) : (

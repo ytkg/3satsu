@@ -8,7 +8,11 @@
 - `src/books.json`：検証用書籍カタログ
 - `src/sites.json`：各サイトの名称・テーマ・現在のドメイン・サンプル選書
 - `src/components/`：共通UI。Header、Footer、BookCard、ThemeCard、Filter等を1コンポーネント1ファイルで管理（初期の構成検証は `demo/` に分離）
-- `src/staging/pages/`：各ページの構成。サイト固有の導線は維持し、共通コンポーネントを利用
+- `src/sites/{apex,toi,ehon,nayami}/`：サイト単位でページを組み立てる。固有コンポーネントは各 `components/`、固有処理は各 `lib/` に置く。
+- `src/sites/shared/`：共通ページテンプレート。個々のサイトは共通UIを組み合わせて利用する。
+- `src/lib/`：書誌モデル、共通ブラウザ処理などUIを持たないロジック。
+- `src/sites/config.ts`：有効サイトの登録一覧。各サイトの `config.ts` の `enabled` を変更すると、入口・姉妹サイトリンクとステージング成果物から除外できる。実際の公開停止・DNS・検索登録・転送は別工程（自動削除しない）。
+- `src/sites/index.ts`：各サイトのページと固有ルートを登録する。
 - `src/favicons/`：サイトごとの共通形状・配色のファビコン
 - `scripts/import-snapshots.ts`：既存3サイトのJSONをISBN単位の共通書誌・サイト別選書データに整理
 - `src/style.css`：共通CSSとサイト別テーマ
@@ -81,7 +85,7 @@ node --import tsx scripts/import-snapshots.ts /path/to/toi-to-3satsu /path/to/eh
 ```sh
 node --import tsx scripts/import-snapshots.ts /path/to/toi /path/to/ehon /path/to/nayami /tmp/3satsu-import
 npm run build:staging -- /tmp/3satsu-import /path/to/toi /path/to/ehon /path/to/nayami
-npm exec -- vite preview --outDir dist/staging/hub
+npm exec -- vite preview --outDir dist/staging/apex
 npm exec -- vite preview --outDir dist/staging/toi
 npm exec -- vite preview --outDir dist/staging/ehon
 npm exec -- vite preview --outDir dist/staging/nayami
@@ -96,7 +100,7 @@ npm exec -- vite preview --outDir dist/staging/nayami
 
 ### Cloudflare ルーティングのローカル検証
 
-実データを使うステージング生成時に `dist/staging/wrangler.{hub,toi,ehon,nayami}.json` を出力する。これらは `wrangler dev --local --config dist/staging/wrangler.nayami.json` などで検証するための設定で、公開URL・独自ドメイン・Workerコードは含めない。実データの外部プレビューは公開先・アフィリエイト登録を確認するまでは行わない。悩みの既存 `/about.html` は200で維持し、`/about` は301で旧正規URLへ戻す。その他のディレクトリ型URLはCloudflareのtrailing-slash処理を使用し、未存在ページは404を返す。
+実データを使うステージング生成時に `dist/staging/wrangler.{apex,toi,ehon,nayami}.json` を出力する。これらは `wrangler dev --local --config dist/staging/wrangler.nayami.json` などで検証するための設定で、公開URL・独自ドメイン・Workerコードは含めない。実データの外部プレビューは公開先・アフィリエイト登録を確認するまでは行わない。悩みの既存 `/about.html` は200で維持し、`/about` は301で旧正規URLへ戻す。その他のディレクトリ型URLはCloudflareのtrailing-slash処理を使用し、未存在ページは404を返す。
 
 [Cloudflare Static Assetsの料金](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)では静的アセットのリクエスト・保存は無料。Freeプランの[上限](https://developers.cloudflare.com/workers/platform/limits/)は1 Workerにつき20,000ファイル、1ファイル25 MiB。ステージングビルドはこの上限を検査し、サイト別のファイル数・最大サイズ・総容量を `asset-inventory.json` に記録する。本番のDNS・転送設定は別工程とする。
 

@@ -1,4 +1,4 @@
-import { type Book } from "../staging/model.ts";
+import { type Book } from "../lib/model.ts";
 
 export function BookMeta({ book }: { book: Book }) {
   return (

@@ -1,4 +1,4 @@
-import { goals } from "../staging/model.ts";
+import { goals } from "../../../lib/model.ts";
 
 const goalsCopy: Record<string, string> = {
   change: "行動のヒントを見つける",

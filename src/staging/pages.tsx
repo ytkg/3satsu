@@ -1,9 +1,8 @@
 export { Layout } from "../components/Layout.tsx";
-export { Home } from "./pages/Home.tsx";
-export { ThemeDetail } from "./pages/ThemeDetail.tsx";
-export { Books } from "./pages/Books.tsx";
-export { BookDetail } from "./pages/BookDetail.tsx";
-export { About } from "./pages/About.tsx";
-export { Directory } from "./pages/Directory.tsx";
-export { Questions } from "./pages/Questions.tsx";
-export { Hub } from "./pages/Hub.tsx";
+export { Home as Apex } from "../sites/apex/Home.tsx";
+export { ThemeDetail } from "../sites/shared/ThemeDetail.tsx";
+export { Books } from "../sites/shared/Books.tsx";
+export { BookDetail } from "../sites/shared/BookDetail.tsx";
+export { Directory } from "../sites/shared/Directory.tsx";
+export { Questions } from "../sites/toi/Questions.tsx";
+export { About } from "../sites/shared/About.tsx";

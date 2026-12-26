@@ -1,4 +1,4 @@
-import { type Book } from "../staging/model.ts";
+import { type Book } from "../lib/model.ts";
 
 export function Cover({ book, small = false }: { book: Book; small?: boolean }) {
   return (

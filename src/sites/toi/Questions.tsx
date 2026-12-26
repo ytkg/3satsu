@@ -1,4 +1,4 @@
-import { type SiteData, type Theme } from "../model.ts";
+import { type SiteData, type Theme } from "../../lib/model.ts";
 import { heading, link, button } from "../../components/styles.ts";
 import { ThemeCard } from "../../components/ThemeCard.tsx";
 import { ThemeList } from "../../components/ThemeList.tsx";

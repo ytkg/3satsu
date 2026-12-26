@@ -23,3 +23,12 @@ export function importFavorites(fragment: string, catalog: Set<string>): string[
     return [];
   }
 }
+
+export function readFavorites(): string[] {
+  try {
+    const v: unknown = JSON.parse(localStorage.getItem(favoriteKey) ?? "[]");
+    return validFavorites(v);
+  } catch {
+    return [];
+  }
+}

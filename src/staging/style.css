@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @source "./";
 @source "../components";
+@source "../sites";
 
 @theme inline {
   --color-paper: var(--paper);
@@ -30,7 +31,7 @@ body.site-nayami {
   --line: #d7d5d1;
   --panel: #fff;
 }
-body.site-hub {
+body.site-apex {
   --paper: #faf9f6;
   --ink: #242424;
   --accent: #8e352b;
@@ -165,15 +166,15 @@ button.ui-chip {
   }
 }
 
-.hub-toi {
+.apex-toi {
   --accent: #8e352b;
   --panel: #faf8f2;
 }
-.hub-ehon {
+.apex-ehon {
   --accent: #285d50;
   --panel: #fff9ec;
 }
-.hub-nayami {
+.apex-nayami {
   --accent: #242424;
   --panel: #f8f7f4;
 }
@@ -194,6 +195,7 @@ button.ui-chip {
   --panel: #dceaf0;
 }
 .goal-choice {
+  width: 100%;
   cursor: pointer;
 }
 .goal-choice[aria-pressed="true"] {

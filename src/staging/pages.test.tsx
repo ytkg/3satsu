@@ -89,9 +89,9 @@ test("purchase destination and visible card audit ignores duplicate links and me
 import { BookCard } from "../components/BookCard.tsx";
 import { ThemeCard } from "../components/ThemeCard.tsx";
 import { Filter } from "../components/Filter.tsx";
-import { ThemeDetail } from "./pages/ThemeDetail.tsx";
-import { Questions } from "./pages/Questions.tsx";
-import type { Book, SiteData, Theme } from "./model.ts";
+import { ThemeDetail } from "../sites/nayami/ThemeDetail.tsx";
+import { Questions } from "../sites/toi/Questions.tsx";
+import type { Book, SiteData, Theme } from "../lib/model.ts";
 
 const sampleBook: Book = {
   id: "book",

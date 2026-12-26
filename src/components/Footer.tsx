@@ -1,4 +1,4 @@
-import { siteInfo, siteKeys, type SiteKey } from "../staging/model.ts";
+import { siteInfo, siteKeys, type SiteKey } from "../lib/model.ts";
 import { shell, link } from "./styles.ts";
 
 export function Footer({ site }: { site: SiteKey }) {
@@ -11,18 +11,15 @@ export function Footer({ site }: { site: SiteKey }) {
             {config.name}
           </a>
           <p className="mt-2 text-sm">{config.description}</p>
-          {site !== "hub" && (
-            <a
-              className={link + " mt-3 block text-sm"}
-              href={site === "nayami" ? "/about.html" : "/about/"}
-            >
+          {config.aboutPath && (
+            <a className={link + " mt-3 block text-sm"} href={config.aboutPath}>
               このサイトについて
             </a>
           )}
         </div>
         <nav aria-label="姉妹サイト" className="flex flex-col gap-2 text-sm">
           <p className="font-semibold">3冊シリーズ</p>
-          {site !== "hub" && (
+          {config.aboutPath && (
             <a href="https://3satsu.com/" className={link}>
               3冊シリーズの入口
             </a>
@@ -35,10 +32,10 @@ export function Footer({ site }: { site: SiteKey }) {
               </a>
             ))}
         </nav>
-        {site !== "hub" && (
+        {config.aboutPath && (
           <p className="sm:col-span-2 text-xs border-t border-line pt-4 leading-relaxed opacity-80">
             Amazonのアソシエイトとして、「{config.name}」は適格販売により収入を得ています。
-            {site === "nayami" ? " 専門的な相談や治療を代替するものではありません。" : ""}
+            {config.disclaimer && " " + config.disclaimer}
           </p>
         )}
       </div>

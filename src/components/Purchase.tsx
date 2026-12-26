@@ -1,4 +1,4 @@
-import { type Book } from "../staging/model.ts";
+import { type Book } from "../lib/model.ts";
 import { link, button } from "./styles.ts";
 
 export function Purchase({ book }: { book: Book }) {

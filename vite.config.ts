@@ -8,10 +8,13 @@ export default defineConfig({
     emptyOutDir: true,
     rolldownOptions: {
       input: {
-        "mast-scroll": "src/mast-scroll.ts",
+        "mast-scroll": "src/lib/mast-scroll.ts",
         style: "src/style.css",
         "staging-style": "src/staging/style.css",
-        "staging-ui": "src/staging/ui.ts",
+        "staging-ui": "src/lib/ui.ts",
+        "staging-toi": "src/sites/toi/lib/ui.ts",
+        "staging-nayami": "src/sites/nayami/lib/ui.ts",
+        "staging-apex": "src/sites/apex/lib/ui.ts",
       },
       output: {
         entryFileNames: "[name].js",

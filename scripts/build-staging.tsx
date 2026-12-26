@@ -24,20 +24,11 @@ import {
   type SiteKey,
   type Book,
   type Theme,
-} from "../src/staging/model.ts";
-import {
-  Layout,
-  Home,
-  Hub,
-  ThemeDetail,
-  Books,
-  BookDetail,
-  Directory,
-  Questions,
-  About,
-} from "../src/staging/pages.tsx";
+} from "../src/lib/model.ts";
+import { Layout, Apex, Books, BookDetail, About } from "../src/staging/pages.tsx";
 import type { ReactNode } from "react";
-import { features } from "../src/staging/features.ts";
+import { sites } from "../src/sites/index.ts";
+import { authorsOf } from "../src/sites/toi/lib/authors.ts";
 import type { SiteId } from "./snapshot-types.ts";
 import {
   legacyMetadata,
@@ -93,38 +84,6 @@ const legacyCoverPaths: Record<SiteId, Set<string>> = {
 const renderedPages: { site: SiteKey; file: string }[] = [];
 let checkedPurchasePages = 0,
   checkedSelectionCards = 0;
-const coCredits = new Map([
-  ["向坂くじら・柳原浩紀", ["向坂くじら", "柳原浩紀"]],
-  ["山下玲子・有馬明恵", ["山下玲子", "有馬明恵"]],
-  ["向田邦子・向田和子", ["向田邦子", "向田和子"]],
-  ["角田光代・芳川泰久", ["角田光代", "芳川泰久"]],
-  ["本田創・高山英男・吉村生・三土たつお", ["本田創", "高山英男", "吉村生", "三土たつお"]],
-  ["三浦篤、森村泰昌", ["三浦篤", "森村泰昌"]],
-  ["ジェス・ベイカー、ロッド・ヴィンセント", ["ジェス・ベイカー", "ロッド・ヴィンセント"]],
-  ["角田光代・河野丈洋", ["角田光代", "河野丈洋"]],
-]);
-function authorsOf(book: Book) {
-  return [
-    ...new Map(
-      book.author
-        .split("／")
-        .flatMap((part) => {
-          const match = part
-            .trim()
-            .match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/);
-          const name = part
-            .trim()
-            .replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/, "");
-          return (coCredits.get(name) ?? [name]).map((n) => ({
-            name: n,
-            role: match?.[1],
-            id: createHash("sha256").update(n.normalize("NFC")).digest("hex").slice(0, 10),
-          }));
-        })
-        .map((a) => [a.id, a]),
-    ).values(),
-  ];
-}
 
 function outputFile(site: SiteKey, path: string) {
   assert.ok(
@@ -146,7 +105,7 @@ function writePage(
   assert.ok(!existsSync(file), "Duplicate route " + site + path);
   mkdirSync(dirname(file), { recursive: true });
   const oldFile =
-    site === "hub"
+    site === "apex"
       ? undefined
       : join(
           roots[site],
@@ -163,7 +122,7 @@ function writePage(
         site === "toi" ? "https://toi.3satsu.com" : undefined,
       )
     : [];
-  if (site !== "hub" && indexable) {
+  if (site !== "apex" && indexable) {
     assert.ok(legacy?.title && legacy.description, "Missing legacy metadata " + site + path);
   }
   writeFileSync(
@@ -198,19 +157,29 @@ function baseAssets(site: SiteKey) {
   mkdirSync(dir, { recursive: true });
   copyFileSync("dist/assets/staging-style.css", join(dir, "style.css"));
   copyFileSync("dist/assets/staging-ui.js", join(dir, "ui.js"));
+  const clientScript = siteInfo[site].clientScript;
+  if (clientScript) {
+    copyFileSync(join("dist/assets", clientScript), join(dir, clientScript));
+    // Bundler-generated shared modules referenced by site-specific module entries.
+    for (const f of readdirSync("dist/assets", { recursive: true }))
+      if (typeof f === "string" && f.startsWith("assets/") && f.endsWith(".js")) {
+        mkdirSync(dirname(join(dir, f)), { recursive: true });
+        copyFileSync(join("dist/assets", f), join(dir, f));
+      }
+  }
   copyFileSync("dist/assets/mast-scroll.js", join(dir, "mast-scroll.js"));
   copyFileSync(
-    "src/favicons/" + (site === "hub" ? "toi" : site) + ".png",
+    "src/favicons/" + (site === "apex" ? "toi" : site) + ".png",
     join(dir, "favicon.png"),
   );
   mkdirSync(join(dir, "assets"), { recursive: true });
   copyFileSync(join(dir, "favicon.png"), join(dir, "assets/favicon.png"));
   if (site === "ehon" || site === "nayami")
-    copyFileSync("src/staging/art/" + site + "-hero.svg", join(dir, "assets/hero.svg"));
+    copyFileSync("src/sites/" + site + "/assets/hero.svg", join(dir, "assets/hero.svg"));
   if (site === "ehon") {
     mkdirSync(join(dir, "assets/theme-icons"), { recursive: true });
-    for (const file of readdirSync("src/staging/art/ehon"))
-      copyFileSync(join("src/staging/art/ehon", file), join(dir, "assets/theme-icons", file));
+    for (const file of readdirSync("src/sites/ehon/assets").filter((file) => file !== "hero.svg"))
+      copyFileSync(join("src/sites/ehon/assets", file), join(dir, "assets/theme-icons", file));
   }
   writeFileSync(join(dir, "robots.txt"), "User-agent: *\nDisallow: /\n");
   writeFileSync(join(dir, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n");
@@ -359,18 +328,14 @@ for (const site of siteKeys) {
     for (const asset of ["river-walk.png", "magnifier.png", "street-house.png"])
       copyFileSync(join(toi, "assets", asset), join(outRoot, site, "assets", asset));
   }
+  const { Home, ThemeDetail } = sites[site];
   writePage(site, "/", undefined, <Home data={data} />, {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: siteInfo[site].name,
     url: "https://" + siteInfo[site].host + "/",
   });
-  writePage(
-    site,
-    site === "nayami" ? "/about.html" : "/about/",
-    "このサイトについて",
-    <About data={data} />,
-  );
+  writePage(site, siteInfo[site].aboutPath!, "このサイトについて", <About data={data} />);
   writePage(site, "/books/", "本の一覧", <Books data={data} />);
   for (const t of data.themes)
     writePage(site, t.path, t.title, <ThemeDetail data={data} theme={t} />, themeSchema(data, t));
@@ -379,185 +344,20 @@ for (const site of siteKeys) {
       site,
       "/books/" + b.id + "/",
       b.title,
-      <BookDetail data={data} book={b} authorLinks={site === "toi" ? authorsOf(b) : undefined} />,
+      <BookDetail
+        data={data}
+        book={b}
+        authorLinks={siteInfo[site].favorites ? authorsOf(b) : undefined}
+      />,
       bookSchema(site, b),
     );
-  if (site === "toi") {
-    writePage(
-      site,
-      "/books/reading-list/",
-      "読みたい本",
-      <Books data={data} title="読みたい本" favorites />,
-      undefined,
-      false,
-    );
-    writePage(
-      site,
-      "/questions/",
-      "問いを探す",
-      <Questions data={data} themes={data.themes} title="問いを探す" />,
-    );
-    const groups = snapshot.sites.toi.groups;
-    for (const g of groups) {
-      const themes = data.themes.filter((t) => t.categoryId === g.id);
-      for (let i = 0; i < Math.ceil(themes.length / 24); i++) {
-        const path = "/questions/categories/" + g.id + "/" + (i ? "page/" + (i + 1) + "/" : "");
-        const links = Array.from({ length: Math.ceil(themes.length / 24) }, (_, n) => ({
-          label: "" + (n + 1),
-          href: "/questions/categories/" + g.id + "/" + (n ? "page/" + (n + 1) + "/" : ""),
-        }));
-        writePage(
-          site,
-          path,
-          g.title,
-          <>
-            <nav aria-label="ページ送り" className="flex gap-3 mb-4">
-              {links.map((l) => (
-                <a className="underline" href={l.href} key={l.href}>
-                  {l.label}ページ
-                </a>
-              ))}
-            </nav>
-            <Questions data={data} themes={themes.slice(i * 24, (i + 1) * 24)} title={g.title} />
-          </>,
-        );
-      }
-    }
-    const authorMap = new Map<string, { name: string; books: Book[] }>();
-    for (const b of data.books)
-      for (const a of authorsOf(b)) {
-        const x = authorMap.get(a.id) ?? { name: a.name, books: [] };
-        assert.equal(x.name, a.name);
-        x.books.push(b);
-        authorMap.set(a.id, x);
-      }
-    writePage(
-      site,
-      "/authors/",
-      "著者・翻訳者",
-      <Directory
-        title="著者・翻訳者"
-        items={[...authorMap]
-          .sort((a, b) => a[1].name.localeCompare(b[1].name, "ja"))
-          .map(([id, a]) => ({
-            label: a.name,
-            href: "/authors/" + id + "/",
-            count: a.books.length,
-          }))}
-      />,
-    );
-    for (const [id, a] of authorMap)
-      writePage(
-        site,
-        "/authors/" + id + "/",
-        a.name,
-        <>
-          <Books data={data} books={a.books} title={a.name} />
-          <section className="mt-10">
-            <h2 className="text-2xl font-bold mb-4">この著者の本が登場する問い</h2>
-            <ul className="space-y-3">
-              {data.themes
-                .filter((t) =>
-                  t.sets.some((s) => s.picks.some((p) => a.books.some((b) => b.id === p.legacyId))),
-                )
-                .map((t) => (
-                  <li key={t.id}>
-                    <a className="underline" href={t.path}>
-                      {t.title}
-                    </a>
-                  </li>
-                ))}
-            </ul>
-          </section>
-        </>,
-      );
-    const tags = data.tags!;
-    for (const mode of ["questions", "books"] as const) {
-      const entries = Object.entries(tags.labels)
-        .map(([id, label]) => ({
-          id,
-          label,
-          count:
-            mode === "questions"
-              ? data.themes.filter((t) => t.tags?.includes(id)).length
-              : data.books.filter((b) => tags.books[b.id]?.includes(id)).length,
-        }))
-        .filter((x) => x.count);
-      writePage(
-        site,
-        "/tags/" + mode + "/",
-        "タグから" + (mode === "questions" ? "問い" : "本") + "を探す",
-        <Directory
-          title={"タグから" + (mode === "questions" ? "問い" : "本") + "を探す"}
-          items={entries.map((t) => ({
-            label: t.label,
-            href: "/tags/" + mode + "/" + t.id + "/",
-            count: t.count,
-          }))}
-        />,
-      );
-      for (const t of entries)
-        writePage(
-          site,
-          "/tags/" + mode + "/" + t.id + "/",
-          t.label,
-          mode === "questions" ? (
-            <Questions
-              data={data}
-              themes={data.themes.filter((q) => q.tags?.includes(t.id))}
-              title={t.label}
-            />
-          ) : (
-            <Books
-              data={data}
-              books={data.books.filter((b) => tags.books[b.id]?.includes(t.id))}
-              title={t.label}
-            />
-          ),
-        );
-    }
-    for (const [id, label] of Object.entries(tags.labels))
-      writePage(
-        site,
-        "/tags/" + id + "/",
-        label,
-        <Directory
-          title={label}
-          items={[
-            { label: "問いを探す", href: "/tags/questions/" + id + "/" },
-            { label: "本を探す", href: "/tags/books/" + id + "/" },
-          ].filter((x) => existsSync(outputFile(site, x.href)))}
-        />,
-        undefined,
-        false,
-      );
-    writePage(
-      site,
-      "/features/",
-      "特集",
-      <>
-        <h1 className="text-4xl font-bold mb-8">特集</h1>
-        {features.map((f) => (
-          <section key={f.id} id={f.id} className="ui-card mb-8">
-            <h2 className="text-xl font-bold">{f.title}</h2>
-            <p className="my-3">{f.text}</p>
-            <ul className="space-y-2">
-              {f.ids.map((id) => {
-                const t = data.themes.find((t) => t.id === id);
-                return t ? (
-                  <li key={id}>
-                    <a className="underline" href={t.path}>
-                      {t.title}
-                    </a>
-                  </li>
-                ) : null;
-              })}
-            </ul>
-          </section>
-        ))}
-      </>,
-    );
-  }
+  sites[site].registerRoutes?.({
+    data,
+    snapshot,
+    writePage: (path, title, content, structured, indexable) =>
+      writePage(site, path, title, content, structured, indexable),
+    routeExists: (path) => existsSync(outputFile(site, path)),
+  });
   if (site === "toi") {
     for (const dir of ["questions", "books", "authors", "tags", "about", "features"]) {
       for (const file of readdirSync(join(toi, dir), { recursive: true })) {
@@ -695,17 +495,17 @@ for (const site of siteKeys) {
     routes.length + " legacy URLs matched",
   );
 }
-baseAssets("hub");
-mkdirSync(join(outRoot, "hub", "assets"), { recursive: true });
-copyFileSync(join(toi, "assets/ogp.png"), join(outRoot, "hub", "assets/ogp.png"));
-mkdirSync(join(outRoot, "hub", "icons"), { recursive: true });
+baseAssets("apex");
+mkdirSync(join(outRoot, "apex", "assets"), { recursive: true });
+copyFileSync(join(toi, "assets/ogp.png"), join(outRoot, "apex", "assets/ogp.png"));
+mkdirSync(join(outRoot, "apex", "icons"), { recursive: true });
 for (const site of siteKeys)
-  copyFileSync("src/favicons/" + site + ".png", join(outRoot, "hub", "icons", site + ".png"));
+  copyFileSync("src/favicons/" + site + ".png", join(outRoot, "apex", "icons", site + ".png"));
 writePage(
-  "hub",
+  "apex",
   "/",
   undefined,
-  <Hub
+  <Apex
     counts={Object.fromEntries(
       siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
     )}
@@ -777,7 +577,7 @@ console.log(
     checkedLinks +
     " local links and assets verified",
 );
-const inventory = [...siteKeys, "hub"].map((site) => {
+const inventory = [...siteKeys, "apex"].map((site) => {
   const dir = join(outRoot, site);
   const files = readdirSync(dir, { recursive: true })
     .map((name) => statSync(join(dir, name)))
@@ -847,4 +647,4 @@ console.log(
     checkedSelectionCards +
     " visible selection cards verified",
 );
-console.log("Hub generated; preview only. No production DNS or deploy changes.");
+console.log("Apex generated; preview only. No production DNS or deploy changes.");

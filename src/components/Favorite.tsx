@@ -1,7 +1,7 @@
-import { type SiteData, type Book } from "../staging/model.ts";
+import { siteInfo, type SiteData, type Book } from "../lib/model.ts";
 
 export function Favorite({ data, book }: { data: SiteData; book: Book }) {
-  return data.site === "toi" ? (
+  return siteInfo[data.site].favorites ? (
     <button
       type="button"
       data-favorite={book.id}

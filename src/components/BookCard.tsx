@@ -1,4 +1,4 @@
-import { type SiteData, type Book } from "../staging/model.ts";
+import { type SiteData, type Book } from "../lib/model.ts";
 import type { Selection } from "../../scripts/snapshot-types.ts";
 import { BookMeta } from "./BookMeta.tsx";
 import { Cover } from "./Cover.tsx";

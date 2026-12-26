@@ -1,7 +1,8 @@
-import { searchText, type SiteData, type Theme } from "../staging/model.ts";
+import { siteInfo, searchText, type SiteData, type Theme } from "../lib/model.ts";
 import { Cover } from "./Cover.tsx";
 
 export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
+  const config = siteInfo[data.site];
   return (
     <article
       className="theme-card ui-card"
@@ -24,7 +25,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
           <p className="text-xs font-semibold tracking-wide text-accent">
             {theme.topic ?? [theme.category, theme.subcategory].filter(Boolean).join(" / ")}
           </p>
-          {data.site === "ehon" && theme.icon && (
+          {config.themeIcons && theme.icon && (
             <img
               src={"/assets/theme-icons/" + theme.icon + ".svg"}
               className="w-16 h-12 object-contain"
@@ -43,10 +44,10 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
             ))}
           </div>
         )}
-        {data.site === "nayami" && (
+        {config.showGoalCount && (
           <p className="text-sm mt-3 opacity-70">{theme.sets.length}つの読書の目的から</p>
         )}
-        {data.site === "ehon" &&
+        {config.showThemeCovers &&
           theme.sets.map((set, i) => (
             <div
               key={set.goal ?? i}
@@ -68,14 +69,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
               })}
             </div>
           ))}
-        <p className="mt-4 text-sm font-semibold text-accent">
-          {data.site === "nayami"
-            ? "読む"
-            : data.site === "toi"
-              ? "問いと3冊を読む"
-              : "この3冊を見る"}{" "}
-          →
-        </p>
+        <p className="mt-4 text-sm font-semibold text-accent">{config.themeAction} →</p>
       </a>
     </article>
   );

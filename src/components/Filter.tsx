@@ -1,4 +1,4 @@
-import { GoalChoice } from "./GoalChoice.tsx";
+import type { ReactNode } from "react";
 
 export type Option = { value: string; label: string };
 export function Filter({
@@ -6,11 +6,13 @@ export function Filter({
   field,
   options,
   mode = "select",
+  renderChoice,
 }: {
   label: string;
   field: string;
   options: Option[];
   mode?: "select" | "chips" | "goals";
+  renderChoice?: (value: string, index: number) => ReactNode;
 }) {
   const controls = [{ value: "", label: "すべて" }, ...options];
   const select = (
@@ -41,7 +43,7 @@ export function Filter({
       {mode === "goals" ? (
         <fieldset className="grid gap-3 sm:grid-cols-3" aria-label={label}>
           {options.map((o, i) => (
-            <GoalChoice key={o.value} value={o.value} index={i} filter />
+            <div key={o.value}>{renderChoice?.(o.value, i)}</div>
           ))}
         </fieldset>
       ) : (
