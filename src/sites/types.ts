@@ -14,7 +14,6 @@ export interface SiteConfig {
   aboutPath?: string;
   goalChoices?: boolean;
   themeIcons?: boolean;
-  showThemeCovers?: boolean;
   showBookCount?: boolean;
   showGoalCount?: boolean;
   themeAction: string;

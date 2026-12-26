@@ -12,7 +12,6 @@ export const config: SiteConfig = {
   bookListLabel: "絵本の一覧",
   aboutPath: "/about/",
   themeIcons: true,
-  showThemeCovers: true,
   themeAction: "この3冊を見る",
   themeBack: { href: "/#find", label: "テーマ一覧へ" },
   themeUnit: "テーマ",

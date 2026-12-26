@@ -105,10 +105,11 @@ if (filterRoot) {
     if (lastGoal !== selectedGoal) {
       lastGoal = selectedGoal;
       for (const { previews, caption, link } of goalCards) {
-        const chosen =
-          previews.find((p) => selectedGoal && p.dataset.goalPreview === selectedGoal) ??
-          previews[0];
-        previews.forEach((p) => (p.hidden = p !== chosen));
+        const chosen = previews.find((p) => p.dataset.goalPreview === (selectedGoal ?? ""));
+        previews.forEach((p) => {
+          const hidden = p !== chosen;
+          if (p.hidden !== hidden) p.hidden = hidden;
+        });
         if (caption)
           caption.textContent = selectedGoal
             ? goals[selectedGoal]

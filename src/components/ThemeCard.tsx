@@ -60,28 +60,27 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
               : goals[theme.sets[0]?.goal ?? ""]}
           </p>
         )}
-        {config.showThemeCovers &&
-          theme.sets.map((set, i) => (
-            <div
-              key={set.goal ?? i}
-              data-goal-preview={set.goal ?? ""}
-              hidden={i !== 0}
-              className="grid grid-cols-3 gap-2 mt-4"
-            >
-              {set.picks.map((p) => {
-                const b = data.bookById.get(p.legacyId)!;
-                return (
-                  <div key={b.id} className="min-w-0">
-                    <Cover book={b} small />
-                    <p className="mt-1 text-xs font-medium line-clamp-2">{b.title}</p>
-                    <p className="mt-0.5 text-[10px] opacity-70 line-clamp-2">
-                      {b.author}／{b.publisher}
-                    </p>
-                  </div>
-                );
-              })}
-            </div>
-          ))}
+        {theme.sets.map((set, i) => (
+          <div
+            key={set.goal ?? i}
+            data-goal-preview={set.goal ?? ""}
+            hidden={config.goalChoices || i !== 0}
+            className="grid grid-cols-3 gap-2 mt-4"
+          >
+            {set.picks.map((p) => {
+              const b = data.bookById.get(p.legacyId)!;
+              return (
+                <div key={b.id} className="min-w-0">
+                  <Cover book={b} small />
+                  <p className="mt-1 text-xs font-medium line-clamp-2">{b.title}</p>
+                  <p className="mt-0.5 text-[10px] opacity-70 line-clamp-2">
+                    {b.author}／{b.publisher}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        ))}
         <p className="card-link-action editorial-link mt-3 text-sm font-medium">
           {config.themeAction} →
         </p>

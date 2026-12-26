@@ -145,7 +145,13 @@ test("the same card surface is used across all sites, while the card content is 
   for (const data of fixtures) {
     const html = renderToStaticMarkup(<ThemeCard data={data} theme={data.themes[0]} />);
     expect(html).toContain('class="theme-card ui-card"');
-    expect(html.includes("data-goal-preview")).toBe(data.site === "ehon");
+    expect(html).toContain("data-goal-preview");
+    if (data.site === "nayami") {
+      expect(html).toContain('data-goal-preview="change" hidden');
+      expect(html).toContain('data-goal-preview="rest" hidden');
+    } else {
+      expect(html).toContain('data-goal-preview="" class=');
+    }
   }
 });
 test("picture-book age chips and worry goal switches use shared controls", () => {
