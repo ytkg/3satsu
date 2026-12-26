@@ -1,4 +1,4 @@
-import { siteInfo, siteKeys, type SiteKey } from "../sites/config.ts";
+import { siteInfo, linkedSiteKeys, type SiteKey } from "../sites/config.ts";
 import { shell, link } from "./styles.ts";
 
 export function Footer({ site }: { site: SiteKey }) {
@@ -19,7 +19,7 @@ export function Footer({ site }: { site: SiteKey }) {
         </div>
         <nav aria-label="姉妹サイト" className="flex flex-col gap-2 text-sm">
           <p className="font-semibold">3冊シリーズ</p>
-          {siteKeys
+          {linkedSiteKeys
             .filter((s) => s !== site)
             .map((s) => (
               <a

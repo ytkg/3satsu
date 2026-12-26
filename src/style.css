@@ -426,6 +426,10 @@ button.ui-chip {
   --accent: #242424;
   --panel: #f8f7f4;
 }
+.apex-author {
+  --accent: #416271;
+  --panel: #f0f4f7;
+}
 /* Brand-specific art and palette are not component geometry. */
 [data-tone="lilac"] {
   --panel: #e9e2f2;

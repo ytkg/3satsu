@@ -1,4 +1,4 @@
-import { siteKeys } from "../../config.ts";
+import { linkedSiteKeys } from "../../config.ts";
 import { SiteCard } from "../components/SiteCard.tsx";
 import { heading } from "../../../components/styles.ts";
 
@@ -14,7 +14,7 @@ export function Home({ counts }: { counts: Record<string, { themes: number; book
         </p>
       </section>
       <div className="editorial-list grid">
-        {siteKeys.map((s) => (
+        {linkedSiteKeys.map((s) => (
           <SiteCard key={s} s={s} counts={counts[s]} />
         ))}
       </div>

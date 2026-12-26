@@ -23,7 +23,7 @@ import {
   type Book,
   type Theme,
 } from "../src/lib/model.ts";
-import { siteInfo, siteKeys, type SiteKey } from "../src/sites/config.ts";
+import { siteInfo, siteKeys, linkedSiteKeys, type SiteKey } from "../src/sites/config.ts";
 import { Layout } from "../src/components/Layout.tsx";
 import { Home as Apex } from "../src/sites/apex/pages/Home.tsx";
 import { Books } from "../src/sites/shared/pages/Books.tsx";
@@ -500,8 +500,9 @@ export function buildSites(
       routes.length + " legacy URLs matched",
     );
   }
+  const author = authorData();
   if (buildAuthor) {
-    const data = authorData();
+    const data = author;
     baseAssets("author");
     mkdirSync(join(outRoot, "author/covers"), { recursive: true });
     for (const b of data.books) {
@@ -551,16 +552,19 @@ export function buildSites(
   mkdirSync(join(outRoot, "apex", "assets"), { recursive: true });
   copyFileSync(join(toi, "assets/ogp.png"), join(outRoot, "apex", "assets/ogp.png"));
   mkdirSync(join(outRoot, "apex", "icons"), { recursive: true });
-  for (const site of siteKeys)
+  for (const site of linkedSiteKeys)
     copyFileSync("src/favicons/" + site + ".png", join(outRoot, "apex", "icons", site + ".png"));
   writePage(
     "apex",
     "/",
     undefined,
     <Apex
-      counts={Object.fromEntries(
-        siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
-      )}
+      counts={{
+        ...Object.fromEntries(
+          siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
+        ),
+        author: { themes: author.themes.length, books: author.books.length },
+      }}
     />,
   );
   if (production) {

@@ -5,7 +5,7 @@ export const config: SiteConfig = {
   name: "3冊。",
   host: "3satsu.com",
   label: "本と出会う入口",
-  description: "その問いに、その子に、その悩みに。あなたの今に、本を3冊。",
+  description: "問い、絵本、悩み、作家。あなたの今に、本を3冊。",
   nav: [],
   bookListLabel: "本の一覧",
   themeAction: "探す",

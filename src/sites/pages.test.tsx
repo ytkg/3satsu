@@ -14,6 +14,7 @@ import { ThemeDetail } from "./nayami/pages/ThemeDetail.tsx";
 import { Questions } from "./toi/pages/Questions.tsx";
 import { Header } from "../components/Header.tsx";
 import { Footer } from "../components/Footer.tsx";
+import { Home as ApexHome } from "./apex/pages/Home.tsx";
 import { Home as ToiHome } from "./toi/pages/Home.tsx";
 import { Home as EhonHome } from "./ehon/pages/Home.tsx";
 import { Home as NayamiHome } from "./nayami/pages/Home.tsx";
@@ -222,19 +223,35 @@ test("Toi masthead keeps two primary destinations and brand mark, without favori
 });
 
 test("shared footer uses a plain series heading and opens sister sites in separate tabs", () => {
-  for (const site of ["apex", "toi", "ehon", "nayami"] as const) {
+  for (const site of ["apex", "toi", "ehon", "nayami", "author"] as const) {
     const html = renderToStaticMarkup(<Footer site={site} />);
     expect(html).toContain('<p class="font-semibold">3冊シリーズ</p>');
     expect(html).not.toContain('href="https://3satsu.com/"');
     const links = [
-      ...html.matchAll(/<a[^>]+href="https:\/\/(?:toi|ehon|nayami)\.3satsu\.com\/"[^>]*>/g),
+      ...html.matchAll(/<a[^>]+href="https:\/\/(?:toi|ehon|nayami|author)\.3satsu\.com\/"[^>]*>/g),
     ];
-    expect(links).toHaveLength(site === "apex" ? 3 : 2);
+    expect(links).toHaveLength(site === "apex" ? 4 : 3);
     for (const [link] of links) {
       expect(link).toContain('target="_blank"');
       expect(link).toContain('rel="noopener noreferrer"');
     }
   }
+});
+
+test("apex links to the author site with the author count", () => {
+  const html = renderToStaticMarkup(
+    <ApexHome
+      counts={{
+        toi: { themes: 5, books: 22 },
+        ehon: { themes: 5, books: 22 },
+        nayami: { themes: 5, books: 22 },
+        author: { themes: 7, books: 21 },
+      }}
+    />,
+  );
+  expect(html).toContain('href="https://author.3satsu.com/"');
+  expect(html).toContain('src="/icons/author.png"');
+  expect(html).toContain("7人・21冊");
 });
 
 test("Ehon home offers theme discovery before filtering", () => {

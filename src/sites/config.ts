@@ -9,3 +9,4 @@ export type { SiteKey } from "./types.ts";
 export const siteInfo = { apex, toi, ehon, nayami, author };
 export const catalogSites: readonly SiteId[] = ["toi", "ehon", "nayami"];
 export const siteKeys = catalogSites.filter((site) => siteInfo[site].enabled);
+export const linkedSiteKeys = [...siteKeys, "author"] as const;

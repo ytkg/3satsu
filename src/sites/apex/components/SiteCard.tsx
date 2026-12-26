@@ -1,7 +1,13 @@
 import { siteInfo } from "../../config.ts";
-import type { SiteId } from "../../../lib/snapshot.ts";
+import type { CatalogSiteId } from "../../../lib/snapshot.ts";
 
-export function SiteCard({ s, counts }: { s: SiteId; counts: { themes: number; books: number } }) {
+export function SiteCard({
+  s,
+  counts,
+}: {
+  s: CatalogSiteId;
+  counts: { themes: number; books: number };
+}) {
   const info = siteInfo[s];
   return (
     <a
@@ -13,7 +19,8 @@ export function SiteCard({ s, counts }: { s: SiteId; counts: { themes: number; b
         <h2 className="item-title apex-name card-link-title">{info.name}</h2>
         <p className="editorial-copy mt-1">{info.description}</p>
         <p className="editorial-meta mt-1">
-          {counts.themes}テーマ・{counts.books}冊
+          {counts.themes}
+          {info.themeUnit}・{counts.books}冊
         </p>
       </div>
       <span aria-hidden="true" className="apex-arrow">
