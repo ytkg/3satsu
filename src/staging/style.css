@@ -289,6 +289,11 @@ select:focus-visible {
   font-size: 0.88rem;
   cursor: pointer;
 }
+button.ui-action[data-more] {
+  display: flex;
+  width: fit-content;
+  margin-inline: auto;
+}
 .ui-primary {
   background: var(--accent);
   border-color: var(--accent);

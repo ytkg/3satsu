@@ -1,11 +1,11 @@
-import { type SiteData, type Book } from "../../lib/model.ts";
+import { siteInfo, type SiteData, type Book } from "../../lib/model.ts";
 import { heading, button } from "../../components/styles.ts";
 import { Cover } from "../../components/Cover.tsx";
 
 export function Books({
   data,
   books = data.books,
-  title = "本の一覧",
+  title = siteInfo[data.site].bookListLabel,
 }: {
   data: SiteData;
   books?: Book[];
@@ -14,7 +14,6 @@ export function Books({
   return (
     <>
       <h1 className={heading}>{title}</h1>
-      <p className="mt-3">{books.length}冊から探す。</p>
       <section className="mt-5" data-filter-root>
         <label className="block font-semibold text-sm mb-4">
           書名・著者・出版社

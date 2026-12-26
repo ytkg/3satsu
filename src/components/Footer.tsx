@@ -27,10 +27,11 @@ export function Footer({ site }: { site: SiteKey }) {
           )}
         </div>
         <nav aria-label="姉妹サイト" className="flex flex-col gap-2 text-sm">
-          <p className="font-semibold">3冊シリーズ</p>
-          {config.aboutPath && (
-            <a href="https://3satsu.com/" className={link}>
-              3冊シリーズの入口
+          {site === "apex" ? (
+            <p className="font-semibold">3冊シリーズ</p>
+          ) : (
+            <a href="https://3satsu.com/" className={link + " font-semibold self-start"}>
+              3冊シリーズ
             </a>
           )}
           {siteKeys

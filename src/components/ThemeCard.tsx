@@ -44,7 +44,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
             ))}
           </div>
         )}
-        {config.showGoalCount && (
+        {config.showGoalCount && theme.sets.length > 1 && (
           <p className="text-sm mt-3 opacity-70">{theme.sets.length}つの読書の目的から</p>
         )}
         {config.showThemeCovers &&

@@ -336,7 +336,7 @@ for (const site of siteKeys) {
     url: "https://" + siteInfo[site].host + "/",
   });
   writePage(site, siteInfo[site].aboutPath!, "このサイトについて", <About data={data} />);
-  writePage(site, "/books/", "本の一覧", <Books data={data} />);
+  writePage(site, "/books/", siteInfo[site].bookListLabel, <Books data={data} />);
   for (const t of data.themes)
     writePage(site, t.path, t.title, <ThemeDetail data={data} theme={t} />, themeSchema(data, t));
   for (const b of data.books)

@@ -9,7 +9,7 @@ export function Purchase({
   showDisclosure?: boolean;
 }) {
   return (
-    <div className="mt-4 flex flex-col items-start gap-2">
+    <div className="mt-4 flex flex-col items-center sm:items-start gap-2">
       {book.amazon && (
         <a
           className={button}
@@ -27,7 +27,7 @@ export function Purchase({
         ↗
       </a>
       {book.amazon && showDisclosure && (
-        <p className="editorial-meta">
+        <p className="editorial-meta self-start">
           Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。
         </p>
       )}

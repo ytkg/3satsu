@@ -1,4 +1,4 @@
-import { type SiteData, type Book } from "../../lib/model.ts";
+import { siteInfo, type SiteData, type Book } from "../../lib/model.ts";
 import { heading, sectionHeading, link } from "../../components/styles.ts";
 import { BookMeta } from "../../components/BookMeta.tsx";
 import { Cover } from "../../components/Cover.tsx";
@@ -20,10 +20,10 @@ export function BookDetail({
   return (
     <div className="reading-column">
       <a className={link + " text-sm"} href="/books/">
-        ← 本の一覧
+        ← {siteInfo[data.site].bookListLabel}
       </a>
       <section className="ui-card ui-card-spacious mt-4 grid gap-6 sm:grid-cols-[220px_1fr]">
-        <div>
+        <div className="flex flex-col items-center sm:items-start">
           <Cover book={book} />
           <p className="text-xs opacity-70 mt-2">{book.credit}</p>
           {book.cover.startsWith("https://") &&
@@ -40,7 +40,21 @@ export function BookDetail({
             )}
         </div>
         <div>
-          <h1 className={heading + " mt-2"}>{book.title}</h1>
+          <h1 className={heading + " mt-2"}>
+            {data.site === "toi" && book.amazon ? (
+              <a
+                className={link}
+                href={book.amazon}
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+              >
+                {book.title}
+                <span className="sr-only">（Amazonで見る）</span>
+              </a>
+            ) : (
+              book.title
+            )}
+          </h1>
           <p className="mt-3">
             {book.author} ／ {book.publisher}
           </p>

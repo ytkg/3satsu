@@ -1,6 +1,7 @@
 import type { Theme } from "../../../lib/model.ts";
 import { GoalChoice } from "./GoalChoice.tsx";
 export function GoalPicker({ theme }: { theme: Theme }) {
+  if (theme.sets.length <= 1) return null;
   return (
     <section className="mb-6">
       <h2 className="mb-3 font-semibold">今、この悩みとどう向き合いたいですか。</h2>

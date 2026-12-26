@@ -13,10 +13,10 @@ export function RecentQuestions({ data }: { data: SiteData }) {
           {recent.map((t) => (
             <li key={t.id}>
               <a href={t.path} className="editorial-row block h-full">
-                <span className="editorial-meta block mb-1">
-                  {t.category}　
+                <span className="editorial-meta flex items-baseline justify-between gap-3 mb-1">
+                  <span>{t.category}</span>
                   {data.recent?.dates[t.id] && (
-                    <time dateTime={data.recent.dates[t.id]}>
+                    <time className="shrink-0" dateTime={data.recent.dates[t.id]}>
                       {data.recent.dates[t.id].slice(5).replace("-", "/")} 追加
                     </time>
                   )}

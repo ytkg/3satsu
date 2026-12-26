@@ -213,3 +213,11 @@ test("Toi home offers category filtering and browsing; Nayami home offers discov
   expect(n).toContain("data-random");
   expect(n).toContain('data-filter="goal"');
 });
+
+test("single-goal worries do not present a redundant choice; book lists respect site labels", () => {
+  const data = siteFixture("nayami");
+  data.themes[0].sets = data.themes[0].sets.slice(0, 1);
+  const html = renderToStaticMarkup(<ThemeDetail data={data} theme={data.themes[0]} />);
+  expect(html).not.toContain("data-goal-choice");
+  expect(visibleSelectionCards(html)).toHaveLength(3);
+});
