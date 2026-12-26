@@ -1,9 +1,10 @@
-import { SearchClear } from "../../components/SearchClear.tsx";
-import { ListFeedback } from "../../components/ListFeedback.tsx";
-import { SearchInput } from "../../components/SearchInput.tsx";
-import { siteInfo, type SiteData, type Book } from "../../lib/model.ts";
-import { heading } from "../../components/styles.ts";
-import { Cover } from "../../components/Cover.tsx";
+import { SearchClear } from "../../../components/SearchClear.tsx";
+import { ListFeedback } from "../../../components/ListFeedback.tsx";
+import { SearchInput } from "../../../components/SearchInput.tsx";
+import { type SiteData, type Book } from "../../../lib/model.ts";
+import { siteInfo } from "../../config.ts";
+import { heading } from "../../../components/styles.ts";
+import { Cover } from "../../../components/Cover.tsx";
 
 export function Books({
   data,

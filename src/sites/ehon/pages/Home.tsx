@@ -1,7 +1,8 @@
-import type { SiteData } from "../../lib/model.ts";
-import { Discovery } from "../../components/Discovery.tsx";
-import { IllustratedHero } from "../../components/IllustratedHero.tsx";
-import { ThemeList } from "../../components/ThemeList.tsx";
+import { Discovery } from "../../../components/Discovery.tsx";
+import { IllustratedHero } from "../../../components/IllustratedHero.tsx";
+import { ThemeList } from "../../../components/ThemeList.tsx";
+import type { SiteData } from "../../../lib/model.ts";
+
 export function Home({ data }: { data: SiteData }) {
   return (
     <>

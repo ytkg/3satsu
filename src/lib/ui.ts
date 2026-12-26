@@ -1,6 +1,7 @@
 import { normalizeSearch } from "./search.ts";
 import { filterCards, isChildFilter } from "./filter.ts";
 import { goals } from "./model.ts";
+
 const filterRoot = document.querySelector<HTMLElement>("[data-filter-root]");
 if (filterRoot) {
   const cards = [...filterRoot.querySelectorAll<HTMLElement>("[data-filter-card]")];

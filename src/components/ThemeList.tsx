@@ -1,11 +1,13 @@
+import type { ReactNode } from "react";
 import { SearchClear } from "./SearchClear.tsx";
 import { ListFeedback } from "./ListFeedback.tsx";
-import type { ReactNode } from "react";
-import { siteInfo, goals, type SiteData, type Theme } from "../lib/model.ts";
+import { goals, type SiteData, type Theme } from "../lib/model.ts";
+import { siteInfo } from "../sites/config.ts";
 import { sectionHeading } from "./styles.ts";
 import { Filter, type Option } from "./Filter.tsx";
 import { ThemeCard } from "./ThemeCard.tsx";
 import { SearchInput } from "./SearchInput.tsx";
+
 const options = (values: (string | undefined)[]): Option[] =>
   [...new Set(values.filter((x): x is string => !!x))].map((value) => ({ value, label: value }));
 export function ThemeList({

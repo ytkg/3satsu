@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { heading, button } from "./styles.ts";
+
 export function IllustratedHero({
   title,
   description,

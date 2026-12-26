@@ -1,6 +1,7 @@
-import type { SiteData } from "../../../lib/model.ts";
 import { heading, button } from "../../../components/styles.ts";
 import { Cover } from "../../../components/Cover.tsx";
+import type { SiteData } from "../../../lib/model.ts";
+
 export function FeaturedQuestion({ data }: { data: SiteData }) {
   const featured = data.themes.find((t) => t.id === data.recent?.featured?.id) ?? data.themes[0];
   return (

@@ -1,6 +1,10 @@
 import { test } from "vitest";
 import assert from "node:assert/strict";
-import { isbn13 } from "./import-snapshots.ts";
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
+import { isbn13, importSnapshots, assertSnapshotMatchesSources } from "./import-snapshots.ts";
+import { legacyLocalRedirect } from "./legacy-metadata.ts";
 
 test("ISBN-13 normalization preserves editions and rejects bad checksums", () => {
   assert.equal(isbn13("978-4-00-501011-0"), "9784005010110");
@@ -8,11 +12,6 @@ test("ISBN-13 normalization preserves editions and rejects bad checksums", () =>
   assert.throws(() => isbn13("9784005010111"), /Invalid ISBN/);
   assert.throws(() => isbn13("4005010113"), /ISBN-13/);
 });
-
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
-import { importSnapshots, assertSnapshotMatchesSources } from "./import-snapshots.ts";
 
 function fixture() {
   const root = mkdtempSync(join(tmpdir(), "3satsu-fixture-"));
@@ -159,7 +158,6 @@ test("rejects a snapshot that no longer matches the source revisions", () => {
   }
 });
 
-import { legacyLocalRedirect } from "./legacy-metadata.ts";
 test("only matching local non-indexable legacy aliases are migrated", () => {
   const path = "/authors/old/";
   const origin = "https://3satsu.com";

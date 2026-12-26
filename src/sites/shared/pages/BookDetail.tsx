@@ -1,10 +1,11 @@
-import { siteInfo, type SiteData, type Book } from "../../lib/model.ts";
-import { heading, sectionHeading, link } from "../../components/styles.ts";
-import { BookMeta } from "../../components/BookMeta.tsx";
-import { Cover } from "../../components/Cover.tsx";
-import { Purchase } from "../../components/Purchase.tsx";
-import { ThemeCard } from "../../components/ThemeCard.tsx";
-import { Breadcrumb } from "../../components/Breadcrumb.tsx";
+import { type SiteData, type Book } from "../../../lib/model.ts";
+import { siteInfo } from "../../config.ts";
+import { heading, sectionHeading, link } from "../../../components/styles.ts";
+import { BookMeta } from "../../../components/BookMeta.tsx";
+import { Cover } from "../../../components/Cover.tsx";
+import { Purchase } from "../../../components/Purchase.tsx";
+import { ThemeCard } from "../../../components/ThemeCard.tsx";
+import { Breadcrumb } from "../../../components/Breadcrumb.tsx";
 
 export function BookDetail({
   data,

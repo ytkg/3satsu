@@ -1,4 +1,3 @@
-import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import {
   readFileSync,
@@ -13,23 +12,24 @@ import {
 import { dirname, join, resolve, sep } from "node:path";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { assertSnapshotMatchesSources } from "./import-snapshots.ts";
 import assert from "node:assert/strict";
+import type { ReactNode } from "react";
+import { assertSnapshotMatchesSources } from "./import-snapshots.ts";
 import {
   adaptSite,
-  siteInfo,
-  siteKeys,
   type Snapshot,
   type SiteData,
-  type SiteKey,
   type Book,
   type Theme,
 } from "../src/lib/model.ts";
-import { Layout, Apex, Books, BookDetail, About } from "../src/staging/pages.tsx";
-import type { ReactNode } from "react";
+import { siteInfo, siteKeys, type SiteKey } from "../src/sites/config.ts";
+import { Layout } from "../src/components/Layout.tsx";
+import { Home as Apex } from "../src/sites/apex/pages/Home.tsx";
+import { Books } from "../src/sites/shared/pages/Books.tsx";
+import { BookDetail } from "../src/sites/shared/pages/BookDetail.tsx";
+import { About } from "../src/sites/shared/pages/About.tsx";
 import { sites } from "../src/sites/index.ts";
 import { authorsOf } from "../src/sites/toi/lib/authors.ts";
-import type { SiteId } from "./snapshot-types.ts";
 import {
   legacyMetadata,
   legacyStructuredData,
@@ -37,6 +37,7 @@ import {
   visibleSelectionCards,
   legacyLocalRedirect,
 } from "./legacy-metadata.ts";
+import type { SiteId } from "../src/lib/snapshot.ts";
 
 const args = process.argv.slice(2);
 const production = args[0] === "--production";
@@ -362,7 +363,7 @@ for (const site of siteKeys) {
   });
   if (site === "toi") {
     for (const dir of ["questions", "books", "authors", "tags", "about"]) {
-      for (const file of readdirSync(join(toi, dir), { recursive: true })) {
+      for (const file of readdirSync(join(toi, dir), { recursive: true, encoding: "utf8" })) {
         if (!file.endsWith("index.html")) continue;
         const path = "/" + join(dir, file).replace(/index\.html$/, "");
         if (existsSync(outputFile(site, path))) continue;
@@ -565,7 +566,7 @@ console.log(
 );
 const inventory = [...siteKeys, "apex"].map((site) => {
   const dir = join(outRoot, site);
-  const files = readdirSync(dir, { recursive: true })
+  const files = readdirSync(dir, { recursive: true, encoding: "utf8" })
     .map((name) => statSync(join(dir, name)))
     .filter((entry) => entry.isFile());
   const maxBytes = Math.max(...files.map((entry) => entry.size));

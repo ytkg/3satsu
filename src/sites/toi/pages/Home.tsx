@@ -1,10 +1,11 @@
-import type { SiteData } from "../../lib/model.ts";
-import { IllustratedHero } from "../../components/IllustratedHero.tsx";
-import { FeaturedQuestion } from "./components/FeaturedQuestion.tsx";
-import { RecentQuestions } from "./components/RecentQuestions.tsx";
-import { Discovery } from "../../components/Discovery.tsx";
-import { ThemeList } from "../../components/ThemeList.tsx";
-import { Browse } from "./components/Browse.tsx";
+import { IllustratedHero } from "../../../components/IllustratedHero.tsx";
+import { FeaturedQuestion } from "../components/FeaturedQuestion.tsx";
+import { RecentQuestions } from "../components/RecentQuestions.tsx";
+import { Discovery } from "../../../components/Discovery.tsx";
+import { ThemeList } from "../../../components/ThemeList.tsx";
+import { Browse } from "../components/Browse.tsx";
+import type { SiteData } from "../../../lib/model.ts";
+
 export function Home({ data }: { data: SiteData }) {
   return (
     <>

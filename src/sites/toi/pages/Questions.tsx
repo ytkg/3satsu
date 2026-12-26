@@ -1,10 +1,10 @@
-import { SearchClear } from "../../components/SearchClear.tsx";
-import { ListFeedback } from "../../components/ListFeedback.tsx";
-import { SearchInput } from "../../components/SearchInput.tsx";
-import { type SiteData, type Theme } from "../../lib/model.ts";
-import { heading, link } from "../../components/styles.ts";
-import { ThemeCard } from "../../components/ThemeCard.tsx";
-import { ThemeList } from "../../components/ThemeList.tsx";
+import { SearchClear } from "../../../components/SearchClear.tsx";
+import { ListFeedback } from "../../../components/ListFeedback.tsx";
+import { SearchInput } from "../../../components/SearchInput.tsx";
+import { heading, link } from "../../../components/styles.ts";
+import { ThemeCard } from "../../../components/ThemeCard.tsx";
+import { ThemeList } from "../../../components/ThemeList.tsx";
+import type { SiteData, Theme } from "../../../lib/model.ts";
 
 export function Questions({
   data,

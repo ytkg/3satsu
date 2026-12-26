@@ -1,8 +1,8 @@
-import { type SiteData, type Book } from "../lib/model.ts";
-import type { Selection } from "../../scripts/snapshot-types.ts";
 import { BookMeta } from "./BookMeta.tsx";
 import { Cover } from "./Cover.tsx";
 import { Purchase } from "./Purchase.tsx";
+import type { SiteData, Book } from "../lib/model.ts";
+import type { Selection } from "../lib/snapshot.ts";
 
 export function BookCard({
   data,

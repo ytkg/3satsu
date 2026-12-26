@@ -1,0 +1,15 @@
+{
+  "plugins": ["typescript", "import", "react", "jsx-a11y", "unicorn", "oxc"],
+  "rules": {
+    "typescript/consistent-type-imports": "error",
+    "typescript/no-explicit-any": "error",
+    "import/first": "error",
+    "import/no-duplicates": "error"
+  },
+  "overrides": [
+    {
+      "files": ["src/**/*.tsx"],
+      "rules": { "import/no-default-export": "error" }
+    }
+  ]
+}

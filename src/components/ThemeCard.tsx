@@ -1,6 +1,5 @@
-import { siteInfo, searchText, type SiteData, type Theme } from "../lib/model.ts";
-import { goals } from "../lib/model.ts";
-import { categoryPage } from "../sites/toi/lib/recommendations.ts";
+import { searchText, goals, type SiteData, type Theme } from "../lib/model.ts";
+import { siteInfo } from "../sites/config.ts";
 import { Cover } from "./Cover.tsx";
 
 export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
@@ -9,9 +8,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
     <article
       className="theme-card ui-card"
       id={data.site === "toi" ? "q-" + theme.id : undefined}
-      data-category-path={
-        data.site === "toi" && theme.categoryId ? categoryPage(data, theme) : undefined
-      }
+      data-category-path={theme.categoryId ? config.categoryPage?.(data, theme) : undefined}
       data-tone={theme.tone}
       data-filter-card
       data-search={searchText(data, theme)}

@@ -1,5 +1,5 @@
-import { type Book } from "../lib/model.ts";
 import { link, button } from "./styles.ts";
+import type { Book } from "../lib/model.ts";
 
 export function Purchase({
   book,

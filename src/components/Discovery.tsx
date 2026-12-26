@@ -1,6 +1,7 @@
-import type { SiteData } from "../lib/model.ts";
 import { sectionHeading } from "./styles.ts";
 import { Cover } from "./Cover.tsx";
+import type { SiteData } from "../lib/model.ts";
+
 export function Discovery({
   data,
   title,

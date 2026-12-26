@@ -1,5 +1,6 @@
 import { siteInfo } from "../../config.ts";
-import type { SiteId } from "../../../../scripts/snapshot-types.ts";
+import type { SiteId } from "../../../lib/snapshot.ts";
+
 export function SiteCard({ s, counts }: { s: SiteId; counts: { themes: number; books: number } }) {
   const info = siteInfo[s];
   return (

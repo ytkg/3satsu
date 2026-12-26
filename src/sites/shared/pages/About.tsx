@@ -1,5 +1,6 @@
-import { siteInfo, siteKeys, type SiteData } from "../../lib/model.ts";
-import { heading, sectionHeading, link } from "../../components/styles.ts";
+import { type SiteData } from "../../../lib/model.ts";
+import { siteInfo, siteKeys } from "../../config.ts";
+import { heading, sectionHeading, link } from "../../../components/styles.ts";
 
 export function About({ data }: { data: SiteData }) {
   return (

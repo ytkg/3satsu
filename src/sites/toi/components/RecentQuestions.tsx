@@ -1,5 +1,6 @@
-import type { SiteData, Theme } from "../../../lib/model.ts";
 import { sectionHeading } from "../../../components/styles.ts";
+import type { SiteData, Theme } from "../../../lib/model.ts";
+
 export function RecentQuestions({ data }: { data: SiteData }) {
   const recent = (data.recent?.ids ?? [])
     .map((id) => data.themes.find((t) => t.id === id))

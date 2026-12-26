@@ -1,6 +1,10 @@
+import { categoryPage, recommendQuestions } from "./lib/recommendations.ts";
 import type { SiteConfig } from "../types.ts";
+
 export const config: SiteConfig = {
   enabled: true,
+  categoryPage,
+  recommendThemes: recommendQuestions,
   name: "その問いに、3冊。",
   host: "toi.3satsu.com",
   label: "問いからはじまる読書",

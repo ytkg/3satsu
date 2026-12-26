@@ -1,9 +1,12 @@
 import type { ReactNode, ComponentType } from "react";
 import type { SiteData, Snapshot, Theme } from "../lib/model.ts";
-import type { SiteId } from "../../scripts/snapshot-types.ts";
+import type { SiteId } from "../lib/snapshot.ts";
+
 export type SiteKey = SiteId | "apex";
 export interface SiteConfig {
   enabled: boolean;
+  categoryPage?: (data: SiteData, theme: Theme) => string;
+  recommendThemes?: (data: SiteData, theme: Theme) => Theme[];
   clientScript?: string;
   name: string;
   host: string;
@@ -40,7 +43,7 @@ export interface SiteRouteContext {
     path: string,
     title: string,
     content: ReactNode,
-    structured?: unknown,
+    structured?: Record<string, unknown>,
     indexable?: boolean,
   ) => void;
   routeExists: (path: string) => boolean;

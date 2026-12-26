@@ -1,13 +1,32 @@
-import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "vitest";
-import { Layout } from "./pages.tsx";
+import { Layout } from "../components/Layout.tsx";
 import {
   legacyMetadata,
   legacyStructuredData,
   amazonDestinations,
   visibleSelectionCards,
 } from "../../scripts/legacy-metadata.ts";
+import { BookCard } from "../components/BookCard.tsx";
+import { ThemeCard } from "../components/ThemeCard.tsx";
+import { Filter } from "../components/Filter.tsx";
+import { ThemeDetail } from "./nayami/pages/ThemeDetail.tsx";
+import { Questions } from "./toi/pages/Questions.tsx";
+import { Header } from "../components/Header.tsx";
+import { Footer } from "../components/Footer.tsx";
+import { Home as ToiHome } from "./toi/pages/Home.tsx";
+import { Home as EhonHome } from "./ehon/pages/Home.tsx";
+import { Home as NayamiHome } from "./nayami/pages/Home.tsx";
+import { Purchase } from "../components/Purchase.tsx";
+import { Books } from "./shared/pages/Books.tsx";
+import { BookDetail } from "./shared/pages/BookDetail.tsx";
+import { ThemeDetail as SharedThemeDetail } from "./shared/pages/ThemeDetail.tsx";
+import { About } from "./shared/pages/About.tsx";
+import { matchesSearch } from "../lib/search.ts";
+import { recommendQuestions, categoryPage } from "./toi/lib/recommendations.ts";
+import { Directory } from "./shared/pages/Directory.tsx";
+import { ThemeList } from "../components/ThemeList.tsx";
+import type { Book, SiteData, Theme } from "../lib/model.ts";
 
 test("Toi retains the original share image at the new canonical domain", () => {
   const html = renderToStaticMarkup(
@@ -95,13 +114,6 @@ test("purchase destination and visible card audit ignores duplicate links and me
   );
   expect(visibleSelectionCards(html)[0]).not.toContain("見えない理由");
 });
-
-import { BookCard } from "../components/BookCard.tsx";
-import { ThemeCard } from "../components/ThemeCard.tsx";
-import { Filter } from "../components/Filter.tsx";
-import { ThemeDetail } from "../sites/nayami/ThemeDetail.tsx";
-import { Questions } from "../sites/toi/Questions.tsx";
-import type { Book, SiteData, Theme } from "../lib/model.ts";
 
 const sampleBook: Book = {
   id: "book",
@@ -193,8 +205,6 @@ test("Toi retains the category entry and a distinct search-results list", () => 
   expect(html).toContain("data-search-results");
 });
 
-import { Header } from "../components/Header.tsx";
-import { Footer } from "../components/Footer.tsx";
 test("Toi masthead keeps two primary destinations and brand mark, without favorites", () => {
   const h = renderToStaticMarkup(<Header site="toi" />);
   expect(h).toContain('aria-label="問いを探す"');
@@ -227,9 +237,6 @@ test("shared footer uses a plain series heading and opens sister sites in separa
   }
 });
 
-import { Home as ToiHome } from "../sites/toi/Home.tsx";
-import { Home as EhonHome } from "../sites/ehon/Home.tsx";
-import { Home as NayamiHome } from "../sites/nayami/Home.tsx";
 test("Ehon home offers theme discovery before filtering", () => {
   const h = renderToStaticMarkup(<EhonHome data={siteFixture("ehon")} />);
   expect(h).toContain('aria-label="たとえば、こんなテーマ"');
@@ -270,7 +277,6 @@ test("single-goal worries do not present a redundant choice; book lists respect 
   expect(visibleSelectionCards(html)).toHaveLength(3);
 });
 
-import { Purchase } from "../components/Purchase.tsx";
 test("purchase actions avoid a competing external destination when Amazon is available", () => {
   const html = renderToStaticMarkup(
     <Purchase
@@ -289,13 +295,6 @@ test("every site uses the same charcoal footer component", () => {
     expect(renderToStaticMarkup(<Footer site={site} />)).toContain('class="site-footer"');
   }
 });
-
-import { Books } from "../sites/shared/Books.tsx";
-import { BookDetail } from "../sites/shared/BookDetail.tsx";
-import { ThemeDetail as SharedThemeDetail } from "../sites/shared/ThemeDetail.tsx";
-import { About } from "../sites/shared/About.tsx";
-import { matchesSearch } from "../lib/search.ts";
-import { recommendQuestions, categoryPage } from "../sites/toi/lib/recommendations.ts";
 
 test("search restores Japanese kana equivalence and independent multi-word matching", () => {
   expect(matchesSearch("カタカナ 時間、暮らしと本", "かたかな 暮らし")).toBe(true);
@@ -382,8 +381,6 @@ test("worry book lookup identifies the correct reading goal; Ehon metadata is no
   expect(renderToStaticMarkup(<About data={nayami} />)).toContain("専門家、公的な相談先");
 });
 
-import { Directory } from "../sites/shared/Directory.tsx";
-import { ThemeList } from "../components/ThemeList.tsx";
 test("directory search uses a plain label and fixed categories do not duplicate category choices", () => {
   const html = renderToStaticMarkup(
     <Directory title="著者" items={[{ label: "桑木野幸司", href: "/authors/author/" }]} />,
@@ -397,4 +394,26 @@ test("directory search uses a plain label and fixed categories do not duplicate 
   expect(list).toContain('data-filter-value="rest"');
   expect(list).not.toContain('data-filter-value="other"');
   expect(list).toContain("card-link-action editorial-link");
+});
+
+test("each actual site has its own canonical domain and the same base assets", () => {
+  for (const [site, host] of [
+    ["apex", "3satsu.com"],
+    ["toi", "toi.3satsu.com"],
+    ["ehon", "ehon.3satsu.com"],
+    ["nayami", "nayami.3satsu.com"],
+  ] as const) {
+    const html = renderToStaticMarkup(
+      <Layout site={site} path="/" indexable>
+        <h1>本番</h1>
+      </Layout>,
+    );
+    expect(html).toContain('rel="canonical" href="https://' + host + '/"');
+    expect(html).toContain('property="og:url" content="https://' + host + '/"');
+    expect(html).toContain('href="/favicon.png"');
+    expect(html).toContain('href="/style.css"');
+    expect(html).toContain('src="/mast-scroll.js"');
+    expect(html).toContain('src="/ui.js"');
+    expect(html).not.toContain("workers.dev");
+  }
 });

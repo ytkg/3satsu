@@ -1,6 +1,6 @@
-import { siteKeys } from "../config.ts";
-import { SiteCard } from "./components/SiteCard.tsx";
-import { heading } from "../../components/styles.ts";
+import { siteKeys } from "../../config.ts";
+import { SiteCard } from "../components/SiteCard.tsx";
+import { heading } from "../../../components/styles.ts";
 
 export function Home({ counts }: { counts: Record<string, { themes: number; books: number }> }) {
   return (

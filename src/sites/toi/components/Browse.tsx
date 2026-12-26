@@ -1,5 +1,6 @@
-import type { SiteData } from "../../../lib/model.ts";
 import { sectionHeading } from "../../../components/styles.ts";
+import type { SiteData } from "../../../lib/model.ts";
+
 export function Browse({ data }: { data: SiteData }) {
   const moods = [
     ["rest", "少し休みたい", "何もしない時間を考える"],

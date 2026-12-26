@@ -1,10 +1,10 @@
-import { siteInfo, type SiteKey } from "../lib/model.ts";
 import type { ReactNode } from "react";
-import type { LegacyMetadata } from "../../scripts/legacy-metadata.ts";
+import { siteInfo, type SiteKey } from "../sites/config.ts";
 import { shell } from "./styles.ts";
 import { Footer } from "./Footer.tsx";
 import { Header } from "./Header.tsx";
 import { JSONLD } from "./JSONLD.tsx";
+import type { LegacyMetadata } from "../lib/metadata.ts";
 
 export function Layout({
   site,

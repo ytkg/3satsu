@@ -1,3 +1,5 @@
+import type { LegacyMetadata } from "../src/lib/metadata.ts";
+
 // The three source repositories emit generated HTML with quoted attributes.
 function decode(s: string) {
   return s.replace(/&(?:amp|lt|gt|quot|apos|#\d+|#x[\da-fA-F]+);/g, (entity) => {
@@ -9,7 +11,7 @@ function decode(s: string) {
     return { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" }[key] ?? entity;
   });
 }
-export function legacyMetadata(html: string) {
+export function legacyMetadata(html: string): LegacyMetadata {
   const head = html.split(/<\/head>/i, 1)[0];
   const meta: Record<string, string> = {};
   for (const match of head.matchAll(/<meta\s+([^>]+)>/gi)) {
@@ -30,7 +32,6 @@ export function legacyMetadata(html: string) {
     themeColor: meta["theme-color"],
   };
 }
-export type LegacyMetadata = ReturnType<typeof legacyMetadata>;
 
 // Carry the already published structured data across the move, including nested graphs.
 export function legacyStructuredData(html: string, from?: string, to?: string): unknown[] {

@@ -1,6 +1,6 @@
 import { test, expect } from "vitest";
 import { adaptBook, amazonForIsbn } from "./model.ts";
-import type { Edition } from "../../scripts/snapshot-types.ts";
+import type { Edition } from "./snapshot.ts";
 
 const isbn = "9784005010110";
 const base: Edition = {

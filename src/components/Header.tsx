@@ -1,4 +1,4 @@
-import { siteInfo, type SiteKey } from "../lib/model.ts";
+import { siteInfo, type SiteKey } from "../sites/config.ts";
 import { shell } from "./styles.ts";
 
 export function Header({ site }: { site: SiteKey }) {

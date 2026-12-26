@@ -1,4 +1,5 @@
 import type { SiteConfig } from "../types.ts";
+
 export const config: SiteConfig = {
   enabled: true,
   name: "3冊。",

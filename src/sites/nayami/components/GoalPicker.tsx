@@ -1,5 +1,6 @@
-import type { Theme } from "../../../lib/model.ts";
 import { GoalChoice } from "./GoalChoice.tsx";
+import type { Theme } from "../../../lib/model.ts";
+
 export function GoalPicker({ theme }: { theme: Theme }) {
   if (theme.sets.length <= 1) return null;
   return (

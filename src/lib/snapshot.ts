@@ -129,3 +129,41 @@ export interface MetadataConflict {
   site: SiteId;
   legacyId: string;
 }
+
+interface SnapshotSite {
+  bookIdMap: Record<string, string>;
+  legacyOrigin: string;
+  route: string;
+  selectionReview: unknown;
+}
+export interface Snapshot {
+  schemaVersion: number;
+  books: Record<string, Edition>;
+  conflicts: MetadataConflict[];
+  sites: {
+    toi: SnapshotSite & {
+      groups: (Omit<ToiGroup, "questions"> & {
+        id: string;
+        title: string;
+        questions: (ToiQuestion & { path: string; selection: Selection[] | null })[];
+      })[];
+      tags: unknown;
+      recent: unknown;
+    };
+    ehon: SnapshotSite & {
+      collections: (EhonCollection & { path: string; selection: Selection[] })[];
+      coverPolicy: unknown;
+    };
+    nayami: SnapshotSite & {
+      themes: (NayamiTheme & {
+        path: string;
+        publishedGoals: Goal[];
+        selections: Record<string, Selection[]>;
+      })[];
+      publication: Publication[];
+      introductions: Record<string, string>;
+      coverPolicy: unknown;
+      reviewedSelections: unknown;
+    };
+  };
+}

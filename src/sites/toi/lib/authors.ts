@@ -1,5 +1,6 @@
 import { createHash } from "node:crypto";
 import type { Book } from "../../../lib/model.ts";
+
 const coCredits = new Map([
   ["向坂くじら・柳原浩紀", ["向坂くじら", "柳原浩紀"]],
   ["山下玲子・有馬明恵", ["山下玲子", "有馬明恵"]],

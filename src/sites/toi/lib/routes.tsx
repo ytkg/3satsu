@@ -1,13 +1,14 @@
 import assert from "node:assert/strict";
-import type { Book } from "../../../lib/model.ts";
-import type { SiteRouteContext } from "../../types.ts";
-import { Books } from "../../shared/Books.tsx";
-import { Directory } from "../../shared/Directory.tsx";
-import { Questions } from "../Questions.tsx";
+import { Books } from "../../shared/pages/Books.tsx";
+import { Directory } from "../../shared/pages/Directory.tsx";
+import { Questions } from "../pages/Questions.tsx";
 import { ThemeList } from "../../../components/ThemeList.tsx";
 import { heading, sectionHeading } from "../../../components/styles.ts";
 import { Breadcrumb } from "../../../components/Breadcrumb.tsx";
 import { authorsOf } from "./authors.ts";
+import type { Book } from "../../../lib/model.ts";
+import type { SiteRouteContext } from "../../types.ts";
+
 export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteRouteContext) {
   writePage(
     "/questions/",

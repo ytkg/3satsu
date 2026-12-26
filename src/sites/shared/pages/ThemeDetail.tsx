@@ -1,10 +1,10 @@
-import { siteInfo, goals, type SiteData, type Theme } from "../../lib/model.ts";
-import { heading, sectionHeading, link } from "../../components/styles.ts";
-import { BookCard } from "../../components/BookCard.tsx";
 import type { ReactNode } from "react";
-import { Breadcrumb } from "../../components/Breadcrumb.tsx";
-import { recommendQuestions } from "../toi/lib/recommendations.ts";
-import { ThemeCard } from "../../components/ThemeCard.tsx";
+import { goals, type SiteData, type Theme } from "../../../lib/model.ts";
+import { siteInfo } from "../../config.ts";
+import { heading, sectionHeading, link } from "../../../components/styles.ts";
+import { BookCard } from "../../../components/BookCard.tsx";
+import { Breadcrumb } from "../../../components/Breadcrumb.tsx";
+import { ThemeCard } from "../../../components/ThemeCard.tsx";
 
 export function ThemeDetail({
   data,
@@ -17,16 +17,15 @@ export function ThemeDetail({
 }) {
   const config = siteInfo[data.site];
   const related =
-    data.site === "toi"
-      ? recommendQuestions(data, theme)
-      : data.themes
-          .filter(
-            (t) =>
-              t.id !== theme.id &&
-              (t.category === theme.category ||
-                (data.site === "ehon" && t.ages?.some((age) => theme.ages?.includes(age)))),
-          )
-          .slice(0, 3);
+    config.recommendThemes?.(data, theme) ??
+    data.themes
+      .filter(
+        (t) =>
+          t.id !== theme.id &&
+          (t.category === theme.category ||
+            (data.site === "ehon" && t.ages?.some((age) => theme.ages?.includes(age)))),
+      )
+      .slice(0, 3);
   return (
     <div className="reading-column">
       {data.site === "toi" ? (

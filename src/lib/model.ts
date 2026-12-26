@@ -1,8 +1,6 @@
-import type { importSnapshots } from "../../scripts/import-snapshots.ts";
-import type { Edition, Selection, SiteId, SourceRecord } from "../../scripts/snapshot-types.ts";
+import type { Edition, Selection, SiteId, SourceRecord, Snapshot } from "./snapshot.ts";
 
-export type Snapshot = ReturnType<typeof importSnapshots>;
-export { siteInfo, siteKeys, type SiteKey } from "../sites/config.ts";
+export type { Snapshot } from "./snapshot.ts";
 export const goals: Record<string, string> = {
   change: "状況を変えたい",
   understand: "気持ちを整理したい",

@@ -16,8 +16,7 @@
     "src/**/*.ts",
     "src/**/*.tsx",
     "scripts/**/*.ts",
-    "build.tsx",
-    "check.test.ts",
+    "scripts/**/*.tsx",
     "vite.config.ts"
   ]
 }

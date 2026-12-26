@@ -1,4 +1,4 @@
-import { siteInfo, siteKeys, type SiteKey } from "../lib/model.ts";
+import { siteInfo, siteKeys, type SiteKey } from "../sites/config.ts";
 import { shell, link } from "./styles.ts";
 
 export function Footer({ site }: { site: SiteKey }) {

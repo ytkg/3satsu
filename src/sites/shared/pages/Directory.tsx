@@ -1,7 +1,7 @@
-import { SearchClear } from "../../components/SearchClear.tsx";
-import { ListFeedback } from "../../components/ListFeedback.tsx";
-import { SearchInput } from "../../components/SearchInput.tsx";
-import { heading } from "../../components/styles.ts";
+import { SearchClear } from "../../../components/SearchClear.tsx";
+import { ListFeedback } from "../../../components/ListFeedback.tsx";
+import { SearchInput } from "../../../components/SearchInput.tsx";
+import { heading } from "../../../components/styles.ts";
 
 export function Directory({
   title,

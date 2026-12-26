@@ -17,10 +17,11 @@ import type {
   Publication,
   Selection,
   SelectionInput,
+  Snapshot,
   SiteId,
   ToiGroup,
   ToiSelections,
-} from "./snapshot-types.ts";
+} from "../src/lib/snapshot.ts";
 
 export function isbn13(value: unknown) {
   const isbn = String(value ?? "").replace(/[\s-]/gu, "");
@@ -38,7 +39,7 @@ const normalizeText = (v: unknown) =>
   typeof v === "string" ? v.normalize("NFKC").replace(/\s+/gu, "").trim() : v;
 const compare = (a: unknown, b: unknown) => normalizeText(a) === normalizeText(b);
 
-export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>) {
+export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>): Snapshot {
   const books: Record<string, Edition> = {};
   const conflicts: MetadataConflict[] = [];
   function add(
@@ -204,10 +205,7 @@ export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>) {
     conflicts,
   };
 }
-export function assertSnapshotMatchesSources(
-  snapshot: ReturnType<typeof importSnapshots>,
-  roots: Record<SiteId, string>,
-) {
+export function assertSnapshotMatchesSources(snapshot: Snapshot, roots: Record<SiteId, string>) {
   assert.deepEqual(
     snapshot,
     importSnapshots(roots),

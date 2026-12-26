@@ -9,8 +9,7 @@ export default defineConfig({
     rolldownOptions: {
       input: {
         "mast-scroll": "src/lib/mast-scroll.ts",
-        style: "src/style.css",
-        "staging-style": "src/staging/style.css",
+        "staging-style": "src/style.css",
         "staging-ui": "src/lib/ui.ts",
         "staging-nayami": "src/sites/nayami/lib/ui.ts",
       },
@@ -21,7 +20,7 @@ export default defineConfig({
     },
   },
   test: {
-    include: ["check.test.ts", "scripts/**/*.test.ts", "src/**/*.test.ts", "src/**/*.test.tsx"],
+    include: ["scripts/**/*.test.ts", "src/**/*.test.ts", "src/**/*.test.tsx"],
     environment: "node",
   },
 });
