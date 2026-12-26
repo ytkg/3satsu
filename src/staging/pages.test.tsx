@@ -352,7 +352,8 @@ test("worry book lookup identifies the correct reading goal; Ehon metadata is no
   nayami.themes[0].sets[0].picks = picks.map((p) => ({ ...p, legacyId: another.id }));
   const lookup = renderToStaticMarkup(<BookDetail data={nayami} book={sampleBook} />);
   expect(lookup).toContain('href="/themes/a/#rest"');
-  expect(lookup).toContain("少し休みたい");
+  expect(lookup).not.toContain("少し休みたい");
+  expect(lookup).not.toContain("ui-chip");
   expect(lookup).not.toContain('href="/themes/a/#change"');
   const ehon = siteFixture("ehon");
   const special = {

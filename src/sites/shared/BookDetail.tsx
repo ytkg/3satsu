@@ -1,4 +1,4 @@
-import { siteInfo, goals, type SiteData, type Book } from "../../lib/model.ts";
+import { siteInfo, type SiteData, type Book } from "../../lib/model.ts";
 import { heading, sectionHeading, link } from "../../components/styles.ts";
 import { BookMeta } from "../../components/BookMeta.tsx";
 import { Cover } from "../../components/Cover.tsx";
@@ -146,15 +146,7 @@ export function BookDetail({
                       {excerpt}
                       {excerpt.length < reason.length ? "…" : ""}
                     </p>
-                  ) : (
-                    <div className="flex flex-wrap gap-2 mt-2">
-                      {sets.map((set) => (
-                        <a key={set.goal} className="ui-chip" href={t.path + "#" + set.goal}>
-                          {goals[set.goal!]}
-                        </a>
-                      ))}
-                    </div>
-                  )}
+                  ) : null}
                 </li>
               );
             })}
