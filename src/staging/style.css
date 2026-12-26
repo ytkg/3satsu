@@ -12,21 +12,28 @@
 }
 :root {
   --paper: #faf8f2;
-  --ink: #282522;
+  --ink: #22211e;
+  --muted: #5c5852;
+  --display-font: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+  --display-weight: 500;
   --accent: #8e352b;
   --line: #ded6cd;
   --panel: #fffdf7;
 }
 body.site-ehon {
   --paper: #fff9ec;
-  --ink: #254c42;
+  --ink: #29443d;
+  --muted: #59665d;
+  --display-font: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  --display-weight: 600;
   --accent: #285d50;
   --line: #ded5c0;
   --panel: #fffdf7;
 }
 body.site-nayami {
   --paper: #f8f7f4;
-  --ink: #242424;
+  --ink: #20201f;
+  --muted: #67635e;
   --accent: #242424;
   --line: #d7d5d1;
   --panel: #fff;
@@ -42,14 +49,197 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  font-family: system-ui, -apple-system, "Hiragino Sans", sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+  font-weight: 400;
   background: var(--paper);
   color: var(--ink);
 }
-.site-nayami h1,
-.site-nayami h2 {
-  font-family: Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif;
+/* The typography follows an editorial scale, not a marketing landing page. */
+.page-title,
+.section-title,
+.item-title,
+.site-brand {
+  font-family: var(--display-font);
+  font-weight: var(--display-weight);
+  letter-spacing: 0.015em;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
 }
+.page-title {
+  font-size: clamp(1.65rem, 3vw, 2.125rem);
+}
+.section-title {
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+}
+.item-title {
+  font-size: 1.125rem;
+}
+.book-title {
+  font-size: 1.17rem;
+  line-height: 1.55;
+}
+.hero-title {
+  font-size: clamp(1.9rem, 4vw, 2.65rem);
+  line-height: 1.5;
+}
+.apex-title {
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+}
+.lead-title {
+  font-size: clamp(1.65rem, 3vw, 2rem);
+}
+.editorial-copy {
+  font-size: 0.96rem;
+  line-height: 1.85;
+}
+.editorial-meta {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.65;
+}
+.editorial-kicker {
+  color: var(--accent);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  font-weight: 500;
+}
+.editorial-title {
+  font-family: var(--display-font);
+  font-size: 1.06rem;
+  font-weight: var(--display-weight);
+  line-height: 1.6;
+}
+.editorial-link {
+  text-underline-offset: 0.22em;
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+}
+.editorial-link:hover {
+  text-decoration-color: var(--accent);
+}
+.editorial-lead {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0 24px;
+}
+.editorial-list {
+  border-top: 1px solid var(--line);
+}
+.editorial-row {
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+}
+.editorial-row:hover .editorial-title,
+.editorial-row:hover .item-title {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+.editorial-group {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.editorial-heading {
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0 18px;
+}
+.reading-column {
+  width: min(100%, 960px);
+  margin-inline: auto;
+}
+.feature-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+.feature-art {
+  width: 100%;
+  height: 84px;
+  object-fit: contain;
+}
+.apex-entry {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 24px;
+  gap: 16px;
+  align-items: center;
+  padding-block: 24px;
+}
+.apex-name {
+  font-size: 1.35rem;
+  color: var(--ink);
+}
+.apex-arrow {
+  color: var(--accent);
+  font-size: 1.25rem;
+  text-align: right;
+}
+.filter-panel {
+  border-block: 1px solid var(--line);
+  padding: 16px 0;
+}
+.site-mast-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 18px;
+  padding-block: 12px;
+  min-height: 64px;
+}
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 1.13rem;
+  white-space: nowrap;
+}
+.site-brand img {
+  flex: none;
+}
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 0.81rem;
+  font-weight: 500;
+}
+.site-nav a {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+@media (min-width: 640px) {
+  .editorial-row {
+    padding-block: 18px;
+  }
+  .editorial-list.sm\:grid-cols-2 {
+    column-gap: 28px;
+  }
+  .editorial-lead {
+    padding-block: 30px;
+  }
+  .feature-row {
+    grid-template-columns: 148px minmax(0, 1fr);
+    gap: 24px;
+  }
+  .feature-art {
+    height: 110px;
+  }
+  .apex-entry {
+    grid-template-columns: 54px minmax(0, 1fr) 32px;
+    padding-block: 30px;
+  }
+  .site-brand {
+    font-size: 1.3rem;
+  }
+  .site-nav {
+    font-size: 0.88rem;
+  }
+}
+
 .mast {
   position: sticky;
   top: 0;
@@ -79,11 +269,11 @@ select:focus-visible {
 }
 /* Shared component tokens. Site themes only change color and typography. */
 :root {
-  --ui-radius: 8px;
-  --ui-control-radius: 8px;
-  --ui-cover-radius: 4px;
-  --ui-padding: 16px;
-  --ui-spacious-padding: 24px;
+  --ui-radius: 4px;
+  --ui-control-radius: 4px;
+  --ui-cover-radius: 2px;
+  --ui-padding: 14px;
+  --ui-spacious-padding: 20px;
 }
 .ui-card {
   border: 1px solid var(--line);
@@ -112,8 +302,9 @@ select:focus-visible {
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  padding: 10px 18px;
-  font-weight: 600;
+  padding: 9px 16px;
+  font-weight: 500;
+  font-size: 0.88rem;
   cursor: pointer;
 }
 .ui-primary {
@@ -130,7 +321,7 @@ select:focus-visible {
   align-items: center;
   gap: 5px;
   min-height: 32px;
-  padding: 5px 10px;
+  padding: 4px 9px;
   font-size: 0.8125rem;
 }
 button.ui-chip {
@@ -149,7 +340,7 @@ button.ui-chip {
 }
 .cover-frame {
   border-radius: var(--ui-cover-radius);
-  background: color-mix(in srgb, var(--line) 45%, var(--paper));
+  background: color-mix(in srgb, var(--line) 20%, var(--paper));
 }
 @media (min-width: 640px) {
   :root {
@@ -196,6 +387,7 @@ button.ui-chip {
 }
 .goal-choice {
   width: 100%;
+  padding: 10px 14px;
   cursor: pointer;
 }
 .goal-choice[aria-pressed="true"] {
@@ -211,5 +403,40 @@ button.ui-chip {
   cursor: default;
 }
 .theme-card [data-goal-preview] .cover-frame {
-  background: color-mix(in srgb, var(--panel) 60%, white);
+  background: color-mix(in srgb, var(--panel) 35%, white);
+}
+.selection-card {
+  background: var(--panel);
+}
+.selection-card .cover-frame {
+  max-width: 100%;
+}
+.goal-choice strong {
+  font-weight: 500;
+}
+.goal-choice {
+  line-height: 1.5;
+}
+
+.favorite-action {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-inline-start: auto;
+  background: transparent;
+  color: var(--accent);
+  border: 0;
+  cursor: pointer;
+}
+.favorite-action[aria-pressed="true"] {
+  background: transparent;
+  color: var(--accent);
+}
+.favorite-action[aria-pressed="true"] path {
+  fill: currentColor;
+}
+.favorite-action:hover {
+  opacity: 0.8;
 }

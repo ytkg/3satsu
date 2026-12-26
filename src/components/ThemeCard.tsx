@@ -22,7 +22,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
         data-theme-path={theme.path}
       >
         <div className="flex items-center justify-between gap-2">
-          <p className="text-xs font-semibold tracking-wide text-accent">
+          <p className="editorial-kicker">
             {theme.topic ?? [theme.category, theme.subcategory].filter(Boolean).join(" / ")}
           </p>
           {config.themeIcons && theme.icon && (
@@ -34,7 +34,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
             />
           )}
         </div>
-        <h3 className="font-bold text-lg leading-snug mt-2">{theme.title}</h3>
+        <h3 className="item-title mt-2">{theme.title}</h3>
         {theme.ages && (
           <div className="flex flex-wrap gap-1 mt-2">
             {theme.ages.map((a) => (
@@ -60,7 +60,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
                 return (
                   <div key={b.id} className="min-w-0">
                     <Cover book={b} small />
-                    <p className="mt-1 text-xs font-semibold line-clamp-2">{b.title}</p>
+                    <p className="mt-1 text-xs font-medium line-clamp-2">{b.title}</p>
                     <p className="mt-0.5 text-[10px] opacity-70 line-clamp-2">
                       {b.author}／{b.publisher}
                     </p>
@@ -69,7 +69,7 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
               })}
             </div>
           ))}
-        <p className="mt-4 text-sm font-semibold text-accent">{config.themeAction} →</p>
+        <p className="mt-3 text-sm font-medium text-accent">{config.themeAction} →</p>
       </a>
     </article>
   );

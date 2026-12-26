@@ -6,12 +6,19 @@ export function Features() {
     <>
       <section className="mt-10">
         <h2 className={sectionHeading + " mb-4"}>特集</h2>
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="editorial-list grid">
           {features.map((f) => (
-            <a className="ui-card block hover:underline" key={f.id} href={"/features/#" + f.id}>
-              <img src={f.art} alt="" loading="lazy" className="w-full h-32 object-contain mb-4" />
-              <h3 className="text-lg font-semibold">{f.title}</h3>
-              <p className="text-sm mt-2 leading-relaxed">{f.text}</p>
+            <a
+              className="editorial-row feature-row"
+              key={f.id}
+              href={"/features/#" + f.id}
+              aria-label={f.title}
+            >
+              <img src={f.art} alt="" loading="lazy" className="feature-art" />
+              <div>
+                <h3 className="item-title">{f.title}</h3>
+                <p className="text-sm mt-2 editorial-copy">{f.text}</p>
+              </div>
             </a>
           ))}
         </div>

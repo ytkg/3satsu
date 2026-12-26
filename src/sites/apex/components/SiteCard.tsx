@@ -1,19 +1,23 @@
 import { siteInfo } from "../../config.ts";
 import type { SiteId } from "../../../../scripts/snapshot-types.ts";
 export function SiteCard({ s, counts }: { s: SiteId; counts: { themes: number; books: number } }) {
+  const info = siteInfo[s];
   return (
     <a
-      href={"https://" + siteInfo[s].host + "/"}
-      className={"apex-card apex-" + s + " ui-card ui-card-spacious hover:underline"}
+      href={"https://" + info.host + "/"}
+      className={"apex-card apex-" + s + " editorial-row apex-entry"}
     >
-      <img src={"/icons/" + s + ".png"} alt="" width="48" height="48" className="mb-4" />
-      <p className="text-xs tracking-wide opacity-70">{siteInfo[s].label}</p>
-      <h2 className="mt-3 text-2xl font-bold">{siteInfo[s].name}</h2>
-      <p className="mt-4 leading-relaxed">{siteInfo[s].description}</p>
-      <p className="mt-6 text-xs opacity-70">
-        {counts.themes}テーマ・{counts.books}冊
-      </p>
-      <p className="mt-4 font-bold text-accent">探す →</p>
+      <img src={"/icons/" + s + ".png"} alt="" width="48" height="48" className="apex-icon" />
+      <div>
+        <h2 className="item-title apex-name">{info.name}</h2>
+        <p className="editorial-copy mt-1">{info.description}</p>
+        <p className="editorial-meta mt-1">
+          {counts.themes}テーマ・{counts.books}冊
+        </p>
+      </div>
+      <span aria-hidden="true" className="apex-arrow">
+        →
+      </span>
     </a>
   );
 }

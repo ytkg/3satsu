@@ -9,11 +9,11 @@ export function RecentQuestions({ data }: { data: SiteData }) {
     <>
       <section className="mt-8">
         <h2 className={sectionHeading + " mb-4"}>新着の問い</h2>
-        <ul className="grid gap-3 sm:grid-cols-2">
+        <ul className="editorial-list grid sm:grid-cols-2">
           {recent.map((t) => (
             <li key={t.id}>
-              <a href={t.path} className="ui-card block hover:underline h-full">
-                <span className="text-xs opacity-70 block mb-2">
+              <a href={t.path} className="editorial-row block h-full">
+                <span className="editorial-meta block mb-1">
                   {t.category}　
                   {data.recent?.dates[t.id] && (
                     <time dateTime={data.recent.dates[t.id]}>
@@ -21,7 +21,7 @@ export function RecentQuestions({ data }: { data: SiteData }) {
                     </time>
                   )}
                 </span>
-                <strong>{t.title}</strong>
+                <span className="editorial-title">{t.title}</span>
               </a>
             </li>
           ))}

@@ -19,8 +19,8 @@ export function Browse({ data }: { data: SiteData }) {
           探す
         </h2>
         <div className="grid gap-4 md:grid-cols-2">
-          <div className="ui-card">
-            <h3 className="font-bold mb-3">一覧</h3>
+          <div className="editorial-group">
+            <h3 className="item-title mb-3">一覧</h3>
             <ul className="divide-y divide-line">
               {[
                 ["問いを探す", "/questions/", "言葉・カテゴリー"],
@@ -31,22 +31,22 @@ export function Browse({ data }: { data: SiteData }) {
               ].map(([name, href, desc]) => (
                 <li key={href}>
                   <a href={href} className="block py-3 hover:underline">
-                    <strong>{name}</strong>
+                    <span className="font-medium">{name}</span>
                     <span className="block text-xs opacity-70">{desc}</span>
                   </a>
                 </li>
               ))}
             </ul>
           </div>
-          <div className="ui-card">
-            <h3 className="font-bold mb-3">今の気分</h3>
+          <div className="editorial-group">
+            <h3 className="item-title mb-3">今の気分</h3>
             <ul className="divide-y divide-line">
               {moods
                 .filter(([id]) => data.themes.some((t) => t.tags?.includes(id)))
                 .map(([id, name, desc]) => (
                   <li key={id}>
                     <a href={"/tags/questions/" + id + "/"} className="block py-3 hover:underline">
-                      <strong>{name}</strong>
+                      <span className="font-medium">{name}</span>
                       <span className="block text-xs opacity-70">{desc}</span>
                     </a>
                   </li>

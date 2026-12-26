@@ -1,7 +1,13 @@
 import { type Book } from "../lib/model.ts";
 import { link, button } from "./styles.ts";
 
-export function Purchase({ book }: { book: Book }) {
+export function Purchase({
+  book,
+  showDisclosure = true,
+}: {
+  book: Book;
+  showDisclosure?: boolean;
+}) {
   return (
     <div className="mt-4 flex flex-col items-start gap-2">
       {book.amazon && (
@@ -20,8 +26,8 @@ export function Purchase({ book }: { book: Book }) {
           : "出版社で詳細を見る"}{" "}
         ↗
       </a>
-      {book.amazon && (
-        <p className="text-xs opacity-65">
+      {book.amazon && showDisclosure && (
+        <p className="editorial-meta">
           Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。
         </p>
       )}

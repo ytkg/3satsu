@@ -23,7 +23,7 @@ export function ThemeList({
     <section id="find" className="mt-10" data-filter-root>
       {title && <h2 className={sectionHeading + " mb-4"}>{title}</h2>}
       {config.filterIntro && <p className="mb-4 opacity-80">{config.filterIntro}</p>}
-      <div className={"ui-card grid gap-4 " + config.filterGrid}>
+      <div className={"filter-panel grid gap-4 " + config.filterGrid}>
         {config.searchFirst && search}
         {config.ageFilter && (
           <Filter

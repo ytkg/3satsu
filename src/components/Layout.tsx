@@ -98,10 +98,7 @@ export function Layout({
           本文へ
         </a>
         <Header site={site} />
-        <main id="main" className={shell + " py-8 sm:py-12"}>
-          <p className="mb-5 text-xs tracking-wide opacity-60">
-            統合版プレビュー・本番サイトではありません
-          </p>
+        <main id="main" className={shell + " py-6 sm:py-10"}>
           {children}
         </main>
         <Footer site={site} />

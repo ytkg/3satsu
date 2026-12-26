@@ -19,7 +19,7 @@ export function BookDetail({
     t.sets.some((s) => s.picks.some((p) => p.legacyId === book.id)),
   );
   return (
-    <>
+    <div className="reading-column">
       <a className={link + " text-sm"} href="/books/">
         ← 本の一覧
       </a>
@@ -41,7 +41,6 @@ export function BookDetail({
             )}
         </div>
         <div>
-          <p className="text-accent text-sm font-semibold">BOOK</p>
           <h1 className={heading + " mt-2"}>{book.title}</h1>
           <p className="mt-3">
             {book.author} ／ {book.publisher}
@@ -94,6 +93,6 @@ export function BookDetail({
           ))}
         </div>
       </section>
-    </>
+    </div>
   );
 }

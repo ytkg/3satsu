@@ -1,16 +1,15 @@
 import { siteKeys } from "../config.ts";
 import { SiteCard } from "./components/SiteCard.tsx";
-import { link } from "../../components/styles.ts";
+import { heading, link } from "../../components/styles.ts";
 
 export function Home({ counts }: { counts: Record<string, { themes: number; books: number }> }) {
   return (
     <>
-      <section className="py-6 sm:py-12 max-w-3xl">
-        <p className="text-accent font-semibold tracking-widest text-xs">FIND YOUR THREE</p>
-        <h1 className="mt-4 text-3xl sm:text-5xl font-bold leading-tight">
+      <section className="py-4 sm:py-9 max-w-3xl">
+        <h1 className={heading + " apex-title"}>
           今日のあなたに、<span className="whitespace-nowrap">3冊。</span>
         </h1>
-        <p className="mt-5 text-lg leading-relaxed">
+        <p className="mt-4 editorial-copy">
           何を読もうか迷ったら。気になる入り口から、本との出会いを。
         </p>
       </section>
@@ -26,7 +25,7 @@ export function Home({ counts }: { counts: Record<string, { themes: number; book
           </a>
         </p>
       )}
-      <div className="grid gap-5 md:grid-cols-3">
+      <div className="editorial-list grid">
         {siteKeys.map((s) => (
           <SiteCard key={s} s={s} counts={counts[s]} />
         ))}

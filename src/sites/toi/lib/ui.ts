@@ -4,7 +4,11 @@ function syncFavorites() {
   document.querySelectorAll<HTMLButtonElement>("[data-favorite]").forEach((b) => {
     const active = favorites.includes(b.dataset.favorite ?? "");
     b.setAttribute("aria-pressed", String(active));
-    b.textContent = active ? "♥ 読みたい本に保存済み" : "♡ 読みたい本";
+    const label = active ? "読みたい本から削除" : "読みたい本に追加";
+    b.setAttribute("aria-label", label);
+    b.title = label;
+    const text = b.querySelector("[data-favorite-label]");
+    if (text) text.textContent = label;
   });
   document.querySelectorAll<HTMLElement>("[data-favorite-item]").forEach((e) => {
     e.hidden = !favorites.includes(e.dataset.favoriteItem ?? "");

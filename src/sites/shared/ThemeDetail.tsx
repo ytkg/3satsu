@@ -18,14 +18,17 @@ export function ThemeDetail({
     .filter((t) => t.id !== theme.id && t.category === theme.category)
     .slice(0, 3);
   return (
-    <>
+    <div className="reading-column">
       <a className={link + " text-sm"} href={config.themeBack.href}>
         ← {config.themeBack.label}
       </a>
-      <section className="ui-card ui-card-spacious mt-4 mb-8" data-tone={theme.tone}>
+      <section
+        className={(theme.tone ? "ui-card ui-card-spacious" : "editorial-heading") + " mt-4 mb-6"}
+        data-tone={theme.tone}
+      >
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-sm font-semibold text-accent">
+            <p className="editorial-kicker">
               {theme.topic ?? [theme.category, theme.subcategory].filter(Boolean).join(" / ")}
             </p>
             <h1 className={heading + " mt-3"}>{theme.title}</h1>
@@ -51,6 +54,11 @@ export function ThemeDetail({
         )}
       </section>
       {goalPicker}
+      {theme.sets.some((s) => s.picks.some((p) => data.bookById.get(p.legacyId)?.amazon)) && (
+        <p className="editorial-meta mt-3">
+          Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。
+        </p>
+      )}
       {theme.sets.map((s, i) => (
         <section
           key={s.goal ?? i}
@@ -62,13 +70,12 @@ export function ThemeDetail({
             {s.goal ? goals[s.goal] + "ときの3冊" : "選んだ3冊"}
           </h2>
           <div className="grid gap-4">
-            {s.picks.map((p, i) => (
+            {s.picks.map((p) => (
               <BookCard
                 key={p.legacyId}
                 data={data}
                 book={data.bookById.get(p.legacyId)!}
                 pick={p}
-                index={i}
               />
             ))}
           </div>
@@ -84,6 +91,6 @@ export function ThemeDetail({
           </div>
         </section>
       )}
-    </>
+    </div>
   );
 }

@@ -7,25 +7,25 @@ export function IllustratedHero({
   action,
   caption,
 }: {
-  label: string;
+  label?: string;
   title: ReactNode;
   description: ReactNode;
   action: string;
   caption?: string;
 }) {
   return (
-    <section className="grid gap-8 md:grid-cols-2 items-center pb-8 border-b border-line">
+    <section className="illustrated-hero grid gap-5 md:grid-cols-2 md:gap-12 items-center pb-7 border-b border-line">
       <div>
-        <p className="text-xs font-semibold tracking-widest text-accent">{label}</p>
-        <h1 className={heading + " mt-4 leading-relaxed"}>{title}</h1>
-        <p className="mt-5 leading-relaxed">{description}</p>
+        {label && <p className="editorial-kicker">{label}</p>}
+        <h1 className={heading + " hero-title mt-3"}>{title}</h1>
+        <p className="mt-4 editorial-copy">{description}</p>
         <a href="#find" className={button + " mt-5"}>
           {action} ↓
         </a>
       </div>
       <div className="text-center">
         <img
-          className="mx-auto w-full max-w-md object-contain max-h-72"
+          className="mx-auto w-full max-w-md object-contain max-h-60"
           src="/assets/hero.svg"
           alt=""
         />

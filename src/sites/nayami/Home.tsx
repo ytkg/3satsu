@@ -6,7 +6,6 @@ export function Home({ data }: { data: SiteData }) {
   return (
     <>
       <IllustratedHero
-        label="A SMALL LIBRARY FOR YOURSELF"
         title={
           <>
             答えのない日にも、
