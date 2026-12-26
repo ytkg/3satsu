@@ -211,6 +211,22 @@ test("Toi masthead keeps two primary destinations and brand mark, without favori
   expect(f).not.toContain('href="/features/"');
 });
 
+test("shared footer uses a plain series heading and opens sister sites in separate tabs", () => {
+  for (const site of ["apex", "toi", "ehon", "nayami"] as const) {
+    const html = renderToStaticMarkup(<Footer site={site} />);
+    expect(html).toContain('<p class="font-semibold">3冊シリーズ</p>');
+    expect(html).not.toContain('href="https://3satsu.com/"');
+    const links = [
+      ...html.matchAll(/<a[^>]+href="https:\/\/(?:toi|ehon|nayami)\.3satsu\.com\/"[^>]*>/g),
+    ];
+    expect(links).toHaveLength(site === "apex" ? 3 : 2);
+    for (const [link] of links) {
+      expect(link).toContain('target="_blank"');
+      expect(link).toContain('rel="noopener noreferrer"');
+    }
+  }
+});
+
 import { Home as ToiHome } from "../sites/toi/Home.tsx";
 import { Home as EhonHome } from "../sites/ehon/Home.tsx";
 import { Home as NayamiHome } from "../sites/nayami/Home.tsx";
