@@ -38,7 +38,12 @@ import {
 } from "../src/staging/pages.tsx";
 import type { ReactNode } from "react";
 import type { SiteId } from "./snapshot-types.ts";
-import { legacyMetadata, legacyStructuredData } from "./legacy-metadata.ts";
+import {
+  legacyMetadata,
+  legacyStructuredData,
+  amazonDestinations,
+  visibleSelectionCards,
+} from "./legacy-metadata.ts";
 
 const [snapshotDir, toi, ehon, nayami] = process.argv.slice(2);
 if (!snapshotDir || !toi || !ehon || !nayami)
@@ -84,6 +89,8 @@ const legacyCoverPaths: Record<SiteId, Set<string>> = {
   nayami: new Set(),
 };
 const renderedPages: { site: SiteKey; file: string }[] = [];
+let checkedPurchasePages = 0,
+  checkedSelectionCards = 0;
 const coCredits = new Map([
   ["向坂くじら・柳原浩紀", ["向坂くじら", "柳原浩紀"]],
   ["山下玲子・有馬明恵", ["山下玲子", "有馬明恵"]],
@@ -611,6 +618,39 @@ for (const site of siteKeys) {
     const oldMeta = legacyMetadata(html);
     const newHtml = readFileSync(outputFile(site, path), "utf8");
     const newMeta = legacyMetadata(newHtml);
+    const theme = data.themes.find((theme) => theme.path === path);
+    const detailBook = data.books.find((book) => path === "/books/" + book.id + "/");
+    if (theme || detailBook) {
+      assert.deepEqual(
+        amazonDestinations(newHtml),
+        amazonDestinations(html),
+        "Amazon destinations changed " + site + path,
+      );
+      checkedPurchasePages++;
+    }
+    if (theme) {
+      const cards = visibleSelectionCards(newHtml);
+      const picks = theme.sets.flatMap((set) => set.picks);
+      assert.equal(cards.length, picks.length, "Selection card count changed " + site + path);
+      for (const [index, pick] of picks.entries()) {
+        const book = data.bookById.get(pick.legacyId)!;
+        const expected = [
+          book.title,
+          book.isbn,
+          book.credit,
+          pick.label,
+          pick.reason,
+          data.introductions?.[book.id],
+        ];
+        for (const value of expected)
+          if (value)
+            assert.ok(
+              cards[index].includes(value),
+              "Selection content missing " + site + path + " " + book.id + ": " + value,
+            );
+        checkedSelectionCards++;
+      }
+    }
     const expectedSchema = legacyStructuredData(html, "https://" + oldHost, origin);
     if (expectedSchema.length)
       assert.deepEqual(
@@ -782,10 +822,18 @@ writeFileSync(
       inventory,
       renderedHtml: renderedPages.length,
       checkedLinks,
+      checkedPurchasePages,
+      checkedSelectionCards,
       productionReady: false,
     },
     null,
     2,
   ) + "\n",
+);
+console.log(
+  checkedPurchasePages +
+    " purchase pages and " +
+    checkedSelectionCards +
+    " visible selection cards verified",
 );
 console.log("Hub generated; preview only. No production DNS or deploy changes.");

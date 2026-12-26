@@ -2,7 +2,12 @@ import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "vitest";
 import { Layout } from "./pages.tsx";
-import { legacyMetadata, legacyStructuredData } from "../../scripts/legacy-metadata.ts";
+import {
+  legacyMetadata,
+  legacyStructuredData,
+  amazonDestinations,
+  visibleSelectionCards,
+} from "../../scripts/legacy-metadata.ts";
 
 test("Toi retains the original share image at the new canonical domain", () => {
   const html = renderToStaticMarkup(
@@ -66,4 +71,17 @@ test("legacy JSON-LD graphs retain all fields and only migrate Toi URLs", () => 
     },
   ]);
   expect(html).not.toContain("本 <3");
+});
+
+test("purchase destination and visible card audit ignores duplicate links and metadata", () => {
+  const href = "https://www.amazon.co.jp/s?k=9784005010110&amp;tag=ytkg04-22";
+  const html = `<script type="application/ld+json">{"reason":"見えない理由"}</script><article class="selection-card"><p>本 &amp; 理由</p><a href="${href}">Amazon</a><a href="${href}">Amazon</a></article>`;
+  expect(amazonDestinations(html)).toEqual([
+    "https://www.amazon.co.jp/s?k=9784005010110&tag=ytkg04-22",
+  ]);
+  expect(visibleSelectionCards(html)).toEqual(["本 & 理由AmazonAmazon"]);
+  expect(amazonDestinations(html.replaceAll("ytkg04-22", "wrong"))).not.toEqual(
+    amazonDestinations(html),
+  );
+  expect(visibleSelectionCards(html)[0]).not.toContain("見えない理由");
 });

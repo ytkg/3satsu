@@ -47,3 +47,20 @@ export function legacyStructuredData(html: string, from?: string, to?: string): 
       ) as unknown,
   );
 }
+
+// Compare outgoing destinations, not the number or placement of identical buttons.
+export function amazonDestinations(html: string) {
+  const urls = [...html.matchAll(/<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>/gi)]
+    .map((match) => decode(match[1]))
+    .filter((url) => url.startsWith("https://www.amazon.co.jp/"));
+  return [...new Set(urls)].sort();
+}
+
+// Generated cards contain no nested articles. Exclude metadata and data attributes.
+export function visibleSelectionCards(html: string) {
+  return [
+    ...html.matchAll(
+      /<article\b[^>]*class="[^"]*\bselection-card\b[^"]*"[^>]*>([\s\S]*?)<\/article>/g,
+    ),
+  ].map((match) => decode(match[1].replace(/<[^>]*>/g, "")));
+}
