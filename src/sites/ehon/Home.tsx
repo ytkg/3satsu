@@ -1,4 +1,5 @@
 import type { SiteData } from "../../lib/model.ts";
+import { Discovery } from "../../components/Discovery.tsx";
 import { IllustratedHero } from "../../components/IllustratedHero.tsx";
 import { ThemeList } from "../../components/ThemeList.tsx";
 export function Home({ data }: { data: SiteData }) {
@@ -24,6 +25,7 @@ export function Home({ data }: { data: SiteData }) {
         action="絵本を探す"
         caption="いっしょに、ページをめくる時間。"
       />
+      <Discovery data={data} title="たとえば、こんな絵本" randomLabel="ランダムなテーマ" />
       <ThemeList data={data} title="どんな絵本を探している？" />
     </>
   );
