@@ -77,8 +77,8 @@ if (filterRoot) {
       }
     }
 
-    for (const group of childGroups)
-      group.hidden = !filters.find((f) => f.dataset.filter === "category")?.value;
+    const category = filters.find((f) => f.dataset.filter === "category");
+    for (const group of childGroups) group.hidden = !!category && !category.value;
     const searching = !!input?.value.trim();
     if (clear) clear.hidden = !searching;
     if (categoryList) categoryList.hidden = searching;

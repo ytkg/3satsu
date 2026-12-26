@@ -326,3 +326,20 @@ test("worry book lookup identifies the correct reading goal; Ehon metadata is no
   expect(setDetail).toContain('aria-label="1冊目"');
   expect(renderToStaticMarkup(<About data={nayami} />)).toContain("専門家、公的な相談先");
 });
+
+import { Directory } from "../sites/shared/Directory.tsx";
+import { ThemeList } from "../components/ThemeList.tsx";
+test("directory search uses a plain label and fixed categories do not duplicate category choices", () => {
+  const html = renderToStaticMarkup(
+    <Directory title="著者" items={[{ label: "桑木野幸司", href: "/authors/author/" }]} />,
+  );
+  expect(html).toContain('data-search="桑木野幸司"');
+  const data = siteFixture("toi");
+  data.tags = { labels: { rest: "休む", other: "別のタグ" }, books: {}, questions: {} };
+  data.themes[0].tags = ["rest"];
+  const list = renderToStaticMarkup(<ThemeList data={data} fixedCategory />);
+  expect(list).not.toContain('data-filter="category"');
+  expect(list).toContain('data-filter-value="rest"');
+  expect(list).not.toContain('data-filter-value="other"');
+  expect(list).toContain("card-link-action editorial-link");
+});

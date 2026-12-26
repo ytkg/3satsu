@@ -16,7 +16,7 @@
   --muted: #5c5852;
   --display-font: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
   --display-weight: 500;
-  --accent: #8e352b;
+  --accent: #59443c;
   --line: #ded6cd;
   --panel: #fffdf7;
 }
@@ -91,6 +91,7 @@ body {
   font-size: clamp(1.65rem, 3vw, 2rem);
 }
 .editorial-copy {
+  text-wrap: pretty;
   font-size: 0.96rem;
   line-height: 1.85;
 }
@@ -100,7 +101,7 @@ body {
   line-height: 1.65;
 }
 .editorial-kicker {
-  color: var(--accent);
+  color: var(--muted);
   font-size: 0.78rem;
   line-height: 1.5;
   font-weight: 500;
@@ -112,14 +113,15 @@ body {
   line-height: 1.6;
 }
 .editorial-link {
-  color: var(--accent);
+  color: var(--ink);
   text-underline-offset: 0.2em;
   text-decoration: underline;
-  text-decoration-color: currentColor;
+  text-decoration-color: color-mix(in srgb, currentColor 52%, transparent);
   text-decoration-thickness: 1px;
 }
-.editorial-link:hover {
-  text-decoration-thickness: 2px;
+.editorial-link:hover,
+.editorial-link:focus-visible {
+  text-decoration-color: currentColor;
 }
 .card-link {
   cursor: pointer;
@@ -128,14 +130,24 @@ body {
   display: block;
 }
 .card-link-title {
-  color: var(--accent);
+  color: var(--ink);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
 }
 .card-link:hover .card-link-title,
 .card-link:focus-visible .card-link-title {
-  text-decoration-thickness: 2px;
+  text-decoration-color: currentColor;
+}
+/* An explicit action is enough: keep long editorial headlines undecorated. */
+.theme-card .card-link-title,
+.apex-entry .card-link-title {
+  text-decoration: none;
+}
+.card-link:hover .card-link-action,
+.card-link:focus-visible .card-link-action {
+  text-decoration-color: currentColor;
 }
 .ui-card:has(> .card-link):hover,
 .ui-card:has(> .card-link):focus-within,
@@ -272,7 +284,8 @@ a.ui-chip {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
-select:focus-visible {
+select:focus-visible,
+summary:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -496,6 +509,12 @@ button.ui-chip {
   }
 }
 @media (max-width: 359px) {
+  .hero-title {
+    font-size: 1.5rem;
+  }
+  .illustrated-hero .editorial-copy {
+    font-size: 0.875rem;
+  }
   .site-mast-inner {
     padding-inline: 10px;
     gap: 6px;
@@ -519,6 +538,7 @@ button.ui-chip {
   --ink: #f5f3ee;
   --accent: #f5f3ee;
   --line: #8c8981;
+  --muted: #d0cdc7;
   background: #292927;
   color: var(--ink);
 }
@@ -553,4 +573,19 @@ button.ui-chip {
   .book-list-card h2 + p {
     font-size: 0.8125rem;
   }
+}
+
+/* A pagination link has a clear selected state, not a second competing accent. */
+a.ui-chip[aria-current="page"] {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+  text-decoration: none;
+}
+
+.filter-disclosure > summary {
+  cursor: pointer;
+  min-height: 32px;
+  font-size: 0.875rem;
+  font-weight: 500;
 }

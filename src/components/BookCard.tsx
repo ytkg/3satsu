@@ -47,13 +47,9 @@ export function BookCard({
       <div className="selection-copy col-span-2 min-w-0">
         {(pick?.reason || data.introductions?.[book.id]) && (
           <p className="editorial-copy">
-            {data.site === "toi" ? (
-              <a className="block hover:underline" href={href}>
-                {pick?.reason}
-              </a>
-            ) : (
-              [data.introductions?.[book.id], pick?.reason].filter(Boolean).join("")
-            )}
+            {data.site === "toi"
+              ? pick?.reason
+              : [data.introductions?.[book.id], pick?.reason].filter(Boolean).join("")}
           </p>
         )}
         <p className="mt-2 text-xs leading-relaxed opacity-70">{book.credit}</p>

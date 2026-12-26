@@ -21,11 +21,7 @@ export function Directory({
         </p>
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((i) => (
-            <li
-              key={i.href}
-              data-filter-card
-              data-search=<span className="card-link-title">{i.label}</span>
-            >
+            <li key={i.href} data-filter-card data-search={i.label}>
               <a id={i.id} href={i.href} className="ui-card card-link font-semibold">
                 <span className="card-link-title">{i.label}</span>
                 {typeof i.count === "number" && (

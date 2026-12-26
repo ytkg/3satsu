@@ -15,7 +15,7 @@ export function FeaturedQuestion({ data }: { data: SiteData }) {
             <p className="editorial-kicker">今日の問い</p>
             <h1 className={heading + " lead-title mt-2"}>{featured.title}</h1>
             <p className="mt-4 editorial-copy">{data.recent?.featured?.teaser}</p>
-            <a className={link + " mt-4 inline-block font-medium text-accent"} href={featured.path}>
+            <a className={link + " mt-4 inline-block font-medium"} href={featured.path}>
               問いと3冊を読む →
             </a>
           </div>

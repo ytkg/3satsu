@@ -51,21 +51,7 @@ export function BookDetail({
             )}
         </div>
         <div className="min-w-0">
-          <h1 className={heading + " mt-2"}>
-            {data.site === "toi" && book.amazon ? (
-              <a
-                className={link}
-                href={book.amazon}
-                target="_blank"
-                rel="sponsored noopener noreferrer"
-              >
-                {book.title}
-                <span className="sr-only">（Amazonで見る）</span>
-              </a>
-            ) : (
-              book.title
-            )}
-          </h1>
+          <h1 className={heading + " mt-2"}>{book.title}</h1>
           <p className="mt-3">
             {book.author} ／ {book.publisher}
           </p>

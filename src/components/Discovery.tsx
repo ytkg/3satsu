@@ -36,7 +36,7 @@ export function Discovery({
                       </div>
                     )}
                     <div>
-                      <p className="editorial-meta text-accent">{group}</p>
+                      <p className="editorial-meta">{group}</p>
                       <p className="mt-1 editorial-title card-link-title">{t.title}</p>
                     </div>
                   </a>
@@ -44,7 +44,7 @@ export function Discovery({
               }),
           )}
         </div>
-        <button type="button" data-random className="editorial-link mt-4 text-sm text-accent">
+        <button type="button" data-random className="editorial-link mt-4 text-sm">
           {randomLabel}
         </button>
       </section>

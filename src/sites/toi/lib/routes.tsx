@@ -4,6 +4,8 @@ import type { SiteRouteContext } from "../../types.ts";
 import { Books } from "../../shared/Books.tsx";
 import { Directory } from "../../shared/Directory.tsx";
 import { Questions } from "../Questions.tsx";
+import { ThemeList } from "../../../components/ThemeList.tsx";
+import { heading, sectionHeading } from "../../../components/styles.ts";
 import { Breadcrumb } from "../../../components/Breadcrumb.tsx";
 import { authorsOf } from "./authors.ts";
 export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteRouteContext) {
@@ -21,26 +23,31 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
         label: "" + (n + 1),
         href: "/questions/categories/" + g.id + "/" + (n ? "page/" + (n + 1) + "/" : ""),
       }));
+      const pagination = links.length > 1 && (
+        <nav aria-label="ページ送り" className="flex flex-wrap items-center gap-3 my-3 text-sm">
+          {links.map((l) => (
+            <a
+              className="ui-chip"
+              href={l.href}
+              key={l.href}
+              aria-current={l.href === path ? "page" : undefined}
+            >
+              {l.label}ページ
+            </a>
+          ))}
+        </nav>
+      );
       writePage(
         path,
         g.title,
         <>
-          <p className="text-sm mb-3">
+          <h1 className={heading}>{g.title}</h1>
+          <p className="editorial-meta mt-2">
             全{themes.length}問のうち {i * 24 + 1}〜{Math.min((i + 1) * 24, themes.length)}問
           </p>
-          <nav aria-label="ページ送り" className="flex gap-3 mb-4">
-            {links.map((l) => (
-              <a
-                className="editorial-link"
-                href={l.href}
-                key={l.href}
-                aria-current={l.href === path ? "page" : undefined}
-              >
-                {l.label}ページ
-              </a>
-            ))}
-          </nav>
-          <Questions data={data} themes={themes.slice(i * 24, (i + 1) * 24)} title={g.title} />
+          {pagination}
+          <ThemeList data={data} themes={themes.slice(i * 24, (i + 1) * 24)} fixedCategory />
+          {pagination}
           <a className="editorial-link inline-block mt-6" href="/questions/">
             カテゴリー一覧へ戻る
           </a>
@@ -83,7 +90,7 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
         <Breadcrumb parent={["著者から探す", "/authors/"]} title={a.name} />
         <Books data={data} books={a.books} title={a.name} listNavigation={false} />
         <section className="mt-10">
-          <h2 className="text-2xl font-bold mb-4">この著者の本が登場する問い</h2>
+          <h2 className={sectionHeading + " mb-4"}>この著者の本が登場する問い</h2>
           <ul className="space-y-3">
             {data.themes
               .filter((t) =>

@@ -16,8 +16,12 @@ export function Breadcrumb({
       <a className={link} href={parent[1]}>
         {parent[0]}
       </a>
-      <span aria-hidden="true">›</span>
-      <span aria-current="page">{title}</span>
+      <span aria-hidden="true" className="hidden sm:inline">
+        ›
+      </span>
+      <span aria-current="page" className="sr-only sm:not-sr-only">
+        {title}
+      </span>
     </nav>
   );
 }

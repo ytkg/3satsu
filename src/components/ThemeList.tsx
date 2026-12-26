@@ -13,18 +13,30 @@ export function ThemeList({
   themes = data.themes,
   title,
   renderGoal,
+  fixedCategory = false,
 }: {
   data: SiteData;
   themes?: Theme[];
   title?: string;
   renderGoal?: (value: string, index: number) => ReactNode;
+  fixedCategory?: boolean;
 }) {
   const config = siteInfo[data.site];
   const search = <SearchInput label={config.searchLabel} placeholder={config.searchPlaceholder} />;
+  const tagFilter = data.tags && (
+    <Filter
+      label="タグでもう少し絞る"
+      field="tag"
+      mode="chips"
+      options={Object.entries(data.tags.labels)
+        .filter(([id]) => !fixedCategory || themes.some((t) => t.tags?.includes(id)))
+        .map(([value, label]) => ({ value, label }))}
+    />
+  );
   return (
     <section
       id="find"
-      className="mt-10"
+      className={fixedCategory ? "mt-5" : "mt-10"}
       data-filter-root
       data-list-kind={data.site === "toi" && title === "問いを探す" ? "questions" : undefined}
     >
@@ -40,12 +52,14 @@ export function ThemeList({
             options={options(themes.flatMap((t) => t.ages ?? []))}
           />
         )}
-        <Filter
-          label={config.categoryLabel}
-          field="category"
-          mode={config.categoryMode}
-          options={options(themes.map((t) => t.category))}
-        />
+        {!fixedCategory && (
+          <Filter
+            label={config.categoryLabel}
+            field="category"
+            mode={config.categoryMode}
+            options={options(themes.map((t) => t.category))}
+          />
+        )}
         {config.subcategoryFilter && (
           <Filter
             label="もう少し絞る"
@@ -63,13 +77,13 @@ export function ThemeList({
             options={Object.entries(goals).map(([value, label]) => ({ value, label }))}
           />
         )}
-        {data.tags && (
-          <Filter
-            label="タグでもう少し絞る"
-            field="tag"
-            mode="chips"
-            options={Object.entries(data.tags.labels).map(([value, label]) => ({ value, label }))}
-          />
+        {fixedCategory && tagFilter ? (
+          <details className="filter-disclosure">
+            <summary>タグでもう少し絞る</summary>
+            {tagFilter}
+          </details>
+        ) : (
+          tagFilter
         )}
         {!config.searchFirst && search}
         <SearchClear className="mt-2" />

@@ -8,7 +8,7 @@ import { Browse } from "./components/Browse.tsx";
 export function Home({ data }: { data: SiteData }) {
   return (
     <>
-      <p className="text-sm text-accent mb-5">ふと立ち止まった問いに、角度の違う本を3冊。</p>
+      <p className="editorial-meta mb-5">ふと立ち止まった問いに、角度の違う本を3冊。</p>
       <FeaturedQuestion data={data} />
       <RecentQuestions data={data} />
       <Discovery data={data} title="たとえば、こんな問い" randomLabel="ランダムな問い" />

@@ -82,7 +82,9 @@ export function ThemeCard({ data, theme }: { data: SiteData; theme: Theme }) {
               })}
             </div>
           ))}
-        <p className="mt-3 text-sm font-medium text-accent">{config.themeAction} →</p>
+        <p className="card-link-action editorial-link mt-3 text-sm font-medium">
+          {config.themeAction} →
+        </p>
       </a>
     </article>
   );
