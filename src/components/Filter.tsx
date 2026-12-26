@@ -37,7 +37,11 @@ export function Filter({
       </label>
     );
   return (
-    <div data-filter-group={field} hidden={field === "subcategory"} className="min-w-0 space-y-2">
+    <div
+      data-filter-group={field}
+      hidden={field === "subcategory" || field === "tag"}
+      className="min-w-0 space-y-2"
+    >
       <p className="text-sm font-semibold">{label}</p>
       {select}
       {mode === "goals" ? (

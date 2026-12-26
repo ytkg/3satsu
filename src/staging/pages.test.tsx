@@ -204,6 +204,9 @@ test("Toi home offers category filtering and browsing; Nayami home offers discov
   expect(t).toContain('aria-label="たとえば、こんな問い"');
   expect(t).toContain('data-filter="category"');
   expect(t).toContain('data-filter="tag"');
+  expect(t).toContain('data-filter-button="category"');
+  expect(t).toContain('data-filter-button="tag"');
+  expect(t).toContain('data-filter-group="tag" hidden');
   expect(t).toContain("data-query");
   expect(t.match(/id="find"/g)).toHaveLength(1);
   expect(t).toContain('href="/questions/"');

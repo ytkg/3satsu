@@ -7,7 +7,12 @@ if (filterRoot) {
   const filterButtons = [...filterRoot.querySelectorAll<HTMLButtonElement>("[data-filter-button]")];
   const categoryList = filterRoot.querySelector<HTMLElement>("[data-category-list]");
   const searchResults = filterRoot.querySelector<HTMLElement>("[data-search-results]");
-  const subGroup = filterRoot.querySelector<HTMLElement>('[data-filter-group="subcategory"]');
+  const childGroups = [
+    ...filterRoot.querySelectorAll<HTMLElement>(
+      '[data-filter-group="subcategory"], [data-filter-group="tag"]',
+    ),
+  ];
+  const isChild = (field?: string) => field === "subcategory" || field === "tag";
   const count = filterRoot.querySelector<HTMLElement>("[data-count]");
   const more = filterRoot.querySelector<HTMLButtonElement>("[data-more]");
   const empty = filterRoot.querySelector<HTMLElement>("[data-empty]");
@@ -18,6 +23,7 @@ if (filterRoot) {
       filters.every(
         (f) =>
           f.dataset.filter === except ||
+          (except === "category" && isChild(f.dataset.filter)) ||
           !f.value ||
           (card.getAttribute("data-" + f.dataset.filter) ?? "").split("|").includes(f.value),
       )
@@ -42,12 +48,13 @@ if (filterRoot) {
           b.setAttribute("aria-pressed", String(f.value === o.value));
           const label = b.querySelector("[data-option-count]");
           if (label) label.textContent = String(n);
-          if (f.dataset.filter === "subcategory") b.hidden = !!o.value && !n && f.value !== o.value;
+          if (isChild(f.dataset.filter)) b.hidden = !!o.value && !n && f.value !== o.value;
         }
       }
     }
 
-    if (subGroup) subGroup.hidden = !filters.find((f) => f.dataset.filter === "category")?.value;
+    for (const group of childGroups)
+      group.hidden = !filters.find((f) => f.dataset.filter === "category")?.value;
     const searching = !!input?.value.trim();
     if (categoryList) categoryList.hidden = searching;
     if (searchResults) searchResults.hidden = !searching;
@@ -70,8 +77,7 @@ if (filterRoot) {
   for (const f of filters)
     f.addEventListener("change", () => {
       if (f.dataset.filter === "category") {
-        const sub = filters.find((s) => s.dataset.filter === "subcategory");
-        if (sub) sub.value = "";
+        for (const child of filters.filter((s) => isChild(s.dataset.filter))) child.value = "";
       }
       limit = 24;
       update();

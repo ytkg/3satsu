@@ -58,8 +58,9 @@ export function ThemeList({
         )}
         {data.tags && (
           <Filter
-            label="タグ"
+            label="タグでもう少し絞る"
             field="tag"
+            mode="chips"
             options={Object.entries(data.tags.labels).map(([value, label]) => ({ value, label }))}
           />
         )}
