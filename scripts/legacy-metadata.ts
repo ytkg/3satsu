@@ -31,3 +31,19 @@ export function legacyMetadata(html: string) {
   };
 }
 export type LegacyMetadata = ReturnType<typeof legacyMetadata>;
+
+// Carry the already published structured data across the move, including nested graphs.
+export function legacyStructuredData(html: string, from?: string, to?: string): unknown[] {
+  return [
+    ...html.matchAll(
+      /<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi,
+    ),
+  ].map(
+    (match) =>
+      JSON.parse(match[1], (_key, value: unknown) =>
+        from && to && typeof value === "string" && (value === from || value.startsWith(from + "/"))
+          ? to + value.slice(from.length)
+          : value,
+      ) as unknown,
+  );
+}

@@ -34,6 +34,7 @@ export function Layout({
   children,
   structured,
   legacy,
+  legacySchema = [],
 }: {
   site: SiteKey;
   path: string;
@@ -42,6 +43,7 @@ export function Layout({
   children: ReactNode;
   structured?: unknown;
   legacy?: LegacyMetadata;
+  legacySchema?: unknown[];
 }) {
   const config = siteInfo[site],
     full = legacy?.title || (title ? title + "｜" + config.name : config.name),
@@ -104,8 +106,14 @@ export function Layout({
         <link rel="stylesheet" href="/style.css" />
         <script defer src="/mast-scroll.js" />
         <script defer src="/ui.js" />
-        {structured ? <JSONLD value={structured} /> : null}
-        {breadcrumbs && <JSONLD value={breadcrumbs} />}
+        {legacySchema.length ? (
+          legacySchema.map((value, index) => <JSONLD key={index} value={value} />)
+        ) : (
+          <>
+            {structured ? <JSONLD value={structured} /> : null}
+            {breadcrumbs && <JSONLD value={breadcrumbs} />}
+          </>
+        )}
       </head>
       <body className={"site-" + site}>
         <a href="#main" className="sr-only focus:not-sr-only">

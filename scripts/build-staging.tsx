@@ -36,7 +36,7 @@ import {
 } from "../src/staging/pages.tsx";
 import type { ReactNode } from "react";
 import type { SiteId } from "./snapshot-types.ts";
-import { legacyMetadata } from "./legacy-metadata.ts";
+import { legacyMetadata, legacyStructuredData } from "./legacy-metadata.ts";
 
 const [snapshotDir, toi, ehon, nayami] = process.argv.slice(2);
 if (!snapshotDir || !toi || !ehon || !nayami)
@@ -126,8 +126,15 @@ function writePage(
           path.slice(1),
           ...(path.endsWith("/") ? ["index.html"] : []),
         );
-  const legacy =
-    oldFile && existsSync(oldFile) ? legacyMetadata(readFileSync(oldFile, "utf8")) : undefined;
+  const oldHtml = oldFile && existsSync(oldFile) ? readFileSync(oldFile, "utf8") : undefined;
+  const legacy = oldHtml ? legacyMetadata(oldHtml) : undefined;
+  const legacySchema = oldHtml
+    ? legacyStructuredData(
+        oldHtml,
+        site === "toi" ? "https://3satsu.com" : undefined,
+        site === "toi" ? "https://toi.3satsu.com" : undefined,
+      )
+    : [];
   if (site !== "hub" && indexable) {
     assert.ok(legacy?.title && legacy.description, "Missing legacy metadata " + site + path);
   }
@@ -140,6 +147,7 @@ function writePage(
           path={path}
           title={title}
           legacy={legacy}
+          legacySchema={legacySchema}
           description={
             typeof structured?.description === "string"
               ? structured.description
@@ -583,7 +591,15 @@ for (const site of siteKeys) {
     const file = join(publicRoot, path.slice(1), ...(path.endsWith("/") ? ["index.html"] : []));
     const html = readFileSync(file, "utf8");
     const oldMeta = legacyMetadata(html);
-    const newMeta = legacyMetadata(readFileSync(outputFile(site, path), "utf8"));
+    const newHtml = readFileSync(outputFile(site, path), "utf8");
+    const newMeta = legacyMetadata(newHtml);
+    const expectedSchema = legacyStructuredData(html, "https://" + oldHost, origin);
+    if (expectedSchema.length)
+      assert.deepEqual(
+        legacyStructuredData(newHtml),
+        expectedSchema,
+        "Schema changed " + site + path,
+      );
     assert.equal(newMeta.title, oldMeta.title, "Title changed " + site + path);
     assert.equal(newMeta.description, oldMeta.description, "Description changed " + site + path);
     if (oldMeta.ogTitle) assert.equal(newMeta.ogTitle, oldMeta.ogTitle);
