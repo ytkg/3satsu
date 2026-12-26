@@ -15,6 +15,7 @@ export const config: SiteConfig = {
   themeAction: "問いと3冊を読む",
   themeBack: { href: "/questions/", label: "問いを探す" },
   themeUnit: "問",
+  showBookCount: true,
   categoryMode: "chips",
   categoryLabel: "カテゴリー",
   searchFirst: true,
