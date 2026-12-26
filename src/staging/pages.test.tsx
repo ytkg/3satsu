@@ -349,12 +349,19 @@ test("worry book lookup identifies the correct reading goal; Ehon metadata is no
   const nayami = siteFixture("nayami");
   const another = { ...sampleBook, id: "other" };
   nayami.bookById.set(another.id, another);
-  nayami.themes[0].sets[0].picks = picks.map((p) => ({ ...p, legacyId: another.id }));
+  nayami.themes[0].sets[0].picks = picks.map((p) => ({
+    ...p,
+    legacyId: another.id,
+    reason: "別の本の理由",
+  }));
   const lookup = renderToStaticMarkup(<BookDetail data={nayami} book={sampleBook} />);
   expect(lookup).toContain('href="/themes/a/#rest"');
   expect(lookup).not.toContain("少し休みたい");
   expect(lookup).not.toContain("ui-chip");
-  expect(lookup).toContain("grid md:grid-cols-2 md:gap-x-8");
+  expect(lookup).toContain("divide-y divide-line");
+  expect(lookup).toContain("選定理由");
+  expect(lookup).not.toContain("別の本の理由");
+  expect(lookup).not.toContain("grid md:grid-cols-2 md:gap-x-8");
   expect(lookup).not.toContain('href="/themes/a/#change"');
   const ehon = siteFixture("ehon");
   const special = {
