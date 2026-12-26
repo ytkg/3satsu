@@ -1,4 +1,3 @@
-import { legacyToiPath } from "../sites/apex/lib/legacy.ts";
 import { matchesSearch } from "./search.ts";
 import { goals } from "./model.ts";
 const filterRoot = document.querySelector<HTMLElement>("[data-filter-root]");
@@ -206,14 +205,4 @@ if (document.body.classList.contains("site-toi") && location.pathname === "/") {
     (card) => card.dataset.categoryPath?.split("/")[3] === hash,
   );
   if (hash.startsWith("q-") || oldCategory) location.replace("/questions/#" + hash);
-}
-
-const legacyCategories = document.querySelector<HTMLElement>("[data-legacy-toi-categories]");
-if (legacyCategories) {
-  const toi = legacyCategories.querySelector<HTMLAnchorElement>(".apex-toi");
-  const path = legacyToiPath(
-    location.hash.slice(1),
-    (legacyCategories.dataset.legacyToiCategories ?? "").split("|").filter(Boolean),
-  );
-  if (toi && path) location.replace(new URL(path, toi.href).href);
 }

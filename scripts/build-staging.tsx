@@ -75,7 +75,6 @@ const all = Object.fromEntries(siteKeys.map((site) => [site, adaptSite(snapshot,
   SiteData
 >;
 const routeManifest: Record<string, string[]> = {};
-const allToiPaths: string[] = [];
 const legacyCoverPaths: Record<SiteId, Set<string>> = {
   toi: new Set(),
   ehon: new Set(),
@@ -118,7 +117,7 @@ function writePage(
   const legacySchema = oldHtml
     ? legacyStructuredData(
         oldHtml,
-        site === "toi" ? "https://3satsu.com" : undefined,
+        site === "toi" ? "https://toi.3satsu.com" : undefined,
         site === "toi" ? "https://toi.3satsu.com" : undefined,
       )
     : [];
@@ -150,7 +149,6 @@ function writePage(
   );
   renderedPages.push({ site, file });
   if (indexable) (routeManifest[site] ??= []).push(path);
-  if (site === "toi") allToiPaths.push(path);
 }
 function baseAssets(site: SiteKey) {
   const dir = join(outRoot, site);
@@ -361,7 +359,7 @@ for (const site of siteKeys) {
         const path = "/" + join(dir, file).replace(/index\.html$/, "");
         if (existsSync(outputFile(site, path))) continue;
         const oldHtml = readFileSync(join(toi, dir, file), "utf8");
-        const aliasTarget = legacyLocalRedirect(oldHtml, path, "https://3satsu.com");
+        const aliasTarget = legacyLocalRedirect(oldHtml, path, "https://toi.3satsu.com");
         if (aliasTarget) {
           assert.ok(
             existsSync(outputFile(site, aliasTarget)),
@@ -375,7 +373,6 @@ for (const site of siteKeys) {
             `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0;url=${aliasTarget}"><title>ページを移動しました</title></head><body><a href="${aliasTarget}">新しいページへ</a></body></html>\n`,
           );
           renderedPages.push({ site, file });
-          allToiPaths.push(path);
           continue;
         }
         assert.ok(
@@ -418,7 +415,7 @@ for (const site of siteKeys) {
   if (missing.length || extra.length)
     throw new Error(site + " route mismatch " + JSON.stringify({ missing, extra }));
   const publicRoot = site === "toi" ? roots[site] : join(roots[site], "docs");
-  const oldHost = site === "toi" ? "3satsu.com" : siteInfo[site].host;
+  const oldHost = siteInfo[site].host;
   for (const path of previous) {
     const file = join(publicRoot, path.slice(1), ...(path.endsWith("/") ? ["index.html"] : []));
     const html = readFileSync(file, "utf8");
@@ -502,27 +499,12 @@ writePage(
   "/",
   undefined,
   <Apex
-    legacyCategories={snapshot.sites.toi.groups.map((group) => group.id)}
     counts={Object.fromEntries(
       siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
     )}
   />,
 );
 writeFileSync(join(outRoot, "route-manifest.json"), JSON.stringify(routeManifest, null, 2) + "\n");
-writeFileSync(
-  join(outRoot, "redirect-plan.json"),
-  JSON.stringify(
-    allToiPaths
-      .filter((p) => p !== "/")
-      .map((path) => ({
-        from: "https://3satsu.com" + path,
-        to: "https://toi.3satsu.com" + path,
-        status: 301,
-      })),
-    null,
-    2,
-  ) + "\n",
-);
 writeFileSync(
   join(outRoot, "legacy-cover-manifest.json"),
   JSON.stringify(
@@ -531,18 +513,7 @@ writeFileSync(
     2,
   ) + "\n",
 );
-writeFileSync(
-  join(outRoot, "asset-redirect-plan.json"),
-  JSON.stringify(
-    [...legacyCoverPaths.toi].sort().map((path) => ({
-      from: "https://3satsu.com" + path,
-      to: "https://toi.3satsu.com" + path,
-      status: 301,
-    })),
-    null,
-    2,
-  ) + "\n",
-);
+
 console.log(
   "Legacy cover aliases:",
   siteKeys.map((site) => site + " " + legacyCoverPaths[site].size).join(", "),

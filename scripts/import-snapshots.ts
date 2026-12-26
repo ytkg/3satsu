@@ -117,7 +117,7 @@ export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>) {
       tags: read(toi, "tags"),
       recent: read(toi, "recent-questions"),
       selectionReview: read(toi, "selection-review"),
-      legacyOrigin: "https://3satsu.com",
+      legacyOrigin: "https://toi.3satsu.com",
       route: "/questions/",
     };
     assert.equal(
