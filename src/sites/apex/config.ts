@@ -11,7 +11,6 @@ export const config: SiteConfig = {
   themeAction: "探す",
   themeBack: { href: "/", label: "入口" },
   themeUnit: "テーマ",
-  categoryMode: "select",
   categoryLabel: "カテゴリー",
   searchLabel: "キーワード",
   searchPlaceholder: "検索",

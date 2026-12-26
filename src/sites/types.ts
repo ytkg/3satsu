@@ -22,7 +22,6 @@ export interface SiteConfig {
   themeAction: string;
   themeBack: { href: string; label: string };
   themeUnit: string;
-  categoryMode: "select" | "chips";
   categoryLabel: string;
   ageFilter?: boolean;
   subcategoryFilter?: boolean;

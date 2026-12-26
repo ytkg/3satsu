@@ -16,7 +16,6 @@ export const config: SiteConfig = {
   themeAction: "この3冊を見る",
   themeBack: { href: "/#find", label: "テーマ一覧へ" },
   themeUnit: "テーマ",
-  categoryMode: "chips",
   categoryLabel: "テーマ",
   ageFilter: true,
   subcategoryFilter: true,

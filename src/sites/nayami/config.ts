@@ -19,7 +19,6 @@ export const config: SiteConfig = {
   themeAction: "読む",
   themeBack: { href: "/#find", label: "悩みを探す" },
   themeUnit: "テーマ",
-  categoryMode: "chips",
   categoryLabel: "カテゴリー",
   subcategoryFilter: true,
   searchFirst: true,

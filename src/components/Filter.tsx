@@ -5,13 +5,13 @@ export function Filter({
   label,
   field,
   options,
-  mode = "select",
+  mode = "chips",
   renderChoice,
 }: {
   label: string;
   field: string;
   options: Option[];
-  mode?: "select" | "chips" | "goals";
+  mode?: "chips" | "goals";
   renderChoice?: (value: string, index: number) => ReactNode;
 }) {
   const controls = [{ value: "", label: "すべて" }, ...options];
@@ -20,7 +20,7 @@ export function Filter({
       data-filter={field}
       className="ui-control text-sm font-normal"
       aria-label={label}
-      hidden={mode !== "select"}
+      hidden
     >
       {controls.map((o) => (
         <option key={o.value} value={o.value} data-label={o.label}>
@@ -29,13 +29,6 @@ export function Filter({
       ))}
     </select>
   );
-  if (mode === "select")
-    return (
-      <label className="flex min-w-0 flex-col gap-1 text-sm font-semibold">
-        {label}
-        {select}
-      </label>
-    );
   return (
     <div
       data-filter-group={field}

@@ -58,7 +58,7 @@ export function ThemeList({
           <Filter
             label={config.categoryLabel}
             field="category"
-            mode={config.categoryMode}
+            mode="chips"
             options={options(themes.map((t) => t.category))}
           />
         )}

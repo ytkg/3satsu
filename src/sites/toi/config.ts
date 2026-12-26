@@ -19,7 +19,6 @@ export const config: SiteConfig = {
   themeBack: { href: "/questions/", label: "問いを探す" },
   themeUnit: "問",
   showBookCount: true,
-  categoryMode: "chips",
   categoryLabel: "カテゴリー",
   searchFirst: true,
   searchLabel: "問いを検索",
