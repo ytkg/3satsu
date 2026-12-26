@@ -20,12 +20,16 @@ export function Purchase({
           {book.amazon.includes("/s?") ? "Amazonで電子書籍を探す" : "Amazonで見る"} ↗
         </a>
       )}
-      <a className={link + " text-sm"} href={book.source} target="_blank" rel="noopener noreferrer">
-        {new URL(book.source).hostname.includes("hanmoto.com")
-          ? "版元ドットコムで詳細を見る"
-          : "出版社で詳細を見る"}{" "}
-        ↗
-      </a>
+      {!book.amazon && (
+        <a
+          className={link + " text-sm"}
+          href={book.source}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          書籍情報の出典 ↗
+        </a>
+      )}
       {book.amazon && showDisclosure && (
         <p className="editorial-meta self-start">
           Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。

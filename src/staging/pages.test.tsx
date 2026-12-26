@@ -221,3 +221,17 @@ test("single-goal worries do not present a redundant choice; book lists respect 
   expect(html).not.toContain("data-goal-choice");
   expect(visibleSelectionCards(html)).toHaveLength(3);
 });
+
+import { Purchase } from "../components/Purchase.tsx";
+test("purchase actions avoid a competing external destination when Amazon is available", () => {
+  const html = renderToStaticMarkup(
+    <Purchase
+      book={{ ...sampleBook, amazon: "https://www.amazon.co.jp/dp/4005010116?tag=ytkg04-22" }}
+    />,
+  );
+  expect(html).toContain("Amazonで見る");
+  expect(html).not.toContain("https://example.com/book");
+  expect(renderToStaticMarkup(<Purchase book={sampleBook} />)).toContain(
+    "https://example.com/book",
+  );
+});
