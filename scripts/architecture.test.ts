@@ -13,7 +13,9 @@ test("shared UI stays independent of individual site implementations and the app
       const target = relative(src, resolve(src, dirname(file), specifier));
       expect(target.startsWith(".."), file + " imports " + target).toBe(false);
       if (file.startsWith("components/") || file.startsWith("sites/shared/")) {
-        expect(target, file + " imports " + target).not.toMatch(/^sites\/(apex|toi|ehon|nayami)\//);
+        expect(target, file + " imports " + target).not.toMatch(
+          /^sites\/(apex|toi|ehon|nayami|author)\//,
+        );
       }
     }
   }

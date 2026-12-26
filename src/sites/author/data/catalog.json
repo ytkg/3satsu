@@ -1,0 +1,438 @@
+{
+  "authors": [
+    {
+      "id": "wataya-risa",
+      "name": "綿矢りさ",
+      "reading": "わたやりさ",
+      "category": "小説",
+      "intro": "十代で文藝賞・芥川賞を受賞。痛いほど率直な感情を描く小説から、生活を記録した日記まで、書くことの幅が見える3冊。",
+      "picks": [
+        {
+          "isbn": "9784101266510",
+          "label": "最初の1冊",
+          "reason": "片思いをきっかけに思いもよらない方向へ走る高校生の心を描く。まっすぐな恋愛小説では収まらない、綿矢りさの感情の描き方に触れやすい。"
+        },
+        {
+          "isbn": "9784101266534",
+          "label": "小説をもう1冊",
+          "reason": "京都に暮らす三姉妹のそれぞれの選択を、街の季節とともに追う。ひらいてとは異なるゆったりした時間の流れの中で、家族と故郷を描く筆致を楽しみたい。"
+        },
+        {
+          "isbn": "9784101266541",
+          "label": "違う一面",
+          "reason": "2020年の暮らしをつづった初の日記エッセイ。予定が消えた日々の小さな出来事と想像の飛躍から、物語を書く人の日常の観察眼を知る。"
+        }
+      ]
+    },
+    {
+      "id": "kakuta-mitsuyo",
+      "name": "角田光代",
+      "reading": "かくたみつよ",
+      "category": "小説",
+      "intro": "人と人の距離や日々の暮らしを見つめる小説・随筆。まず短編で物語の手触りを知り、食卓や暮らしを描く文章へ。",
+      "picks": [
+        {
+          "isbn": "9784101058245",
+          "label": "最初の1冊",
+          "reason": "本をめぐる九つの短編。物語を読むことが生活に入り込む瞬間を描くので、角田光代の短いフィクションを初めて読む人にも手に取りやすい。"
+        },
+        {
+          "isbn": "9784101058399",
+          "label": "小説をもう1冊",
+          "reason": "食事を中心にしたさまざまな人間関係を描く短編集。身近な食卓に潜む言葉にできない距離感を、物語を通して読む。"
+        },
+        {
+          "isbn": "9784101058252",
+          "label": "違う一面",
+          "reason": "買い物やお金にまつわるエッセイ。物語の登場人物ではなく、作者自身の生活の中で揺れる価値観を追える。"
+        }
+      ]
+    },
+    {
+      "id": "sawaki-kotaro",
+      "name": "沢木耕太郎",
+      "reading": "さわきこうたろう",
+      "category": "紀行・ノンフィクション",
+      "intro": "旅先で出会った人や、自分の足で歩いた時間を文章にする作家。海外の旅、身近な旅、旅を書くという営みを味わう。",
+      "picks": [
+        {
+          "isbn": "9784101235288",
+          "label": "代表作から",
+          "reason": "香港・マカオから始まる長い旅の最初の巻。予定調和のない旅のなかで、異国の人や街との距離が変わっていく感覚を味わえる。"
+        },
+        {
+          "isbn": "9784101235356",
+          "label": "最初の1冊",
+          "reason": "国内を気の向くまま訪ねた紀行。遠い国に行く壮大な冒険ではなく、近い土地を自分の目で見る旅から入れる。"
+        },
+        {
+          "isbn": "9784101235189",
+          "label": "違う一面",
+          "reason": "深夜特急の背景を振り返り、旅に踏み出すことの意味を考える長編エッセイ。紀行文そのものから一歩引いて、旅人としての作家の考え方を知る。"
+        }
+      ]
+    },
+    {
+      "id": "hiramatsu-yoko",
+      "name": "平松洋子",
+      "reading": "ひらまつようこ",
+      "category": "エッセイ",
+      "intro": "食べることを、味だけでなく文化や人の記憶と結びつけて書く。日々の台所から各地の食文化まで視野を広げる組み合わせ。",
+      "picks": [
+        {
+          "isbn": "9784101316550",
+          "label": "最初の1冊",
+          "reason": "台所での料理や道具をめぐるエッセイ。いつもの食材や仕事に目を向けるところから、平松洋子の文章の観察力を知る。"
+        },
+        {
+          "isbn": "9784480427830",
+          "label": "代表作から",
+          "reason": "食べものにまつわる習慣や、人とのつながりも見つめる随筆。食だけを扱っているようで暮らしの細部に踏み込む書き手の作品として読みたい。"
+        },
+        {
+          "isbn": "9784103064749",
+          "label": "違う一面",
+          "reason": "各地で受け継がれる食のあり方を訪ねる一冊。自分の台所を離れ、土地の風土と食べものの関係に目を向ける。"
+        }
+      ]
+    },
+    {
+      "id": "toyama-shigehiko",
+      "name": "外山滋比古",
+      "reading": "とやましげひこ",
+      "category": "教養・評論",
+      "intro": "知識を得ることだけでなく、考えを育て、忘れることにも意味を見いだす書き手。思考から教育、長い仕事へ。",
+      "picks": [
+        {
+          "isbn": "9784480439123",
+          "label": "代表作から",
+          "reason": "考えを寝かせ、発想を育てる方法を紹介する。情報の量よりも、知識を自分の考えへ変える過程に関心がある人の入口に。"
+        },
+        {
+          "isbn": "9784480842909",
+          "label": "もう1冊",
+          "reason": "記憶と忘却に着目する一冊。覚えることを良しとする発想から離れ、何を手放すことで考えが進むかを考えられる。"
+        },
+        {
+          "isbn": "9784480426239",
+          "label": "違う一面",
+          "reason": "一生を通じて取り組む仕事をどう考えるか。日々の知的な工夫から、時間をかけて自分のテーマを育てる視点へ進める。"
+        }
+      ]
+    },
+    {
+      "id": "sawamura-sadako",
+      "name": "沢村貞子",
+      "reading": "さわむらさだこ",
+      "category": "エッセイ",
+      "intro": "俳優として働きながら、生活の営みや身近な人をつづった書き手。家庭、仕事、年を重ねることという三つの角度から読む。",
+      "picks": [
+        {
+          "isbn": "9784480431981",
+          "label": "最初の1冊",
+          "reason": "年を重ねるなかで見つけた日々の喜びや工夫を綴る随筆。生活を地に足のついた言葉で観察する沢村貞子の文章に触れる。"
+        },
+        {
+          "isbn": "9784480430809",
+          "label": "代表作から",
+          "reason": "女優としての道のりを記した自伝的な一冊。仕事に生きる人としての姿と、その時代の暮らしを知れる。"
+        },
+        {
+          "isbn": "9784480432230",
+          "label": "違う一面",
+          "reason": "夫婦で歩いた長い年月を振り返る。暮らしの小さな記憶から、他者と時間を重ねることについて考えられる。"
+        }
+      ]
+    }
+  ],
+  "books": [
+    {
+      "isbn": "9784101266510",
+      "title": "ひらいて",
+      "author": "綿矢りさ",
+      "publisher": "新潮社",
+      "cover": "9784101266510.jpg",
+      "credit": "綿矢りさ『ひらいて』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/126651/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/126651/126651_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1b41e09e644bbd4f2281c2d5e6bf058056c367a72865042db7cce6c5534a8f4d",
+      "published": "2015-01-28",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101266514"
+    },
+    {
+      "isbn": "9784101266534",
+      "title": "手のひらの京",
+      "author": "綿矢りさ",
+      "publisher": "新潮社",
+      "cover": "9784101266534.jpg",
+      "credit": "綿矢りさ『手のひらの京』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/126653/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/126653/126653_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "184142ed50b4f70bc93fc3e87d83b3045a9edfe73ae147ff6540cec0ccaa6055",
+      "published": "2019-03-28",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101266530"
+    },
+    {
+      "isbn": "9784101266541",
+      "title": "あのころなにしてた？",
+      "author": "綿矢りさ",
+      "publisher": "新潮社",
+      "cover": "9784101266541.jpg",
+      "credit": "綿矢りさ『あのころなにしてた？』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/126654/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/126654/126654_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7426321a835cdff3a031679410f6585d5d5102e4117d0d7b6f9f58ea8d4e4722",
+      "published": "2024-08-28",
+      "pages": 176,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101266549"
+    },
+    {
+      "isbn": "9784101058245",
+      "title": "さがしもの",
+      "author": "角田光代",
+      "publisher": "新潮社",
+      "cover": "9784101058245.jpg",
+      "credit": "角田光代『さがしもの』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/105824/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105824/105824_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "df72af480a783275bbdae735fa729e181b0d1af6ab80262085116656f7eb0ad8",
+      "published": "2008-10-28",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101058245"
+    },
+    {
+      "isbn": "9784101058399",
+      "title": "ゆうべの食卓",
+      "author": "角田光代",
+      "publisher": "新潮社",
+      "cover": "9784101058399.jpg",
+      "credit": "角田光代『ゆうべの食卓』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/105839/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105839/105839_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5299c39b2e6330d4fa1d69b0b9852faabc4ab519bbd649e21e9d41677381e285",
+      "published": "2026-01-28",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101058393"
+    },
+    {
+      "isbn": "9784101058252",
+      "title": "しあわせのねだん",
+      "author": "角田光代",
+      "publisher": "新潮社",
+      "cover": "9784101058252.jpg",
+      "credit": "角田光代『しあわせのねだん』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/105825/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105825/105825_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0e37c934660b48501137aa648adc4389695392511b934d6fa6b52f09f64cbed6",
+      "published": "2009-03-02",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101058253"
+    },
+    {
+      "isbn": "9784101235288",
+      "title": "深夜特急1 香港・マカオ",
+      "author": "沢木耕太郎",
+      "publisher": "新潮社",
+      "cover": "9784101235288.jpg",
+      "credit": "沢木耕太郎『深夜特急1 香港・マカオ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/123528/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/123528/123528_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "20c0c47bb0c7df5623d34fac7b255db8f0ac1fc782250e17e796beec5294eb91",
+      "published": "2020-06-24",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101235287"
+    },
+    {
+      "isbn": "9784101235356",
+      "title": "旅のつばくろ",
+      "author": "沢木耕太郎",
+      "publisher": "新潮社",
+      "cover": "9784101235356.jpg",
+      "credit": "沢木耕太郎『旅のつばくろ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/123535/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/123535/123535_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f6f570e502b8cc1ca1bb2190d2f9fc60b68df39ee0005ca3758aae9f0f1fc4e9",
+      "published": "2023-10-30",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410123535X"
+    },
+    {
+      "isbn": "9784101235189",
+      "title": "旅する力―深夜特急ノート―",
+      "author": "沢木耕太郎",
+      "publisher": "新潮社",
+      "cover": "9784101235189.jpg",
+      "credit": "沢木耕太郎『旅する力―深夜特急ノート―』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/123518/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/123518/123518_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "718a72e493517960b47d033b841305710884c923f567b69b6f0ece3590ee8874",
+      "published": "2011-04-26",
+      "pages": 384,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410123518X"
+    },
+    {
+      "isbn": "9784101316550",
+      "title": "夜中にジャムを煮る",
+      "author": "平松洋子",
+      "publisher": "新潮社",
+      "cover": "9784101316550.jpg",
+      "credit": "平松洋子『夜中にジャムを煮る』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/131655/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/131655/131655_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "59a59d2e95c0eff339e111d95a37cc3fc491642eee6ef4d3f98f5088bc1620b6",
+      "published": "2011-11-29",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101316554"
+    },
+    {
+      "isbn": "9784480427830",
+      "title": "買えない味",
+      "author": "平松洋子",
+      "publisher": "筑摩書房",
+      "cover": "9784480427830.jpg",
+      "credit": "平松洋子『買えない味』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480427830/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427830.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "647c904513390f5e3413850cc7968235570d9eefd73e266ba73a6dfc4bdcf5b7",
+      "published": "2010-12-08",
+      "pages": 240,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448042783X"
+    },
+    {
+      "isbn": "9784103064749",
+      "title": "日本のすごい味―土地の記憶を食べる―",
+      "author": "平松洋子",
+      "publisher": "新潮社",
+      "cover": "9784103064749.jpg",
+      "credit": "平松洋子『日本のすごい味―土地の記憶を食べる―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/306474/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/306474/306474_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0a0bbb3458a0e5ad8a979edc2e0144481e03e1617dbdca698c2c4fe309b1a2fb",
+      "published": "2017-09-29",
+      "pages": 176,
+      "format": "A5判",
+      "amazon": "https://www.amazon.co.jp/dp/4103064749"
+    },
+    {
+      "isbn": "9784480439123",
+      "title": "新版　思考の整理学",
+      "author": "外山滋比古",
+      "publisher": "筑摩書房",
+      "cover": "9784480439123.jpg",
+      "credit": "外山滋比古",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439123/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439123.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "2446edcf1a66c1643754c225e1fc07cb9f641323750ccd3d9b5940cb5b3f13eb",
+      "published": "2024-02-08",
+      "pages": 256,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480439129"
+    },
+    {
+      "isbn": "9784480842909",
+      "title": "忘却の整理学",
+      "author": "外山滋比古",
+      "publisher": "筑摩書房",
+      "cover": "9784480842909.jpg",
+      "credit": "外山滋比古『忘却の整理学』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480842909/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480842909.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "5d399e4c6bca5a75f3026d5565247e44d0da4dd3a73404dba3901a77d86f8c82",
+      "published": "2009-12-10",
+      "pages": 224,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/448084290X"
+    },
+    {
+      "isbn": "9784480426239",
+      "title": "ライフワークの思想",
+      "author": "外山滋比古",
+      "publisher": "筑摩書房",
+      "cover": "9784480426239.jpg",
+      "credit": "外山滋比古『ライフワークの思想』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480426239/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480426239.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "bb0f0141babade91a4f68c29a9e672c62b1d5035fd8862a3cacf2a1f42a7c300",
+      "published": "2009-07-08",
+      "pages": 240,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/448042623X"
+    },
+    {
+      "isbn": "9784480431981",
+      "title": "老いの楽しみ",
+      "author": "沢村貞子",
+      "publisher": "筑摩書房",
+      "cover": "9784480431981.jpg",
+      "credit": "沢村貞子『老いの楽しみ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480431981/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480431981.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "2c244ff5ea957ae4fa31dd222e9140eb24da56a03385a25adf70a6a2fd734f9b",
+      "published": "2014-08-06",
+      "pages": 256,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480431985"
+    },
+    {
+      "isbn": "9784480430809",
+      "title": "わたしの脇役人生",
+      "author": "沢村貞子",
+      "publisher": "筑摩書房",
+      "cover": "9784480430809.jpg",
+      "credit": "沢村貞子『わたしの脇役人生』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480430809/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430809.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "19af3435d4cbacd47f96090783705a3a2ffaf0ba06f1b9d424b6f56614d19da0",
+      "published": "2013-08-07",
+      "pages": 352,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480430806"
+    },
+    {
+      "isbn": "9784480432230",
+      "title": "老いの道づれ ——二人で歩いた五十年",
+      "author": "沢村貞子",
+      "publisher": "筑摩書房",
+      "cover": "9784480432230.jpg",
+      "credit": "沢村貞子『老いの道づれ ——二人で歩いた五十年』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480432230/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480432230.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "b0f6b7f8fab65971884609fc607794a326cc0dbec27fe84e8bb1401c2dd33739",
+      "published": "2014-11-10",
+      "pages": 224,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/448043223X"
+    }
+  ]
+}

@@ -1,4 +1,11 @@
-import type { Edition, Selection, SiteId, SourceRecord, Snapshot } from "./snapshot.ts";
+import type {
+  Edition,
+  Selection,
+  SiteId,
+  CatalogSiteId,
+  SourceRecord,
+  Snapshot,
+} from "./snapshot.ts";
 
 export type { Snapshot } from "./snapshot.ts";
 export const goals: Record<string, string> = {
@@ -49,7 +56,7 @@ export interface Recent {
   updated?: string;
 }
 export interface SiteData {
-  site: SiteId;
+  site: CatalogSiteId;
   books: Book[];
   themes: Theme[];
   bookById: Map<string, Book>;

@@ -615,3 +615,15 @@ a.ui-chip[aria-current="page"] {
   font-size: 0.875rem;
   font-weight: 500;
 }
+
+body.site-author {
+  --paper: #f5f7f5;
+  --ink: #28353d;
+  --muted: #53646a;
+  --accent: #416271;
+  --line: #d0d8d8;
+  --panel: #fffefa;
+}
+body.site-author .editorial-kicker {
+  color: var(--accent);
+}

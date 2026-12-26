@@ -111,7 +111,9 @@ export function BookDetail({
             ? "この本を選んだ問い"
             : data.site === "nayami"
               ? "この本を選んだ悩み"
-              : "この絵本を紹介しているテーマ"}
+              : data.site === "author"
+                ? "この本を選んだ作家"
+                : "この絵本を紹介しているテーマ"}
         </h2>
         {data.site === "ehon" ? (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -137,7 +139,12 @@ export function BookDetail({
                   <a
                     className={link + " item-title"}
                     href={
-                      t.path + (data.site === "toi" ? "#selection-" + book.id : "#" + sets[0].goal)
+                      t.path +
+                      (data.site === "toi"
+                        ? "#selection-" + book.id
+                        : sets[0].goal
+                          ? "#" + sets[0].goal
+                          : "")
                     }
                   >
                     {t.title}

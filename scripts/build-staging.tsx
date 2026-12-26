@@ -38,7 +38,11 @@ import {
   visibleSelectionCards,
   legacyLocalRedirect,
 } from "./legacy-metadata.ts";
-import type { SiteId } from "../src/lib/snapshot.ts";
+import type { CatalogSiteId, SiteId } from "../src/lib/snapshot.ts";
+import { authorData } from "../src/sites/author/lib/catalog.ts";
+import { Home as AuthorHome } from "../src/sites/author/pages/Home.tsx";
+import { Authors } from "../src/sites/author/pages/Authors.tsx";
+import { ThemeDetail as SharedThemeDetail } from "../src/sites/shared/pages/ThemeDetail.tsx";
 
 export function buildSites(
   snapshot: Snapshot,
@@ -69,6 +73,7 @@ export function buildSites(
   const all = Object.fromEntries(
     siteKeys.map((site) => [site, adaptSite(snapshot, site)]),
   ) as Record<SiteId, SiteData>;
+  const buildAuthor = !production;
   const routeManifest: Record<string, string[]> = {};
   const legacyCoverPaths: Record<SiteId, Set<string>> = {
     toi: new Set(),
@@ -99,7 +104,7 @@ export function buildSites(
     assert.ok(!existsSync(file), "Duplicate route " + site + path);
     mkdirSync(dirname(file), { recursive: true });
     const oldFile =
-      site === "apex"
+      site === "apex" || site === "author"
         ? undefined
         : join(
             roots[site],
@@ -116,7 +121,7 @@ export function buildSites(
           site === "toi" ? "https://toi.3satsu.com" : undefined,
         )
       : [];
-    if (site !== "apex" && indexable) {
+    if (site !== "apex" && site !== "author" && indexable) {
       assert.ok(legacy?.title && legacy.description, "Missing legacy metadata " + site + path);
     }
     writeFileSync(
@@ -269,7 +274,7 @@ export function buildSites(
       })),
     };
   }
-  function bookSchema(site: SiteId, b: Book) {
+  function bookSchema(site: CatalogSiteId, b: Book) {
     const base = "https://" + siteInfo[site].host;
     const credits: Record<string, unknown[]> = {};
     if (site === "toi")
@@ -302,9 +307,14 @@ export function buildSites(
       "@type": "Book",
       "@id": base + "/books/" + b.id + "/#book",
       ...credits,
-      ...(site === "nayami" ? { author: b.author } : {}),
+      ...(site === "nayami" || site === "author" ? { author: b.author } : {}),
       name: b.title,
-      description: [b.title, b.author, b.publisher, all[site].introductions?.[b.id]]
+      description: [
+        b.title,
+        b.author,
+        b.publisher,
+        site === "author" ? undefined : all[site].introductions?.[b.id],
+      ]
         .filter(Boolean)
         .join("。"),
       datePublished: b.published,
@@ -490,6 +500,53 @@ export function buildSites(
       routes.length + " legacy URLs matched",
     );
   }
+  if (buildAuthor) {
+    const data = authorData();
+    baseAssets("author");
+    mkdirSync(join(outRoot, "author/covers"), { recursive: true });
+    for (const b of data.books) {
+      const path = join("src/sites/author/assets/covers", String(b.raw.cover.file));
+      const bytes = readFileSync(path);
+      assert.equal(createHash("sha256").update(bytes).digest("hex"), b.raw.cover.sha256);
+      copyFileSync(path, join(outRoot, "author", b.cover.slice(1)));
+    }
+    writePage("author", "/", undefined, <AuthorHome data={data} />);
+    writePage("author", "/authors/", "作家の一覧", <Authors data={data} />);
+    writePage("author", "/books/", "本の一覧", <Books data={data} />);
+    writePage("author", "/about/", "このサイトについて", <About data={data} />);
+    for (const t of data.themes) {
+      writePage(
+        "author",
+        t.path,
+        t.title + "のおすすめ3冊",
+        <SharedThemeDetail data={data} theme={t} />,
+        themeSchema(data, t),
+      );
+      const cards = visibleSelectionCards(readFileSync(outputFile("author", t.path), "utf8"));
+      assert.equal(cards.length, 3);
+      for (const [i, pick] of t.sets[0].picks.entries()) {
+        assert.ok(cards[i].includes(pick.reason));
+        assert.ok(cards[i].includes(data.bookById.get(pick.legacyId)!.credit));
+        checkedSelectionCards++;
+      }
+    }
+    for (const b of data.books)
+      writePage(
+        "author",
+        "/books/" + b.id + "/",
+        b.title,
+        <BookDetail data={data} book={b} />,
+        bookSchema("author", b),
+      );
+    writeFileSync(
+      join(outRoot, "author/sitemap.xml"),
+      '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+        routeManifest.author
+          .map((p) => "<url><loc>https://author.3satsu.com" + xml(p) + "</loc></url>")
+          .join("") +
+        "</urlset>",
+    );
+  }
   baseAssets("apex");
   mkdirSync(join(outRoot, "apex", "assets"), { recursive: true });
   copyFileSync(join(toi, "assets/ogp.png"), join(outRoot, "apex", "assets/ogp.png"));
@@ -560,7 +617,7 @@ export function buildSites(
       checkedLinks +
       " local links and assets verified",
   );
-  const inventory = [...siteKeys, "apex"].map((site) => {
+  const inventory = [...siteKeys, "apex", ...(buildAuthor ? ["author"] : [])].map((site) => {
     const dir = join(outRoot, site);
     const files = readdirSync(dir, { recursive: true, encoding: "utf8" })
       .map((name) => statSync(join(dir, name)))
@@ -577,7 +634,7 @@ export function buildSites(
         {
           name: "3satsu-" + (production ? "" : "stage-") + site,
           compatibility_date: "2026-10-19",
-          workers_dev: false,
+          workers_dev: site === "author" && !production,
           preview_urls: false,
           ...(production
             ? {

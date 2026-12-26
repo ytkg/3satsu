@@ -8,6 +8,7 @@ export function Purchase({
   book: Book;
   showDisclosure?: boolean;
 }) {
+  const affiliate = book.amazon && new URL(book.amazon).searchParams.has("tag");
   return (
     <div className="mt-4 flex flex-col items-center sm:items-start gap-2">
       {book.amazon && (
@@ -15,7 +16,7 @@ export function Purchase({
           className={button}
           href={book.amazon}
           target="_blank"
-          rel="sponsored noopener noreferrer"
+          rel={affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"}
         >
           {book.amazon.includes("/s?") ? "Amazonで電子書籍を探す" : "Amazonで見る"} ↗
         </a>
@@ -30,7 +31,7 @@ export function Purchase({
           書籍情報の出典 ↗
         </a>
       )}
-      {book.amazon && showDisclosure && (
+      {affiliate && showDisclosure && (
         <p className="editorial-meta self-start">
           Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。
         </p>

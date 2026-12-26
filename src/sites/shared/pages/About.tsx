@@ -9,6 +9,11 @@ export function About({ data }: { data: SiteData }) {
       <p>{siteInfo[data.site].description}</p>
       <h2 className={sectionHeading}>選書について</h2>
       <p>3冊は順位ではなく、それぞれ違う視点から本と出会うための組み合わせです。</p>
+      {data.site === "author" && (
+        <p>
+          作家の作品を初めて読む方へ、入りやすい作品、主要な作品、異なる面を知る作品を組み合わせています。出版社の公開情報をもとにした選書で、読了レビューではありません。
+        </p>
+      )}
       {data.site === "toi" && (
         <p>
           出版社などの公開情報をもとに、問いごとに異なる視点で考えられる3冊を選び、その理由を添えています。紹介文は読了レビューではありません。
@@ -39,7 +44,9 @@ export function About({ data }: { data: SiteData }) {
       )}
       <h2 className={sectionHeading}>アフィリエイトについて</h2>
       <p>
-        Amazonへの紹介リンクを掲載しています。リンクを経由して商品を購入されると、紹介料を受け取る場合があります。
+        {siteInfo[data.site].enabled
+          ? "Amazonへの紹介リンクを掲載しています。リンクを経由して商品を購入されると、紹介料を受け取る場合があります。"
+          : "この検証版のAmazonリンクには紹介料が発生しません。"}
       </p>
       {data.site === "nayami" && (
         <p>選書は紹介料と切り離して行います。専門的な相談や治療を代替するものではありません。</p>

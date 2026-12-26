@@ -35,7 +35,7 @@ export function Layout({
     path.startsWith("/books/") && path !== "/books/"
       ? [config.bookListLabel, "/books/"]
       : path.startsWith("/authors/") && path !== "/authors/"
-        ? ["著者から探す", "/authors/"]
+        ? [site === "author" ? "作家を探す" : "著者から探す", "/authors/"]
         : path.startsWith("/questions/") && path !== "/questions/"
           ? ["問いを探す", "/questions/"]
           : undefined;

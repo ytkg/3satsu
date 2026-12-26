@@ -73,7 +73,9 @@ export function ThemeDetail({
         )}
       </section>
       {goalPicker}
-      {theme.sets.some((s) => s.picks.some((p) => data.bookById.get(p.legacyId)?.amazon)) && (
+      {theme.sets.some((s) =>
+        s.picks.some((p) => data.bookById.get(p.legacyId)?.amazon?.includes("tag=")),
+      ) && (
         <p className="editorial-meta mt-3">
           Amazonの紹介リンクから購入されると、当サイトに紹介料が入ることがあります。
         </p>
