@@ -7,12 +7,12 @@ export function FeaturedQuestion({ data }: { data: SiteData }) {
     <>
       {featured && (
         <section
-          className="editorial-lead grid gap-5 md:gap-12 md:grid-cols-[1.2fr_1fr] items-center"
+          className="editorial-lead mt-8 grid gap-5 md:gap-12 md:grid-cols-[1.2fr_1fr] items-center"
           aria-label="今日の問い"
         >
           <div>
             <p className="editorial-kicker">今日の問い</p>
-            <h1 className={heading + " lead-title mt-2"}>{featured.title}</h1>
+            <h2 className={heading + " lead-title mt-2"}>{featured.title}</h2>
             <p className="mt-4 editorial-copy">{data.recent?.featured?.teaser}</p>
             <a className={button + " mt-4"} href={featured.path}>
               問いと3冊を読む →

@@ -202,6 +202,10 @@ test("Toi home offers category filtering and browsing; Nayami home offers discov
   toi.tags = { labels: { rest: "休む" }, books: {}, questions: {} };
   const t = renderToStaticMarkup(<ToiHome data={toi} />);
   expect(t).toContain('aria-label="たとえば、こんな問い"');
+  expect(t).toContain('src="/assets/hero.svg"');
+  expect(t).toContain('href="#find"');
+  expect(t.match(/<h1\b/g)).toHaveLength(1);
+  expect(t).toContain('aria-label="今日の問い"');
   expect(t).toContain('data-filter="category"');
   expect(t).toContain('data-filter="tag"');
   expect(t).toContain('data-filter-button="category"');

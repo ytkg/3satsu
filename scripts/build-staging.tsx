@@ -172,7 +172,7 @@ function baseAssets(site: SiteKey) {
   );
   mkdirSync(join(dir, "assets"), { recursive: true });
   copyFileSync(join(dir, "favicon.png"), join(dir, "assets/favicon.png"));
-  if (site === "ehon" || site === "nayami")
+  if (site !== "apex")
     copyFileSync("src/sites/" + site + "/assets/hero.svg", join(dir, "assets/hero.svg"));
   if (site === "ehon") {
     mkdirSync(join(dir, "assets/theme-icons"), { recursive: true });
