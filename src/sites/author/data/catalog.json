@@ -215,6 +215,78 @@
           "reason": "長い『源氏物語』を30日に分けて読み解く指南書。現代の読者にも親しめる角度から登場人物の悩みや物語の構造を考える古典研究の一面が見える。"
         }
       ]
+    },
+    {
+      "id": "kumashiro-toru",
+      "name": "熊代亨",
+      "reading": "くましろとおる",
+      "category": "評論・エッセイ",
+      "intro": "精神科医としての経験を背景に、個人の生きづらさと社会の変化を結びつけて考える書き手。自己像から世代、社会規範へと視点を広げられる。",
+      "picks": [
+        {
+          "isbn": "9784781619835",
+          "label": "最初の1冊",
+          "reason": "誰かに認められたい、特別な存在になりたいという感情を入り口に、自分の価値と他人からの評価を考える。"
+        },
+        {
+          "isbn": "9784781623856",
+          "label": "違う一面",
+          "reason": "就職氷河期やインターネットの普及を実際に経験した著者が、個人の記憶をもとに世代の置かれた時代を振り返る。"
+        },
+        {
+          "isbn": "9784781618883",
+          "label": "社会を見つめる",
+          "reason": "健康や清潔さを重視する社会で、望ましくないとされる行動が増えていく。その窮屈さを社会全体の問題として考える。"
+        }
+      ]
+    },
+    {
+      "id": "yoshitake-shinsuke",
+      "name": "ヨシタケシンスケ",
+      "reading": "よしたけしんすけ",
+      "category": "絵本・エッセイ",
+      "intro": "当たり前に見えることを別の角度から想像し、気持ちを笑いや絵に変える作家。子どもと楽しめる絵本から大人の生活のスケッチまで。",
+      "picks": [
+        {
+          "isbn": "9784893095916",
+          "label": "最初の1冊",
+          "reason": "自分の代わりを作ろうとした少年が、自分はどんな人間なのかを調べ始める。小さな疑問から考えをどんどん広げる作風の入口。"
+        },
+        {
+          "isbn": "9784893096609",
+          "label": "気持ちを描く",
+          "reason": "嫌な相手に対して湧く気持ちをさまざまな想像へ変えてみる。きれいな感情だけを描くのではない、絵本の面白さがある。"
+        },
+        {
+          "isbn": "9784480440969",
+          "label": "違う一面",
+          "reason": "いつかやってみたいことを絵と短い言葉でつづった一冊。物語の枠を離れた小さな発想から、日々を眺める作家の目を知れる。"
+        }
+      ]
+    },
+    {
+      "id": "nashiki-kaho",
+      "name": "梨木香歩",
+      "reading": "なしきかほ",
+      "category": "小説",
+      "intro": "自然や生き物、異なる文化との出会いを細やかに描く小説・随筆。身近な生活から目に見えない世界へ、想像を広げる文章が魅力。",
+      "picks": [
+        {
+          "isbn": "9784101253329",
+          "label": "最初の1冊",
+          "reason": "学校に行けなくなった少女が祖母と暮らす日々を描く。自分で決めることや自然とともに生きることが、物語の中で静かに伝わる。"
+        },
+        {
+          "isbn": "9784104299034",
+          "label": "小説をもう1冊",
+          "reason": "亡くなった友人の家を守ることになった書生の暮らしには、不思議な出来事が入り込む。草木や季節の描写と幻想が溶け合う文章を味わいたい。"
+        },
+        {
+          "isbn": "9784101253367",
+          "label": "違う一面",
+          "reason": "学生時代の英国の下宿と女主人の生き方を振り返る随筆。異なる価値観を持つ人をどう受け入れていくか、物語の背景にある作家の思索を読める。"
+        }
+      ]
     }
   ],
   "books": [
@@ -649,6 +721,150 @@
       "pages": 384,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4750518433"
+    },
+    {
+      "isbn": "9784781619835",
+      "title": "何者かになりたい",
+      "author": "熊代亨 著",
+      "publisher": "イースト・プレス",
+      "cover": "9784781619835.jpg",
+      "credit": "熊代亨 著『何者かになりたい』（イースト・プレス刊）",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781619835",
+      "coverSource": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781619835.jpg",
+      "rights": "https://www.eastpress.co.jp/copyrights",
+      "sha256": "3f76b4af925b5e70cb06a00c7f83735f670e1474405ca71027dba33c91cf0a27",
+      "published": "2021-06-14",
+      "pages": 216,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/4781619835"
+    },
+    {
+      "isbn": "9784781623856",
+      "title": "ないものとされた世代のわたしたち",
+      "author": "熊代亨 著",
+      "publisher": "イースト・プレス",
+      "cover": "9784781623856.jpg",
+      "credit": "熊代亨 著『ないものとされた世代のわたしたち』（イースト・プレス刊）",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781623856",
+      "coverSource": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781623856.jpg",
+      "rights": "https://www.eastpress.co.jp/copyrights",
+      "sha256": "dfc8fcf9e8ff1bea5eb24772859552dec31624ab5e0f1b35792a605eafcda163",
+      "published": "2024-10-04",
+      "pages": 280,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/4781623859"
+    },
+    {
+      "isbn": "9784781618883",
+      "title": "健康的で清潔で、道徳的な秩序ある社会の不自由さについて",
+      "author": "熊代亨 著",
+      "publisher": "イースト・プレス",
+      "cover": "9784781618883.jpg",
+      "credit": "熊代亨 著『健康的で清潔で、道徳的な秩序ある社会の不自由さについて』（イースト・プレス刊）",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781618883",
+      "coverSource": "https://www.eastpress.co.jp:443/img/cover_image_l/9784781618883.jpg",
+      "rights": "https://www.eastpress.co.jp/copyrights",
+      "sha256": "acdc8bec1282fc9cb4aac6140b9455ea309be5656ac945a0dab99aa15060aa90",
+      "published": "2020-06-17",
+      "pages": 316,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/478161888X"
+    },
+    {
+      "isbn": "9784893095916",
+      "title": "ぼくのニセモノをつくるには",
+      "author": "ヨシタケシンスケ",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095916.jpg",
+      "credit": "ヨシタケシンスケ『ぼくのニセモノをつくるには』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095916/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095916-817x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "2b03cf803c779f7e9cfbede57badab78d8ddf3285234a7c021ae9eb0e2504c46",
+      "published": "2014-09",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095919"
+    },
+    {
+      "isbn": "9784893096609",
+      "title": "ころべばいいのに",
+      "author": "ヨシタケシンスケ",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096609.jpg",
+      "credit": "ヨシタケシンスケ『ころべばいいのに』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096609/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096609-817x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "7d2471398b8b558d92032a9e80863ee5ce231a152b34184fd85b9ceeeae5fafc",
+      "published": "2019-06",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096605"
+    },
+    {
+      "isbn": "9784480440969",
+      "title": "そのうちプラン",
+      "author": "ヨシタケシンスケ",
+      "publisher": "筑摩書房",
+      "cover": "9784480440969.jpg",
+      "credit": "ヨシタケシンスケ『そのうちプラン』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440969/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440969.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "4d5d7193535a5b6df3760cc6499ce730145671d6118eee35dc3ed3469ba83b81",
+      "published": "2026-03-10",
+      "pages": 272,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480440968"
+    },
+    {
+      "isbn": "9784101253329",
+      "title": "西の魔女が死んだ",
+      "author": "梨木香歩",
+      "publisher": "新潮社",
+      "cover": "9784101253329.jpg",
+      "credit": "梨木香歩『西の魔女が死んだ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125332/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125332/125332_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0157be2f57c158180df036511462d243d74cef522f310358746199a1d4982627",
+      "published": "2001-07-30",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101253323"
+    },
+    {
+      "isbn": "9784104299034",
+      "title": "家守綺譚",
+      "author": "梨木香歩",
+      "publisher": "新潮社",
+      "cover": "9784104299034.jpg",
+      "credit": "梨木香歩『家守綺譚』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/429903/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/429903/429903_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5ae999df154bc6a3da5fab861c9451d4124d403cf3e0932f1c300361495691f9",
+      "published": "2004-01-30",
+      "pages": 160,
+      "format": "四六判変型",
+      "amazon": "https://www.amazon.co.jp/dp/4104299030"
+    },
+    {
+      "isbn": "9784101253367",
+      "title": "春になったら莓を摘みに",
+      "author": "梨木香歩",
+      "publisher": "新潮社",
+      "cover": "9784101253367.jpg",
+      "credit": "梨木香歩『春になったら莓を摘みに』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125336/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125336/125336_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4541c343e85e23f50893f580366870b2f5474c2471c7b1ce46be040ef86d1399",
+      "published": "2006-02-28",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101253366"
     }
   ]
 }
