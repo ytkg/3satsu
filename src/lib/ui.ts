@@ -1,4 +1,5 @@
-import { matchesSearch } from "./search.ts";
+import { normalizeSearch } from "./search.ts";
+import { filterCards, isChildFilter } from "./filter.ts";
 import { goals } from "./model.ts";
 const filterRoot = document.querySelector<HTMLElement>("[data-filter-root]");
 if (filterRoot) {
@@ -13,7 +14,28 @@ if (filterRoot) {
       '[data-filter-group="subcategory"], [data-filter-group="tag"]',
     ),
   ];
-  const isChild = (field?: string) => field === "subcategory" || field === "tag";
+  const rows = cards.map((card) => ({
+    card,
+    search: normalizeSearch(card.dataset.search ?? ""),
+    fields: Object.fromEntries(
+      filters.map((f) => [
+        f.dataset.filter!,
+        [...new Set((card.getAttribute("data-" + f.dataset.filter) ?? "").split("|"))],
+      ]),
+    ),
+  }));
+  const controls = new Map(
+    filterButtons.map((b) => [
+      b.dataset.filterButton + "|" + (b.dataset.filterValue ?? ""),
+      { button: b, label: b.querySelector("[data-option-count]") },
+    ]),
+  );
+  const goalCards = cards.map((card) => ({
+    previews: [...card.querySelectorAll<HTMLElement>("[data-goal-preview]")],
+    caption: card.querySelector<HTMLElement>("[data-goal-caption]"),
+    link: card.querySelector<HTMLAnchorElement>("[data-theme-path]"),
+  }));
+  let lastGoal: string | undefined;
   const count = filterRoot.querySelector<HTMLElement>("[data-count]");
   const more = filterRoot.querySelector<HTMLButtonElement>("[data-more]");
   const empty = filterRoot.querySelector<HTMLElement>("[data-empty]");
@@ -40,38 +62,30 @@ if (filterRoot) {
       /* Storage is optional. */
     }
   };
-  function matches(card: HTMLElement, except?: string) {
-    return (
-      (!input || matchesSearch(card.dataset.search ?? "", input.value)) &&
-      filters.every(
-        (f) =>
-          f.dataset.filter === except ||
-          (except === "category" && isChild(f.dataset.filter)) ||
-          !f.value ||
-          (card.getAttribute("data-" + f.dataset.filter) ?? "").split("|").includes(f.value),
-      )
+  const currentResults = () =>
+    filterCards(
+      rows,
+      filters.map((f) => ({ field: f.dataset.filter!, value: f.value })),
+      input?.value ?? "",
     );
-  }
   function update() {
+    const { visible, counts } = currentResults();
     for (const f of filters) {
+      const field = f.dataset.filter!;
       for (const o of f.options) {
-        const n = cards.filter(
-          (c) =>
-            matches(c, f.dataset.filter) &&
-            (!o.value ||
-              (c.getAttribute("data-" + f.dataset.filter) ?? "").split("|").includes(o.value)),
-        ).length;
-        o.textContent = (o.dataset.label ?? o.value) + " (" + n + ")";
-        o.disabled = !!o.value && !n && f.value !== o.value;
-        const b = filterButtons.find(
-          (b) => b.dataset.filterButton === f.dataset.filter && b.dataset.filterValue === o.value,
-        );
-        if (b) {
-          b.disabled = o.disabled;
-          b.setAttribute("aria-pressed", String(f.value === o.value));
-          const label = b.querySelector("[data-option-count]");
-          if (label) label.textContent = String(n);
-          if (isChild(f.dataset.filter)) b.hidden = !!o.value && !n && f.value !== o.value;
+        const n = counts.get(field)?.get(o.value) ?? 0;
+        const text = (o.dataset.label ?? o.value) + " (" + n + ")";
+        if (o.textContent !== text) o.textContent = text;
+        const disabled = !!o.value && !n && f.value !== o.value;
+        if (o.disabled !== disabled) o.disabled = disabled;
+        const control = controls.get(field + "|" + o.value);
+        if (control) {
+          const { button: b, label } = control;
+          if (b.disabled !== disabled) b.disabled = disabled;
+          const pressed = String(f.value === o.value);
+          if (b.getAttribute("aria-pressed") !== pressed) b.setAttribute("aria-pressed", pressed);
+          if (label && label.textContent !== String(n)) label.textContent = String(n);
+          if (isChildFilter(field) && b.hidden !== disabled) b.hidden = disabled;
         }
       }
     }
@@ -82,23 +96,27 @@ if (filterRoot) {
     if (clear) clear.hidden = !searching;
     if (categoryList) categoryList.hidden = searching;
     if (searchResults) searchResults.hidden = !searching;
-    const visible = cards.filter((c) => matches(c));
     const set = new Set(visible.slice(0, limit));
-    const selectedGoal = filters.find((f) => f.dataset.filter === "goal")?.value;
     cards.forEach((c) => {
-      c.hidden = !set.has(c);
-      const previews = [...c.querySelectorAll<HTMLElement>("[data-goal-preview]")];
-      const chosen =
-        previews.find((p) => selectedGoal && p.dataset.goalPreview === selectedGoal) ?? previews[0];
-      previews.forEach((p) => (p.hidden = p !== chosen));
-      const caption = c.querySelector<HTMLElement>("[data-goal-caption]");
-      if (caption)
-        caption.textContent = selectedGoal
-          ? goals[selectedGoal]
-          : (caption.dataset.defaultCaption ?? "");
-      const a = c.querySelector<HTMLAnchorElement>("[data-theme-path]");
-      if (a) a.href = (a.dataset.themePath ?? "") + (selectedGoal ? "#" + selectedGoal : "");
+      const hidden = !set.has(c);
+      if (c.hidden !== hidden) c.hidden = hidden;
     });
+    const selectedGoal = filters.find((f) => f.dataset.filter === "goal")?.value;
+    if (lastGoal !== selectedGoal) {
+      lastGoal = selectedGoal;
+      for (const { previews, caption, link } of goalCards) {
+        const chosen =
+          previews.find((p) => selectedGoal && p.dataset.goalPreview === selectedGoal) ??
+          previews[0];
+        previews.forEach((p) => (p.hidden = p !== chosen));
+        if (caption)
+          caption.textContent = selectedGoal
+            ? goals[selectedGoal]
+            : (caption.dataset.defaultCaption ?? "");
+        if (link)
+          link.href = (link.dataset.themePath ?? "") + (selectedGoal ? "#" + selectedGoal : "");
+      }
+    }
     if (count) count.textContent = visible.length + (count.dataset.unit ?? "件");
     if (more) more.hidden = (!!categoryList && !searching) || visible.length <= limit;
     if (empty) empty.hidden = (!!categoryList && !searching) || visible.length !== 0;
@@ -106,7 +124,8 @@ if (filterRoot) {
   for (const f of filters)
     f.addEventListener("change", () => {
       if (f.dataset.filter === "category") {
-        for (const child of filters.filter((s) => isChild(s.dataset.filter))) child.value = "";
+        for (const child of filters.filter((s) => isChildFilter(s.dataset.filter)))
+          child.value = "";
       }
       limit = 24;
       update();
@@ -154,15 +173,15 @@ if (filterRoot) {
     const target = cards.find((card) => card.id === hash);
     if (!target) return;
     if (input) input.value = remembered();
-    if (listKind === "questions" && (!input?.value || !matches(target))) {
+    if (listKind === "questions" && (!input?.value || !currentResults().visible.includes(target))) {
       if (target.dataset.categoryPath) location.replace(target.dataset.categoryPath + "#" + hash);
       return;
     }
-    if (input && !matches(target)) {
+    if (input && !currentResults().visible.includes(target)) {
       input.value = "";
       remember("");
     }
-    const index = cards.filter((card) => matches(card)).indexOf(target);
+    const index = currentResults().visible.indexOf(target);
     if (index < 0) return;
     limit = Math.max(24, Math.ceil((index + 1) / 24) * 24);
     update();
