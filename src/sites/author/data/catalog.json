@@ -167,6 +167,54 @@
           "reason": "非正規雇用で働く二人の慎ましい暮らしに、正社員登用の知らせが変化をもたらす。恋愛を通じて、働き方や生活格差によって変わる人間関係を描く一冊。"
         }
       ]
+    },
+    {
+      "id": "asai-ryo",
+      "name": "朝井リョウ",
+      "reading": "あさいりょう",
+      "category": "小説",
+      "intro": "『桐島、部活やめるってよ』でデビューし、『何者』で直木賞を受賞。人間の自意識や他者との関係を観察し、社会の価値観を問い直す小説を描く。",
+      "picks": [
+        {
+          "isbn": "9784101269313",
+          "label": "最初の1冊",
+          "reason": "就職活動に臨む若者たちを通じて、人に見せたい自分と胸の内のギャップを描く直木賞受賞作。同世代の心理を鋭く見つめる作家の観察眼に触れられる。"
+        },
+        {
+          "isbn": "9784101269320",
+          "label": "もう一歩深く",
+          "reason": "『何者』で描かれた人々の過去やその後に連なる短編集。就職活動の先にも続く人生の選択や関係をたどり、一つの人物像を別の角度から眺める面白さがある。"
+        },
+        {
+          "isbn": "9784101269337",
+          "label": "違う一面",
+          "reason": "異なる事情を抱えた人々の人生が、ある出来事を機に交わる長編。自分が理解できるものだけを受け入れていないかという、社会に向けた問いが残る。"
+        }
+      ]
+    },
+    {
+      "id": "miyake-kaho",
+      "name": "三宅香帆",
+      "reading": "みやけかほ",
+      "category": "評論・エッセイ",
+      "intro": "文学の研究と書店での経験を出発点に、現代の読書や物語、言葉をめぐる評論を発表。古典と今のエンタメを行き来する読み方が持ち味。",
+      "picks": [
+        {
+          "isbn": "9784106111013",
+          "label": "最初の1冊",
+          "reason": "映画や漫画、小説を題材に、作品の面白さを読み解いて人に伝えるための鑑賞法を紹介。読んだ感想を自分の言葉にしたい人にも入りやすい。"
+        },
+        {
+          "isbn": "9784909044068",
+          "label": "原点を知る",
+          "reason": "古今東西の本50冊を選び、読書によってものの見方が変わる経験を紹介したデビュー作。作家として活動する前からの読書愛と批評の視点に出会える。"
+        },
+        {
+          "isbn": "9784750518435",
+          "label": "違う一面",
+          "reason": "長い『源氏物語』を30日に分けて読み解く指南書。現代の読者にも親しめる角度から登場人物の悩みや物語の構造を考える古典研究の一面が見える。"
+        }
+      ]
     }
   ],
   "books": [
@@ -505,6 +553,102 @@
       "pages": 416,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/410125060X"
+    },
+    {
+      "isbn": "9784101269313",
+      "title": "何者",
+      "author": "朝井リョウ",
+      "publisher": "新潮社",
+      "cover": "9784101269313.jpg",
+      "credit": "朝井リョウ『何者』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/126931/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/126931/126931_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5ad8d4b84019b6caa0ab8023a873a38b71d620e79a56ef331e87ddb79de5452d",
+      "published": "2015-06-26",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101269319"
+    },
+    {
+      "isbn": "9784101269320",
+      "title": "何様",
+      "author": "朝井リョウ",
+      "publisher": "新潮社",
+      "cover": "9784101269320.jpg",
+      "credit": "朝井リョウ『何様』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/126932/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/126932/126932_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "dfda095de2f129c60a75613497fbbdfeb709c7419249696acad9f47c4f1e3912",
+      "published": "2019-06-26",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101269327"
+    },
+    {
+      "isbn": "9784101269337",
+      "title": "正欲",
+      "author": "朝井リョウ",
+      "publisher": "新潮社",
+      "cover": "9784101269337.jpg",
+      "credit": "朝井リョウ『正欲』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/126933/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/126933/126933_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "cd16a531cb0b7f780e380ba087bff20e2f8c2f369b11dc0ae3edac51d0d8cdc4",
+      "published": "2023-05-29",
+      "pages": 528,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101269335"
+    },
+    {
+      "isbn": "9784106111013",
+      "title": "「話が面白い人」は何をどう読んでいるのか",
+      "author": "三宅香帆",
+      "publisher": "新潮社",
+      "cover": "9784106111013.jpg",
+      "credit": "三宅香帆『「話が面白い人」は何をどう読んでいるのか』（新潮新書刊）",
+      "source": "https://www.shinchosha.co.jp/book/611101/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/611101/611101_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "77b4462f498dc6b7e1db75a4fe83cf56e1414abae7d664d656fbaed87497903a",
+      "published": "2025-09-18",
+      "pages": 272,
+      "format": "新潮新書",
+      "amazon": "https://www.amazon.co.jp/dp/4106111012"
+    },
+    {
+      "isbn": "9784909044068",
+      "title": "人生を狂わす名著50",
+      "author": "三宅香帆 著・今日マチ子 絵",
+      "publisher": "ライツ社",
+      "cover": "9784909044068.jpg",
+      "credit": "三宅香帆 著・今日マチ子 絵『人生を狂わす名著50』（ライツ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909044068",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909044068_600.jpg?lastupdated=2024-06-10T16%3A08%3A32%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909044068",
+      "sha256": "9f567709724de0f24c2a8508c1ea3eb910e834c355b0a55b16676967976678d7",
+      "published": "2017-09-29",
+      "pages": 392,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/490904406X"
+    },
+    {
+      "isbn": "9784750518435",
+      "title": "30日de源氏物語",
+      "author": "三宅香帆",
+      "publisher": "亜紀書房",
+      "cover": "9784750518435.jpg",
+      "credit": "三宅香帆『30日de源氏物語』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750518435",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750518435_600.jpg?lastupdated=2026-06-13T05%3A01%3A02%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750518435",
+      "sha256": "4959d69e8bdb445c46151c039a95da44eae71d57fd2ed29586814ffe0713c1cb",
+      "published": "2024-06-24",
+      "pages": 384,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750518433"
     }
   ]
 }
