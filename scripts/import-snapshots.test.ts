@@ -5,6 +5,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { isbn13, importSnapshots, assertSnapshotMatchesSources } from "./import-snapshots.ts";
 import { legacyLocalRedirect } from "./legacy-metadata.ts";
+import { adaptSite, searchText } from "../src/lib/model.ts";
+import { renderToStaticMarkup } from "react-dom/server";
+import { registerRoutes } from "../src/sites/toi/lib/routes.tsx";
 
 test("ISBN-13 normalization preserves editions and rejects bad checksums", () => {
   assert.equal(isbn13("978-4-00-501011-0"), "9784005010110");
@@ -44,8 +47,8 @@ function fixture() {
         entries.map((book) => [book.id, { isbn: book.isbn13, pages: book.pages }]),
       ),
       questions: [{ id: "group", title: "分類", questions: [{ id: "q", text: "問い" }] }],
-      tags: {},
-      "recent-questions": [],
+      tags: { labels: { life: "暮らし" }, questions: { q: ["life"] }, books: { a: ["life"] } },
+      "recent-questions": { ids: ["q"], dates: { q: "2026-12-26" } },
       "selection-review": {},
     },
     ehon: {
@@ -60,6 +63,7 @@ function fixture() {
         {
           id: "set",
           title: "テーマ",
+          category: "生活",
           ages: ["0〜1歳"],
           books: ids.map((id) => [id, "ラベル", "理由"]),
         },
@@ -177,4 +181,72 @@ test("only matching local non-indexable legacy aliases are migrated", () => {
     ),
     undefined,
   );
+});
+
+test("site adapters preserve the published catalog, site-specific display and search fields", () => {
+  const f = fixture();
+  try {
+    const snapshot = importSnapshots(f.roots);
+    const toi = adaptSite(snapshot, "toi");
+    const ehon = adaptSite(snapshot, "ehon");
+    const nayami = adaptSite(snapshot, "nayami");
+    assert.equal(toi.themes[0].categoryId, "group");
+    assert.deepEqual(toi.themes[0].tags, ["life"]);
+    assert.equal(toi.recent?.dates.q, "2026-12-26");
+    assert.match(searchText(toi, toi.themes[0]), /暮らし.*サンプルa.*著者a.*選定理由/);
+    assert.equal(ehon.books[0].title, "表記違い");
+    assert.deepEqual(ehon.themes[0].ages, ["0〜1歳"]);
+    assert.equal(ehon.themes[0].sets[0].picks[0].label, "ラベル");
+    assert.deepEqual(
+      nayami.themes[0].sets.map((s) => s.goal),
+      ["change"],
+    );
+    for (const data of [toi, ehon, nayami]) {
+      assert.equal(data.books.length, 3);
+      assert.equal(data.bookById.get("a")?.isbn, "9784005010110");
+    }
+    snapshot.sites.nayami.themes[0].selections.change[0].isbn = "9784911362013";
+    assert.throws(() => adaptSite(snapshot, "nayami"), /Invalid selection theme/);
+  } finally {
+    f.cleanup();
+  }
+});
+
+test("Toi archive registers pagination, author and tag routes without exposing unused tags", () => {
+  const f = fixture();
+  try {
+    const snapshot = importSnapshots(f.roots);
+    const data = adaptSite(snapshot, "toi");
+    const original = data.themes[0];
+    data.themes = Array.from({ length: 25 }, (_, i) => ({
+      ...original,
+      id: "q-" + i,
+      title: "問い " + i,
+      path: "/questions/q-" + i + "/",
+    }));
+    const pages = new Map<string, { html: string; indexable: boolean }>();
+    registerRoutes({
+      data,
+      snapshot,
+      writePage: (path, _title, content, _schema, indexable = true) => {
+        assert.ok(!pages.has(path));
+        pages.set(path, { html: renderToStaticMarkup(content), indexable });
+      },
+      routeExists: (path) => pages.has(path),
+    });
+    const first = pages.get("/questions/categories/group/")!.html;
+    const second = pages.get("/questions/categories/group/page/2/")!.html;
+    assert.match(first, /全25問のうち 1〜24問/);
+    assert.match(second, /全25問のうち 25〜25問/);
+    assert.match(second, /問い 24/);
+    assert.doesNotMatch(second, /問い 23/);
+    assert.match(first, /href="\/questions\/categories\/group\/page\/2\/"/);
+    assert.match(pages.get("/authors/")!.html, /著者a/);
+    assert.equal([...pages.keys()].filter((p) => /^\/authors\/[a-f0-9]{10}\/$/.test(p)).length, 3);
+    assert.match(pages.get("/tags/questions/life/")!.html, /同じタグの本を見る/);
+    assert.match(pages.get("/tags/books/life/")!.html, /サンプルa/);
+    assert.equal(pages.get("/tags/life/")!.indexable, false);
+  } finally {
+    f.cleanup();
+  }
 });
