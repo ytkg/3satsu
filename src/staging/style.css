@@ -479,3 +479,12 @@ button.ui-chip {
     font-size: 0.75rem;
   }
 }
+
+/* Series-wide charcoal footer, independent of each site palette. */
+.site-footer {
+  --ink: #f5f3ee;
+  --accent: #f5f3ee;
+  --line: #8c8981;
+  background: #292927;
+  color: var(--ink);
+}

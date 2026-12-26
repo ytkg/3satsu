@@ -4,7 +4,7 @@ import { shell, link } from "./styles.ts";
 export function Footer({ site }: { site: SiteKey }) {
   const config = siteInfo[site];
   return (
-    <footer className="border-t border-line">
+    <footer className="site-footer">
       <div className={shell + " py-8 grid gap-5 sm:grid-cols-2"}>
         <div>
           <a href="/" className="text-lg font-bold">

@@ -235,3 +235,9 @@ test("purchase actions avoid a competing external destination when Amazon is ava
     "https://example.com/book",
   );
 });
+
+test("every site uses the same charcoal footer component", () => {
+  for (const site of ["toi", "ehon", "nayami", "apex"] as const) {
+    expect(renderToStaticMarkup(<Footer site={site} />)).toContain('class="site-footer"');
+  }
+});
