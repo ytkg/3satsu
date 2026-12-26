@@ -287,6 +287,102 @@
           "reason": "学生時代の英国の下宿と女主人の生き方を振り返る随筆。異なる価値観を持つ人をどう受け入れていくか、物語の背景にある作家の思索を読める。"
         }
       ]
+    },
+    {
+      "id": "ekuni-kaori",
+      "name": "江國香織",
+      "reading": "えくにかおり",
+      "category": "小説",
+      "intro": "日常の些細な違和感や、人と人との関係をみずみずしい言葉で描く小説家。短い物語から恋愛と家族の形を問う長編へ。",
+      "picks": [
+        {
+          "isbn": "9784101339139",
+          "label": "最初の1冊",
+          "reason": "不思議な出来事や身近な人との関係を描いた短編集。短い物語のなかに、日常と空想が自然に入り交じる文章を味わえる。"
+        },
+        {
+          "isbn": "9784101339115",
+          "label": "長編を読む",
+          "reason": "互いの事情を承知して結婚した笑子と睦月を描く。一般的な夫婦の形に収まらない二人の関係をたどり、人を愛することの複雑さを考える。"
+        },
+        {
+          "isbn": "9784101339160",
+          "label": "また違う時間",
+          "reason": "少女たちが夏の日々に感じた戸惑いや不思議な出来事を描く短編集。大人の目からは見落としそうな幼い頃の感覚が、細やかな描写で立ち上がる。"
+        }
+      ]
+    },
+    {
+      "id": "tsumura-kikuko",
+      "name": "津村記久子",
+      "reading": "つむらきくこ",
+      "category": "小説",
+      "intro": "職場や家庭のありふれた出来事から、生活の中のしんどさや人の可笑しみを描く。仕事の小説から少女たちの日常へ、描かれる世界を広げる3冊。",
+      "picks": [
+        {
+          "isbn": "9784101201429",
+          "label": "最初の1冊",
+          "reason": "仕事を辞めた主人公が風変わりな五つの仕事を経験する長編。職場の小さな仕組みやそこにいる人々を、独特の観察眼で描く。"
+        },
+        {
+          "isbn": "9784480430755",
+          "label": "短い作品から",
+          "reason": "コピー機とうまく付き合えずに苛立つ働き手の姿を描いた表題作。日常の小さな摩擦が切実な物語になる、津村記久子らしい視点を楽しめる。"
+        },
+        {
+          "isbn": "9784480433374",
+          "label": "違う一面",
+          "reason": "気分屋の父と暮らす中学生セキコの夏休みを描く作品など二編を収録。大人になって働く人とは違う視点から、暮らしの場で感じる窮屈さを読む。"
+        }
+      ]
+    },
+    {
+      "id": "masuda-miri",
+      "name": "益田ミリ",
+      "reading": "ますだみり",
+      "category": "漫画・エッセイ",
+      "intro": "日常の小さな喜びや言葉にしづらい不安を、漫画や文章で丁寧に表現する作家。コミック、随筆、脚本の三つの形式から入る。",
+      "picks": [
+        {
+          "isbn": "9784903908946",
+          "label": "最初の1冊",
+          "reason": "電車の光景や食べたもの、身近な人との別れを短い漫画で記録する。何でもない日にも物語があると気づくような、益田ミリの観察眼に触れられる。"
+        },
+        {
+          "isbn": "9784909394200",
+          "label": "エッセイを読む",
+          "reason": "身近な楽しみや家族への思い、ふとした失敗をつづる47編のエッセイ。漫画とは違い、文章だけで日常の可笑しさや寂しさを伝える。"
+        },
+        {
+          "isbn": "9784903908793",
+          "label": "違う一面",
+          "reason": "独身女性と専業主婦それぞれの不安を描いた漫画を、作者自身が脚本に書き直した作品。人物同士の会話を通して、暮らしに何を望むのか考える。"
+        }
+      ]
+    },
+    {
+      "id": "ito-masako",
+      "name": "伊藤まさこ",
+      "reading": "いとうまさこ",
+      "category": "暮らし・エッセイ",
+      "intro": "スタイリストとして日々の台所や道具、住まいの工夫を提案する書き手。家事、片づけ、家族の食卓を通して暮らすことを考える。",
+      "picks": [
+        {
+          "isbn": "9784103138723",
+          "label": "最初の1冊",
+          "reason": "洗濯や掃除、日々の料理など身近な家事を見つめる本。義務としてこなすだけでなく、自分に合った暮らし方を考える入り口に。"
+        },
+        {
+          "isbn": "9784480878991",
+          "label": "暮らしの工夫",
+          "reason": "身の回りにある物を整理し、使いやすい場所に収める工夫を紹介する。台所の外にも視野を広げ、自分が心地よい家の形を考えられる。"
+        },
+        {
+          "isbn": "9784480437013",
+          "label": "違う一面",
+          "reason": "母が長年残したレシピノートをもとに、料理と家族の食卓を振り返る。使い勝手や見た目だけではない、暮らしに受け継がれる記憶を読む。"
+        }
+      ]
     }
   ],
   "books": [
@@ -865,6 +961,198 @@
       "pages": 256,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101253366"
+    },
+    {
+      "isbn": "9784101339139",
+      "title": "つめたいよるに",
+      "author": "江國香織",
+      "publisher": "新潮社",
+      "cover": "9784101339139.jpg",
+      "credit": "江國香織『つめたいよるに』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/133913/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/133913/133913_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e5e3d145fc18ec6d49bcf5cb32965a15371a613efb6087fe42efd7b70e4ed34f",
+      "published": "1996-05-29",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101339139"
+    },
+    {
+      "isbn": "9784101339115",
+      "title": "きらきらひかる",
+      "author": "江國香織",
+      "publisher": "新潮社",
+      "cover": "9784101339115.jpg",
+      "credit": "江國香織『きらきらひかる』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/133911/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/133911/133911_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "622416694236ab333a425254a986d7bb9a2cbe2dbd5bbd8d1a1ef69e92d46278",
+      "published": "1994-05-30",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101339112"
+    },
+    {
+      "isbn": "9784101339160",
+      "title": "すいかの匂い",
+      "author": "江國香織",
+      "publisher": "新潮社",
+      "cover": "9784101339160.jpg",
+      "credit": "江國香織『すいかの匂い』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/133916/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/133916/133916_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "98f37de2eddc31df05f7204d8e34aec8989b2d852e92624ddc4e8a9b85bf6a28",
+      "published": "2000-06-28",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101339163"
+    },
+    {
+      "isbn": "9784101201429",
+      "title": "この世にたやすい仕事はない",
+      "author": "津村記久子",
+      "publisher": "新潮社",
+      "cover": "9784101201429.jpg",
+      "credit": "津村記久子『この世にたやすい仕事はない』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/120142/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/120142/120142_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "32a7406da8fc66b76b09d57b21fcae7afa51f55840ce7d8c541ac50322e3091f",
+      "published": "2018-11-28",
+      "pages": 432,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101201420"
+    },
+    {
+      "isbn": "9784480430755",
+      "title": "アレグリアとは仕事はできない",
+      "author": "津村記久子",
+      "publisher": "筑摩書房",
+      "cover": "9784480430755.jpg",
+      "credit": "津村記久子『アレグリアとは仕事はできない』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480430755/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430755.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "09fb90467e65cd4009b5be275340219478a985e033a3f6dc2db950c6c322576d",
+      "published": "2013-06-10",
+      "pages": 208,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/448043075X"
+    },
+    {
+      "isbn": "9784480433374",
+      "title": "まともな家の子供はいない",
+      "author": "津村記久子",
+      "publisher": "筑摩書房",
+      "cover": "9784480433374.jpg",
+      "credit": "津村記久子『まともな家の子供はいない』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480433374/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480433374.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "43408cef263af5350116542cd7752070f0a23c8a5b7780a91f236e2643a4439a",
+      "published": "2016-03-09",
+      "pages": 288,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480433376"
+    },
+    {
+      "isbn": "9784903908946",
+      "title": "今日の人生",
+      "author": "益田ミリ 著",
+      "publisher": "ミシマ社",
+      "cover": "9784903908946.jpg",
+      "credit": "益田ミリ 著『今日の人生』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903908946",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784903908946_600.jpg?lastupdated=2023-12-15T10%3A04%3A12%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "573ab2ef6a5c7afb71284501a8f018ff0ee97fdaa1850c854e26ddaac12f626f",
+      "published": "2017-04-20",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4903908941"
+    },
+    {
+      "isbn": "9784909394200",
+      "title": "しあわせしりとり",
+      "author": "益田ミリ",
+      "publisher": "ミシマ社",
+      "cover": "9784909394200.jpg",
+      "credit": "益田ミリ『しあわせしりとり』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394200",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909394200_600.jpg?lastupdated=2022-12-20T10%3A52%3A28%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "e20bb8c6e2675a9be0534c79f731446ccaa6d2d7dd587a3d293b68e9f955d01a",
+      "published": "2019-04-20",
+      "pages": 200,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4909394206"
+    },
+    {
+      "isbn": "9784903908793",
+      "title": "脚本版　ほしいものはなんですか？",
+      "author": "益田ミリ 著",
+      "publisher": "ミシマ社",
+      "cover": "9784903908793.jpg",
+      "credit": "益田ミリ 著『脚本版　ほしいものはなんですか？』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903908793",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784903908793_600.jpg?lastupdated=2022-09-30T20%3A54%3A30%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "9a84c94a15c729b41472a5ed90b3addf5dc6b41885e6603e404cb706c216ee24",
+      "published": "2016-08-25",
+      "pages": 96,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4903908798"
+    },
+    {
+      "isbn": "9784103138723",
+      "title": "家事のニホヘト",
+      "author": "伊藤まさこ",
+      "publisher": "新潮社",
+      "cover": "9784103138723.jpg",
+      "credit": "伊藤まさこ『家事のニホヘト』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/313872/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/313872/313872_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "08e57894c4103be5cc6d525b8445f0bbbbf405cbdb57b6c50b549eaf2492ff51",
+      "published": "2012-12-21",
+      "pages": 128,
+      "format": "A5判",
+      "amazon": "https://www.amazon.co.jp/dp/4103138726"
+    },
+    {
+      "isbn": "9784480878991",
+      "title": "本日晴天 お片づけ",
+      "author": "伊藤まさこ",
+      "publisher": "筑摩書房",
+      "cover": "9784480878991.jpg",
+      "credit": "伊藤まさこ『本日晴天 お片づけ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878991/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878991.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "f94606394944c907409d76c7ab1f1534acbc5af160a6aa9b6b124082471b4b9d",
+      "published": "2018-04-19",
+      "pages": 160,
+      "format": "Ａ５判",
+      "amazon": "https://www.amazon.co.jp/dp/4480878998"
+    },
+    {
+      "isbn": "9784480437013",
+      "title": "母のレシピノートから",
+      "author": "伊藤まさこ",
+      "publisher": "筑摩書房",
+      "cover": "9784480437013.jpg",
+      "credit": "伊藤まさこ『母のレシピノートから』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437013/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437013.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "3769583c12b538eb7a4ab237282b668734ddae129a222f3cf5f23638e5c3b78e",
+      "published": "2020-10-08",
+      "pages": 192,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480437010"
     }
   ]
 }
