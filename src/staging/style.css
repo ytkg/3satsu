@@ -418,29 +418,6 @@ button.ui-chip {
   line-height: 1.5;
 }
 
-.favorite-action {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 44px;
-  height: 44px;
-  margin-inline-start: auto;
-  background: transparent;
-  color: var(--accent);
-  border: 0;
-  cursor: pointer;
-}
-.favorite-action[aria-pressed="true"] {
-  background: transparent;
-  color: var(--accent);
-}
-.favorite-action[aria-pressed="true"] path {
-  fill: currentColor;
-}
-.favorite-action:hover {
-  opacity: 0.8;
-}
-
 .page-title,
 .section-title {
   text-wrap: balance;
@@ -476,11 +453,6 @@ button.ui-chip {
 .site-nav a {
   min-height: 44px;
 }
-.site-nav .nav-heart {
-  width: 36px;
-  justify-content: center;
-  color: var(--accent);
-}
 @media (max-width: 480px) {
   .site-mast-inner {
     padding: 8px 14px;
@@ -499,16 +471,6 @@ button.ui-chip {
     gap: 10px;
     font-size: 0.81rem;
   }
-  .site-nav .nav-heart {
-    width: 32px;
-  }
-}
-/* The logotype remains readable even on the smallest phones. Its decorative
-   mark is dispensable here; keep the full navigation labels instead. */
-@media (max-width: 410px) {
-  .site-brand img {
-    display: none;
-  }
 }
 @media (max-width: 359px) {
   .site-mast-inner {
@@ -517,12 +479,14 @@ button.ui-chip {
   }
   .site-brand {
     font-size: 0.9rem;
+    gap: 3px;
+  }
+  .site-brand img {
+    width: 20px;
+    height: 20px;
   }
   .site-nav {
     gap: 6px;
     font-size: 0.75rem;
-  }
-  .site-nav .nav-heart {
-    width: 30px;
   }
 }

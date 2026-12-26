@@ -8,13 +8,6 @@ import { features } from "../features.ts";
 import { authorsOf } from "./authors.ts";
 export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteRouteContext) {
   writePage(
-    "/books/reading-list/",
-    "読みたい本",
-    <Books data={data} title="読みたい本" favorites />,
-    undefined,
-    false,
-  );
-  writePage(
     "/questions/",
     "問いを探す",
     <Questions data={data} themes={data.themes} title="問いを探す" />,

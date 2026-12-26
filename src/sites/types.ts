@@ -13,7 +13,6 @@ export interface SiteConfig {
   secondaryNav?: readonly (readonly [string, string])[];
   bookListLabel: string;
   aboutPath?: string;
-  favorites?: boolean;
   goalChoices?: boolean;
   themeIcons?: boolean;
   showThemeCovers?: boolean;

@@ -1,7 +1,6 @@
 import type { SiteConfig } from "../types.ts";
 export const config: SiteConfig = {
   enabled: true,
-  clientScript: "staging-apex.js",
   name: "3冊。",
   host: "3satsu.com",
   label: "本と出会う入口",

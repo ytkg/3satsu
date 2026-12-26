@@ -344,11 +344,7 @@ for (const site of siteKeys) {
       site,
       "/books/" + b.id + "/",
       b.title,
-      <BookDetail
-        data={data}
-        book={b}
-        authorLinks={siteInfo[site].favorites ? authorsOf(b) : undefined}
-      />,
+      <BookDetail data={data} book={b} authorLinks={site === "toi" ? authorsOf(b) : undefined} />,
       bookSchema(site, b),
     );
   sites[site].registerRoutes?.({

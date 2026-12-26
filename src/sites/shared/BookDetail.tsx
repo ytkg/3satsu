@@ -2,7 +2,6 @@ import { type SiteData, type Book } from "../../lib/model.ts";
 import { heading, sectionHeading, link } from "../../components/styles.ts";
 import { BookMeta } from "../../components/BookMeta.tsx";
 import { Cover } from "../../components/Cover.tsx";
-import { Favorite } from "../../components/Favorite.tsx";
 import { Purchase } from "../../components/Purchase.tsx";
 import { ThemeCard } from "../../components/ThemeCard.tsx";
 
@@ -82,7 +81,6 @@ export function BookDetail({
             <p className="mt-4 leading-relaxed">{data.introductions[book.id]}</p>
           )}
           <Purchase book={book} />
-          <Favorite data={data} book={book} />
         </div>
       </section>
       <section className="mt-8">

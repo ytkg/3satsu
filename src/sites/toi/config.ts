@@ -16,7 +16,6 @@ export const config: SiteConfig = {
   ],
   bookListLabel: "本の一覧",
   aboutPath: "/about/",
-  favorites: true,
   themeAction: "問いと3冊を読む",
   themeBack: { href: "/questions/", label: "問いを探す" },
   themeUnit: "問",

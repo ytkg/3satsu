@@ -16,24 +16,6 @@ export function Header({ site }: { site: SiteKey }) {
               {label}
             </a>
           ))}
-          {config.favorites && (
-            <a
-              href="/books/reading-list/"
-              className="nav-heart"
-              aria-label="読みたい本"
-              title="読みたい本"
-            >
-              <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
-                <path
-                  d="M12 20.2S3 15 3 8.9a4.55 4.55 0 0 1 9-1 4.55 4.55 0 0 1 9 1c0 6.1-9 11.3-9 11.3Z"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  fill="none"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </a>
-          )}
         </nav>
       </div>
     </header>

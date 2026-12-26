@@ -2,7 +2,6 @@ import { type SiteData, type Book } from "../lib/model.ts";
 import type { Selection } from "../../scripts/snapshot-types.ts";
 import { BookMeta } from "./BookMeta.tsx";
 import { Cover } from "./Cover.tsx";
-import { Favorite } from "./Favorite.tsx";
 import { Purchase } from "./Purchase.tsx";
 
 export function BookCard({ data, book, pick }: { data: SiteData; book: Book; pick?: Selection }) {
@@ -31,7 +30,6 @@ export function BookCard({ data, book, pick }: { data: SiteData; book: Book; pic
         )}
         <p className="mt-2 text-xs leading-relaxed opacity-70">{book.credit}</p>
         <Purchase book={book} showDisclosure={false} />
-        <Favorite data={data} book={book} />
       </div>
     </article>
   );

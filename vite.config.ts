@@ -14,7 +14,6 @@ export default defineConfig({
         "staging-ui": "src/lib/ui.ts",
         "staging-toi": "src/sites/toi/lib/ui.ts",
         "staging-nayami": "src/sites/nayami/lib/ui.ts",
-        "staging-apex": "src/sites/apex/lib/ui.ts",
       },
       output: {
         entryFileNames: "[name].js",
