@@ -36,3 +36,7 @@ WRANGLER_BIN=/path/to/existing/wrangler npm run sync:production -- /path/to/toi 
 ## 依存更新
 
 DependabotでnpmとGitHub Actionsを定期確認する。更新PRはCIが通ったことと変更内容を確認してからマージし、自動マージしない。
+
+## カバレッジ
+
+`npm run test:coverage` でsrcとビルド・同期スクリプトのV8カバレッジを計測する（テストとバッジ生成処理を除く）。CIはHTMLとJSONのレポートをアーティファクトとして保存。mainへのpushでCIに成功した場合、行カバレッジのSVGだけをGitHub Pagesへ公開し、READMEの数値バッジを更新する。バッジ画像自体のコミットは不要。

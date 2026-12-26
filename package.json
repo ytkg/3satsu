@@ -16,7 +16,8 @@
     "build:production": "vite build && node --import tsx scripts/build-staging.tsx --production",
     "sync:production": "node --import tsx scripts/sync-production.ts",
     "preview:apex": "vite preview --outDir dist/staging/apex",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "coverage:badge": "node --import tsx scripts/coverage-badge.ts"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",

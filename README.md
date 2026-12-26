@@ -1,5 +1,7 @@
 # 3冊。
 
+[![Line coverage](https://ytkg.github.io/3satsu/coverage.svg)](https://github.com/ytkg/3satsu/actions/workflows/ci.yml)
+
 1つのReact・TypeScriptのコードベースから、4つの独立した静的サイトを生成する選書シリーズです。
 
 - [3冊。](https://3satsu.com/) — シリーズの入口
@@ -19,6 +21,7 @@ npm run format:check
 npm run typecheck
 npm run build
 npm test
+npm run test:coverage
 ```
 
 実データを使ったローカルプレビューや本番同期は [開発・運用手順](docs/operations.md) を参照。
