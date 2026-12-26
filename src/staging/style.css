@@ -299,6 +299,8 @@ select:focus-visible {
   border-color: var(--accent);
 }
 .ui-chip {
+  background: var(--paper);
+  border-color: var(--muted);
   display: inline-flex;
   align-items: center;
   gap: 5px;

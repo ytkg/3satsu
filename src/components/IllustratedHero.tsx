@@ -19,9 +19,11 @@ export function IllustratedHero({
         {label && <p className="editorial-kicker">{label}</p>}
         <h1 className={heading + " hero-title mt-3"}>{title}</h1>
         <p className="mt-4 editorial-copy">{description}</p>
-        <a href="#find" className={button + " mt-5"}>
-          {action} ↓
-        </a>
+        <div className="mt-5 flex justify-center md:justify-start">
+          <a href="#find" className={button}>
+            {action} ↓
+          </a>
+        </div>
       </div>
       <div className="text-center">
         <img
