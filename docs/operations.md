@@ -39,4 +39,4 @@ DependabotでnpmとGitHub Actionsを定期確認する。更新PRはCIが通っ�
 
 ## カバレッジ
 
-`npm run test:coverage` でsrcとビルド・同期スクリプトのV8カバレッジを計測する（テストとバッジ生成処理を除く）。CIはHTMLとJSONのレポートをアーティファクトとして保存。mainへのpushでCIに成功した場合、行カバレッジのSVGだけをGitHub Pagesへ公開し、READMEの数値バッジを更新する。バッジ画像自体のコミットは不要。
+`npm run test:coverage` でアプリコード（src/、テストファイルを除く）のV8カバレッジを計測する。scripts/ は計測対象外だが、テストは引き続き実行する。CIはHTMLとJSONのレポートをアーティファクトとして保存。mainへのpushでCIに成功した場合、行カバレッジのSVGだけをGitHub Pagesへ公開し、READMEの数値バッジを更新する。バッジ画像自体のコミットは不要。
