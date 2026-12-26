@@ -503,6 +503,78 @@
           "reason": "自己肯定感はいつも高くなければならないのか、という疑問から出発する本。自分への評価を無理に変えるより、自己理解と他者との関係を見直す視点を得られる。"
         }
       ]
+    },
+    {
+      "id": "harada-maha",
+      "name": "原田マハ",
+      "reading": "はらだまは",
+      "category": "小説",
+      "intro": "美術館で作品と向き合う人々や、絵画の背後にある歴史を物語にする小説家。美術の世界を入り口に、謎解きから人間の記憶まで読む3冊。",
+      "picks": [
+        {
+          "isbn": "9784101259611",
+          "label": "最初の1冊",
+          "reason": "ルソーの絵画をめぐり、真贋の判定を任された二人の研究者が秘密に近づく。絵を鑑賞するだけでなく、その来歴をたどる面白さを味わえる。"
+        },
+        {
+          "isbn": "9784101259628",
+          "label": "歴史を読む",
+          "reason": "ピカソの《ゲルニカ》が生まれた時代と現代の美術館を行き来する物語。絵画と戦争の関係や、作品を守り伝える人々に目を向けられる。"
+        },
+        {
+          "isbn": "9784101259642",
+          "label": "短い作品から",
+          "reason": "美術作品にまつわる六つの短編。絵が人の記憶や人生の転機と結びつくさまを通じて、作品を見る時間が持つ個人的な意味に触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "oyamada-hiroko",
+      "name": "小山田浩子",
+      "reading": "おやまだひろこ",
+      "category": "小説",
+      "intro": "身近な生活や仕事の中で、いつの間にか現実の輪郭がずれていく物語を書く小説家。暮らしと仕事、短編の三つの入口から。",
+      "picks": [
+        {
+          "isbn": "9784101205410",
+          "label": "最初の1冊",
+          "reason": "夫の実家の近くに引っ越した主人公が、見慣れない生き物と穴に出会う。日常に突然入り込む奇妙さを、説明しすぎない描写から感じ取れる。"
+        },
+        {
+          "isbn": "9784103336419",
+          "label": "仕事の風景",
+          "reason": "広大な工場でそれぞれ異なる仕事をする三人の視点から、働く場所の不思議な仕組みが描かれる。仕事と暮らしの境界が揺らぐ独特の世界に入れる。"
+        },
+        {
+          "isbn": "9784101205434",
+          "label": "短い作品から",
+          "reason": "身近な人間関係や生き物を描いた十五の短編。見慣れた暮らしの中に、言葉で簡単には捉えられない不思議さが潜む感覚を味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "osada-hiroshi",
+      "name": "長田弘",
+      "reading": "おさだひろし",
+      "category": "詩・エッセイ",
+      "intro": "日々の風景や人との関係、読むことや言葉そのものを見つめた詩人。時間、読書、子どもへの言葉を通して、その視点に触れる3冊。",
+      "picks": [
+        {
+          "isbn": "9784480439765",
+          "label": "最初の1冊",
+          "reason": "日々の暮らしの中で、忙しさに流されず自分にとっての時間を取り戻すことを考える随筆。何気ない一日を自分の時間として見直すきっかけになる。"
+        },
+        {
+          "isbn": "9784480437426",
+          "label": "読書について",
+          "reason": "本を読むことから始まる考えや、人と世界との関わりをつづった文章。読書を知識を増やすだけの行為ではなく、自分の見方を育てる時間として捉えられる。"
+        },
+        {
+          "isbn": "9784794974662",
+          "label": "詩を読む",
+          "reason": "詩人の父として子どもたちに向けて二十年にわたり書いた四十五の詩。生きるうえでの問いを平易な言葉に託した作品から、散文とは違った長田弘の声に出会える。"
+        }
+      ]
     }
   ],
   "books": [
@@ -1513,6 +1585,150 @@
       "pages": 192,
       "format": "新書判",
       "amazon": "https://www.amazon.co.jp/dp/4480685197"
+    },
+    {
+      "isbn": "9784101259611",
+      "title": "楽園のカンヴァス",
+      "author": "原田マハ",
+      "publisher": "新潮社",
+      "cover": "9784101259611.jpg",
+      "credit": "原田マハ『楽園のカンヴァス』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125961/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125961/125961_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d19395c408f60b9c979cb012cdd43972512754517332023b455ca2f7993bb73b",
+      "published": "2014-06-27",
+      "pages": 448,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101259615"
+    },
+    {
+      "isbn": "9784101259628",
+      "title": "暗幕のゲルニカ",
+      "author": "原田マハ",
+      "publisher": "新潮社",
+      "cover": "9784101259628.jpg",
+      "credit": "原田マハ『暗幕のゲルニカ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125962/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125962/125962_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "84bbfb7fece66af590b48311bc0d2bb26a5acca64cdea3066917e19f3e19740e",
+      "published": "2018-06-28",
+      "pages": 512,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101259623"
+    },
+    {
+      "isbn": "9784101259642",
+      "title": "常設展示室―Permanent Collection―",
+      "author": "原田マハ",
+      "publisher": "新潮社",
+      "cover": "9784101259642.jpg",
+      "credit": "原田マハ『常設展示室―Permanent Collection―』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125964/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125964/125964_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "111ccdb9b5d4b150f0e78599f11feb1e5e09b82ca1e5300c4c47713e853d934f",
+      "published": "2021-10-28",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410125964X"
+    },
+    {
+      "isbn": "9784101205410",
+      "title": "穴",
+      "author": "小山田浩子",
+      "publisher": "新潮社",
+      "cover": "9784101205410.jpg",
+      "credit": "小山田浩子『穴』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/120541/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/120541/120541_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "409f52009541a6d8e014febdc852d7e2302cc241fe50148b8ed14f59ea391609",
+      "published": "2016-07-28",
+      "pages": 208,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101205418"
+    },
+    {
+      "isbn": "9784103336419",
+      "title": "工場",
+      "author": "小山田浩子",
+      "publisher": "新潮社",
+      "cover": "9784103336419.jpg",
+      "credit": "小山田浩子『工場』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/333641/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/333641/333641_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d56282be73b0f9402fa02305ec601a42b2d11c8446037a859e6cad0459b6405e",
+      "published": "2013-03-29",
+      "pages": 256,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/4103336412"
+    },
+    {
+      "isbn": "9784101205434",
+      "title": "庭",
+      "author": "小山田浩子",
+      "publisher": "新潮社",
+      "cover": "9784101205434.jpg",
+      "credit": "小山田浩子『庭』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/120543/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/120543/120543_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "3e40cd1785e13de4983f3c23b2ae7b70a00b643716d4cd5273b300d377b9e070",
+      "published": "2020-12-23",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101205434"
+    },
+    {
+      "isbn": "9784480439765",
+      "title": "自分の時間へ",
+      "author": "長田弘",
+      "publisher": "筑摩書房",
+      "cover": "9784480439765.jpg",
+      "credit": "長田弘『自分の時間へ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439765/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439765.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "792096b8718ec5b152a306962335dd217a5179733209ad3657616c616959ef0b",
+      "published": "2024-09-10",
+      "pages": 208,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480439765"
+    },
+    {
+      "isbn": "9784480437426",
+      "title": "読書からはじまる",
+      "author": "長田弘",
+      "publisher": "筑摩書房",
+      "cover": "9784480437426.jpg",
+      "credit": "長田弘『読書からはじまる』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437426/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437426.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "ae3390853534b913e46cb44475aeae1dc7d6843ae2fd82deff98e61af6bb3195",
+      "published": "2021-05-10",
+      "pages": 240,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480437428"
+    },
+    {
+      "isbn": "9784794974662",
+      "title": "心の中にもっている問題 詩人の父から子どもたちへの45篇の詩",
+      "author": "長田弘",
+      "publisher": "晶文社",
+      "cover": "9784794974662.jpg",
+      "credit": "長田弘『心の中にもっている問題 詩人の父から子どもたちへの45篇の詩』（晶文社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794974662",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784794974662_600.jpg?lastupdated=2025-10-04T12%3A25%3A59%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "de685a663eb510cb720e2e672bf3bb4e846410f0ea066bb7b54939e2c0a95524",
+      "published": "2025-04-28",
+      "pages": 176,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4794974663"
     }
   ]
 }
