@@ -15,6 +15,7 @@ export function Layout({
   structured,
   legacy,
   legacySchema = [],
+  indexable = false,
 }: {
   site: SiteKey;
   path: string;
@@ -24,6 +25,7 @@ export function Layout({
   structured?: unknown;
   legacy?: LegacyMetadata;
   legacySchema?: unknown[];
+  indexable?: boolean;
 }) {
   const config = siteInfo[site],
     full = legacy?.title || (title ? title + "｜" + config.name : config.name),
@@ -57,7 +59,7 @@ export function Layout({
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="robots" content="noindex,nofollow" />
+        <meta name="robots" content={indexable ? "index,follow" : "noindex,nofollow"} />
         <title>{full}</title>
         <meta name="description" content={summary} />
         {legacy?.themeColor && <meta name="theme-color" content={legacy.themeColor} />}

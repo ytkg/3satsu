@@ -57,7 +57,7 @@ wrangler deploy --config wrangler.nayami.json --temporary
 
 ## 本番移行の準備
 
-選書が一通り完了してから統合版の本番を切り替える。既存の問いサイトは先に独立したまま toi.3satsu.com へ移行。既存の各リポジトリから読み取り専用でデータを取り込み、ステージングに出力する。
+選書を継続したまま統合版へ移行する。既存の問いサイトは先に独立したまま toi.3satsu.com へ移行。既存の各リポジトリから読み取り専用でデータを取り込み、ステージングに出力する。
 
 ```sh
 node --import tsx scripts/import-snapshots.ts /path/to/toi-to-3satsu /path/to/ehon-3satsu /path/to/nayami-3satsu /tmp/3satsu-import
@@ -110,7 +110,7 @@ npm exec -- vite preview --outDir dist/staging/nayami
 
 ### 切替前の確認とロールバック（本番変更は別途承認）
 
-1. 全3サイトの選書再確認が完了したら、それぞれ最新の公開済み main をクリーンな作業コピーに用意する。上記のインポートとステージングビルドを実行する。両方で使用したJSONが一致しない場合や、元リポジトリの追跡ファイルに未コミットの変更がある場合はビルドを停止する。
+1. 選書を継続しながら、それぞれ最新の公開済み main をクリーンな作業コピーに用意する。上記のインポートとステージングビルドを実行する。両方で使用したJSONが一致しない場合や、元リポジトリの追跡ファイルに未コミットの変更がある場合はビルドを停止する。
 2. `dist/staging/migration-preflight.json` に元リポジトリのコミットSHA、インポートしたJSONのSHA256、サイト別URL件数、書誌差異、無料枠のアセット数、リンク検証件数を残す。書誌表記差は各サイトの元データで表示し、共通マスターの値を勝手に上書きしない。ISBN・著者・版の実質的な矛盾は個別に確認する。
 3. ステージングでトップ、検索、年齢・目的フィルター、タグ、著者、旧読みたい本URLの遷移、書籍詳細、旧URL、書影、スマホのナビゲーションを確認する。アフィリエイトのサイト登録には新しい `toi.3satsu.com` も必要。外部公開前に書影の利用条件と登録先を確認する。
 4. 切替が承認されたら、旧GitHub Pagesの稼働を残し、現行のDNSレコード・Pages設定・最新デプロイを控える。まず新しい問いサイトを用意し、旧URL一覧とリンク先を確認してから、入口を切り替える（旧apexの個別URL転送なし）。絵本と悩みはそれぞれ別の段階で切り替えて、配信・HTTPS・検索用メタデータ・robots.txt・サイトマップを確認する。既存サイトのパスと正規URLを変更しない。ステージング設定をそのまま本番にデプロイしない。
@@ -121,3 +121,23 @@ npm exec -- vite preview --outDir dist/staging/nayami
 ### 入口の本番ビルド
 
 ステージングビルド後に `node --import tsx scripts/build-apex-production.ts` を実行すると、入口だけを `dist/apex-production` に生成する。3サイトの既存本番URLへのリンクとcanonical、検索用robots・サイトマップを確認し、書影やアフィリエイトを含めない。DNSの切替・デプロイは明示承認に従って行う。
+
+### 本番データ同期
+
+選書中は既存3リポジトリを編集元として維持する。統合版は各リポジトリの最新公開 main
+を読み込み、元データと既存URLを変更せずに本番HTMLに再生成する。
+
+```sh
+# 最新3リポジトリからの本番ビルドと検証のみ。DNS・公開先を変更しない。
+npm run sync:production -- /path/to/toi /path/to/ehon /path/to/nayami
+
+# 本番切替が承認され、対象ドメインの割当が済んだ後だけ実行する。
+WRANGLER_BIN=/path/to/existing/wrangler npm run sync:production -- /path/to/toi /path/to/ehon /path/to/nayami --deploy=toi,ehon,nayami,apex
+```
+
+同期は元リポジトリの最新コミットを独立した一時 worktree に取得するため、選書作業中の変更を取り込まない。
+本番ビルドは `dist/production` に出力し、サイトマップに含まれるページだけ index,follow とする。
+書影の原画像は公開済みファイルからハッシュを確認して取得し、元のAmazonリンク・書影・構造化データ・URLを比較する。
+公開時は既存の認証済みWranglerを使い、コードとデータのコミットが変化したサイトだけ配信する。
+公開内容をルート・robots.txt・サイトマップ・詳細・代表書影で確認してから同期済み状態を保存する。
+旧GitHub Pagesは編集元とロールバックのため、停止しない。旧リポジトリや本番書影を統合コードのリポジトリに複製しない。

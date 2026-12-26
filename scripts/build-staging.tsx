@@ -38,7 +38,9 @@ import {
   legacyLocalRedirect,
 } from "./legacy-metadata.ts";
 
-const [snapshotDir, toi, ehon, nayami] = process.argv.slice(2);
+const args = process.argv.slice(2);
+const production = args[0] === "--production";
+const [snapshotDir, toi, ehon, nayami] = production ? args.slice(1) : args;
 if (!snapshotDir || !toi || !ehon || !nayami)
   throw new Error("Usage: npm run build:staging -- SNAPSHOT_DIR TOI_REPO EHON_REPO NAYAMI_REPO");
 const read = <K extends keyof Snapshot>(name: K): Snapshot[K] =>
@@ -51,7 +53,7 @@ const snapshot: Snapshot = {
 };
 assert.equal(snapshot.schemaVersion, 1);
 const roots = { toi, ehon, nayami },
-  outRoot = resolve("dist/staging");
+  outRoot = resolve(production ? "dist/production" : "dist/staging");
 function sourceRevisions() {
   return Object.fromEntries(
     siteKeys.map((site) => {
@@ -80,7 +82,7 @@ const legacyCoverPaths: Record<SiteId, Set<string>> = {
   ehon: new Set(),
   nayami: new Set(),
 };
-const renderedPages: { site: SiteKey; file: string }[] = [];
+const renderedPages: { site: SiteKey; file: string; indexable: boolean }[] = [];
 let checkedPurchasePages = 0,
   checkedSelectionCards = 0;
 
@@ -134,6 +136,7 @@ function writePage(
           title={title}
           legacy={legacy}
           legacySchema={legacySchema}
+          indexable={production && indexable}
           description={
             typeof structured?.description === "string"
               ? structured.description
@@ -147,7 +150,7 @@ function writePage(
         </Layout>,
       ),
   );
-  renderedPages.push({ site, file });
+  renderedPages.push({ site, file, indexable });
   if (indexable) (routeManifest[site] ??= []).push(path);
 }
 function baseAssets(site: SiteKey) {
@@ -179,8 +182,13 @@ function baseAssets(site: SiteKey) {
     for (const file of readdirSync("src/sites/ehon/assets").filter((file) => file !== "hero.svg"))
       copyFileSync(join("src/sites/ehon/assets", file), join(dir, "assets/theme-icons", file));
   }
-  writeFileSync(join(dir, "robots.txt"), "User-agent: *\nDisallow: /\n");
-  writeFileSync(join(dir, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n");
+  writeFileSync(
+    join(dir, "robots.txt"),
+    production
+      ? "User-agent: *\nAllow: /\nSitemap: https://" + siteInfo[site].host + "/sitemap.xml\n"
+      : "User-agent: *\nDisallow: /\n",
+  );
+  if (!production) writeFileSync(join(dir, "_headers"), "/*\n  X-Robots-Tag: noindex, nofollow\n");
   // The old Nayami canonical is a literal .html URL, unlike directory-index routes.
   if (site === "nayami")
     writeFileSync(join(dir, "_redirects"), "/about.html /about 200\n/about /about.html 301\n");
@@ -195,8 +203,8 @@ function copyCovers(site: SiteId, data: SiteData) {
     site === "toi"
       ? join(root, "covers")
       : site === "ehon"
-        ? join(root, "assets")
-        : join(root, "assets/covers");
+        ? join(root, "docs/assets")
+        : join(root, "docs/assets/covers");
   const dest = join(outRoot, site, "covers");
   mkdirSync(dest, { recursive: true });
   for (const b of data.books) {
@@ -372,7 +380,7 @@ for (const site of siteKeys) {
             file,
             `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0;url=${aliasTarget}"><title>ページを移動しました</title></head><body><a href="${aliasTarget}">新しいページへ</a></body></html>\n`,
           );
-          renderedPages.push({ site, file });
+          renderedPages.push({ site, file, indexable: false });
           continue;
         }
         assert.ok(
@@ -504,6 +512,12 @@ writePage(
     )}
   />,
 );
+if (production) {
+  writeFileSync(
+    join(outRoot, "apex/sitemap.xml"),
+    '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://3satsu.com/</loc></url></urlset>\n',
+  );
+}
 writeFileSync(join(outRoot, "route-manifest.json"), JSON.stringify(routeManifest, null, 2) + "\n");
 writeFileSync(
   join(outRoot, "legacy-cover-manifest.json"),
@@ -519,7 +533,7 @@ console.log(
   siteKeys.map((site) => site + " " + legacyCoverPaths[site].size).join(", "),
 );
 let checkedLinks = 0;
-for (const { site, file } of renderedPages) {
+for (const { site, file, indexable } of renderedPages) {
   const html = readFileSync(file, "utf8");
   for (const match of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     const url = match[1];
@@ -535,8 +549,12 @@ for (const { site, file } of renderedPages) {
     checkedLinks++;
   }
   assert.ok(
-    html.includes('name="robots" content="noindex,nofollow"'),
-    "Staging page missing noindex " + file,
+    html.includes(
+      'name="robots" content="' +
+        (production && indexable ? "index,follow" : "noindex,nofollow") +
+        '"',
+    ),
+    "Incorrect indexing directive " + file,
   );
 }
 console.log(
@@ -560,10 +578,18 @@ const inventory = [...siteKeys, "apex"].map((site) => {
     join(outRoot, "wrangler." + site + ".json"),
     JSON.stringify(
       {
-        name: "3satsu-stage-" + site,
+        name: "3satsu-" + (production ? "" : "stage-") + site,
         compatibility_date: "2026-10-19",
         workers_dev: false,
         preview_urls: false,
+        ...(production
+          ? {
+              routes: (site === "apex"
+                ? ["3satsu.com", "www.3satsu.com"]
+                : [siteInfo[site as SiteKey].host]
+              ).map((pattern) => ({ pattern, custom_domain: true })),
+            }
+          : {}),
         assets: {
           directory: "./" + site,
           html_handling: "auto-trailing-slash",
@@ -589,7 +615,7 @@ writeFileSync(
   join(outRoot, "migration-preflight.json"),
   JSON.stringify(
     {
-      mode: "staging",
+      mode: production ? "production" : "staging",
       sourceRevisions: revisions,
       snapshotSha256: createHash("sha256").update(JSON.stringify(snapshot)).digest("hex"),
       indexedRoutes: Object.fromEntries(
@@ -603,7 +629,7 @@ writeFileSync(
       checkedLinks,
       checkedPurchasePages,
       checkedSelectionCards,
-      productionReady: false,
+      productionReady: production,
     },
     null,
     2,
@@ -615,4 +641,8 @@ console.log(
     checkedSelectionCards +
     " visible selection cards verified",
 );
-console.log("Apex generated; preview only. No production DNS or deploy changes.");
+console.log(
+  production
+    ? "Production assets built and verified; no deployment or DNS changes."
+    : "Apex generated; preview only. No production DNS or deploy changes.",
+);

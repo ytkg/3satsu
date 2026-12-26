@@ -21,6 +21,16 @@ test("Toi retains the original share image at the new canonical domain", () => {
   expect(html).toContain('name="robots" content="noindex,nofollow"');
 });
 
+test("production only indexes explicitly indexable pages", () => {
+  const html = renderToStaticMarkup(
+    <Layout site="toi" path="/" indexable>
+      <h1>本番</h1>
+    </Layout>,
+  );
+  expect(html).toContain('name="robots" content="index,follow"');
+  expect(html).not.toContain("noindex");
+});
+
 test("legacy titles, descriptions and theme color survive the domain migration", () => {
   const legacy = legacyMetadata(
     '<head><title>本 &amp; 問い | 旧サイト</title><meta name="description" content="&quot;本&quot;と&#x27;問い&#x27;"><meta property="og:title" content="旧タイトル"><meta name="theme-color" content="#fff9ec"></head>',

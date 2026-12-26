@@ -12,7 +12,9 @@
     "preview:toi": "vite preview --outDir dist/toi",
     "preview:ehon": "vite preview --outDir dist/ehon",
     "preview:nayami": "vite preview --outDir dist/nayami",
-    "build:staging": "vite build && node --import tsx scripts/build-staging.tsx"
+    "build:staging": "vite build && node --import tsx scripts/build-staging.tsx",
+    "build:production": "vite build && node --import tsx scripts/build-staging.tsx --production",
+    "sync:production": "node --import tsx scripts/sync-production.ts"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",
