@@ -270,6 +270,7 @@ test("Toi old anchored reverse lookup and book/author/tag navigation remain poss
   const detail = renderToStaticMarkup(<BookDetail data={data} book={sampleBook} />);
   expect(detail).toContain('href="/questions/a/#selection-book"');
   expect(detail).toContain('href="/books/#book-book"');
+  expect(detail).toMatch(/href="\/books\/#book-book">本から探す<\/a>/);
   expect(detail).toContain("選定理由");
   expect(detail).toContain("w-full max-w-[220px]");
   const themeDetail = renderToStaticMarkup(

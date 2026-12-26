@@ -25,7 +25,7 @@ export function BookDetail({
   return (
     <div className="reading-column">
       {data.site === "toi" ? (
-        <Breadcrumb parent={["本から探す", "/books/"]} title={book.title} />
+        <Breadcrumb parent={["本から探す", back]} title={book.title} />
       ) : (
         <a className={link + " text-sm"} href={back}>
           ← {siteInfo[data.site].bookListLabel}
