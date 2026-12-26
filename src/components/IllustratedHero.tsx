@@ -4,12 +4,10 @@ export function IllustratedHero({
   title,
   description,
   action,
-  caption,
 }: {
   title: ReactNode;
   description: ReactNode;
   action: string;
-  caption?: string;
 }) {
   return (
     <section className="illustrated-hero grid gap-3 md:grid-cols-2 md:gap-12 items-center pb-5 md:pb-7 border-b border-line">
@@ -28,7 +26,6 @@ export function IllustratedHero({
           src="/assets/hero.svg"
           alt=""
         />
-        {caption && <p className="text-xs mt-2 opacity-75">{caption}</p>}
       </div>
     </section>
   );
