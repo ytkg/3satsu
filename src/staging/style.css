@@ -468,6 +468,11 @@ button.ui-chip {
 .selection-card .cover-frame {
   max-width: 100%;
 }
+/* Let Japanese prose fill the card rather than balancing short lines. */
+.selection-copy .editorial-copy {
+  text-wrap: wrap;
+  width: 100%;
+}
 .goal-choice strong {
   font-weight: 500;
 }
