@@ -636,7 +636,7 @@ export function buildSites(
           compatibility_date: "2026-10-19",
           workers_dev: site === "author" && !production,
           preview_urls: false,
-          ...(production
+          ...(production || site === "author"
             ? {
                 routes: (site === "apex"
                   ? ["3satsu.com", "www.3satsu.com"]
