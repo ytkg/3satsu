@@ -192,5 +192,5 @@ test("Toi masthead keeps two primary destinations and brand mark, without favori
   expect(h).not.toContain('href="/features/"');
   const f = renderToStaticMarkup(<Footer site="toi" />);
   expect(f).toContain('href="/authors/"');
-  expect(f).toContain('href="/features/"');
+  expect(f).not.toContain('href="/features/"');
 });

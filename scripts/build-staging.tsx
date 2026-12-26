@@ -355,7 +355,7 @@ for (const site of siteKeys) {
     routeExists: (path) => existsSync(outputFile(site, path)),
   });
   if (site === "toi") {
-    for (const dir of ["questions", "books", "authors", "tags", "about", "features"]) {
+    for (const dir of ["questions", "books", "authors", "tags", "about"]) {
       for (const file of readdirSync(join(toi, dir), { recursive: true })) {
         if (!file.endsWith("index.html")) continue;
         const path = "/" + join(dir, file).replace(/index\.html$/, "");

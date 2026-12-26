@@ -4,7 +4,6 @@ import type { SiteRouteContext } from "../../types.ts";
 import { Books } from "../../shared/Books.tsx";
 import { Directory } from "../../shared/Directory.tsx";
 import { Questions } from "../Questions.tsx";
-import { features } from "../features.ts";
 import { authorsOf } from "./authors.ts";
 export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteRouteContext) {
   writePage(
@@ -140,29 +139,4 @@ export function registerRoutes({ data, snapshot, writePage, routeExists }: SiteR
       undefined,
       false,
     );
-  writePage(
-    "/features/",
-    "特集",
-    <>
-      <h1 className="text-4xl font-bold mb-8">特集</h1>
-      {features.map((f) => (
-        <section key={f.id} id={f.id} className="ui-card mb-8">
-          <h2 className="text-xl font-bold">{f.title}</h2>
-          <p className="my-3">{f.text}</p>
-          <ul className="space-y-2">
-            {f.ids.map((id) => {
-              const t = data.themes.find((t) => t.id === id);
-              return t ? (
-                <li key={id}>
-                  <a className="underline" href={t.path}>
-                    {t.title}
-                  </a>
-                </li>
-              ) : null;
-            })}
-          </ul>
-        </section>
-      ))}
-    </>,
-  );
 }
