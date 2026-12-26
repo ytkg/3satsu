@@ -12,7 +12,7 @@ test("ISBN-13 normalization preserves editions and rejects bad checksums", () =>
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { importSnapshots } from "./import-snapshots.ts";
+import { importSnapshots, assertSnapshotMatchesSources } from "./import-snapshots.ts";
 
 function fixture() {
   const root = mkdtempSync(join(tmpdir(), "3satsu-fixture-"));
@@ -141,6 +141,19 @@ test("rejects duplicate editions and unresolved publication goals", () => {
     f.files.nayami.publication[0].goals = ["understand"];
     f.writeFiles();
     assert.throws(() => importSnapshots(f.roots), /Publication manifest mismatch/);
+  } finally {
+    f.cleanup();
+  }
+});
+
+test("rejects a snapshot that no longer matches the source revisions", () => {
+  const f = fixture();
+  try {
+    const original = importSnapshots(f.roots);
+    assert.doesNotThrow(() => assertSnapshotMatchesSources(original, f.roots));
+    f.files.toi.selections.questions.q[0].reason = "選び直した理由";
+    f.writeFiles();
+    assert.throws(() => assertSnapshotMatchesSources(original, f.roots), /Snapshot is stale/);
   } finally {
     f.cleanup();
   }

@@ -12,6 +12,8 @@ import {
 } from "node:fs";
 import { dirname, join, resolve, sep } from "node:path";
 import { createHash } from "node:crypto";
+import { execFileSync } from "node:child_process";
+import { assertSnapshotMatchesSources } from "./import-snapshots.ts";
 import assert from "node:assert/strict";
 import {
   adaptSite,
@@ -52,6 +54,22 @@ const snapshot: Snapshot = {
 assert.equal(snapshot.schemaVersion, 1);
 const roots = { toi, ehon, nayami },
   outRoot = resolve("dist/staging");
+function sourceRevisions() {
+  return Object.fromEntries(
+    siteKeys.map((site) => {
+      const git = (...args: string[]) =>
+        execFileSync("git", ["-C", roots[site], ...args], { encoding: "utf8" }).trim();
+      assert.equal(
+        git("status", "--porcelain", "--untracked-files=no"),
+        "",
+        "Uncommitted source changes: " + site,
+      );
+      return [site, git("rev-parse", "HEAD")];
+    }),
+  );
+}
+const revisions = sourceRevisions();
+assertSnapshotMatchesSources(snapshot, roots);
 rmSync(outRoot, { recursive: true, force: true });
 mkdirSync(outRoot, { recursive: true });
 const all = Object.fromEntries(siteKeys.map((site) => [site, adaptSite(snapshot, site)])) as Record<
@@ -746,4 +764,28 @@ const inventory = [...siteKeys, "hub"].map((site) => {
 });
 writeFileSync(join(outRoot, "asset-inventory.json"), JSON.stringify(inventory, null, 2) + "\n");
 console.log("Cloudflare Free-plan asset inventory:", inventory);
+assert.deepEqual(sourceRevisions(), revisions, "Source repositories changed during the build");
+assertSnapshotMatchesSources(snapshot, roots);
+writeFileSync(
+  join(outRoot, "migration-preflight.json"),
+  JSON.stringify(
+    {
+      mode: "staging",
+      sourceRevisions: revisions,
+      snapshotSha256: createHash("sha256").update(JSON.stringify(snapshot)).digest("hex"),
+      indexedRoutes: Object.fromEntries(
+        Object.entries(routeManifest).map(([site, paths]) => [site, paths.length]),
+      ),
+      metadataConflicts: snapshot.conflicts,
+      conflictPolicy:
+        "Render original site-specific records; never silently overwrite conflicting values.",
+      inventory,
+      renderedHtml: renderedPages.length,
+      checkedLinks,
+      productionReady: false,
+    },
+    null,
+    2,
+  ) + "\n",
+);
 console.log("Hub generated; preview only. No production DNS or deploy changes.");

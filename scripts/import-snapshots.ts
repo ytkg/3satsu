@@ -204,6 +204,16 @@ export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>) {
     conflicts,
   };
 }
+export function assertSnapshotMatchesSources(
+  snapshot: ReturnType<typeof importSnapshots>,
+  roots: Record<SiteId, string>,
+) {
+  assert.deepEqual(
+    snapshot,
+    importSnapshots(roots),
+    "Snapshot is stale: import the source repositories again",
+  );
+}
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const [toi, ehon, nayami, out] = process.argv.slice(2);
   if (!toi || !ehon || !nayami || !out)
