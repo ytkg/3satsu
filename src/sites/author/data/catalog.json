@@ -887,6 +887,54 @@
           "reason": "食事の挨拶をしかけをめくりながら楽しむ一冊。水や風の動きとは違う、子どもの日々の動作に結びついた読み聞かせができる。"
         }
       ]
+    },
+    {
+      "id": "tada-hiroshi",
+      "name": "多田ヒロシ",
+      "reading": "ただひろし",
+      "category": "絵本",
+      "intro": "身近な動物や物を、親しみやすい絵と言葉で描く絵本作家。友だち、絵探し、言葉遊びという異なる楽しさを味わえる3冊。",
+      "picks": [
+        {
+          "isbn": "9784772100090",
+          "label": "最初の1冊",
+          "reason": "ぶうとぴょんは仲良しで、履く靴も帽子も一緒。友だちと同じものを持つ喜びと、自分の好きなものを持つ楽しさを、幼い子の目線から描く。"
+        },
+        {
+          "isbn": "9784772101561",
+          "label": "絵をじっくり見る",
+          "reason": "長いパンを持ったねずみさんが歩いていく。ページの細かな変化にも目を向けながら、パンの行き先を親子で考えて楽しめる。"
+        },
+        {
+          "isbn": "9784772100496",
+          "label": "言葉で遊ぶ",
+          "reason": "似た音を持つ言葉の意外な組み合わせを、絵と一緒に楽しめる。読み聞かせのあと、身近な物の名前から自分の語呂合わせを考えてみたくなる。"
+        }
+      ]
+    },
+    {
+      "id": "kagakui-hiroshi",
+      "name": "かがくいひろし",
+      "reading": "かがくいひろし",
+      "category": "絵本",
+      "intro": "大胆な形と短い言葉、意外な動きで笑いを生む絵本作家。声を出したり体を動かしたりしながら、親子で楽しめる3冊。",
+      "picks": [
+        {
+          "isbn": "9784893094315",
+          "label": "最初の1冊",
+          "reason": "だるまの姿がページをめくるたびに思わぬ形に変わる。短い言葉のリズムと絵の変化を、体を傾けたり伸ばしたりして楽しめる。"
+        },
+        {
+          "isbn": "9784893094834",
+          "label": "身近な物の世界",
+          "reason": "たこやソフトクリームなどが布団をかけてもらうとどうなるか。作者の発想が身近な物の形と結びつき、夜の読み聞かせでも笑いが生まれる。"
+        },
+        {
+          "isbn": "9784893094704",
+          "label": "みんなで遊ぶ",
+          "reason": "まんじゅうたちが押し合うたび、相手によっていろいろな変化が起きる。だるまの動きとは別の、掛け声と予想外の展開を楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -2665,6 +2713,102 @@
       "pages": 20,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/449401429X"
+    },
+    {
+      "isbn": "9784772100090",
+      "title": "おんなじ おんなじ",
+      "author": "多田ヒロシ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100090.jpg",
+      "credit": "多田ヒロシ 作『おんなじ おんなじ』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/62/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/4f050a31bc17222210aa985d764086099323aaa5.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "c751c2b1a47352851c20578bae07cc2072f5b972e87ed962a21619366f15b027",
+      "published": "1968-07-25",
+      "pages": 30,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772100091"
+    },
+    {
+      "isbn": "9784772101561",
+      "title": "ねずみさんのながいパン",
+      "author": "多田ヒロシ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772101561.jpg",
+      "credit": "多田ヒロシ 作『ねずみさんのながいパン』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/201/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/6ccf7e3994971a8be06f6cfce1940737ca180cef.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "a3ccf02766cc2d536a3268dba83e70811f9346bf045d0dc74865f16c67748e0c",
+      "published": "2000-06-08",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/477210156X"
+    },
+    {
+      "isbn": "9784772100496",
+      "title": "わにがわになる",
+      "author": "多田ヒロシ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100496.jpg",
+      "credit": "多田ヒロシ 作『わにがわになる』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/261/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/1403.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "1a0957edc3525fb56e9a3faebc97e0dea82fcd18ca9817915fa66cb44b4a8de8",
+      "published": "1977-01-01",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772100490"
+    },
+    {
+      "isbn": "9784893094315",
+      "title": "だるまさんが",
+      "author": "かがくいひろし 作",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893094315.jpg",
+      "credit": "かがくいひろし 作『だるまさんが』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893094315/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893094315-1024x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "2be55622aabadabd7f0137b361d9507cfee63b269562e1c721958210b3c5e313",
+      "published": "2007-12-01",
+      "pages": 20,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893094319"
+    },
+    {
+      "isbn": "9784893094834",
+      "title": "おふとん かけたら",
+      "author": "かがくいひろし 作",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893094834.jpg",
+      "credit": "かがくいひろし 作『おふとん かけたら』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893094834/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893094834-1024x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "5bd191fe8feefb442a39a22d6f26ed0d7ee7b900e0f90a0a50e3768a25353996",
+      "published": "2009-10-01",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893094831"
+    },
+    {
+      "isbn": "9784893094704",
+      "title": "おしくら・まんじゅう",
+      "author": "かがくいひろし",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893094704.jpg",
+      "credit": "かがくいひろし『おしくら・まんじゅう』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893094704/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893094704-1024x832.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "32e613f8e1424ac527834f4193831e1f5e0d6464e3dd90d1972aadf1f0c67c9d",
+      "published": "2009-05-01",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/489309470X"
     }
   ]
 }
