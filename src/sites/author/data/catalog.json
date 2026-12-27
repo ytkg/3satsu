@@ -2231,6 +2231,78 @@
           "reason": "執筆中の試行錯誤や読書、身近な人との交流を記した日記。完成した作品だけではわかりにくい、作家が毎日の生活の中で表現を生み出す過程を知ることができる。"
         }
       ]
+    },
+    {
+      "id": "franz-kafka",
+      "name": "フランツ・カフカ",
+      "reading": "ふらんつかふか",
+      "category": "海外文学",
+      "intro": "プラハで生まれ、ドイツ語で書いた小説家。身近な日常に入り込む不条理を、冷静な言葉で描く独特の世界を築いた。",
+      "picks": [
+        {
+          "isbn": "9784991343513",
+          "label": "最初の1冊",
+          "reason": "半分が猫、半分が子羊という不思議な生き物をめぐる短い物語。絵と二つのテキストを読み比べながら、カフカの奇妙で静かな世界に入れる。"
+        },
+        {
+          "isbn": "9784003243824",
+          "label": "長編を読む",
+          "reason": "ある朝、理由を知らされないまま逮捕された銀行員ヨーゼフ・K。手続きに翻弄される姿を通して、当たり前だと思っていた社会の仕組みが別の顔を見せる。"
+        },
+        {
+          "isbn": "9784622096931",
+          "label": "作家の内面へ",
+          "reason": "夢の記録、家族や仕事にまつわる思い、創作の試みが入り交じる日記。小説の背後にあった日々の観察と言葉への執着を、その人自身の文章からたどれる。"
+        }
+      ]
+    },
+    {
+      "id": "jorge-luis-borges",
+      "name": "ホルヘ・ルイス・ボルヘス",
+      "reading": "ほるへるいすぼるへす",
+      "category": "海外文学",
+      "intro": "アルゼンチンの作家、詩人。迷宮、図書館、夢や記憶を手がかりに、現実と虚構の境目を探る作品を書いた。",
+      "picks": [
+        {
+          "isbn": "9784003279212",
+          "label": "最初の1冊",
+          "reason": "無限の図書館や分岐する時間、実在しない書物などが登場する短篇集。数ページの物語から世界の仕組みが変わって見える、ボルヘスらしい読書の入口。"
+        },
+        {
+          "isbn": "9784003770146",
+          "label": "晩年の短篇へ",
+          "reason": "四つの短篇に夢、分身、記憶といった長年の題材が凝縮される。特に他者の記憶を受け継ぐという発想は、自己と物語の境界を問い直すきっかけになる。"
+        },
+        {
+          "isbn": "9784003279243",
+          "label": "文学を語る声",
+          "reason": "ダンテの『神曲』、悪夢、『千一夜物語』、詩などについての講演集。短篇のモチーフを育んだ読書と思索の広がりを作家自身の語りで知ることができる。"
+        }
+      ]
+    },
+    {
+      "id": "matsutani-miyoko",
+      "name": "松谷みよ子",
+      "reading": "まつたにみよこ",
+      "category": "絵本・児童文学",
+      "intro": "赤ちゃん向けの絵本から口承の昔話まで、声に出して読む楽しさを大切に物語を紡いだ児童文学作家。",
+      "picks": [
+        {
+          "isbn": "9784494001019",
+          "label": "最初の1冊",
+          "reason": "動物たちが顔を隠し、次のページで顔を見せる。繰り返しの短い言葉と赤ちゃんをまっすぐ見つめる絵を通して、語りかける文章の楽しさを味わえる。"
+        },
+        {
+          "isbn": "9784494001088",
+          "label": "暮らしの中の物語",
+          "reason": "あひるについていく男の子の入浴を描いた絵本。柔らかな語り口と日常の小さな冒険が、いつもの暮らしを物語にする松谷みよ子の技を感じさせる。"
+        },
+        {
+          "isbn": "9784494002467",
+          "label": "昔話を味わう",
+          "reason": "雪の降る年の暮れ、笠を売りにいったおじいさんの昔話。繰り返しを生かした語りと冬の情景の中に、人の暮らしと優しさを見つめる視点がある。"
+        }
+      ]
     }
   ],
   "books": [
@@ -6697,6 +6769,150 @@
       "pages": 552,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4622089203"
+    },
+    {
+      "isbn": "9784991343513",
+      "title": "雑種",
+      "author": "フランツ・カフカ 著・関由美香 訳・米増由香 絵・のどまる堂 編・解説",
+      "publisher": "のどまる堂",
+      "cover": "9784991343513.jpg",
+      "credit": "フランツ・カフカ 著・関由美香 訳・米増由香 絵・のどまる堂 編・解説『雑種』（のどまる堂刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784991343513",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784991343513_600.jpg?lastupdated=2026-10-30T17%3A16%3A45%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784991343513",
+      "sha256": "ea3fb926be9c6656ac07fe121844b965126d9f5dc428fa7d2a43476c526c0b64",
+      "published": "2024-10-28",
+      "pages": 64,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4991343518"
+    },
+    {
+      "isbn": "9784003243824",
+      "title": "審判",
+      "author": "フランツ・カフカ 著・辻瑆 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003243824.jpg",
+      "credit": "フランツ・カフカ 著・辻瑆 訳『審判』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003243824",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003243824_600.jpg?lastupdated=2024-01-24T00%3A46%3A51%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003243824",
+      "sha256": "34758fd9cb8047fb7a3a999ac4b6b12ef578c0bef8261bb89defc0f9f6932900",
+      "published": "1966-05-16",
+      "pages": 394,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/400324382X"
+    },
+    {
+      "isbn": "9784622096931",
+      "title": "カフカの日記 新版",
+      "author": "フランツ・カフカ 著・マックス・ブロート 編・谷口茂 訳・頭木弘樹 解説",
+      "publisher": "みすず書房",
+      "cover": "9784622096931.jpg",
+      "credit": "フランツ・カフカ 著・マックス・ブロート 編・谷口茂 訳・頭木弘樹 解説『カフカの日記 新版』（みすず書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622096931",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784622096931_600.jpg?lastupdated=2024-04-08T16%3A12%3A53%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784622096931",
+      "sha256": "1557771e44bc38afbe7a4862f1ff2270e9d48bc3b3f724244d19366a2857dfcd",
+      "published": "2024-04-18",
+      "pages": 570,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4622096935"
+    },
+    {
+      "isbn": "9784003279212",
+      "title": "伝奇集",
+      "author": "ホルヘ・ルイス・ボルヘス 著・鼓直 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003279212.jpg",
+      "credit": "ホルヘ・ルイス・ボルヘス 著・鼓直 訳『伝奇集』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003279212",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003279212_600.jpg?lastupdated=2015-08-20T10%3A49%3A56%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003279212",
+      "sha256": "c4d84c37abb4ef5e2f84fb6ce8ccb7c17778afd69c45e37ad7d7717cb443f87d",
+      "published": "1993-11-16",
+      "pages": 304,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003279212"
+    },
+    {
+      "isbn": "9784003770146",
+      "title": "シェイクスピアの記憶",
+      "author": "ホルヘ・ルイス・ボルヘス 著・内田兆史 訳・鼓直 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003770146.jpg",
+      "credit": "ホルヘ・ルイス・ボルヘス 著・内田兆史 訳・鼓直 訳『シェイクスピアの記憶』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003770146",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003770146_600.jpg?lastupdated=2024-10-11T10%3A24%3A18%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003770146",
+      "sha256": "1541c0e5e266b3274ba5ccc71e6e174fef89680d6160cedd04e0c4c64ea604cc",
+      "published": "2023-12-19",
+      "pages": 158,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003770145"
+    },
+    {
+      "isbn": "9784003279243",
+      "title": "七つの夜",
+      "author": "ホルヘ・ルイス・ボルヘス 著・野谷文昭 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003279243.jpg",
+      "credit": "ホルヘ・ルイス・ボルヘス 著・野谷文昭 訳『七つの夜』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003279243",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003279243_600.jpg?lastupdated=2025-04-23T11%3A17%3A38%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003279243",
+      "sha256": "8cbc50bebab8e666da42c9054db45c4c93095abf54a9a2e40bf8a933f35558ed",
+      "published": "2011-05-17",
+      "pages": 256,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003279247"
+    },
+    {
+      "isbn": "9784494001019",
+      "title": "いないいないばあ",
+      "author": "松谷みよ子 文・瀬川康男 絵",
+      "publisher": "童心社",
+      "cover": "9784494001019.jpg",
+      "credit": "松谷みよ子 文・瀬川康男 絵『いないいないばあ』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001019",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494001019.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "9974f59844326339f900e178e89df56b45e1776e47ccae40603c89af99019051",
+      "published": "1967-04-15",
+      "pages": 20,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001015"
+    },
+    {
+      "isbn": "9784494001088",
+      "title": "おふろでちゃぷちゃぷ",
+      "author": "松谷みよ子 文・いわさきちひろ 絵",
+      "publisher": "童心社",
+      "cover": "9784494001088.jpg",
+      "credit": "松谷みよ子 文・いわさきちひろ 絵『おふろでちゃぷちゃぷ』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001088",
+      "coverSource": "https://www.doshinsha.co.jp/nakami_imgs/9784494001088_0.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "c05417dc17b0c5459bb53d9cf23062ca83d01866105cb933314bf0ea15c3c86b",
+      "published": "1970-05-05",
+      "pages": 20,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001082"
+    },
+    {
+      "isbn": "9784494002467",
+      "title": "かさじぞう",
+      "author": "松谷みよ子 文・黒井健 絵",
+      "publisher": "童心社",
+      "cover": "9784494002467.jpg",
+      "credit": "松谷みよ子 文・黒井健 絵『かさじぞう』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494002467",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494002467.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "7c5e7976762439b75dc4a488e579dbeb241bb99b55c8c11437a43ced783d8ea6",
+      "published": "2006-12-10",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494002461"
     }
   ]
 }
