@@ -2015,6 +2015,78 @@
           "reason": "一年間、毎朝見上げた空について書いた一行の詩をまとめた本。同じ行為を繰り返しながら季節や心の変化を言葉にする著者の、短歌とも小説とも違う表現を楽しめる。"
         }
       ]
+    },
+    {
+      "id": "machida-ko",
+      "name": "町田康",
+      "reading": "まちだこう",
+      "category": "小説",
+      "intro": "歌手、小説家。日常の行き詰まりや奇妙な人物の行動を、独特な語り口と笑いを交えて描く。歴史上の人物や出来事にも題材を広げている。",
+      "picks": [
+        {
+          "isbn": "9784101319315",
+          "label": "最初の1冊",
+          "reason": "仕事も金もない語り手が状況を変えようとして、ますます混乱していく表題作などを収める。思考がふくらんでいく文体と、計画が簡単に破綻するおかしさに触れられる。"
+        },
+        {
+          "isbn": "9784101319346",
+          "label": "ユーモアを味わう",
+          "reason": "伝説のある湖に面したホテルを舞台に、従業員や訪れる人々の会話が予想外の方へ転がる。会話の響きや奇妙な間合いから生まれる、著者ならではの喜劇を楽しめる。"
+        },
+        {
+          "isbn": "9784104215041",
+          "label": "歴史小説を読む",
+          "reason": "暴風雨で朝鮮国へ漂着した薩摩藩士たちが、言葉や慣習の異なる人々と関わり、帰郷を目指す長編。独特の語り口が、異文化交流と意思の通じにくさを描く歴史の物語でどう働くかを味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "isono-maho",
+      "name": "磯野真穂",
+      "reading": "いそのまほ",
+      "category": "教養・評論",
+      "intro": "文化人類学者。医療や食事、身体をめぐる調査経験を手がかりに、人が他者や社会と関わりながら生きることを考える。",
+      "picks": [
+        {
+          "isbn": "9784480683618",
+          "label": "最初の1冊",
+          "reason": "やせたい気持ちを個人の意志だけに還元せず、他人との関係や社会に流通する身体のイメージに目を向ける。身近な食事や体形の悩みから、人類学の考え方に入っていける。"
+        },
+        {
+          "isbn": "9784794971562",
+          "label": "病と人との関係",
+          "reason": "重い病を抱えた哲学者と医療人類学者である著者が往復書簡を交わす。病と向き合う人の未来を決めつけず、他者にどう関わるかという問いを、二人の関係の変化を通して考えられる。"
+        },
+        {
+          "isbn": "9784106039539",
+          "label": "社会を広く考える",
+          "reason": "人類学者メアリ・ダグラスの思想を入口に、儀式や象徴が人の感じ方と社会のまとまりに果たす役割を考える。身体や病に着目した著者の視点を、現代社会の孤独や価値観へと広げられる。"
+        }
+      ]
+    },
+    {
+      "id": "jeong-suyun",
+      "name": "チョン・スユン",
+      "reading": "ちょんすゆん",
+      "category": "海外文学",
+      "intro": "韓国の作家、翻訳家。日本文学の韓国語訳を手がける一方、古典の歌をめぐる随筆や若い人々の物語を執筆する。",
+      "picks": [
+        {
+          "isbn": "9784750517216",
+          "label": "最初の1冊",
+          "reason": "百人一首や古今和歌集の恋の歌を、二つの言語を行き来する著者自身の体験と結びつける随筆集。身近な古典の言葉が、異なる文化で暮らす人にどう届くかを感じられる。"
+        },
+        {
+          "isbn": "9784001164343",
+          "label": "物語を読む",
+          "reason": "自由に生きようと国境を越えた三人の十六歳を、それぞれの経験と視点から描く小説。言葉や文化を越えて人と出会うという著者の関心が、若者の人生の物語の中でどのように表れるかを知る。"
+        },
+        {
+          "isbn": "9784000229869",
+          "label": "翻訳家同士の対話",
+          "reason": "日本語と韓国語の文学を訳す二人が、互いに本や歴史について手紙を書く。翻訳の仕事、作品の受け止め方、同じ時代の不安をめぐって交わされる対話から、著者の読書と表現の根を知る。"
+        }
+      ]
     }
   ],
   "books": [
@@ -6049,6 +6121,150 @@
       "pages": 146,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4867320242"
+    },
+    {
+      "isbn": "9784101319315",
+      "title": "夫婦茶碗",
+      "author": "町田康 著",
+      "publisher": "新潮社",
+      "cover": "9784101319315.jpg",
+      "credit": "町田康 著『夫婦茶碗』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/131931/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/131931/131931_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "53eadd815d32a965c973b523b699350523ac77b19d6eafd82fe198a33e1c9ed2",
+      "published": "2001-04-25",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101319316"
+    },
+    {
+      "isbn": "9784101319346",
+      "title": "湖畔の愛",
+      "author": "町田康 著",
+      "publisher": "新潮社",
+      "cover": "9784101319346.jpg",
+      "credit": "町田康 著『湖畔の愛』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/131934/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/131934/131934_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d3f610c6c6a9ae9418e343b35648b30c756179a09bf14d1316f4a5fb1b9ba535",
+      "published": "2020-12-23",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101319340"
+    },
+    {
+      "isbn": "9784104215041",
+      "title": "朝鮮漂流",
+      "author": "町田康 著",
+      "publisher": "新潮社",
+      "cover": "9784104215041.jpg",
+      "credit": "町田康 著『朝鮮漂流』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/421504/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/421504/421504_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a3fa3c865cdae2dd11162c60bec181e31145051e8d23549ff868111349b002b2",
+      "published": "2026-01-29",
+      "pages": 656,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/410421504X"
+    },
+    {
+      "isbn": "9784480683618",
+      "title": "ダイエット幻想 やせること、愛されること",
+      "author": "磯野真穂 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480683618.jpg",
+      "credit": "磯野真穂 著『ダイエット幻想 やせること、愛されること』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480683618/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480683618.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6dd575f24492ac35a78723dbd3cc1758008c875b7a4861682b2bcf6ce40a1772",
+      "published": "2019-10-07",
+      "pages": 224,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480683615"
+    },
+    {
+      "isbn": "9784794971562",
+      "title": "急に具合が悪くなる",
+      "author": "宮野真生子 著・磯野真穂 著",
+      "publisher": "晶文社",
+      "cover": "9784794971562.jpg",
+      "credit": "宮野真生子 著・磯野真穂 著『急に具合が悪くなる』（晶文社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794971562",
+      "coverSource": "https://cover.openbd.jp/9784794971562.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784794971562",
+      "sha256": "42b221e48cbe00c5fd0b4b78157eab0097f2da9cfd1448e6283b10070ea68ca2",
+      "published": "2019-09-25",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4794971567"
+    },
+    {
+      "isbn": "9784106039539",
+      "title": "社会が壊れるその前に メアリ・ダグラスの人類学",
+      "author": "磯野真穂 著",
+      "publisher": "新潮社",
+      "cover": "9784106039539.jpg",
+      "credit": "磯野真穂 著『社会が壊れるその前に メアリ・ダグラスの人類学』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/603953/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/603953/603953_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d1aa1c02ef01c69768bedb685094740f1a41cab220fa7a65bbf98e177e568718",
+      "published": "2026-09-28",
+      "pages": 224,
+      "format": "新潮選書",
+      "amazon": "https://www.amazon.co.jp/dp/4106039532"
+    },
+    {
+      "isbn": "9784750517216",
+      "title": "言の葉の森 日本の恋の歌",
+      "author": "チョン・スユン 著・吉川凪 訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750517216.jpg",
+      "credit": "チョン・スユン 著・吉川凪 訳『言の葉の森 日本の恋の歌』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517216",
+      "coverSource": "https://cover.openbd.jp/9784750517216.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750517216",
+      "sha256": "225e20527f959b2811b41865aacc2a4dd03da5a599606da49db6745d69f54894",
+      "published": "2021-11-17",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750517216"
+    },
+    {
+      "isbn": "9784001164343",
+      "title": "波の子どもたち",
+      "author": "チョン・スユン 著・斎藤真理子 訳",
+      "publisher": "岩波書店",
+      "cover": "9784001164343.jpg",
+      "credit": "チョン・スユン 著・斎藤真理子 訳『波の子どもたち』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001164343",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001164343_600.jpg?lastupdated=2026-02-06T11%3A20%3A56%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001164343",
+      "sha256": "2b11d67fa993367e85941088308af97999e8a81a7efd893d4af47f3c4602e320",
+      "published": "2026-02-13",
+      "pages": 230,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4001164345"
+    },
+    {
+      "isbn": "9784000229869",
+      "title": "言葉の森のかくれんぼ",
+      "author": "斎藤真理子 著・チョン・スユン 著",
+      "publisher": "岩波書店",
+      "cover": "9784000229869.jpg",
+      "credit": "斎藤真理子 著・チョン・スユン 著『言葉の森のかくれんぼ』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784000229869",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784000229869_600.jpg?lastupdated=2026-06-20T11%3A12%3A16%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784000229869",
+      "sha256": "c9b22a22d212f179b032690171612c7448e7a73ea2c021d93e9e390dfd3a96b8",
+      "published": "2026-06-30",
+      "pages": 262,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4000229869"
     }
   ]
 }
