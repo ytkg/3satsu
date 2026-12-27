@@ -2159,6 +2159,78 @@
           "reason": "二人の横綱の取り組みから予想外の展開が始まる。行司のかけ声と絵の勢いを追ううちに、相撲に詳しくない読者も物語のテンポやユーモアを楽しめる。"
         }
       ]
+    },
+    {
+      "id": "ursula-k-le-guin",
+      "name": "アーシュラ・K・ル＝グウィン",
+      "reading": "あーしゅらけいるぐうぃん",
+      "category": "海外文学",
+      "intro": "アメリカの小説家。ファンタジーやSFを通じて、権力や社会、言葉で世界を想像することを見つめた。",
+      "picks": [
+        {
+          "isbn": "9784001145885",
+          "label": "物語から入る",
+          "reason": "若い魔法使いゲドが自ら招いた影と向き合う物語。魔法の力を得ることよりも、その力をどう引き受けるかが問われる、作者のファンタジーへの入口。"
+        },
+        {
+          "isbn": "9784006022600",
+          "label": "想像力を考える",
+          "reason": "ファンタジーや言葉、子ども時代の読書についてつづった文章から、物語が現実とは異なる世界を描く意味を考えられる。小説の背後にある作者の考え方を知る一冊。"
+        },
+        {
+          "isbn": "9784845920334",
+          "label": "文章を書く",
+          "reason": "言葉の音や文のリズム、語り手の視点などを練習問題と一緒に考える。小説を読む側から書く側へ視点を移し、物語を成り立たせる文章の仕組みを知る。"
+        }
+      ]
+    },
+    {
+      "id": "anton-chekhov",
+      "name": "アントン・チェーホフ",
+      "reading": "あんとんちぇーほふ",
+      "category": "海外文学",
+      "intro": "ロシアの小説家、劇作家。日常の会話や小さな出来事を通して、人間関係の複雑さや生き方の変化を描いた。",
+      "picks": [
+        {
+          "isbn": "9784102065037",
+          "label": "短い作品から",
+          "reason": "愛する相手の関心を自分のものにして生きる女性など、身近な関係の中にいる人々を描いた短中編。誰も単純な善悪に分けない作者の視線を味わえる。"
+        },
+        {
+          "isbn": "9784846020385",
+          "label": "戯曲を読む",
+          "reason": "湖畔の屋敷で、作家や俳優を志す人々の恋や芸術への思いが交差する。会話の行き違いから、人物が心の内に抱えているものを読み取る楽しさがある。"
+        },
+        {
+          "isbn": "9784846024970",
+          "label": "時代の変化を読む",
+          "reason": "桜の園を持つ一家が、屋敷の売却を迫られる。変わりゆく社会に対する登場人物それぞれの考えが、何気ない会話から浮かび上がる戯曲。"
+        }
+      ]
+    },
+    {
+      "id": "virginia-woolf",
+      "name": "ヴァージニア・ウルフ",
+      "reading": "ゔぁーじにあうるふ",
+      "category": "海外文学",
+      "intro": "イギリスの小説家、随筆家。日常の光景や記憶、意識の移り変わりに目を向け、新しい小説表現を探究した。",
+      "picks": [
+        {
+          "isbn": "9784750516929",
+          "label": "短い作品から",
+          "reason": "植物園の風景や色彩など、日常の一瞬から意識が移り動く様子を描いた短篇集。長編に入る前に、ウルフの独特な感覚や文章のリズムに触れられる。"
+        },
+        {
+          "isbn": "9784003229118",
+          "label": "長編を読む",
+          "reason": "休暇を過ごす一家と、灯台への小さな約束をめぐる物語。異なる人物の心の中を行き来しながら、時間が過ぎることで人や場所の意味がどう変わるかを感じられる。"
+        },
+        {
+          "isbn": "9784622089209",
+          "label": "書く日々を知る",
+          "reason": "執筆中の試行錯誤や読書、身近な人との交流を記した日記。完成した作品だけではわかりにくい、作家が毎日の生活の中で表現を生み出す過程を知ることができる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -6481,6 +6553,150 @@
       "pages": 32,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/487110530X"
+    },
+    {
+      "isbn": "9784001145885",
+      "title": "影との戦い",
+      "author": "アーシュラ・K・ル＝グウィン 著・清水真砂子 訳",
+      "publisher": "岩波書店",
+      "cover": "9784001145885.jpg",
+      "credit": "アーシュラ・K・ル＝グウィン 著・清水真砂子 訳『影との戦い』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001145885",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001145885_600.jpg?lastupdated=2025-02-18T11%3A19%3A04%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001145885",
+      "sha256": "df1a5dface398bd98973cef59f67fa2ad938328aabeac295ab5c47d930117a33",
+      "published": "2009-01-16",
+      "pages": 320,
+      "format": "岩波少年文庫",
+      "amazon": "https://www.amazon.co.jp/dp/400114588X"
+    },
+    {
+      "isbn": "9784006022600",
+      "title": "ファンタジーと言葉",
+      "author": "アーシュラ・K・ル＝グウィン 著・青木由紀子 訳",
+      "publisher": "岩波書店",
+      "cover": "9784006022600.jpg",
+      "credit": "アーシュラ・K・ル＝グウィン 著・青木由紀子 訳『ファンタジーと言葉』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006022600",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006022600_600.jpg?lastupdated=2024-12-25T11%3A27%3A29%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006022600",
+      "sha256": "6f7413cec7253b3177af2465f5d5a9216fe652003d9432e1c06fe0711002188b",
+      "published": "2015-03-17",
+      "pages": 360,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006022603"
+    },
+    {
+      "isbn": "9784845920334",
+      "title": "文体の舵をとれ",
+      "author": "アーシュラ・K・ル＝グウィン 著・大久保ゆう 訳",
+      "publisher": "フィルムアート社",
+      "cover": "9784845920334.jpg",
+      "credit": "アーシュラ・K・ル＝グウィン 著・大久保ゆう 訳『文体の舵をとれ』（フィルムアート社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784845920334",
+      "coverSource": "https://cover.openbd.jp/9784845920334.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784845920334",
+      "sha256": "b28434b2376ccf58053398310aeedb2e176b34ffb3c2a39e666566f774001686",
+      "published": "2021-08-03",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4845920336"
+    },
+    {
+      "isbn": "9784102065037",
+      "title": "かわいい女・犬を連れた奥さん",
+      "author": "アントン・チェーホフ 著・小笠原豊樹 訳",
+      "publisher": "新潮社",
+      "cover": "9784102065037.jpg",
+      "credit": "チェーホフ 著・小笠原豊樹 訳『かわいい女・犬を連れた奥さん』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/206503/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/206503/206503_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "88e4cd97df37c59dfe9e60ef93db45965b25c3bbaa8bcfa939945328a6d0b71b",
+      "published": "1970-12-02",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4102065032"
+    },
+    {
+      "isbn": "9784846020385",
+      "title": "かもめ",
+      "author": "アントン・チェーホフ 著・内田健介 訳",
+      "publisher": "論創社",
+      "cover": "9784846020385.jpg",
+      "credit": "アントン・チェーホフ 著・内田健介 訳『かもめ』（論創社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784846020385",
+      "coverSource": "https://cover.openbd.jp/9784846020385.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784846020385",
+      "sha256": "f0b35c876c3bd8f284d17d7512c777465cb645a6dca9c31d578c181b0eb7b94a",
+      "published": "2022-04-18",
+      "pages": 156,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/484602038X"
+    },
+    {
+      "isbn": "9784846024970",
+      "title": "桜の園",
+      "author": "アントン・チェーホフ 著・内田健介 訳",
+      "publisher": "論創社",
+      "cover": "9784846024970.jpg",
+      "credit": "アントン・チェーホフ 著・内田健介 訳『桜の園』（論創社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784846024970",
+      "coverSource": "https://cover.openbd.jp/9784846024970.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784846024970",
+      "sha256": "b8e62e6d10fe0065aec00fc269cc36207c424184f86e20275abc1993db441ed1",
+      "published": "2025-07-11",
+      "pages": 184,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4846024970"
+    },
+    {
+      "isbn": "9784750516929",
+      "title": "青と緑 ヴァージニア・ウルフ短篇集",
+      "author": "ヴァージニア・ウルフ 著・西崎憲 編・訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750516929.jpg",
+      "credit": "ヴァージニア・ウルフ 著・西崎憲 編・訳『青と緑 ヴァージニア・ウルフ短篇集』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516929",
+      "coverSource": "https://cover.openbd.jp/9784750516929.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750516929",
+      "sha256": "69586caaacef07d8066be70ba6e0c52075418c3f87c90ff6e0448c0e935dea23",
+      "published": "2022-01-19",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750516929"
+    },
+    {
+      "isbn": "9784003229118",
+      "title": "灯台へ",
+      "author": "ヴァージニア・ウルフ 著・御輿哲也 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003229118.jpg",
+      "credit": "ヴァージニア・ウルフ 著・御輿哲也 訳『灯台へ』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003229118",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003229118_600.jpg?lastupdated=2026-08-28T11%3A14%3A02%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003229118",
+      "sha256": "56b85573aff1234c92f23ee49474278e9acda5bc20168ecfb23af326b0419fe7",
+      "published": "2004-12-16",
+      "pages": 400,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003229118"
+    },
+    {
+      "isbn": "9784622089209",
+      "title": "ある作家の日記 新装版",
+      "author": "ヴァージニア・ウルフ 著・神谷美恵子 訳",
+      "publisher": "みすず書房",
+      "cover": "9784622089209.jpg",
+      "credit": "ヴァージニア・ウルフ 著・神谷美恵子 訳『ある作家の日記 新装版』（みすず書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622089209",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784622089209_600.jpg?lastupdated=2020-05-14T10%3A25%3A23%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784622089209",
+      "sha256": "c5113f6afca07edb68e9d412589e10bbd1f8968f9c2b6800682ccc62ad12a7be",
+      "published": "2020-05-28",
+      "pages": 552,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4622089203"
     }
   ]
 }
