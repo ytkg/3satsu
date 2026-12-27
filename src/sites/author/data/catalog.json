@@ -2087,6 +2087,78 @@
           "reason": "日本語と韓国語の文学を訳す二人が、互いに本や歴史について手紙を書く。翻訳の仕事、作品の受け止め方、同じ時代の不安をめぐって交わされる対話から、著者の読書と表現の根を知る。"
         }
       ]
+    },
+    {
+      "id": "ueno-chizuko",
+      "name": "上野千鶴子",
+      "reading": "うえのちづこ",
+      "category": "教養・評論",
+      "intro": "社会学者。ジェンダーや家族、労働、ケアを研究し、暮らしの中で当然とされる役割や仕組みを問い直してきた。",
+      "picks": [
+        {
+          "isbn": "9784005009299",
+          "label": "最初の1冊",
+          "reason": "学校での扱いや進路、結婚など、生活の中の身近な疑問に答える。自分の選択だと思っていたものに社会からの期待が入り込んでいないか考える入口になる。"
+        },
+        {
+          "isbn": "9784006002169",
+          "label": "働くことを考える",
+          "reason": "賃金の支払われない家事労働を経済の仕組みから切り離さずに分析する。家庭の中にある役割の分担を、個々の関係だけでなく社会全体の構造から考えたいときに読める。"
+        },
+        {
+          "isbn": "9784006004156",
+          "label": "家族の歴史を読む",
+          "reason": "近代以降に形づくられてきた家族のあり方を歴史社会学の視点からたどる。今なじんでいる家族像が普遍的なものではないことを踏まえ、自分の暮らしや関係を捉え直せる。"
+        }
+      ]
+    },
+    {
+      "id": "ishikawa-koji",
+      "name": "いしかわこうじ",
+      "reading": "いしかわこうじ",
+      "category": "絵本",
+      "intro": "絵本作家。ページを開く動作を物語の一部にする仕掛けや、色鮮やかな絵を使って、子どもが発見を楽しめる絵本を描く。",
+      "picks": [
+        {
+          "isbn": "9784494008414",
+          "label": "最初の1冊",
+          "reason": "太陽が声をかけると動物たちが目を覚ます。めくる動きと朝のあいさつが重なり、子どもと一緒に声を出しながら作者の仕掛けを楽しめる。"
+        },
+        {
+          "isbn": "9784494002382",
+          "label": "仕掛けで発見する",
+          "reason": "卵を描いたページを三方向に開くと、生き物の赤ちゃんが姿を現す。次は何が出てくるか想像してから手を動かす楽しみを、さまざまな生き物の違いと一緒に味わえる。"
+        },
+        {
+          "isbn": "9784494008377",
+          "label": "動きを楽しむ",
+          "reason": "飛行機など空の乗り物がページをめくることで飛び立つように見える。静止した絵を読む行為そのものが動きに変わる、仕掛け絵本ならではの表現に出会える。"
+        }
+      ]
+    },
+    {
+      "id": "onari-shuji",
+      "name": "おおなり修司",
+      "reading": "おおなりしゅうじ",
+      "category": "絵本",
+      "intro": "俳優、ナレーター、絵本作家。音や言葉の響き、意外な展開を生かし、声に出して読む面白さのある作品を手がける。",
+      "picks": [
+        {
+          "isbn": "9784871104821",
+          "label": "最初の1冊",
+          "reason": "運動を始めたゴリラのパパの物語を、ひとつの言葉の繰り返しで伝える絵本。場面によって声の調子を変えるだけで、読む人ごとの違う物語が生まれる楽しさがある。"
+        },
+        {
+          "isbn": "9784871104630",
+          "label": "言葉の仕掛け",
+          "reason": "小鳥が言葉から一文字を取り除くと、見慣れた言葉が別のものへ変わる。次にどんな変化が起こるかを絵から予想し、親子で言葉遊びを広げられる。"
+        },
+        {
+          "isbn": "9784871105309",
+          "label": "展開を楽しむ",
+          "reason": "二人の横綱の取り組みから予想外の展開が始まる。行司のかけ声と絵の勢いを追ううちに、相撲に詳しくない読者も物語のテンポやユーモアを楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -6265,6 +6337,150 @@
       "pages": 262,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4000229869"
+    },
+    {
+      "isbn": "9784005009299",
+      "title": "女の子はどう生きるか",
+      "author": "上野千鶴子 著",
+      "publisher": "岩波書店",
+      "cover": "9784005009299.jpg",
+      "credit": "上野千鶴子 著『女の子はどう生きるか』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784005009299",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784005009299_600.jpg?lastupdated=2025-04-18T11%3A27%3A54%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784005009299",
+      "sha256": "43cd49812f3d41f95bf6934278acf5ed4169ff0d2e13335eb4262d9828fcabba",
+      "published": "2021-01-22",
+      "pages": 234,
+      "format": "岩波ジュニア新書",
+      "amazon": "https://www.amazon.co.jp/dp/4005009298"
+    },
+    {
+      "isbn": "9784006002169",
+      "title": "家父長制と資本制",
+      "author": "上野千鶴子 著",
+      "publisher": "岩波書店",
+      "cover": "9784006002169.jpg",
+      "credit": "上野千鶴子 著『家父長制と資本制』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006002169",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006002169_600.jpg?lastupdated=2026-10-21T11%3A17%3A04%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006002169",
+      "sha256": "368a0da618a50e00dfe8ba171b5397ab05a38db9cc16b5b5a12b46523ec96947",
+      "published": "2009-05-15",
+      "pages": 450,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006002165"
+    },
+    {
+      "isbn": "9784006004156",
+      "title": "近代家族の成立と終焉 新版",
+      "author": "上野千鶴子 著",
+      "publisher": "岩波書店",
+      "cover": "9784006004156.jpg",
+      "credit": "上野千鶴子 著『近代家族の成立と終焉 新版』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006004156",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006004156_600.jpg?lastupdated=2026-09-18T11%3A14%3A49%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006004156",
+      "sha256": "7d639cf9d4e01fb354263a91e47383e53f2c163ed18ed861cc9a606d4aeff6e4",
+      "published": "2020-06-18",
+      "pages": 542,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/400600415X"
+    },
+    {
+      "isbn": "9784494008414",
+      "title": "おはようのえほん",
+      "author": "いしかわこうじ 作・絵",
+      "publisher": "童心社",
+      "cover": "9784494008414.jpg",
+      "credit": "いしかわこうじ 作・絵『おはようのえほん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008414",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494008414.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "4e3ebb314b8e23369ef0d516753b42ab5433a4ab5271cff7b99caf7c9030ed2a",
+      "published": "2015-10-20",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494008419"
+    },
+    {
+      "isbn": "9784494002382",
+      "title": "たまごのえほん",
+      "author": "いしかわこうじ 作・絵",
+      "publisher": "童心社",
+      "cover": "9784494002382.jpg",
+      "credit": "いしかわこうじ 作・絵『たまごのえほん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494002382",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494002382.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "87484e1c6081ce07f3ba35c65055bd10f95b9f224cbe58bfafbc887c42a110c1",
+      "published": "2009-12-10",
+      "pages": 22,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494002380"
+    },
+    {
+      "isbn": "9784494008377",
+      "title": "そらののりものえほん",
+      "author": "いしかわこうじ 作・絵",
+      "publisher": "童心社",
+      "cover": "9784494008377.jpg",
+      "credit": "いしかわこうじ 作・絵『そらののりものえほん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008377",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494008377.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "d40bc513170cc3bc8baf650e21c88140532dab060460fd795be050f84c942f8d",
+      "published": "2012-11-28",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494008370"
+    },
+    {
+      "isbn": "9784871104821",
+      "title": "ふんがふんが",
+      "author": "おおなり修司 文・丸山誠司 絵",
+      "publisher": "絵本館",
+      "cover": "9784871104821.png",
+      "credit": "おおなり修司 文・丸山誠司 絵『ふんがふんが』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/482/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2022/09/482.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "d4573780cccf732fa0736068cfe7bee367f43ee8e54bd7c16c33a6971d9014ea",
+      "published": "2022-10-31",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871104826"
+    },
+    {
+      "isbn": "9784871104630",
+      "title": "ことりのおまじない",
+      "author": "おおなり修司 文・丸山誠司 絵",
+      "publisher": "絵本館",
+      "cover": "9784871104630.png",
+      "credit": "おおなり修司 文・丸山誠司 絵『ことりのおまじない』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/463/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2021/07/463.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "e6a5bd7fb7d64813c1bb5ed0161cc8f9bf61a87001b1c1e3eccb4c3f3925d7b5",
+      "published": "2021-08-31",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/487110463X"
+    },
+    {
+      "isbn": "9784871105309",
+      "title": "のこったのこった",
+      "author": "おおなり修司 文・中川学 絵",
+      "publisher": "絵本館",
+      "cover": "9784871105309.png",
+      "credit": "おおなり修司 文・中川学 絵『のこったのこった』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/530/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2025/07/530.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "81774fa79eb8e277a09f9c632c6904401b12ed222cccb0fbe4df86d257f0aa7a",
+      "published": "2025-09-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/487110530X"
     }
   ]
 }
