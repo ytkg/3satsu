@@ -1007,6 +1007,78 @@
           "reason": "教師と生徒の関係を、熱意や親密さだけで捉えない教育論。人が互いに距離を保ちながら学び、関わっていく場のあり方を考える。"
         }
       ]
+    },
+    {
+      "id": "uchida-tatsuru",
+      "name": "内田樹",
+      "reading": "うちだたつる",
+      "category": "教養・評論",
+      "intro": "哲学や武道、教育を通じて、社会の仕組みと日常の人間関係を考える論者。学校、家庭、書物という異なる場での思考をたどる3冊。",
+      "picks": [
+        {
+          "isbn": "9784903908106",
+          "label": "最初の1冊",
+          "reason": "教師、学位、国語教育、いじめなどを扱う11の講義。学校を成果や効率だけで判断せず、他者と協力しながら学ぶとはどういうことかを考えられる。"
+        },
+        {
+          "isbn": "9784865591392",
+          "label": "暮らしと関係",
+          "reason": "結婚相手の探し方から家事や夫婦生活まで、生活を続けるうえでの具体的な問いに答える。幸せを得るためだけでなく、他者と関係を築くことの意味を考える一冊。"
+        },
+        {
+          "isbn": "9784865592948",
+          "label": "本と公共性",
+          "reason": "学校図書館の講演を軸に、読書と出版についての文章をまとめる。貸出数や売上に表れない図書館や読書の価値を、社会全体で考える入口になる。"
+        }
+      ]
+    },
+    {
+      "id": "wakamatsu-eisuke",
+      "name": "若松英輔",
+      "reading": "わかまつえいすけ",
+      "category": "教養・評論",
+      "intro": "文学や哲学の批評から詩作まで手がけ、読書、悲しみ、言葉を深く見つめる著者。読書論、死者をめぐる評論、詩集の3冊。",
+      "picks": [
+        {
+          "isbn": "9784750516783",
+          "label": "最初の1冊",
+          "reason": "書物に書かれた言葉を自分の経験と照らし合わせながら、読むという行為そのものを考える。読書から少し遠ざかっているときにも、もう一度ページを開くきっかけになる。"
+        },
+        {
+          "isbn": "9784798701318",
+          "label": "文学と悲しみ",
+          "reason": "死別の経験や死者の存在を、古今の思想家や文学者の文章を通して考察する。巻末の選書も含めて、悲しみと言葉をめぐる読書を広げていける。"
+        },
+        {
+          "isbn": "9784750518244",
+          "label": "詩の言葉",
+          "reason": "愛するものを失ったときや孤独を感じたときの気持ちに向き合う詩集。短い言葉の余韻に立ち止まり、批評や読書論とは異なる詩人としての表現を味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "uchida-rintaro",
+      "name": "内田麟太郎",
+      "reading": "うちだりんたろう",
+      "category": "絵本",
+      "intro": "ユーモアや言葉のリズムを楽しませる絵詞作家。乗り物の不思議な物語、文字と絵の遊び、人を思いやる絵本で表現の幅に触れる。",
+      "picks": [
+        {
+          "isbn": "9784494008872",
+          "label": "最初の1冊",
+          "reason": "電車が進むたびに乗客の姿や風景が思いがけない形に変わる。繰り返される言葉を声に出し、絵の中で起きた変化を探す楽しみがある。"
+        },
+        {
+          "isbn": "9784871105361",
+          "label": "ことばで遊ぶ",
+          "reason": "高畠純の絵と内田麟太郎の言葉が一つになった作品。文字の意味だけでなく、その配置や絵との関係に注目して読むと、言葉の新しい面白さが見えてくる。"
+        },
+        {
+          "isbn": "9784759222999",
+          "label": "平和を考える",
+          "reason": "戦争のなかで敵と呼ばれる人にも、自分と同じように大切な生活があることを想像する絵本。英語も併記され、平和について親子や友だちと考える入口にできる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -3025,6 +3097,150 @@
       "pages": 192,
       "format": "ちくまプリマー新書",
       "amazon": "https://www.amazon.co.jp/dp/4480688358"
+    },
+    {
+      "isbn": "9784903908106",
+      "title": "街場の教育論",
+      "author": "内田樹",
+      "publisher": "ミシマ社",
+      "cover": "9784903908106.jpg",
+      "credit": "内田樹『街場の教育論』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903908106",
+      "coverSource": "https://cover.openbd.jp/9784903908106.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784903908106",
+      "sha256": "5e8b2fa65d586b291a3c07643d180dc29078bf7a15cd78278a17ced4c5dd8bd1",
+      "published": "2008-11-17",
+      "pages": 296,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4903908100"
+    },
+    {
+      "isbn": "9784865591392",
+      "title": "困難な結婚",
+      "author": "内田樹",
+      "publisher": "アルテスパブリッシング",
+      "cover": "9784865591392.jpg",
+      "credit": "内田樹『困難な結婚』（アルテスパブリッシング刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865591392",
+      "coverSource": "https://cover.openbd.jp/9784865591392.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865591392",
+      "sha256": "d173bacab909eea98215bc93dcd96e0f78fd09d155fb191443dd8fc9f8504019",
+      "published": "2016-07-04",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865591397"
+    },
+    {
+      "isbn": "9784865592948",
+      "title": "図書館には人がいないほうがいい",
+      "author": "内田樹 著・朴東燮 編訳",
+      "publisher": "アルテスパブリッシング",
+      "cover": "9784865592948.jpg",
+      "credit": "内田樹 著・朴東燮 編訳『図書館には人がいないほうがいい』（アルテスパブリッシング刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865592948",
+      "coverSource": "https://cover.openbd.jp/9784865592948.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865592948",
+      "sha256": "92e5da454b0903d4f191d22355d5b5bf5b7c1a135fb8abcd5ad747e16ab6f519",
+      "published": "2024-06-27",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865592946"
+    },
+    {
+      "isbn": "9784750516783",
+      "title": "読書のちから",
+      "author": "若松英輔",
+      "publisher": "亜紀書房",
+      "cover": "9784750516783.jpg",
+      "credit": "若松英輔『読書のちから』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516783",
+      "coverSource": "https://cover.openbd.jp/9784750516783.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750516783",
+      "sha256": "cf0649c3ad3078cc4ecaa1476381a93315f7496e6fe6b26873a65f938109a87c",
+      "published": "2020-11-25",
+      "pages": 160,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750516783"
+    },
+    {
+      "isbn": "9784798701318",
+      "title": "死者との対話",
+      "author": "若松英輔",
+      "publisher": "トランスビュー",
+      "cover": "9784798701318.jpg",
+      "credit": "若松英輔『死者との対話』（トランスビュー刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784798701318",
+      "coverSource": "https://cover.openbd.jp/9784798701318.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784798701318",
+      "sha256": "57c53282c1a63e84045dd793e06afed528a5bd090e0de9199be45bbf795f2ad6",
+      "published": "2012-11-05",
+      "pages": 206,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4798701319"
+    },
+    {
+      "isbn": "9784750518244",
+      "title": "詩集 ことばのきせき",
+      "author": "若松英輔",
+      "publisher": "亜紀書房",
+      "cover": "9784750518244.jpg",
+      "credit": "若松英輔『詩集 ことばのきせき』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750518244",
+      "coverSource": "https://cover.openbd.jp/9784750518244.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750518244",
+      "sha256": "8d5cee95f9408d302354496132cc96eaf3f5194a0c5947d44513c2f2c70e5b0d",
+      "published": "2023-12-25",
+      "pages": 112,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750518247"
+    },
+    {
+      "isbn": "9784494008872",
+      "title": "がたごと がたごと",
+      "author": "内田麟太郎 文／西村繁男 絵",
+      "publisher": "童心社",
+      "cover": "9784494008872.jpg",
+      "credit": "内田麟太郎 文／西村繁男 絵『がたごと がたごと』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008872",
+      "coverSource": "https://www.doshinsha.co.jp/nakami_imgs/9784494008872_0.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "ce9590c56f27491dc74dfa88184f118f92a6fe27d44c7907fead6dd6a0c219b7",
+      "published": "1999-04-25",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494008877"
+    },
+    {
+      "isbn": "9784871105361",
+      "title": "わらうことば あそぶことば",
+      "author": "内田麟太郎・ことば ／ 高畠純・え",
+      "publisher": "絵本館",
+      "cover": "9784871105361.png",
+      "credit": "内田麟太郎・ことば ／ 高畠純・え『わらうことば あそぶことば』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/536/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2026/03/536.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "8886031994b16016ce4cc19770bf147c959d8ce832badf84e4eabd76835728a3",
+      "published": "2026-04-22",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871105369"
+    },
+    {
+      "isbn": "9784759222999",
+      "title": "きみは、てき？",
+      "author": "内田麟太郎 文・ひぐちともこ 絵・アーサー・ビナード 英訳",
+      "publisher": "解放出版社",
+      "cover": "9784759222999.jpg",
+      "credit": "内田麟太郎 文・ひぐちともこ 絵・アーサー・ビナード 英訳『きみは、てき？』（解放出版社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784759222999",
+      "coverSource": "https://cover.openbd.jp/9784759222999.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784759222999",
+      "sha256": "2c3aae0cfdbb03e167216bfd46e666245e97d1659f69f5ec9d382f5cddf2d360",
+      "published": "2026-06-05",
+      "pages": 25,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4759222995"
     }
   ]
 }
