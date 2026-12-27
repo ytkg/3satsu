@@ -1727,6 +1727,78 @@
           "reason": "三十七編すべてに「あたし」と「あなた」が現れる詩集。二つの人称の関係や距離が作品ごとに変わるのを追うと、ごく短い言葉が多様な情景を生む面白さに触れられる。"
         }
       ]
+    },
+    {
+      "id": "ishida-sen",
+      "name": "石田千",
+      "reading": "いしだせん",
+      "category": "小説",
+      "intro": "日々の食卓や街で交わす言葉を丁寧にすくい取る作家。生活の随筆、身体をめぐる文章、女性たちを描く小説の三冊から、そのまなざしに触れる。",
+      "picks": [
+        {
+          "isbn": "9784480438256",
+          "label": "最初の1冊",
+          "reason": "季節ごとの食材と、食卓に集った人との思い出を綴る随筆集。調理の手間や食べものの香りを通じて、何気ない日常に残る人の気配を描く筆致に親しめる。"
+        },
+        {
+          "isbn": "9784480804754",
+          "label": "小説の世界",
+          "reason": "七十六歳でピアノを始める佃煮屋の女将を描く表題作をはじめ、さまざまな世代の女性を主人公にした連作短編集。身近な願いを抱く人物の振る舞いが、小説の中でどのように光るのかを味わえる。"
+        },
+        {
+          "isbn": "9784560084939",
+          "label": "ことばと身体",
+          "reason": "触れる、歌う、忘れるなど二十二の動詞を起点に書いたエッセイ。体の感覚を見つめ直す文章から、日常のささいな動作が記憶や心の動きとつながるところを読める。"
+        }
+      ]
+    },
+    {
+      "id": "imai-mutsumi",
+      "name": "今井むつみ",
+      "reading": "いまいむつみ",
+      "category": "教養・評論",
+      "intro": "言語を身につける仕組みから、人間が考え、学ぶ力を研究する認知科学者。ことばと認識、学習の原理、学校でのつまずきへと読み進める。",
+      "picks": [
+        {
+          "isbn": "9784004312789",
+          "label": "最初の1冊",
+          "reason": "色の分類や人の動きの表し方を題材に、使う言語によって認識がどう変わるのかを考える。ふだん意識しないことばとものの見方の結びつきを、研究例から理解できる入門書。"
+        },
+        {
+          "isbn": "9784004315964",
+          "label": "学ぶ仕組み",
+          "reason": "乳幼児の言語習得や、技能を熟達させる人の研究から、知識を覚えるだけではない学びの仕組みを考える。間違いを修正しながら理解を深める過程を知りたい人に向く。"
+        },
+        {
+          "isbn": "9784004320340",
+          "label": "教育への応用",
+          "reason": "算数の文章題で子どもがつまずく理由を、ことばや概念を実際に扱う力から検討する。先の二冊で知った認知科学の考え方が、教育現場の課題をどう捉え直すかを学べる。"
+        }
+      ]
+    },
+    {
+      "id": "yamashita-sumito",
+      "name": "山下澄人",
+      "reading": "やましたすみと",
+      "category": "小説",
+      "intro": "劇団で脚本・演出・俳優を担いながら小説を書いてきた作家。演劇を志した青年の物語、劇団をめぐる小説、初の随筆集で、記憶と創作の結びつきを知る。",
+      "picks": [
+        {
+          "isbn": "9784103503613",
+          "label": "最初の1冊",
+          "reason": "十九歳の青年が演劇を学ぶため北の地へ向かい、仲間と共同生活を送りながら働く青春小説。演劇を志していた時期の記憶を材料に、人間関係と生活の肌触りを描く作家の入口になる。"
+        },
+        {
+          "isbn": "9784103503620",
+          "label": "小説の実験",
+          "reason": "劇団を続ける語り手の周りで、さまざまな仲間が演劇や小説と関わっていく。自分の人生をそのまま記録するのとは違う方法で、虚構と実際の経験の境目を探る。"
+        },
+        {
+          "isbn": "9784865285284",
+          "label": "創作へのまなざし",
+          "reason": "書くこと、演じること、猫、記憶を題材にした五十九編の随筆。小説の形式にとどまらず表現を続けてきた著者が、何をきっかけに手を動かすのかという創作の姿勢に触れられる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -5185,6 +5257,150 @@
       "pages": 120,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4904292596"
+    },
+    {
+      "isbn": "9784480438256",
+      "title": "箸もてば",
+      "author": "石田千 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480438256.jpg",
+      "credit": "石田千 著『箸もてば』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480438256/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438256.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "279172b6066aea700a51a48632e34076259f8102005eccce56e6f5763e5b71e5",
+      "published": "2022-08-08",
+      "pages": 240,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480438254"
+    },
+    {
+      "isbn": "9784480804754",
+      "title": "ヲトメノイノリ",
+      "author": "石田千 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480804754.jpg",
+      "credit": "石田千 著『ヲトメノイノリ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480804754/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480804754.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "e73e6abb471e983983a851d1a46d66aea572f73b7ee5c329b13698deac4df1b5",
+      "published": "2018-01-25",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480804757"
+    },
+    {
+      "isbn": "9784560084939",
+      "title": "からだとはなす、ことばとおどる",
+      "author": "石田千 著",
+      "publisher": "白水社",
+      "cover": "9784560084939.jpg",
+      "credit": "石田千 著『からだとはなす、ことばとおどる』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560084939",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560084939_600.jpg?lastupdated=2016-03-17T10%3A02%3A18%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560084939",
+      "sha256": "767f58b6581545ac754af882c73b7e2a1a681cd4fe66092ddb5a8c62e75b4636",
+      "published": "2016-03-10",
+      "pages": 222,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4560084939"
+    },
+    {
+      "isbn": "9784004312789",
+      "title": "ことばと思考",
+      "author": "今井むつみ 著",
+      "publisher": "岩波書店",
+      "cover": "9784004312789.jpg",
+      "credit": "今井むつみ 著『ことばと思考』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004312789",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784004312789_600.jpg?lastupdated=2026-09-17T11%3A16%3A22%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784004312789",
+      "sha256": "f7ee301d08a3cd21f402e0f9cb7d95906ad788b4f22c6201013109b47ca9c926",
+      "published": "2010-10-20",
+      "pages": 240,
+      "format": "岩波新書",
+      "amazon": "https://www.amazon.co.jp/dp/4004312787"
+    },
+    {
+      "isbn": "9784004315964",
+      "title": "学びとは何か 〈探究人〉になるために",
+      "author": "今井むつみ 著",
+      "publisher": "岩波書店",
+      "cover": "9784004315964.jpg",
+      "credit": "今井むつみ 著『学びとは何か 〈探究人〉になるために』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004315964",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784004315964_600.jpg?lastupdated=2024-01-24T00%3A39%3A29%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784004315964",
+      "sha256": "60d317b2cff1511c5d5bc72a913913edd68efb3f5a6b47ee4750f3934d14f7b0",
+      "published": "2016-03-18",
+      "pages": 256,
+      "format": "岩波新書",
+      "amazon": "https://www.amazon.co.jp/dp/4004315964"
+    },
+    {
+      "isbn": "9784004320340",
+      "title": "学力喪失 認知科学による回復への道筋",
+      "author": "今井むつみ 著",
+      "publisher": "岩波書店",
+      "cover": "9784004320340.jpg",
+      "credit": "今井むつみ 著『学力喪失 認知科学による回復への道筋』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004320340",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784004320340_600.jpg?lastupdated=2024-09-18T10%3A12%3A04%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784004320340",
+      "sha256": "2681561ee0435d1192c36f313cd772218bf5517fd840f91bb46273d66b5b7967",
+      "published": "2024-09-24",
+      "pages": 330,
+      "format": "岩波新書",
+      "amazon": "https://www.amazon.co.jp/dp/4004320348"
+    },
+    {
+      "isbn": "9784103503613",
+      "title": "しんせかい",
+      "author": "山下澄人 著",
+      "publisher": "新潮社",
+      "cover": "9784103503613.jpg",
+      "credit": "山下澄人 著『しんせかい』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/350361/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/350361/350361_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4b7bde7921136b3a03e319d7620babfc68c9eba3dcbcff552f11c20fdb74a9de",
+      "published": "2016-10-31",
+      "pages": 168,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103503610"
+    },
+    {
+      "isbn": "9784103503620",
+      "title": "FICTION",
+      "author": "山下澄人 著",
+      "publisher": "新潮社",
+      "cover": "9784103503620.jpg",
+      "credit": "山下澄人 著『FICTION』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/350362/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/350362/350362_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d639ec2ccb4798c5b8b1c572ef5c0b807490155e190e5f47e6fdaccfd605d259",
+      "published": "2023-11-29",
+      "pages": 160,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103503629"
+    },
+    {
+      "isbn": "9784865285284",
+      "title": "山下澄人エッセイ集　猫が動く、何かはじまる",
+      "author": "山下澄人 著",
+      "publisher": "左右社",
+      "cover": "9784865285284.jpg",
+      "credit": "山下澄人 著『山下澄人エッセイ集　猫が動く、何かはじまる』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865285284",
+      "coverSource": "https://cover.openbd.jp/9784865285284.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865285284",
+      "sha256": "65dde0867b497f362b5e7576daaeae5e0379b8b5ce1a988d7e43e186ce0999ec",
+      "published": "2026-08-25",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865285288"
     }
   ]
 }
