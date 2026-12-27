@@ -1943,6 +1943,78 @@
           "reason": "根を張り、光や土に応じて生きる植物のふるまいを起点に、歴史学、文学、哲学、芸術を横断する思索。農業や食への関心を人間中心の世界の見方そのものへと広げる著者の一面を読める。"
         }
       ]
+    },
+    {
+      "id": "matsumura-keiichiro",
+      "name": "松村圭一郎",
+      "reading": "まつむらけいいちろう",
+      "category": "教養・評論",
+      "intro": "エチオピアなどでの調査経験から、贈り物や経済、人のつながりを考える文化人類学者。異なる社会の暮らしに触れることで、日本の日常にある常識を問い直す。",
+      "picks": [
+        {
+          "isbn": "9784903908984",
+          "label": "最初の1冊",
+          "reason": "エチオピアで出会った人々の暮らしを手がかりに、商品と贈り物、感情や政治の関係を考える。身近な違和感を出発点に、社会の仕組みを別の角度から眺める著者の方法が伝わる。"
+        },
+        {
+          "isbn": "9784909394576",
+          "label": "社会を考える",
+          "reason": "国や行政の仕組みだけではなく、暮らす人々が助け合いながら秩序をつくる社会を考える。身近な生活から政治のあり方まで視野を広げられる一冊。"
+        },
+        {
+          "isbn": "9784816710148",
+          "label": "別の一面",
+          "reason": "感染症や災害など同時代の出来事を、エチオピアでの経験や熊本の記憶と重ねて読む新聞連載をまとめた本。写真も交え、著者の考え方が日々のニュースとどうつながるかを知る。"
+        }
+      ]
+    },
+    {
+      "id": "kim-hyejin",
+      "name": "キム・ヘジン",
+      "reading": "きむへじん",
+      "category": "小説",
+      "intro": "韓国の小説家。家族や労働、社会の周縁で生きる人々の関係を、当事者の視点に近い言葉で描く。",
+      "picks": [
+        {
+          "isbn": "9784750515687",
+          "label": "最初の1冊",
+          "reason": "女性の恋人と暮らす娘を理解できない母が、二人との同居を始める。母自身の職場での経験も重なり、家族の愛情と社会の偏見が複雑に絡む著者の小説世界を知る入口になる。"
+        },
+        {
+          "isbn": "9784779126116",
+          "label": "長編を読む",
+          "reason": "住まいを失った男女が出会い、都市の厳しい生活の中で関係を築こうとする長編。貧困の中で互いを思うことの難しさを描き、著者の社会を見るまなざしをより深く感じられる。"
+        },
+        {
+          "isbn": "9784480832184",
+          "label": "短編を読む",
+          "reason": "近しい相手であるはずの君と私が、すれ違いや隔たりを抱えて生きる短編集。社会的な問題だけでなく、親密な関係のなかの孤独を描く繊細な筆致にも触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "higashi-naoko",
+      "name": "東直子",
+      "reading": "ひがしなおこ",
+      "category": "小説・短歌",
+      "intro": "歌人、小説家。何気ない景色や身近な物を丁寧に見つめ、短歌、物語、詩へと表現を広げている。",
+      "picks": [
+        {
+          "isbn": "9784480428295",
+          "label": "最初の1冊",
+          "reason": "死後、身近な品物になって大切な人のそばに戻る人々を描く短編集。何でもない物に宿る記憶と、もう手渡せない気持ちを描く著者の物語の魅力に触れられる。"
+        },
+        {
+          "isbn": "9784480436207",
+          "label": "原点を読む",
+          "reason": "日常の言葉から少し不思議な風景を立ち上げる第一歌集。小説で感じた物や景色へのまなざしが、三十一音という短い器の中でどのように表現されるかを味わえる。"
+        },
+        {
+          "isbn": "9784867320242",
+          "label": "詩を読む",
+          "reason": "一年間、毎朝見上げた空について書いた一行の詩をまとめた本。同じ行為を繰り返しながら季節や心の変化を言葉にする著者の、短歌とも小説とも違う表現を楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -5833,6 +5905,150 @@
       "pages": 240,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4910790071"
+    },
+    {
+      "isbn": "9784903908984",
+      "title": "うしろめたさの人類学",
+      "author": "松村圭一郎 著",
+      "publisher": "ミシマ社",
+      "cover": "9784903908984.jpg",
+      "credit": "松村圭一郎 著『うしろめたさの人類学』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903908984",
+      "coverSource": "https://cover.openbd.jp/9784903908984.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784903908984",
+      "sha256": "11ce3172a4f826c4983e3264bb3582f67291a7463d7457c03399a13f4dab2aed",
+      "published": "2017-09-16",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4903908984"
+    },
+    {
+      "isbn": "9784909394576",
+      "title": "くらしのアナキズム",
+      "author": "松村圭一郎 著",
+      "publisher": "ミシマ社",
+      "cover": "9784909394576.jpg",
+      "credit": "松村圭一郎 著『くらしのアナキズム』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394576",
+      "coverSource": "https://cover.openbd.jp/9784909394576.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909394576",
+      "sha256": "67b8bfff5a2cc4360b29d257fb12534ff8aec357039eab41eb43866012f9ac56",
+      "published": "2021-09-24",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4909394575"
+    },
+    {
+      "isbn": "9784816710148",
+      "title": "人類学者のレンズ 「危機」の時代を読み解く",
+      "author": "松村圭一郎 著・喜多村みか 写真",
+      "publisher": "西日本新聞社",
+      "cover": "9784816710148.jpg",
+      "credit": "松村圭一郎 著・喜多村みか 写真『人類学者のレンズ 「危機」の時代を読み解く』（西日本新聞社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784816710148",
+      "coverSource": "https://cover.openbd.jp/9784816710148.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784816710148",
+      "sha256": "aed44a405495198de9ee2418a8d25bcac0ea781e3d783f31f518dbe30dc0bdde",
+      "published": "2024-04-18",
+      "pages": 208,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4816710140"
+    },
+    {
+      "isbn": "9784750515687",
+      "title": "娘について",
+      "author": "キム・ヘジン 著・古川綾子 訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750515687.jpg",
+      "credit": "キム・ヘジン 著・古川綾子 訳『娘について』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750515687",
+      "coverSource": "https://cover.openbd.jp/9784750515687.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750515687",
+      "sha256": "6fa22042f0d87d7045c73dd4a06d616764c9d410d662d78e0c226196b95848d0",
+      "published": "2018-12-20",
+      "pages": 232,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/475051568X"
+    },
+    {
+      "isbn": "9784779126116",
+      "title": "中央駅",
+      "author": "キム・ヘジン 著・生田美保 訳",
+      "publisher": "彩流社",
+      "cover": "9784779126116.jpg",
+      "credit": "キム・ヘジン 著・生田美保 訳『中央駅』（彩流社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784779126116",
+      "coverSource": "https://cover.openbd.jp/9784779126116.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784779126116",
+      "sha256": "01a746841e1fee78c29387dd3506624a984a256653cb0ca03fe5576b5e7c55c2",
+      "published": "2019-11-12",
+      "pages": 303,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4779126118"
+    },
+    {
+      "isbn": "9784480832184",
+      "title": "君という生活",
+      "author": "キム・ヘジン 著・古川綾子 訳",
+      "publisher": "筑摩書房",
+      "cover": "9784480832184.jpg",
+      "credit": "キム・ヘジン 著・古川綾子 訳『君という生活』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480832184/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480832184.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "4cb98235cb88e7319329d276d6699de5e2b3fc471afbc7f9a8cb683d94762640",
+      "published": "2022-07-20",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480832181"
+    },
+    {
+      "isbn": "9784480428295",
+      "title": "とりつくしま",
+      "author": "東直子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480428295.jpg",
+      "credit": "東直子 著『とりつくしま』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480428295/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480428295.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "79929cd262ce2eb42117290e81ed3b65c9ce7c4302f19ba0813fad71a2ac1b95",
+      "published": "2011-05-10",
+      "pages": 224,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480428291"
+    },
+    {
+      "isbn": "9784480436207",
+      "title": "春原さんのリコーダー",
+      "author": "東直子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480436207.jpg",
+      "credit": "東直子 著『春原さんのリコーダー』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436207/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436207.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "aedcf06e7ddf78f56b22ff8768f10c53512fc7acadf35c255ec4635fea625274",
+      "published": "2019-10-09",
+      "pages": 224,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480436200"
+    },
+    {
+      "isbn": "9784867320242",
+      "title": "朝、空が見えます",
+      "author": "東直子 著・横山雄 画",
+      "publisher": "ナナロク社",
+      "cover": "9784867320242.jpg",
+      "credit": "東直子 著・横山雄 画『朝、空が見えます』（ナナロク社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867320242",
+      "coverSource": "https://cover.openbd.jp/9784867320242.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784867320242",
+      "sha256": "214c7b1c008ebfbee8caca507d970c62402ebf975b65914a62f71aa06884ce6a",
+      "published": "2023-12-27",
+      "pages": 146,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4867320242"
     }
   ]
 }
