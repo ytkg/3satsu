@@ -1607,6 +1607,78 @@
           "reason": "教習所でのやり取り、雨の日のタクシー、旅先で出会う乗りものなど、移動がもたらす経験をつづる。いつもの街から遠い場所へと視野が広がるにつれて、日常の記憶も違った色を帯びる。"
         }
       ]
+    },
+    {
+      "id": "on-yuju",
+      "name": "温又柔",
+      "reading": "おんゆうじゅう",
+      "category": "小説",
+      "intro": "台湾に生まれ、日本語を使って小説を書く作家。言葉と国の境界を行き来する登場人物たちの物語と、著者自身の経験を語る本から、その文学に出会える。",
+      "picks": [
+        {
+          "isbn": "9784560072653",
+          "label": "最初の1冊",
+          "reason": "日本人の父と台湾人の母を持つ琴子が上海に留学し、さまざまな言語に親しんできた仲間と出会う青春小説。「普通」の言葉や国籍が一つに定まらない若者たちの姿を通じ、温又柔の文学の核に触れられる。"
+        },
+        {
+          "isbn": "9784560084793",
+          "label": "日常から読む",
+          "reason": "幼い頃に台北から東京へ移住した著者が、家で聞いた台湾語混じりの中国語と学校の日本語の間で育った経験を振り返る。ルーツをたどり直す過程に、小説を支える言葉への感覚が表れる。"
+        },
+        {
+          "isbn": "9784788516113",
+          "label": "作家の思考",
+          "reason": "国の言葉として教わる日本語が、国籍や家族の言葉とどう関係するのかを考える。若い読者にも届く言葉で、個人と国家との関係を問い直す作家の思考に触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "kawano-megumi",
+      "name": "川野芽生",
+      "reading": "かわのめぐみ",
+      "category": "小説・短歌",
+      "intro": "幻想小説と短歌を行き来し、現実で当たり前とされる姿や価値観を言葉で組み替える作家。掌編小説、第一歌集、装いをめぐるエッセイで、その想像力の幅を知る。",
+      "picks": [
+        {
+          "isbn": "9784863855458",
+          "label": "最初の1冊",
+          "reason": "「天屍節」「蟲科病院」など、初期の作品を中心に五十一の掌編を収める。日常の規則が通用しない小さな世界を次々に訪れながら、独特の幻想と凝縮された言葉を味わえる。"
+        },
+        {
+          "isbn": "9784863854192",
+          "label": "短歌を読む",
+          "reason": "神話や物語のイメージが古語を交えた歌に響く第一歌集。短い形式だからこそ、読者自身の想像を誘う比喩や語彙へのこだわりが伝わる。"
+        },
+        {
+          "isbn": "9784865283952",
+          "label": "作家の暮らし",
+          "reason": "ロリィタファッションと出会い、自分の望む姿で装うことを経験していくエッセイ。好きな服を選ぶという具体的な営みから、幻想的な小説にも通じる自己表現へのまなざしを知ることができる。"
+        }
+      ]
+    },
+    {
+      "id": "sagawa-mitsuharu",
+      "name": "佐川光晴",
+      "reading": "さがわみつはる",
+      "category": "小説",
+      "intro": "人の仕事や家族、動物と暮らす日々を、さまざまな立場から描く小説家。連作短編二冊と自身の労働経験をつづる一冊を読む。",
+      "picks": [
+        {
+          "isbn": "9784408556444",
+          "label": "最初の1冊",
+          "reason": "プロ棋士を目指す中学生だけでなく、引退を前にした棋士や将棋会館の清掃員にも光を当てる短編集。勝負の結果の外側にある関係や人生を描く、佐川の温かな人間描写に出会える。"
+        },
+        {
+          "isbn": "9784408538198",
+          "label": "生きものと暮らし",
+          "reason": "野良猫との出会いを軸に、小学生やバーで働く若者、獣医師らを描く八編の連作。人間同士の物語に動物が加わることで、助けることや共に暮らすことの意味を違う角度から考えられる。"
+        },
+        {
+          "isbn": "9784759267242",
+          "label": "作家の原点",
+          "reason": "食肉会社で働いた著者が、仕事の手順を覚える日々や仲間との関係、労働への偏見に出会った経験をつづる。働く人を描く小説の背景にある、実際の生活と仕事への視線が伝わる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -4825,6 +4897,150 @@
       "pages": 208,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4103565314"
+    },
+    {
+      "isbn": "9784560072653",
+      "title": "真ん中の子どもたち",
+      "author": "温又柔 著・川村湊 解説",
+      "publisher": "白水社",
+      "cover": "9784560072653.jpg",
+      "credit": "温又柔 著・川村湊 解説『真ん中の子どもたち』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072653",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560072653_600.jpg?lastupdated=2026-02-08T11%3A05%3A58%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560072653",
+      "sha256": "4b59f9689ebc43f1bbb1c8d927b136cac1e53bd4731d0aa6b963845891c41ff8",
+      "published": "2025-10-29",
+      "pages": 278,
+      "format": "新書",
+      "amazon": "https://www.amazon.co.jp/dp/4560072655"
+    },
+    {
+      "isbn": "9784560084793",
+      "title": "台湾生まれ　日本語育ち",
+      "author": "温又柔 著",
+      "publisher": "白水社",
+      "cover": "9784560084793.jpg",
+      "credit": "温又柔 著『台湾生まれ　日本語育ち』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560084793",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560084793_600.jpg?lastupdated=2015-12-28T16%3A02%3A06%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560084793",
+      "sha256": "14bcd718a1397aa54f60a06278698c7fe2157cb9c17b04261af6ac50babb882a",
+      "published": "2015-12-23",
+      "pages": 251,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4560084793"
+    },
+    {
+      "isbn": "9784788516113",
+      "title": "「国語」から旅立って",
+      "author": "温又柔 著",
+      "publisher": "新曜社",
+      "cover": "9784788516113.jpg",
+      "credit": "温又柔 著『「国語」から旅立って』（新曜社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784788516113",
+      "coverSource": "https://cover.openbd.jp/9784788516113.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784788516113",
+      "sha256": "ab8bbb37c6349b71de3eeebd657742196fd68bb06f76284f82559f298e24ad41",
+      "published": "2019-05-15",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/478851611X"
+    },
+    {
+      "isbn": "9784863855458",
+      "title": "月面文字翻刻一例",
+      "author": "川野芽生 著",
+      "publisher": "書肆侃侃房",
+      "cover": "9784863855458.jpg",
+      "credit": "川野芽生 著『月面文字翻刻一例』（書肆侃侃房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863855458",
+      "coverSource": "https://cover.openbd.jp/9784863855458.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784863855458",
+      "sha256": "7d86dabccb8dc456acb379e9b2c2e9203ed85fd9582d790f58d0de639bbb439e",
+      "published": "2022-10-19",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4863855451"
+    },
+    {
+      "isbn": "9784863854192",
+      "title": "Lilith",
+      "author": "川野芽生 著",
+      "publisher": "書肆侃侃房",
+      "cover": "9784863854192.jpg",
+      "credit": "川野芽生 著『Lilith』（書肆侃侃房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863854192",
+      "coverSource": "https://cover.openbd.jp/9784863854192.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784863854192",
+      "sha256": "896456e7748c6254f7f42540a515202604904037a4654302bcdbab3271653e1c",
+      "published": "2020-09-26",
+      "pages": 168,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4863854196"
+    },
+    {
+      "isbn": "9784865283952",
+      "title": "かわいいピンクの竜になる",
+      "author": "川野芽生 著",
+      "publisher": "左右社",
+      "cover": "9784865283952.jpg",
+      "credit": "川野芽生 著『かわいいピンクの竜になる』（左右社刊）",
+      "source": "https://sayusha.com/books/-/isbn9784865283952",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784865283952_600.jpg?lastupdated=2024-01-16T15%3A25%3A55%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865283952",
+      "sha256": "45101f317f2cefb50e5cf7437cfd432a44ff4023e11433fc705ee291fbede116",
+      "published": "2023-12-27",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865283951"
+    },
+    {
+      "isbn": "9784408556444",
+      "title": "駒音高く",
+      "author": "佐川光晴 著・杉本昌隆 解説",
+      "publisher": "実業之日本社",
+      "cover": "9784408556444.jpg",
+      "credit": "佐川光晴 著・杉本昌隆 解説『駒音高く』（実業之日本社刊）",
+      "source": "https://www.j-n.co.jp/books/978-4-408-55644-4/",
+      "coverSource": "https://www.j-n.co.jp/wp/wp-content/uploads/2021/01/R978-4-408-55644-4.jpg",
+      "rights": "https://www.j-n.co.jp/faq/",
+      "sha256": "2fe0b74d894f61bce2034dba02e7f529dd3f31be9003d8fe08c950ec528375ca",
+      "published": "2021-02-05",
+      "pages": 288,
+      "format": "実業之日本社文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4408556440"
+    },
+    {
+      "isbn": "9784408538198",
+      "title": "猫にならって",
+      "author": "佐川光晴 著",
+      "publisher": "実業之日本社",
+      "cover": "9784408538198.jpg",
+      "credit": "佐川光晴 著『猫にならって』（実業之日本社刊）",
+      "source": "https://www.j-n.co.jp/books/978-4-408-53819-8/",
+      "coverSource": "https://www.j-n.co.jp/wp/wp-content/uploads/2022/12/R978-4-408-53819-8.jpg",
+      "rights": "https://www.j-n.co.jp/faq/",
+      "sha256": "a0f5008507305d64b18c3d8a9cb7efae0ee479fef8d441a2a0478b9154602232",
+      "published": "2023-01-30",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4408538191"
+    },
+    {
+      "isbn": "9784759267242",
+      "title": "牛を屠る",
+      "author": "佐川光晴 著",
+      "publisher": "解放出版社",
+      "cover": "9784759267242.jpg",
+      "credit": "佐川光晴 著『牛を屠る』（解放出版社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784759267242",
+      "coverSource": "https://cover.openbd.jp/9784759267242.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784759267242",
+      "sha256": "41a192c23f7e809835b9015be156be561da69dfc4ac1754808cd997eac64c848",
+      "published": "2009-07-10",
+      "pages": 140,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4759267247"
     }
   ]
 }
