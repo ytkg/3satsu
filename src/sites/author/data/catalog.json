@@ -1871,6 +1871,78 @@
           "reason": "母と離れた少年を起点に、奈良の大仏をめぐる現代と古い説話が交錯する長編。正史から聞こえにくい母子の声を、時代の枠を越えた物語で表現する津島文学の一面を味わえる。"
         }
       ]
+    },
+    {
+      "id": "yumoto-kazumi",
+      "name": "湯本香樹実",
+      "reading": "ゆもとかずみ",
+      "category": "小説",
+      "intro": "少年少女が身近な人の死や別れに出会い、世界との関わりを変えていく姿を描く作家。ひと夏の冒険、思春期の戸惑い、過去の記憶をめぐる短編を読む。",
+      "picks": [
+        {
+          "isbn": "9784101315119",
+          "label": "最初の1冊",
+          "reason": "死の瞬間に立ち会いたいと考えた三人の少年が、町外れに住む老人を観察し始める。好奇心から始まる交流が変わっていくひと夏を描き、生きることと別れを子どもの視点から捉える作家の入口になる。"
+        },
+        {
+          "isbn": "9784101315133",
+          "label": "成長を描く",
+          "reason": "小学校を卒業したトモミと弟のテツの春休みを描く。川原の廃バスや野良猫といった身近な場所と出来事を通して、大人になる手前の戸惑いを丁寧に描く筆致に触れられる。"
+        },
+        {
+          "isbn": "9784101315140",
+          "label": "短編を読む",
+          "reason": "病弱な双子の弟と秘密を持つ子どもや、炎を眺めながら将来を語る少女たちが登場する作品集。過ぎてしまった時間を思い返す物語から、少年少女を描き続けてきた作家の表現の幅を知る。"
+        }
+      ]
+    },
+    {
+      "id": "rebecca-solnit",
+      "name": "レベッカ・ソルニット",
+      "reading": "れべっかそるにっと",
+      "category": "教養・評論",
+      "intro": "個人の経験、芸術、土地、社会運動を行き来しながら、世界を別の角度から見つめるアメリカの作家。不確かさをめぐる随筆、女性の声の問題、災害時の連帯を読む。",
+      "picks": [
+        {
+          "isbn": "9784865282344",
+          "label": "最初の1冊",
+          "reason": "帰り道を見失った旅や、時間の経過とともに失われたものへの記憶をたどる哲学的な随筆。個人の経験を歴史や芸術の話へと結びつける書き方に触れ、行き先が分からない時間の意味を考えられる。"
+        },
+        {
+          "isbn": "9784865282085",
+          "label": "社会へのまなざし",
+          "reason": "自著について講釈する男性に出会った出来事から始まり、女性の言葉が聞かれにくい社会の構造へと思索を広げるエッセイ集。日常の違和感を個人的な問題で終わらせずに考える作者の視点が伝わる。"
+        },
+        {
+          "isbn": "9784750516622",
+          "label": "連帯を読む",
+          "reason": "地震やハリケーンの後に、人々が自発的に助け合い、食べ物や居場所を分かち合った事例を調べるノンフィクション。危機に向き合う社会の力を、実際の人々の行動から探る作者の調査と考察を読める。"
+        }
+      ]
+    },
+    {
+      "id": "fujiwara-tatsushi",
+      "name": "藤原辰史",
+      "reading": "ふじはらたつし",
+      "category": "教養・評論",
+      "intro": "食や農業を手がかりに、暮らしと社会の仕組みを歴史学から考える研究者。人と食卓の関係、学校給食の歴史、植物から考える人間のあり方へと関心を広げる。",
+      "picks": [
+        {
+          "isbn": "9784909394439",
+          "label": "最初の1冊",
+          "reason": "町の食堂や子ども食堂、炊き出しなどから、ひとりで食べることと決まった相手と食べることの中間にある食の場を考える本。食卓という身近な場所から人と社会の関係を読み解く著者の入口になる。"
+        },
+        {
+          "isbn": "9784004317487",
+          "label": "歴史を読む",
+          "reason": "学校給食が子どもの貧困や災害、教育の課題にどう応えてきたかをたどる。食べる内容だけでなく、給食を成り立たせた人や制度に目を向けることで、歴史研究としての食の見方を知ることができる。"
+        },
+        {
+          "isbn": "9784910790077",
+          "label": "視野を広げる",
+          "reason": "根を張り、光や土に応じて生きる植物のふるまいを起点に、歴史学、文学、哲学、芸術を横断する思索。農業や食への関心を人間中心の世界の見方そのものへと広げる著者の一面を読める。"
+        }
+      ]
     }
   ],
   "books": [
@@ -5617,6 +5689,150 @@
       "pages": 396,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4409150324"
+    },
+    {
+      "isbn": "9784101315119",
+      "title": "夏の庭―The Friends―",
+      "author": "湯本香樹実 著",
+      "publisher": "新潮社",
+      "cover": "9784101315119.jpg",
+      "credit": "湯本香樹実 著『夏の庭―The Friends―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/131511/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/131511/131511_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f555eec89ec37e26ee960c36f35a51fb45e9004142ea743ef1a2a2fbd52f5b5f",
+      "published": "1994-03-01",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101315116"
+    },
+    {
+      "isbn": "9784101315133",
+      "title": "春のオルガン",
+      "author": "湯本香樹実 著",
+      "publisher": "新潮社",
+      "cover": "9784101315133.jpg",
+      "credit": "湯本香樹実 著『春のオルガン』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/131513/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/131513/131513_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "431d01c83498f1b9f38f44105f9a7864cd99a1dd311c767840d8d1f200cfd21e",
+      "published": "2008-06-30",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101315132"
+    },
+    {
+      "isbn": "9784101315140",
+      "title": "夜の木の下で",
+      "author": "湯本香樹実 著",
+      "publisher": "新潮社",
+      "cover": "9784101315140.jpg",
+      "credit": "湯本香樹実 著『夜の木の下で』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/131514/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/131514/131514_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "cbd2df09513355b63ba5a7d02f043699895dadf8d2155a7e08cd5c0022dd9107",
+      "published": "2017-10-28",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101315140"
+    },
+    {
+      "isbn": "9784865282344",
+      "title": "迷うことについて",
+      "author": "レベッカ・ソルニット 著・東辻賢治郎 訳",
+      "publisher": "左右社",
+      "cover": "9784865282344.jpg",
+      "credit": "レベッカ・ソルニット 著・東辻賢治郎 訳『迷うことについて』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865282344",
+      "coverSource": "https://cover.openbd.jp/9784865282344.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865282344",
+      "sha256": "77dbc7a516e878cc9e60e3269c2ffe18291604f0369e4ca0d068fa84790d5a3a",
+      "published": "2019-04-26",
+      "pages": 236,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865282343"
+    },
+    {
+      "isbn": "9784865282085",
+      "title": "説教したがる男たち",
+      "author": "レベッカ・ソルニット 著・ハーン小路恭子 訳",
+      "publisher": "左右社",
+      "cover": "9784865282085.jpg",
+      "credit": "レベッカ・ソルニット 著・ハーン小路恭子 訳『説教したがる男たち』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865282085",
+      "coverSource": "https://cover.openbd.jp/9784865282085.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865282085",
+      "sha256": "410bf2a5d9d1f29cc6c294540c68102e8358818d1014a83cbea0304714ce9a1f",
+      "published": "2018-09-07",
+      "pages": 208,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865282084"
+    },
+    {
+      "isbn": "9784750516622",
+      "title": "【定本】災害ユートピア",
+      "author": "レベッカ・ソルニット 著・高月園子 訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750516622.jpg",
+      "credit": "レベッカ・ソルニット 著・高月園子 訳『【定本】災害ユートピア』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516622",
+      "coverSource": "https://cover.openbd.jp/9784750516622.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750516622",
+      "sha256": "5cdfa731fac8920377c26575abdf1eac0bca9eb40e2427cdebaf872b646da086",
+      "published": "2020-09-18",
+      "pages": 508,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750516627"
+    },
+    {
+      "isbn": "9784909394439",
+      "title": "縁食論",
+      "author": "藤原辰史 著",
+      "publisher": "ミシマ社",
+      "cover": "9784909394439.jpg",
+      "credit": "藤原辰史 著『縁食論』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394439",
+      "coverSource": "https://cover.openbd.jp/9784909394439.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909394439",
+      "sha256": "9a5cbee40ea1cb6c9b9c78abdbcce34a8bfeab5320be3f5b9f2914c0052650a3",
+      "published": "2020-11-20",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4909394435"
+    },
+    {
+      "isbn": "9784004317487",
+      "title": "給食の歴史",
+      "author": "藤原辰史 著",
+      "publisher": "岩波書店",
+      "cover": "9784004317487.jpg",
+      "credit": "藤原辰史 著『給食の歴史』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004317487",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784004317487_600.jpg?lastupdated=2026-01-09T11%3A22%3A22%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784004317487",
+      "sha256": "08b881df4a4e45c0e7ad5ed47a902c5a99c4fcc31befd3afce0ae5ec267a0bf8",
+      "published": "2018-11-19",
+      "pages": 288,
+      "format": "岩波新書",
+      "amazon": "https://www.amazon.co.jp/dp/4004317487"
+    },
+    {
+      "isbn": "9784910790077",
+      "title": "植物考",
+      "author": "藤原辰史 著",
+      "publisher": "生きのびるブックス",
+      "cover": "9784910790077.jpg",
+      "credit": "藤原辰史 著『植物考』（生きのびるブックス刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910790077",
+      "coverSource": "https://cover.openbd.jp/9784910790077.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784910790077",
+      "sha256": "c22d87245741e9360ad06543e4298db6543ca539c97ad153be67902a2f6cdf4b",
+      "published": "2022-11-17",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4910790071"
     }
   ]
 }
