@@ -1079,6 +1079,78 @@
           "reason": "戦争のなかで敵と呼ばれる人にも、自分と同じように大切な生活があることを想像する絵本。英語も併記され、平和について親子や友だちと考える入口にできる。"
         }
       ]
+    },
+    {
+      "id": "kishi-masahiko",
+      "name": "岸政彦",
+      "reading": "きしまさひこ",
+      "category": "教養・評論",
+      "intro": "沖縄や生活史を研究してきた社会学者。身近な人の経験を聞く姿勢から、社会調査の理論、沖縄の暮らしまでをたどる3冊。",
+      "picks": [
+        {
+          "isbn": "9784255008516",
+          "label": "最初の1冊",
+          "reason": "路上で出会う人や、ふだんの暮らしにある小さな出来事を取り上げる。すぐには説明できない経験を、結論に押し込めずに見つめる岸の文章を味わえる。"
+        },
+        {
+          "isbn": "9784326654147",
+          "label": "生活史の方法",
+          "reason": "人が語る自身の人生を調査する生活史の方法を考察する。個人の経験と社会の仕組みがどのように結びつくか、社会学の理論から考えたいときに。"
+        },
+        {
+          "isbn": "9784788515628",
+          "label": "沖縄を知る",
+          "reason": "沖縄との出会いや、そこで暮らす人の語りを手がかりに、沖縄の社会と歴史を考える。観光地として見るだけでは気づきにくい生活の背景を知る入口になる。"
+        }
+      ]
+    },
+    {
+      "id": "omae-ao",
+      "name": "大前粟生",
+      "reading": "おおまえあお",
+      "category": "小説",
+      "intro": "人との関係や当たり前とされる価値観を、独特の想像力で描く小説家。青春群像劇、初期の短編集、絵を交えた超短編集の3冊。",
+      "picks": [
+        {
+          "isbn": "9784865285253",
+          "label": "最初の1冊",
+          "reason": "恋愛感情になじめない高校生を中心に、同じ教室で交わるさまざまな生徒を描く。自分や他者の気持ちを決めつけずに人と関わることを考えられる青春小説。"
+        },
+        {
+          "isbn": "9784863853218",
+          "label": "不思議な短編",
+          "reason": "亡き祖父の湖畔の家で過ごす冬休みなど、日常が不穏な世界へと変わっていく10の物語。優しさと残酷さが隣り合う初期作品の奇妙な魅力を知る一冊。"
+        },
+        {
+          "isbn": "9784909394446",
+          "label": "短い物語を楽しむ",
+          "reason": "100の小説と絵で、少し変わった人たちの暮らしを描く超短編集。わずかな時間でも一つの話を読めて、言葉と絵がつくるユーモアに触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "moegara",
+      "name": "燃え殻",
+      "reading": "もえがら",
+      "category": "小説",
+      "intro": "過ぎ去った時間や、離れてしまった人との関係を描く作家。過去を振り返る小説、ひと夏の群像劇、日々を綴ったエッセイの3冊。",
+      "picks": [
+        {
+          "isbn": "9784101003511",
+          "label": "最初の1冊",
+          "reason": "かつての恋人から届いたSNSの友だち申請をきっかけに、1990年代の記憶がよみがえる。何気ない会話や時代の空気から、過ぎてしまった時間の感触を味わえる。"
+        },
+        {
+          "isbn": "9784101003542",
+          "label": "ひと夏の物語",
+          "reason": "テレビ制作の仕事をする主人公が、ある夏に年齢も境遇も異なる人たちと関わっていく。孤独な人たちがふと近づくときの距離感を描いた小説。"
+        },
+        {
+          "isbn": "9784101003535",
+          "label": "日々のエッセイ",
+          "reason": "日常のなかで感じる孤独や、知人を思い出す瞬間をつづったエッセイ。感染症流行下の読書日記も収められ、物語とは違う形で著者の日々に触れられる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -3241,6 +3313,150 @@
       "pages": 25,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4759222995"
+    },
+    {
+      "isbn": "9784255008516",
+      "title": "断片的なものの社会学",
+      "author": "岸政彦",
+      "publisher": "朝日出版社",
+      "cover": "9784255008516.jpg",
+      "credit": "岸政彦『断片的なものの社会学』（朝日出版社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784255008516",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784255008516_600.jpg?lastupdated=2025-04-25T17%3A27%3A40%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784255008516",
+      "sha256": "3c86e4c12c41033d314728523559c71071c26345110d5e349ea87c80f9d651d6",
+      "published": "2015-05-30",
+      "pages": 244,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4255008515"
+    },
+    {
+      "isbn": "9784326654147",
+      "title": "マンゴーと手榴弾――生活史の理論",
+      "author": "岸政彦",
+      "publisher": "勁草書房",
+      "cover": "9784326654147.jpg",
+      "credit": "岸政彦『マンゴーと手榴弾――生活史の理論』（勁草書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784326654147",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784326654147_600.jpg?lastupdated=2018-10-27T10%3A08%3A08%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784326654147",
+      "sha256": "f19e66602d976384b6509941da6c7443dabd6a7675c617e957781ba33a660223",
+      "published": "2018-10-30",
+      "pages": 352,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4326654147"
+    },
+    {
+      "isbn": "9784788515628",
+      "title": "はじめての沖縄",
+      "author": "岸政彦",
+      "publisher": "新曜社",
+      "cover": "9784788515628.jpg",
+      "credit": "岸政彦『はじめての沖縄』（新曜社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784788515628",
+      "coverSource": "https://cover.openbd.jp/9784788515628.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784788515628",
+      "sha256": "b90ce31399b5ee1439c31b99f1712f374db862f032ce4d97e8910b7060bd43fe",
+      "published": "2018-05-05",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4788515628"
+    },
+    {
+      "isbn": "9784865285253",
+      "title": "思い出すときには、すべてのものがまるくなっていてくれ",
+      "author": "大前粟生",
+      "publisher": "左右社",
+      "cover": "9784865285253.jpg",
+      "credit": "大前粟生『思い出すときには、すべてのものがまるくなっていてくれ』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865285253",
+      "coverSource": "https://cover.openbd.jp/9784865285253.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865285253",
+      "sha256": "f04df55c2dc2f92803f47763640f19a199e5c03e47b589b978642b7c39704116",
+      "published": "2026-06-26",
+      "pages": 216,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865285253"
+    },
+    {
+      "isbn": "9784863853218",
+      "title": "回転草",
+      "author": "大前粟生",
+      "publisher": "書肆侃侃房",
+      "cover": "9784863853218.jpg",
+      "credit": "大前粟生『回転草』（書肆侃侃房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863853218",
+      "coverSource": "https://cover.openbd.jp/9784863853218.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784863853218",
+      "sha256": "c27b26b9f64ae724e5b7d0d8bdd3d37457682f1d060dfad416180646ed91ce3b",
+      "published": "2018-06-18",
+      "pages": 213,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4863853211"
+    },
+    {
+      "isbn": "9784909394446",
+      "title": "岩とからあげをまちがえる",
+      "author": "大前粟生",
+      "publisher": "ミシマ社",
+      "cover": "9784909394446.jpg",
+      "credit": "大前粟生『岩とからあげをまちがえる』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394446",
+      "coverSource": "https://cover.openbd.jp/9784909394446.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909394446",
+      "sha256": "749f40b495b07782ac91406cc5a47bfb223c9d5500659265dad486d08fd1d6a5",
+      "published": "2020-12-15",
+      "pages": 216,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4909394443"
+    },
+    {
+      "isbn": "9784101003511",
+      "title": "ボクたちはみんな大人になれなかった",
+      "author": "燃え殻",
+      "publisher": "新潮社",
+      "cover": "9784101003511.jpg",
+      "credit": "燃え殻『ボクたちはみんな大人になれなかった』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/100351/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100351/100351_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "dd250af361681ac398f2ae10a5fd1cdd116a8abfc05e8b0d9bd24e939e3166bf",
+      "published": "2018-11-28",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101003513"
+    },
+    {
+      "isbn": "9784101003542",
+      "title": "これはただの夏",
+      "author": "燃え殻",
+      "publisher": "新潮社",
+      "cover": "9784101003542.jpg",
+      "credit": "燃え殻『これはただの夏』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/100354/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100354/100354_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4ab182fe14cd0c9403aa4c0c6b3107d4dfa4522aed02c93358ccf6a21a0a37ac",
+      "published": "2024-08-28",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101003548"
+    },
+    {
+      "isbn": "9784101003535",
+      "title": "夢に迷ってタクシーを呼んだ",
+      "author": "燃え殻",
+      "publisher": "新潮社",
+      "cover": "9784101003535.jpg",
+      "credit": "燃え殻『夢に迷ってタクシーを呼んだ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/100353/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100353/100353_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7e63fe03a8f6da565cd54d02bd9b9347eb9e2176c2166f56ce321c00cdfccdac",
+      "published": "2024-01-29",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410100353X"
     }
   ]
 }
