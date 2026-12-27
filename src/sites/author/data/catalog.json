@@ -815,6 +815,78 @@
           "reason": "突然訪ねてきた雷の親子を、おじいちゃんが穏やかにもてなす。予想外の出来事にも動じない言葉の繰り返しを、絵のユーモアとともに楽しめる。"
         }
       ]
+    },
+    {
+      "id": "ogawa-yoko",
+      "name": "小川洋子",
+      "reading": "おがわようこ",
+      "category": "小説",
+      "intro": "人の記憶、静かな孤独、日常に潜む不思議を描く小説家。数学者をめぐる長編、幻想的な中編、動物をめぐる短編集で文章の幅に触れる。",
+      "picks": [
+        {
+          "isbn": "9784101215235",
+          "label": "最初の1冊",
+          "reason": "新しい記憶を長く保てない数学者の家で働く家政婦と、その息子が数字を通じて心を通わせていく。淡々とした生活描写の中に人への温かいまなざしが感じられる。"
+        },
+        {
+          "isbn": "9784101215211",
+          "label": "静かな幻想",
+          "reason": "人々の記憶の品を預かる標本室で働く女性と標本技術士の間に、不思議な関係が生まれる。美しさと不穏さが隣り合う小川洋子の世界を、短い物語から味わえる。"
+        },
+        {
+          "isbn": "9784101215273",
+          "label": "短編で出会う",
+          "reason": "さまざまな動物と、それらを見つめる人間が登場する八つの物語。人間以外の小さな存在に注意を向ける視点が、日常の見え方を変えてくれる。"
+        }
+      ]
+    },
+    {
+      "id": "yanagihara-ryohei",
+      "name": "柳原良平",
+      "reading": "やなぎはらりょうへい",
+      "category": "絵本",
+      "intro": "はっきりした形と色、切り絵のような絵で、人や道具、生きものを生き生きと紹介する絵本作家。身近な世界を見つける3冊。",
+      "picks": [
+        {
+          "isbn": "9784772100908",
+          "label": "最初の1冊",
+          "reason": "笑った顔や悲しい顔を大胆な形の組み合わせで表現する。表情をまねしながら、少ない線や色で気持ちが伝わる面白さを楽しめる。"
+        },
+        {
+          "isbn": "9784772101660",
+          "label": "乗りものの世界",
+          "reason": "車や電車、船、飛行機に目が描かれ、乗りものが親しい存在のように見える。作者自身の乗りものへの愛情が伝わる絵本。"
+        },
+        {
+          "isbn": "9784772101806",
+          "label": "日々を見つめる",
+          "reason": "朝から夜まで出会うコップやお皿、パジャマなどを順に紹介する。暮らしを支える身近な物に目を向け、子どもと名前を呼んで遊べる。"
+        }
+      ]
+    },
+    {
+      "id": "arai-hiroyuki",
+      "name": "新井洋行",
+      "reading": "あらいひろゆき",
+      "category": "絵本",
+      "intro": "身近な自然の動きや生活の習慣を、リズミカルな言葉と絵、しかけで伝える絵本作家。音と動きをまねして楽しめる3冊。",
+      "picks": [
+        {
+          "isbn": "9784494003440",
+          "label": "最初の1冊",
+          "reason": "ぽとぽと落ちる水や勢いよくはねる水を、音と絵で感じられる。毎日触れている水の形や勢いを、親子で言葉にして遊べる。"
+        },
+        {
+          "isbn": "9784494003457",
+          "label": "風を感じる",
+          "reason": "風が風船を飛ばし、風車を回す。目に見えない風を物の動きと音で表現し、外で感じた風の強さを思い出す楽しさがある。"
+        },
+        {
+          "isbn": "9784494014293",
+          "label": "生活としかけ",
+          "reason": "食事の挨拶をしかけをめくりながら楽しむ一冊。水や風の動きとは違う、子どもの日々の動作に結びついた読み聞かせができる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -2449,6 +2521,150 @@
       "pages": 24,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4871101614"
+    },
+    {
+      "isbn": "9784101215235",
+      "title": "博士の愛した数式",
+      "author": "小川洋子",
+      "publisher": "新潮社",
+      "cover": "9784101215235.jpg",
+      "credit": "小川洋子『博士の愛した数式』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/121523/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/121523/121523_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "290dc0de07abfb0d277a6d29c2f58cc4d86de376a366535091db7f07db9d40e0",
+      "published": "2005-11-27",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101215235"
+    },
+    {
+      "isbn": "9784101215211",
+      "title": "薬指の標本",
+      "author": "小川洋子",
+      "publisher": "新潮社",
+      "cover": "9784101215211.jpg",
+      "credit": "小川洋子『薬指の標本』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/121521/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/121521/121521_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e195b7f9ad175bde7e5c1157983fed40962375b663c65cf702a19d1c273ad9db",
+      "published": "1997-12-24",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101215219"
+    },
+    {
+      "isbn": "9784101215273",
+      "title": "いつも彼らはどこかに",
+      "author": "小川洋子",
+      "publisher": "新潮社",
+      "cover": "9784101215273.jpg",
+      "credit": "小川洋子『いつも彼らはどこかに』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/121527/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/121527/121527_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c28d6e438a02eb0690559c57e4c6752f15f9eb93eb74e4f5ba45393779c7d7b7",
+      "published": "2015-12-24",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101215278"
+    },
+    {
+      "isbn": "9784772100908",
+      "title": "かおかお どんなかお",
+      "author": "柳原良平 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100908.jpg",
+      "credit": "柳原良平 作『かおかお どんなかお』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/64/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/3944d3af5b6c4726c99842af66958ec099091a67.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "f44d3503c977791be28ff77b22bda889f16328bd8d0449d60da1ee021dbf37c4",
+      "published": "1988-01-10",
+      "pages": 20,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772100903"
+    },
+    {
+      "isbn": "9784772101660",
+      "title": "のりもの いっぱい",
+      "author": "柳原良平 作",
+      "publisher": "こぐま社",
+      "cover": "9784772101660.jpg",
+      "credit": "柳原良平 作『のりもの いっぱい』（こぐま社刊）",
+      "source": "https://www.kogumasha.co.jp/product/206/",
+      "coverSource": "https://www.kogumasha.co.jp/uploads/media/172b19b8cd5489dbb15547a7184e3643a8169e9b.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "6b8ef107ed3ea60ab53b406215f9fb181a634e83ea4c0c7290465ac0cac54050",
+      "published": "2003-01-15",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772101667"
+    },
+    {
+      "isbn": "9784772101806",
+      "title": "おうちのともだち",
+      "author": "柳原良平 作",
+      "publisher": "こぐま社",
+      "cover": "9784772101806.jpg",
+      "credit": "柳原良平 作『おうちのともだち』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/53/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/dab7ec27b3a557d6c3c4d41a2d8eea090cb54ff9.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "59b27e0d7a3c6021460437490ded2e3c4ad03da63ff4b51e20287fccf00d4868",
+      "published": "2006-04-15",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772101802"
+    },
+    {
+      "isbn": "9784494003440",
+      "title": "みず　ちゃぽん",
+      "author": "新井洋行 さく",
+      "publisher": "童心社",
+      "cover": "9784494003440.jpg",
+      "credit": "新井洋行 さく『みず　ちゃぽん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494003440",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494003440.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "237785e881c32340df408fbaca0256519d86ee249875f8ec12323b1b8252ff77",
+      "published": "2011-06-14",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494003441"
+    },
+    {
+      "isbn": "9784494003457",
+      "title": "かぜ　びゅんびゅん",
+      "author": "新井洋行 さく",
+      "publisher": "童心社",
+      "cover": "9784494003457.jpg",
+      "credit": "新井洋行 さく『かぜ　びゅんびゅん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494003457",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494003457.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "f568c3860ee70fa4fada24f07e8bdabd9f624a42e1acb93c2925c16359328047",
+      "published": "2012-03-01",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/449400345X"
+    },
+    {
+      "isbn": "9784494014293",
+      "title": "いただきます",
+      "author": "新井洋行 さく",
+      "publisher": "童心社",
+      "cover": "9784494014293.jpg",
+      "credit": "新井洋行 さく『いただきます』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494014293",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494014293.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "78f9dd1226d68707164a445394c8c80210e4cae216e5aef25cccee953d0714f6",
+      "published": "2018-02-09",
+      "pages": 20,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/449401429X"
     }
   ]
 }
