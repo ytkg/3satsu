@@ -1367,6 +1367,102 @@
           "reason": "エンデの19篇の詩に、画家ビネッテ・シュレーダーの絵を添えた詩画集。物語とは異なるかたちで、身の回りのものや言葉を奇妙で自由な角度から見直せる。"
         }
       ]
+    },
+    {
+      "id": "han-kang",
+      "name": "ハン・ガン",
+      "reading": "はんがん",
+      "category": "小説",
+      "intro": "身体と心の痛み、社会のなかでの孤立、記憶を詩的な言葉で描く韓国の小説家。連作小説、対話の長編、歴史の記憶をたどる3冊。",
+      "picks": [
+        {
+          "isbn": "9784904855027",
+          "label": "最初の1冊",
+          "reason": "突然肉を食べなくなった女性を、夫や親族の視点から描く連作小説。周囲が当然だと思っていることと、本人が自分の身体をめぐって抱く思いの隔たりが浮かび上がる。"
+        },
+        {
+          "isbn": "9784794969774",
+          "label": "言葉と沈黙",
+          "reason": "言葉を失った女性と、視力を失いつつあるギリシャ語講師が出会う。失われていくものを描きながら、人と人が言葉の外でも通じ合う可能性を静かに探る長編。"
+        },
+        {
+          "isbn": "9784560090916",
+          "label": "記憶をたどる",
+          "reason": "作家と友人の関係を軸に、済州島の歴史のなかで忘れられた人々の記憶へ近づいていく。過去の痛みを受け止めるという営みを、現在に生きる女性たちの物語として描く。"
+        }
+      ]
+    },
+    {
+      "id": "miyazawa-kenji",
+      "name": "宮沢賢治",
+      "reading": "みやざわけんじ",
+      "category": "小説",
+      "intro": "自然や宇宙、人と動物の営みを鮮やかな言葉で描いた童話作家・詩人。空想の旅、版画絵本、詩集という異なる入り口から読む3冊。",
+      "picks": [
+        {
+          "isbn": "9784001140125",
+          "label": "最初の1冊",
+          "reason": "銀河を走る列車に乗った少年たちが、さまざまな人に出会いながら旅をする表題作を含む童話集。豊かな想像力と、人にとっての幸福とは何かという問いに触れられる。"
+        },
+        {
+          "isbn": "9784901330763",
+          "label": "絵と物語を読む",
+          "reason": "山の中で迷った紳士たちが不思議な料理店へ入り、次々に奇妙な注文を受ける。ユーモアと怖さが入り混じる物語を、佐藤国男の木版画とともに味わえる。"
+        },
+        {
+          "isbn": "9784862513861",
+          "label": "詩を味わう",
+          "reason": "生前に刊行した詩集と「星めぐりの歌」を収録。自然の風景と心の動きを独特な言葉で結ぶ賢治の詩を、読み仮名付きの大活字版でじっくり読み進められる。"
+        }
+      ]
+    },
+    {
+      "id": "suga-keijiro",
+      "name": "管啓次郎",
+      "reading": "すがけいじろう",
+      "category": "詩・エッセイ",
+      "intro": "詩や翻訳、批評、旅の文章を通じて、言葉と土地の関係を見つめる作家。読書論、北方への紀行、図書館を巡る詩集の3冊。",
+      "picks": [
+        {
+          "isbn": "9784910108117",
+          "label": "最初の1冊",
+          "reason": "国内外の文学や世界各地の文化をめぐって書き重ねた書評・読書論を収めた一冊。一つの本から別の本や土地へと関心が連なる、管の読書の広がりを楽しめる。"
+        },
+        {
+          "isbn": "9784560091531",
+          "label": "文学の旅へ",
+          "reason": "宮沢賢治の作品を携えて北極圏のサーミランドを訪ねる、詩人と音楽家の紀行。現地での出会いや朗読を通じ、文学の言葉が遠い土地と結びつく様子をたどれる。"
+        },
+        {
+          "isbn": "9784991501906",
+          "label": "詩を読む",
+          "reason": "日本各地の公共図書館で出会った本を手がかりに書いた12篇の詩。神話や紀行文、土地の記憶が響き合い、読書という静かな営みを旅として味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "kataoka-yoshio",
+      "name": "片岡義男",
+      "reading": "かたおかよしお",
+      "category": "小説",
+      "intro": "街の風景や人の会話から物語を紡ぎ、翻訳やエッセイにも取り組む小説家。日常を描く短編、創作の短編、言葉をめぐる随筆の3冊。",
+      "picks": [
+        {
+          "isbn": "9784903500546",
+          "label": "最初の1冊",
+          "reason": "偶然の出会いや人々の思い出から物語が始まる、七つの短編を収めた小説集。女性たちの仕事や人間関係を通して、片岡の静かな観察と軽やかな語りに触れられる。"
+        },
+        {
+          "isbn": "9784865280333",
+          "label": "書く人を読む",
+          "reason": "小説を書こうとする人々や、買い物の途中で物語を構想する作家を描く八編。身近な会話や街の風景が小説へと形を変えていく過程を、物語そのものの中で楽しめる。"
+        },
+        {
+          "isbn": "9784865280418",
+          "label": "言葉を考える",
+          "reason": "英語と日本語の言葉が持つ背景や、使われ方の変化をめぐる語学エッセイ。音楽や食べ物など日常的な題材から、作家が言葉一つひとつをどう考えるかを知ることができる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -4105,6 +4201,198 @@
       "pages": 80,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/490912571X"
+    },
+    {
+      "isbn": "9784904855027",
+      "title": "菜食主義者",
+      "author": "ハン・ガン 著・きむふな 訳",
+      "publisher": "クオン",
+      "cover": "9784904855027.jpg",
+      "credit": "ハン・ガン 著・きむふな 訳『菜食主義者』（クオン刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784904855027",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784904855027_600.jpg?lastupdated=2025-02-20T13%3A16%3A10%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784904855027",
+      "sha256": "e4e923b291f02e071636b569f6390a97bab8bb1664590f81e3ffd8ca10329d06",
+      "published": "2011-05-25",
+      "pages": 304,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4904855027"
+    },
+    {
+      "isbn": "9784794969774",
+      "title": "ギリシャ語の時間",
+      "author": "ハン・ガン 著・斎藤真理子 訳",
+      "publisher": "晶文社",
+      "cover": "9784794969774.jpg",
+      "credit": "ハン・ガン 著・斎藤真理子 訳『ギリシャ語の時間』（晶文社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794969774",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784794969774_600.jpg?lastupdated=2024-01-26T15%3A05%3A38%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784794969774",
+      "sha256": "e276176fdf8406aa03ad3068b0e9db89c153ff8bb36a0437a9686271462c4c6a",
+      "published": "2017-10-11",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4794969775"
+    },
+    {
+      "isbn": "9784560090916",
+      "title": "別れを告げない",
+      "author": "ハン・ガン 著・斎藤真理子 訳",
+      "publisher": "白水社",
+      "cover": "9784560090916.jpg",
+      "credit": "ハン・ガン 著・斎藤真理子 訳『別れを告げない』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560090916",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560090916_600.jpg?lastupdated=2026-03-30T17%3A11%3A54%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560090916",
+      "sha256": "ec64e3013a0f596055332223323d9aa5e7db92839a75c63d8cb47a32848c71ad",
+      "published": "2024-04-02",
+      "pages": 304,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4560090912"
+    },
+    {
+      "isbn": "9784001140125",
+      "title": "銀河鉄道の夜",
+      "author": "宮沢賢治 著・秋山豊寛 解説",
+      "publisher": "岩波書店",
+      "cover": "9784001140125.jpg",
+      "credit": "宮沢賢治 著・秋山豊寛 解説『銀河鉄道の夜』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001140125",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001140125_600.jpg?lastupdated=2016-09-11T09%3A59%3A22%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001140125",
+      "sha256": "20e709a25c937dde67e757b10aa3b7749cdd7ee65f9e19220a83b6e61e288f6b",
+      "published": "2000-12-18",
+      "pages": 256,
+      "format": "岩波少年文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4001140128"
+    },
+    {
+      "isbn": "9784901330763",
+      "title": "注文の多い料理店",
+      "author": "宮沢賢治 文・佐藤国男 絵",
+      "publisher": "子どもの未来社",
+      "cover": "9784901330763.jpg",
+      "credit": "宮沢賢治 文・佐藤国男 絵『注文の多い料理店』（子どもの未来社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784901330763",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784901330763_600.jpg?lastupdated=2026-06-19T15%3A41%3A31%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784901330763",
+      "sha256": "5bee4976d35b03e9a9f776f9bb010e39ae11912d526936881633e33bb2ea961b",
+      "published": "2010-03-03",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4901330764"
+    },
+    {
+      "isbn": "9784862513861",
+      "title": "春と修羅",
+      "author": "宮沢賢治 著",
+      "publisher": "三和書籍",
+      "cover": "9784862513861.jpg",
+      "credit": "宮沢賢治 著『春と修羅』（三和書籍刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784862513861",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784862513861_600.jpg?lastupdated=2023-12-27T09%3A51%3A21%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784862513861",
+      "sha256": "a410f4061c48b9c1e89a737876d69041cc0b893abcd71fb384100ac0cd92cb16",
+      "published": "2020-04-10",
+      "pages": 380,
+      "format": "大活字本",
+      "amazon": "https://www.amazon.co.jp/dp/4862513867"
+    },
+    {
+      "isbn": "9784910108117",
+      "title": "本と貝殻",
+      "author": "管啓次郎 著",
+      "publisher": "コトニ社",
+      "cover": "9784910108117.jpg",
+      "credit": "管啓次郎 著『本と貝殻』（コトニ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910108117",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784910108117_600.jpg?lastupdated=2026-01-30T14%3A03%3A12%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784910108117",
+      "sha256": "46740722ff1bb6c308356f0724402c487bb84c4aa986ed5f948bf470c7ff3c0a",
+      "published": "2023-06-16",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4910108114"
+    },
+    {
+      "isbn": "9784560091531",
+      "title": "サーミランドの宮沢賢治",
+      "author": "管啓次郎・小島敬太 著",
+      "publisher": "白水社",
+      "cover": "9784560091531.jpg",
+      "credit": "管啓次郎・小島敬太 著『サーミランドの宮沢賢治』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560091531",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560091531_600.jpg?lastupdated=2025-02-10T17%3A18%3A07%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560091531",
+      "sha256": "28c32c09d63fc5acaec1be3921226aba6f0c72eb1382a7f30b9ceeb3d59ebc4a",
+      "published": "2025-01-06",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4560091536"
+    },
+    {
+      "isbn": "9784991501906",
+      "title": "図書館詩集",
+      "author": "管啓次郎 著",
+      "publisher": "書肆リヴェルリ",
+      "cover": "9784991501906.jpg",
+      "credit": "管啓次郎 著『図書館詩集』（書肆リヴェルリ刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784991501906",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784991501906_600.jpg?lastupdated=2026-11-24T15%3A58%3A50%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784991501906",
+      "sha256": "e25037572d4b5f6bea0186a716ca304251b5e91477611d0633753f6bedb27985",
+      "published": "2026-08-10",
+      "pages": 168,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4991501903"
+    },
+    {
+      "isbn": "9784903500546",
+      "title": "木曜日を左に曲がる",
+      "author": "片岡義男 著",
+      "publisher": "左右社",
+      "cover": "9784903500546.jpg",
+      "credit": "片岡義男 著『木曜日を左に曲がる』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784903500546",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784903500546_600.jpg?lastupdated=2011-07-11T15%3A21%3A20%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784903500546",
+      "sha256": "7a3115014b7a8e6c86f9935cec97aeca4a1ebe875f12d4dfdd723bf45815de56",
+      "published": "2011-07-05",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4903500543"
+    },
+    {
+      "isbn": "9784865280333",
+      "title": "いつも来る女の人",
+      "author": "片岡義男 著",
+      "publisher": "左右社",
+      "cover": "9784865280333.jpg",
+      "credit": "片岡義男 著『いつも来る女の人』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865280333",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784865280333_600.jpg?lastupdated=2021-10-16T15%3A04%3A49%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865280333",
+      "sha256": "89f5e98163e56686b6f3cd865bc834d6e1e1b7a809378f3169f0a6693549da77",
+      "published": "2021-05-28",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865280332"
+    },
+    {
+      "isbn": "9784865280418",
+      "title": "言葉の人生",
+      "author": "片岡義男 著",
+      "publisher": "左右社",
+      "cover": "9784865280418.jpg",
+      "credit": "片岡義男 著『言葉の人生』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865280418",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784865280418_600.jpg?lastupdated=2021-10-16T15%3A03%3A58%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865280418",
+      "sha256": "1b360de7f7779b568c0e5c61c3f5030e851399bfec4c46afd149da43d3c4a53f",
+      "published": "2021-08-20",
+      "pages": 304,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865280413"
     }
   ]
 }
