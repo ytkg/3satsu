@@ -3,9 +3,9 @@ import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-import { createHash } from "node:crypto";
 import { siteInfo, catalogSites } from "../src/sites/config.ts";
 import { deploymentTargets, sourceRevision, type ProductionSite as Site } from "./sync-plan.ts";
+import { verifyLive } from "./verify-live.ts";
 
 const [toi, ehon, nayami, deployFlag] = process.argv.slice(2);
 assert.ok(
@@ -108,32 +108,7 @@ async function verifyProduction(site: Site) {
   const verify = async (path: string, file: string) => {
     const expected = readFileSync(join(dir, file));
     const endpoint = origin + path + "?sync=" + code.slice(0, 12) + "-" + Date.now();
-    const response = await fetch(endpoint, {
-      headers: { "User-Agent": "Mozilla/5.0" },
-      signal: AbortSignal.timeout(30_000),
-    });
-    assert.equal(response.status, 200, "Live status " + path);
-    assert.ok(
-      !response.headers.get("x-robots-tag")?.includes("noindex"),
-      "Production is not crawlable",
-    );
-    let actual = Buffer.from(await response.arrayBuffer());
-    if (file.endsWith(".html")) {
-      // Cloudflare Web Analytics can inject its own beacon after the footer.
-      actual = Buffer.from(
-        actual
-          .toString("utf8")
-          .replace(
-            /<script\b[^>]*src="https:\/\/static\.cloudflareinsights\.com\/beacon\.min\.js[^"]*"[^>]*><\/script>/g,
-            "",
-          ),
-      );
-    }
-    assert.equal(
-      createHash("sha256").update(actual).digest("hex"),
-      createHash("sha256").update(expected).digest("hex"),
-      "Live content differs " + site + path,
-    );
+    await verifyLive(new URL(endpoint), file, expected);
   };
   await verify("/", "index.html");
   await verify("/robots.txt", "robots.txt");
