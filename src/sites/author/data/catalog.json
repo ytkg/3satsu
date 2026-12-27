@@ -1247,6 +1247,54 @@
           "reason": "浅草や上野、東京タワーといった身近な観光地を日帰りで巡る東京散策記。知っている街でも改めて歩けば、いつもの生活を観察するように新しい発見ができる。"
         }
       ]
+    },
+    {
+      "id": "ishii-shinji",
+      "name": "いしいしんじ",
+      "reading": "いしいしんじ",
+      "category": "小説",
+      "intro": "現実と幻想を行き来しながら、人や土地に息づく物語を紡ぐ小説家。恋の物語、湖をめぐる長編、港町の記憶の3冊。",
+      "picks": [
+        {
+          "isbn": "9784101069234",
+          "label": "最初の1冊",
+          "reason": "ひとたび興味を持つと夢中になる青年ジュゼッペが、風船売りのペチカに恋をする。奇妙な熱中が誰かを思いやる力に変わっていく、いしいの温かな物語世界への入口。"
+        },
+        {
+          "isbn": "9784104363056",
+          "label": "大きな物語へ",
+          "reason": "チェロに似た湖を舞台に、そこに暮らす人々や生き物の世界を描く大長編。幻想やユーモアを織り交ぜながら、ひとつの土地の歴史と命のつながりをたどれる。"
+        },
+        {
+          "isbn": "9784909713049",
+          "label": "港町を歩く",
+          "reason": "神奈川県三崎で過ごした日々を、実在する人々や店のことも交えて描く。長谷川義史の絵とともに、身近な土地の風景が作家の想像力と結びつく様子を味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "kinoshita-tatsuya",
+      "name": "木下龍也",
+      "reading": "きのしたたつや",
+      "category": "詩・エッセイ",
+      "intro": "日常の細部や心に残る感情を、意外な言葉の組み合わせで詠む歌人。初期の歌集、短歌教室、新しい歌集の3冊。",
+      "picks": [
+        {
+          "isbn": "9784863852228",
+          "label": "最初の1冊",
+          "reason": "親しみや孤独、うまく言葉にできない感情を短歌の中に収めた第二歌集。日常の言葉が予想外の方向に転がり、五七五七七の短さでも心が揺れる感覚を知る入口になる。"
+        },
+        {
+          "isbn": "9784904292990",
+          "label": "短歌をつくる",
+          "reason": "木下が実際に行ってきた短歌講座をもとに、短歌をつくるときの発想や言葉の選び方を紹介する。歌集を読むだけでなく、自分の見たものを短い言葉にしてみたい人へ。"
+        },
+        {
+          "isbn": "9784867320167",
+          "label": "言葉の余韻を味わう",
+          "reason": "身の回りの風景や小さな出来事を見つめ直す123首を収めた第三歌集。愛情や寂しさを直接説明しきらず、読む人の経験と重なる余白を楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -3745,6 +3793,102 @@
       "pages": 272,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4863115067"
+    },
+    {
+      "isbn": "9784101069234",
+      "title": "トリツカレ男",
+      "author": "いしいしんじ",
+      "publisher": "新潮社",
+      "cover": "9784101069234.jpg",
+      "credit": "いしいしんじ『トリツカレ男』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/106923/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106923/106923_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8f5af5594d7a5f2a9d9166133d7c15f9d8fee2c21567cc156acf0502a5addf42",
+      "published": "2006-03-28",
+      "pages": 176,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101069239"
+    },
+    {
+      "isbn": "9784104363056",
+      "title": "チェロ湖",
+      "author": "いしいしんじ",
+      "publisher": "新潮社",
+      "cover": "9784104363056.jpg",
+      "credit": "いしいしんじ『チェロ湖』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/436305/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/436305/436305_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "218c8e96568c5ce4e7cbf374d5eef3d9bd04773ea988678b23da608ba8d29df1",
+      "published": "2025-10-30",
+      "pages": 912,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4104363057"
+    },
+    {
+      "isbn": "9784909713049",
+      "title": "みさきっちょ",
+      "author": "いしいしんじ 著・長谷川義史 画",
+      "publisher": "アタシ社",
+      "cover": "9784909713049.jpg",
+      "credit": "いしいしんじ 著・長谷川義史 画『みさきっちょ』（アタシ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909713049",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909713049_600.jpg?lastupdated=2019-06-25T16%3A18%3A17%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909713049",
+      "sha256": "ea604d18a040a40d406e97fdc6836208cdef90fa246929e49c0cfe9e9d6522f1",
+      "published": "2019-06-10",
+      "pages": 198,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4909713042"
+    },
+    {
+      "isbn": "9784863852228",
+      "title": "きみを嫌いな奴はクズだよ",
+      "author": "木下龍也",
+      "publisher": "書肆侃侃房",
+      "cover": "9784863852228.jpg",
+      "credit": "木下龍也『きみを嫌いな奴はクズだよ』（書肆侃侃房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863852228",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784863852228_600.jpg?lastupdated=2025-02-03T16%3A48%3A53%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784863852228",
+      "sha256": "ed1df5d4016d86edd835bd1e0a92630fb4473dd1d353a74463c8cc33eab047ea",
+      "published": "2016-04-29",
+      "pages": 144,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4863852223"
+    },
+    {
+      "isbn": "9784904292990",
+      "title": "天才による凡人のための短歌教室",
+      "author": "木下龍也",
+      "publisher": "ナナロク社",
+      "cover": "9784904292990.jpg",
+      "credit": "木下龍也『天才による凡人のための短歌教室』（ナナロク社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784904292990",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784904292990_600.jpg?lastupdated=2025-04-02T09%3A32%3A24%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784904292990",
+      "sha256": "62fa0d5f6af263e9c9a87cac43d7bc808eb7af9488acc46fb44cc0f03c659b31",
+      "published": "2020-11-11",
+      "pages": 160,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4904292995"
+    },
+    {
+      "isbn": "9784867320167",
+      "title": "オールアラウンドユー",
+      "author": "木下龍也",
+      "publisher": "ナナロク社",
+      "cover": "9784867320167.jpg",
+      "credit": "木下龍也『オールアラウンドユー』（ナナロク社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867320167",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784867320167_600.jpg?lastupdated=2024-07-19T13%3A45%3A33%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784867320167",
+      "sha256": "d04ffc75c20d885b7eeefd68f61e55875d44d9fb450ff8dcf1705a24f0d3f5cb",
+      "published": "2022-10-07",
+      "pages": 144,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4867320161"
     }
   ]
 }
