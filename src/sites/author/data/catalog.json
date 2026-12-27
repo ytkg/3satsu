@@ -1463,6 +1463,78 @@
           "reason": "英語と日本語の言葉が持つ背景や、使われ方の変化をめぐる語学エッセイ。音楽や食べ物など日常的な題材から、作家が言葉一つひとつをどう考えるかを知ることができる。"
         }
       ]
+    },
+    {
+      "id": "akutagawa-ryunosuke",
+      "name": "芥川龍之介",
+      "reading": "あくたがわりゅうのすけ",
+      "category": "小説",
+      "intro": "古典から題材を得た短編、幻想的な諷刺、鋭い文芸批評を残した作家。物語と考える言葉の両方から、その多面的な文学に触れる3冊。",
+      "picks": [
+        {
+          "isbn": "9784003107010",
+          "label": "最初の1冊",
+          "reason": "古い説話をもとにしながら、極限の状況で生まれる欲望や迷いを描いた四つの短編。芥川が伝承を近代小説に作り変える巧みさを読み比べられる。"
+        },
+        {
+          "isbn": "9784000073615",
+          "label": "社会を映す幻想",
+          "reason": "河童の国を訪れた人間の語りを通じ、こちらの社会の価値観や制度を逆照射する晩年の作品。歴史小説とは異なる、芥川の諷刺と想像力を味わえる。"
+        },
+        {
+          "isbn": "9784003600139",
+          "label": "作家の思考",
+          "reason": "短い断章と文芸評論から成る一冊。小説とは異なる形式で、世の中や人間、文学を見つめる芥川自身の考え方と言葉の切れ味に触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "kim-aeran",
+      "name": "キム・エラン",
+      "reading": "きむえらん",
+      "category": "小説",
+      "intro": "日常の暮らしに潜む喪失や孤独を、細やかな観察で描く韓国の小説家。短編二冊と長編一冊から、人と人が支え合う姿を読む。",
+      "picks": [
+        {
+          "isbn": "9784750515939",
+          "label": "最初の1冊",
+          "reason": "幼い子を失った夫婦の生活や恋人との別れなど、喪失を抱えた人々を描く七編。悲しみを大きな言葉ではなく、壁紙や家の中の小さな変化から伝える作風に触れられる。"
+        },
+        {
+          "isbn": "9784750517476",
+          "label": "暮らしを見つめる",
+          "reason": "亡き妻が録音した中国語を聴き続ける運転手をはじめ、生活の不安や寂しさを抱えた人々を描く八編。個人の痛みと社会のあり方が交わる物語を読める。"
+        },
+        {
+          "isbn": "9784904855171",
+          "label": "長編を読む",
+          "reason": "早老症を抱える少年アルムと若い両親の日々を描いた初長編。時間や成長の意味を、病気だけに還元せず、家族の暮らしと少年自身の世界から考えられる。"
+        }
+      ]
+    },
+    {
+      "id": "choi-eunyoung",
+      "name": "チェ・ウニョン",
+      "reading": "ちぇうにょん",
+      "category": "小説",
+      "intro": "親しい人との距離や、後から気づく心の傷を描く韓国の小説家。二つの短編集と家族の歴史をたどる長編から、その静かな語りを読む。",
+      "picks": [
+        {
+          "isbn": "9784904855812",
+          "label": "最初の1冊",
+          "reason": "韓国と日本の少女の交流を描く表題作など、異なる土地や立場の人と出会う物語を収める。言葉を交わしても相手をすべては知れない、という人間関係の奥行きを味わえる。"
+        },
+        {
+          "isbn": "9784750516417",
+          "label": "関係の痛みを読む",
+          "reason": "「あの夏」など七編を通じ、誰かを傷つけまいとしても生まれるすれ違いや、過去の言葉への悔いを描く。友情や親密さの中にある複雑な感情を丁寧に見つめられる。"
+        },
+        {
+          "isbn": "9784750517803",
+          "label": "長編を読む",
+          "reason": "主人公が久しぶりに祖母と再会し、曾祖母から連なる女性たちの歴史を知っていく長編。個々の関係を描く筆致が、戦争や社会の歴史を含む世代の物語へ広がる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -4393,6 +4465,150 @@
       "pages": 304,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4865280413"
+    },
+    {
+      "isbn": "9784003107010",
+      "title": "羅生門・鼻・芋粥・偸盗",
+      "author": "芥川龍之介 著・中村真一郎 解説",
+      "publisher": "岩波書店",
+      "cover": "9784003107010.jpg",
+      "credit": "芥川龍之介 著・中村真一郎 解説『羅生門・鼻・芋粥・偸盗』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003107010",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003107010_600.jpg?lastupdated=2026-07-28T11%3A14%3A28%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003107010",
+      "sha256": "5d4755f731db69fc9b418db00dbf72a655a24c91d3306900096fd0a066a6f81e",
+      "published": "2002-10-16",
+      "pages": 180,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003107012"
+    },
+    {
+      "isbn": "9784000073615",
+      "title": "河童　他二篇",
+      "author": "芥川龍之介 著",
+      "publisher": "岩波書店",
+      "cover": "9784000073615.jpg",
+      "credit": "芥川龍之介 著『河童　他二篇』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784000073615",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784000073615_600.jpg?lastupdated=2024-09-13T10%3A09%3A38%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784000073615",
+      "sha256": "d42c5b6cae3596142e0c112099199e16e22bf694d7c41c5197dda1cd309de341",
+      "published": "2013-04-16",
+      "pages": 144,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4000073613"
+    },
+    {
+      "isbn": "9784003600139",
+      "title": "侏儒の言葉　文芸的な、余りに文芸的な",
+      "author": "芥川龍之介 著・平出隆 解説",
+      "publisher": "岩波書店",
+      "cover": "9784003600139.jpg",
+      "credit": "芥川龍之介 著・平出隆 解説『侏儒の言葉　文芸的な、余りに文芸的な』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003600139",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003600139_600.jpg?lastupdated=2024-09-19T10%3A07%3A26%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003600139",
+      "sha256": "8d4d9f8636cbf654e3f6b94cc668ac0dc3a392bfc9c0f9fef5e1ee5cb5da01eb",
+      "published": "2003-02-14",
+      "pages": 240,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003600134"
+    },
+    {
+      "isbn": "9784750515939",
+      "title": "外は夏",
+      "author": "キム・エラン 著・古川綾子 訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750515939.jpg",
+      "credit": "キム・エラン 著・古川綾子 訳『外は夏』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750515939",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750515939_600.jpg?lastupdated=2026-11-18T13%3A15%3A06%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750515939",
+      "sha256": "14bf649a5ff570930dfebf7a8d38fedb599ab403921eb86ddc0deb8d5d4d9a0b",
+      "published": "2019-06-21",
+      "pages": 288,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750515930"
+    },
+    {
+      "isbn": "9784750517476",
+      "title": "ひこうき雲",
+      "author": "キム・エラン 著・古川綾子 訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750517476.jpg",
+      "credit": "キム・エラン 著・古川綾子 訳『ひこうき雲』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517476",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750517476_600.jpg?lastupdated=2023-10-25T09%3A49%3A38%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750517476",
+      "sha256": "c35f04a584d1b83225a58e1beaaa3dfd488f981581b472e2cba9741b9629c2f1",
+      "published": "2022-07-16",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/475051747X"
+    },
+    {
+      "isbn": "9784904855171",
+      "title": "どきどき僕の人生",
+      "author": "キム・エラン 著・きむふな 訳",
+      "publisher": "クオン",
+      "cover": "9784904855171.jpg",
+      "credit": "キム・エラン 著・きむふな 訳『どきどき僕の人生』（クオン刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784904855171",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784904855171_600.jpg?lastupdated=2022-02-04T13%3A09%3A41%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784904855171",
+      "sha256": "ead893828ba1b1875d6fde55c7b35e9a5e73e33a3db50ee021fdc0c817018fe2",
+      "published": "2013-07-05",
+      "pages": 504,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4904855175"
+    },
+    {
+      "isbn": "9784904855812",
+      "title": "ショウコの微笑",
+      "author": "チェ・ウニョン 著・吉川凪 監修・牧野美加・横本麻矢・小林由紀 訳",
+      "publisher": "クオン",
+      "cover": "9784904855812.jpg",
+      "credit": "チェ・ウニョン 著・吉川凪 監修・牧野美加・横本麻矢・小林由紀 訳『ショウコの微笑』（クオン刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784904855812",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784904855812_600.jpg?lastupdated=2019-01-21T18%3A02%3A54%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784904855812",
+      "sha256": "e762f385886de8a283cb9a96c5651e00da8ae8982344b835f181986e615d69f3",
+      "published": "2018-12-25",
+      "pages": 332,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4904855817"
+    },
+    {
+      "isbn": "9784750516417",
+      "title": "わたしに無害なひと",
+      "author": "チェ・ウニョン 著・古川綾子 訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750516417.jpg",
+      "credit": "チェ・ウニョン 著・古川綾子 訳『わたしに無害なひと』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516417",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750516417_600.jpg?lastupdated=2023-03-09T18%3A18%3A28%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750516417",
+      "sha256": "2b887ddaa7582b25579c6c77607eb2d199898ffa207d01db63e20a52e62ee345",
+      "published": "2020-04-22",
+      "pages": 344,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750516414"
+    },
+    {
+      "isbn": "9784750517803",
+      "title": "明るい夜",
+      "author": "チェ・ウニョン 著・古川綾子 訳",
+      "publisher": "亜紀書房",
+      "cover": "9784750517803.jpg",
+      "credit": "チェ・ウニョン 著・古川綾子 訳『明るい夜』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517803",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750517803_600.jpg?lastupdated=2023-10-25T08%3A44%3A00%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750517803",
+      "sha256": "c500eadcd34bb5a9861d1a0ed853c727ae54094ebf700befb13065fe14ae7ea5",
+      "published": "2023-01-21",
+      "pages": 400,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750517801"
     }
   ]
 }
