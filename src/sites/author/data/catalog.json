@@ -671,6 +671,78 @@
           "reason": "本をおでこに当て、博物館にあるさまざまな展示物になりきる絵本。読者が体を使って絵に参加する、作家の遊び心を楽しめる。"
         }
       ]
+    },
+    {
+      "id": "isaka-kotaro",
+      "name": "伊坂幸太郎",
+      "reading": "いさかこうたろう",
+      "category": "小説",
+      "intro": "巧みな構成、印象的な会話、思いがけない人と人のつながりを描く小説家。交錯する人生、家族の物語、逃走劇という三つの世界から入る。",
+      "picks": [
+        {
+          "isbn": "9784101250229",
+          "label": "構成を楽しむ",
+          "reason": "泥棒、青年、失職した男など、別々の人生が複雑に交差する群像劇。何気ない出来事が後になって別の意味を持つ、伊坂幸太郎の構成の面白さに触れられる。"
+        },
+        {
+          "isbn": "9784101250236",
+          "label": "家族の物語",
+          "reason": "兄弟が身近で起きた事件の謎をたどりながら、家族の過去と向き合う物語。謎解きの先にある家族の絆や言葉の温かさを味わえる。"
+        },
+        {
+          "isbn": "9784101250267",
+          "label": "長編に浸る",
+          "reason": "首相暗殺の濡れ衣を着せられた青柳が、旧友たちの助けを受けながら逃げ続ける長編。信頼や人とのつながりが危機の中で試される、大きなスケールの物語。"
+        }
+      ]
+    },
+    {
+      "id": "nishimaki-kayako",
+      "name": "にしまきかやこ",
+      "reading": "にしまきかやこ",
+      "category": "絵本",
+      "intro": "身近なものや親子の気持ちを、柔らかな色彩と分かりやすい言葉で描く絵本作家。想像の遊びと小さな子どもの気持ちに寄り添う3冊。",
+      "picks": [
+        {
+          "isbn": "9784772100182",
+          "label": "想像を広げる",
+          "reason": "うさぎが白い布で作ったワンピースは、通る場所によって次々と模様が変わる。ページをめくる楽しさと、色や柄から広がる自由な想像の世界に出会える。"
+        },
+        {
+          "isbn": "9784772101325",
+          "label": "気持ちに寄り添う",
+          "reason": "一人で留守番しているうさぎや足をけがしたくまなど、泣いている動物たちの小さな困りごとが解決していく。泣く気持ちを否定せず安心に向かう絵本。"
+        },
+        {
+          "isbn": "9784772101301",
+          "label": "赤ちゃんから",
+          "reason": "カンガルーやヒヨコなどさまざまな動物の赤ちゃんが、親にだっこしてもらう。繰り返しの言葉と絵に合わせて、親子で声を掛け合える。"
+        }
+      ]
+    },
+    {
+      "id": "sasaki-maki",
+      "name": "佐々木マキ",
+      "reading": "ささきまき",
+      "category": "絵本",
+      "intro": "不思議な生きものや出来事を、ユーモアと意外性のある物語に描く絵本作家。動物、おばけ、魔術師という異なる世界を楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784871101219",
+          "label": "最初の1冊",
+          "reason": "庭師が庭の花壇を荒らした大きな動物に出会うところから始まる。予想外の生きものが日常へ入り込む、独特なユーモアを楽しめる。"
+        },
+        {
+          "isbn": "9784871100595",
+          "label": "不思議な世界",
+          "reason": "見たことのないおばけたちが、ポストや石垣など意外な場所から次々に現れる。プレゼントを手にどこへ向かうのか想像しながら、個性豊かな登場人物を眺められる。"
+        },
+        {
+          "isbn": "9784871101332",
+          "label": "違う一面",
+          "reason": "心優しいヤギの魔術師ムッシュ・ムニエルが、町に現れて不思議な呪文を唱える。奇妙な言葉や出来事に、佐々木マキのナンセンスな楽しさが詰まっている。"
+        }
+      ]
     }
   ],
   "books": [
@@ -2017,6 +2089,150 @@
       "pages": 22,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/489309646X"
+    },
+    {
+      "isbn": "9784101250229",
+      "title": "ラッシュライフ",
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "cover": "9784101250229.jpg",
+      "credit": "伊坂幸太郎『ラッシュライフ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125022/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125022/125022_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e82b9dd45d13530ac995fc6d0cd979814c6bac1ff99e4d392d23d3dbc4abfbf0",
+      "published": "2005-04-24",
+      "pages": 480,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101250227"
+    },
+    {
+      "isbn": "9784101250236",
+      "title": "重力ピエロ",
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "cover": "9784101250236.jpg",
+      "credit": "伊坂幸太郎『重力ピエロ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125023/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125023/125023_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "b081abfb7192804631f5f956ea21386ea3d1d56f26efc0e2631127894defd375",
+      "published": "2006-06-28",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101250235"
+    },
+    {
+      "isbn": "9784101250267",
+      "title": "ゴールデンスランバー",
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "cover": "9784101250267.jpg",
+      "credit": "伊坂幸太郎『ゴールデンスランバー』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125026/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125026/125026_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "761d3c7bbc0da9a043479f6736b2bb3f32c2b82dc0e0b6316a0cca71b4434dcc",
+      "published": "2010-11-29",
+      "pages": 704,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410125026X"
+    },
+    {
+      "isbn": "9784772100182",
+      "title": "わたしのワンピース",
+      "author": "にしまきかやこ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100182.jpg",
+      "credit": "にしまきかやこ 作『わたしのワンピース』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/258/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/9b40715a5414c777445beb931ca66adb2cb58031.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "c5c3f6746707f34f5466b4cb5a4b47bbcf75b44974e822cc1d8b1a3407c245fc",
+      "published": "1969-12-01",
+      "pages": 44,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772100180"
+    },
+    {
+      "isbn": "9784772101325",
+      "title": "ないているこ だあれ",
+      "author": "にしまきかやこ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772101325.jpg",
+      "credit": "にしまきかやこ 作『ないているこ だあれ』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/192/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/ee6b109f5a0cba8ab8aba7f5dca3b3ad0c64b51a.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "0ecd37da1806da563d4d59e66b198ac217d1194afdb606017a38acc74edd9efa",
+      "published": "1995-01-01",
+      "pages": 20,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772101322"
+    },
+    {
+      "isbn": "9784772101301",
+      "title": "だっこして",
+      "author": "にしまきかやこ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772101301.jpg",
+      "credit": "にしまきかやこ 作『だっこして』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/174/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/67079c823d65793ddd4b05284262b68d40ea307f.jpeg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "939258ac9e34bb29def573bd8962582bb2dad26f6d94793fbc6b10a548c39b01",
+      "published": "1995-01-01",
+      "pages": 20,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772101306"
+    },
+    {
+      "isbn": "9784871101219",
+      "title": "あそぼうよセイウチ",
+      "author": "佐々木マキ・作",
+      "publisher": "絵本館",
+      "cover": "9784871101219.png",
+      "credit": "佐々木マキ・作『あそぼうよセイウチ』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/121/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/1993/05/121.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "faea92fc7058eaa4397b6763a96bbc21e9e6932ad8573eebe37a4cc4ec0a5ef1",
+      "published": "1993-05-31",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871101215"
+    },
+    {
+      "isbn": "9784871100595",
+      "title": "おばけバースデイ",
+      "author": "佐々木マキ・作",
+      "publisher": "絵本館",
+      "cover": "9784871100595.png",
+      "credit": "佐々木マキ・作『おばけバースデイ』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/059/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2011/09/059.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "66d5730d45f9b2ffbac08a4e96729258311d2cd8c8f500ded7f1ac59f4b229f4",
+      "published": "2011-10-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871100596"
+    },
+    {
+      "isbn": "9784871101332",
+      "title": "ムッシュ・ムニエルをごしょうかいします",
+      "author": "佐々木マキ・作",
+      "publisher": "絵本館",
+      "cover": "9784871101332.png",
+      "credit": "佐々木マキ・作『ムッシュ・ムニエルをごしょうかいします』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/133/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2000/04/133.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "46bf582b06e1f8e7437740a91fa4f28ba3cfc06a80739694707e28e267e877e7",
+      "published": "2000-05-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871101339"
     }
   ]
 }
