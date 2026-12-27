@@ -1799,6 +1799,78 @@
           "reason": "書くこと、演じること、猫、記憶を題材にした五十九編の随筆。小説の形式にとどまらず表現を続けてきた著者が、何をきっかけに手を動かすのかという創作の姿勢に触れられる。"
         }
       ]
+    },
+    {
+      "id": "ikezawa-natsuki",
+      "name": "池澤夏樹",
+      "reading": "いけざわなつき",
+      "category": "小説",
+      "intro": "世界各地を舞台に人と土地の関係を描き、詩や翻訳、書評にも取り組む作家。短編集から文化史、読書についての文章へと、関心の広がりをたどる。",
+      "picks": [
+        {
+          "isbn": "9784101318202",
+          "label": "最初の1冊",
+          "reason": "空港で足止めされた人、異郷を旅する若者など、世界のさまざまな土地で出会う人々を描く八つの短編。旅先での偶然や小さなつながりに意味を見いだす筆致から、池澤の小説に入れる。"
+        },
+        {
+          "isbn": "9784867931240",
+          "label": "土地と文学",
+          "reason": "エジプトのアレクサンドリアをめぐり、古代の知の歴史と近代文学に描かれた都市の姿をたどる。風景を直接見ることだけでなく、書物を介して場所の記憶を探る作家の視点が伝わる。"
+        },
+        {
+          "isbn": "9784861827877",
+          "label": "読書の世界",
+          "reason": "十六年間の読書日記を集めた大部の書評集。小説に限らずさまざまな分野の本を選び、読んで考えたことを記録する姿から、作家の幅広い好奇心と文学観に触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "kim-yeonsu",
+      "name": "キム・ヨンス",
+      "reading": "きむよんす",
+      "category": "小説",
+      "intro": "詩の創作から出発し、韓国の現代史と個人の記憶を結びつけてきた作家。自伝的な短編、短編集、歴史を舞台にした長編で、語りの幅を味わう。",
+      "picks": [
+        {
+          "isbn": "9784910214337",
+          "label": "最初の1冊",
+          "reason": "金泉市でパン屋を営む家族の記憶を描く自伝的な短編。母が店を切り盛りし、父が息子の夢を見守る暮らしから、失われた場所を言葉で思い返す作家のまなざしに親しめる。"
+        },
+        {
+          "isbn": "9784411040404",
+          "label": "短編を読む",
+          "reason": "「散歩する者たちの五つの楽しみ」など十一編を収録する短編集。喪失や孤独に向き合う物語をいくつもの語り口で読み、悲しみの只中にも希望を探す作風をより深く知る。"
+        },
+        {
+          "isbn": "9784787720214",
+          "label": "歴史を読む",
+          "reason": "一九三〇年代の北間島を舞台に、恋や革命、国家の境界に翻弄される若者の生を描く長編。歴史上の事件を個人の視点から描き直すことで、作者の関心が人の記憶から社会の記憶へ広がる。"
+        }
+      ]
+    },
+    {
+      "id": "tsushima-yuko",
+      "name": "津島佑子",
+      "reading": "つしまゆうこ",
+      "category": "小説",
+      "intro": "家族や孤独から出発し、古典や歴史の陰に置かれた人々へ想像力を広げた作家。個人の悲しみ、敗戦後の旅、昔話と現代をつなぐ物語を読む。",
+      "picks": [
+        {
+          "isbn": "9784409150306",
+          "label": "最初の1冊",
+          "reason": "子どもを失う悲しみと、平安時代の「夜の寝覚」の作者への思いが響き合う小説。母としての経験を言葉にすることと、遠い過去の人に耳を傾けることが結びつく作風に触れられる。"
+        },
+        {
+          "isbn": "9784409150337",
+          "label": "小説世界の広がり",
+          "reason": "墓地で暮らしていた少年と一人の少女が列車で旅をする物語。二人が見る敗戦後の風景を追ううち、家族の外へと視野を広げ、戦後の子どもたちの生を描く作者の力を知る。"
+        },
+        {
+          "isbn": "9784409150320",
+          "label": "物語の実験",
+          "reason": "母と離れた少年を起点に、奈良の大仏をめぐる現代と古い説話が交錯する長編。正史から聞こえにくい母子の声を、時代の枠を越えた物語で表現する津島文学の一面を味わえる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -5401,6 +5473,150 @@
       "pages": 192,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4865285288"
+    },
+    {
+      "isbn": "9784101318202",
+      "title": "きみのためのバラ",
+      "author": "池澤夏樹 著",
+      "publisher": "新潮社",
+      "cover": "9784101318202.jpg",
+      "credit": "池澤夏樹 著『きみのためのバラ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/131820/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/131820/131820_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "335f8e52a0a5106c563a87fbcdae410a15450f6c67c9d24515776f27b8203b53",
+      "published": "2010-08-30",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101318204"
+    },
+    {
+      "isbn": "9784867931240",
+      "title": "遙かな都",
+      "author": "池澤夏樹 著",
+      "publisher": "作品社",
+      "cover": "9784867931240.jpg",
+      "credit": "池澤夏樹 著『遙かな都』（作品社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867931240",
+      "coverSource": "https://cover.openbd.jp/9784867931240.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784867931240",
+      "sha256": "3c24739b61b6f7b9a6046f054cd18a2d5dc4a6198943063815b4f5f0106c8e4d",
+      "published": "2026-01-15",
+      "pages": 304,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4867931241"
+    },
+    {
+      "isbn": "9784861827877",
+      "title": "いつだって読むのは目の前の一冊なのだ",
+      "author": "池澤夏樹 著",
+      "publisher": "作品社",
+      "cover": "9784861827877.jpg",
+      "credit": "池澤夏樹 著『いつだって読むのは目の前の一冊なのだ』（作品社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784861827877",
+      "coverSource": "https://cover.openbd.jp/9784861827877.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784861827877",
+      "sha256": "b59813a8b6fd436aa1d1396adac7cdaa15cafb2b156288a982df952e85f28ded",
+      "published": "2019-12-20",
+      "pages": 704,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4861827876"
+    },
+    {
+      "isbn": "9784910214337",
+      "title": "ニューヨーク製菓店",
+      "author": "キム・ヨンス 著・崔真碩 訳",
+      "publisher": "クオン",
+      "cover": "9784910214337.jpg",
+      "credit": "キム・ヨンス 著・崔真碩 訳『ニューヨーク製菓店』（クオン刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910214337",
+      "coverSource": "https://cover.openbd.jp/9784910214337.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784910214337",
+      "sha256": "71c9713ef956f9668ea156c0740f282bf8f57791bc6e3bfaaf4bee872aec7820",
+      "published": "2021-12-10",
+      "pages": 84,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/491021433X"
+    },
+    {
+      "isbn": "9784411040404",
+      "title": "四月のミ、七月のソ",
+      "author": "キム・ヨンス 著・松岡雄太 訳",
+      "publisher": "駿河台出版社",
+      "cover": "9784411040404.jpg",
+      "credit": "キム・ヨンス 著・松岡雄太 訳『四月のミ、七月のソ』（駿河台出版社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784411040404",
+      "coverSource": "https://cover.openbd.jp/9784411040404.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784411040404",
+      "sha256": "d76f282a1a32e34436b244952020d737bedd9ea10dc8b5e34f6fb21c51b1bbfc",
+      "published": "2021-04-09",
+      "pages": 348,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4411040409"
+    },
+    {
+      "isbn": "9784787720214",
+      "title": "夜は歌う",
+      "author": "キム・ヨンス 著・橋本智保 訳",
+      "publisher": "新泉社",
+      "cover": "9784787720214.jpg",
+      "credit": "キム・ヨンス 著・橋本智保 訳『夜は歌う』（新泉社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784787720214",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784787720214_600.jpg?lastupdated=2020-01-29T10%3A23%3A18%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784787720214",
+      "sha256": "ad7851de70982b16535e8c85de7e9fbb8ff46f6505d93725f38cb4708927693d",
+      "published": "2020-01-30",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/478772021X"
+    },
+    {
+      "isbn": "9784409150306",
+      "title": "夜の光に追われて",
+      "author": "津島佑子 著・木村朗子 解説",
+      "publisher": "人文書院",
+      "cover": "9784409150306.jpg",
+      "credit": "津島佑子 著・木村朗子 解説『夜の光に追われて』（人文書院刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784409150306",
+      "coverSource": "https://cover.openbd.jp/9784409150306.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784409150306",
+      "sha256": "eb79ab36db42379ac50e48c6cebe1823a508a34532b007e7dc265214bac6d05a",
+      "published": "2017-09-30",
+      "pages": 372,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4409150308"
+    },
+    {
+      "isbn": "9784409150337",
+      "title": "笑いオオカミ",
+      "author": "津島佑子 著・柄谷行人 解説",
+      "publisher": "人文書院",
+      "cover": "9784409150337.jpg",
+      "credit": "津島佑子 著・柄谷行人 解説『笑いオオカミ』（人文書院刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784409150337",
+      "coverSource": "https://cover.openbd.jp/9784409150337.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784409150337",
+      "sha256": "68b0df84213f23f5115e8ac829d7668443d998043dab5a0d6798b2b2a8fcc0e0",
+      "published": "2018-06-27",
+      "pages": 440,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4409150332"
+    },
+    {
+      "isbn": "9784409150320",
+      "title": "ナラ・レポート",
+      "author": "津島佑子 著・星野智幸 解説",
+      "publisher": "人文書院",
+      "cover": "9784409150320.jpg",
+      "credit": "津島佑子 著・星野智幸 解説『ナラ・レポート』（人文書院刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784409150320",
+      "coverSource": "https://cover.openbd.jp/9784409150320.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784409150320",
+      "sha256": "bf9f3be16d5c2b703e2e675301736b40e22008dfc2c40efb8571db07354c54a4",
+      "published": "2018-03-27",
+      "pages": 396,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4409150324"
     }
   ]
 }
