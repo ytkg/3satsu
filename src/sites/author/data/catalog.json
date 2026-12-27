@@ -1151,6 +1151,54 @@
           "reason": "日常のなかで感じる孤独や、知人を思い出す瞬間をつづったエッセイ。感染症流行下の読書日記も収められ、物語とは違う形で著者の日々に触れられる。"
         }
       ]
+    },
+    {
+      "id": "takeda-satetsu",
+      "name": "武田砂鉄",
+      "reading": "たけださてつ",
+      "category": "評論・エッセイ",
+      "intro": "日常や報道で使われる言葉を丹念に問い直すライター。身近な違和感、時事の言葉、芸能界の見方から、その観察眼を知る3冊。",
+      "picks": [
+        {
+          "isbn": "9784480440785",
+          "label": "最初の1冊",
+          "reason": "喫茶店の物音や身の回りの些細な習慣まで、日頃は通り過ぎることをじっくり考えるエッセイ。身近な違和感をそのまま言葉にしてみる楽しさがある。"
+        },
+        {
+          "isbn": "9784766002560",
+          "label": "社会と言葉",
+          "reason": "政治家の発言やSNS、新聞に現れた言葉から、社会にどんな考え方が定着しているのかを検討する。今の社会を自分の言葉で考える手がかりになる。"
+        },
+        {
+          "isbn": "9784787273918",
+          "label": "テレビと社会",
+          "reason": "芸能人の振る舞いを具体的に取り上げながら、好感度や世間の期待がどのようにつくられるかを観察する。テレビを見る目を変える評論集。"
+        }
+      ]
+    },
+    {
+      "id": "saisho-hazuki",
+      "name": "最相葉月",
+      "reading": "さいしょうはづき",
+      "category": "紀行・ノンフィクション",
+      "intro": "科学や精神医療、人と社会の関係を取材してきたノンフィクション作家。初期の随筆、心の動きをめぐる文章、精神科医の評伝を読む3冊。",
+      "picks": [
+        {
+          "isbn": "9784911226087",
+          "label": "最初の1冊",
+          "reason": "初めてのエッセイ集を復刊した本。大阪での記憶や仕事、競輪場など、実際に経験した出来事を綴る48篇から、取材する人自身のまなざしに触れられる。"
+        },
+        {
+          "isbn": "9784006023720",
+          "label": "人との関係",
+          "reason": "人を支えることと支えられること、聞くことと聞かれることなど、立場が入れ替わる瞬間を取り上げる。自分と他人の関係を静かに見つめ直せるエッセイ。"
+        },
+        {
+          "isbn": "9784622096030",
+          "label": "精神医療を知る",
+          "reason": "精神科医・中井久夫の臨床、研究、執筆や翻訳にわたる仕事をたどる評伝。残された文章と丁寧な取材を通じて、医療における人への向き合い方を知る一冊。"
+        }
+      ]
     }
   ],
   "books": [
@@ -3457,6 +3505,102 @@
       "pages": 224,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/410100353X"
+    },
+    {
+      "isbn": "9784480440785",
+      "title": "べつに怒ってない",
+      "author": "武田砂鉄",
+      "publisher": "筑摩書房",
+      "cover": "9784480440785.jpg",
+      "credit": "武田砂鉄『べつに怒ってない』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440785/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440785.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "2d5a189a518e0977204c0e66f9cfd4dde3b82320b62754e820da57ba0d6ae319",
+      "published": "2026-01-08",
+      "pages": 288,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448044078X"
+    },
+    {
+      "isbn": "9784766002560",
+      "title": "せめて言葉にしがみつきたい",
+      "author": "武田砂鉄",
+      "publisher": "暮しの手帖社",
+      "cover": "9784766002560.jpg",
+      "credit": "武田砂鉄『せめて言葉にしがみつきたい』（暮しの手帖社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784766002560",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784766002560_600.jpg?lastupdated=2026-10-30T17%3A17%3A49%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784766002560",
+      "sha256": "ec8f02359037263968ae73707942d3b0fe23fcef49fa098b1b4983634b383f12",
+      "published": "2026-11-09",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4766002563"
+    },
+    {
+      "isbn": "9784787273918",
+      "title": "芸能人寛容論――テレビの中のわだかまり",
+      "author": "武田砂鉄",
+      "publisher": "青弓社",
+      "cover": "9784787273918.jpg",
+      "credit": "武田砂鉄『芸能人寛容論――テレビの中のわだかまり』（青弓社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784787273918",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784787273918_600.jpg?lastupdated=2020-06-15T18%3A46%3A04%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784787273918",
+      "sha256": "6c5b24ab025df8f80759067942e64f03480bbae0c6381de0ed8a1a553a0ba9f7",
+      "published": "2016-08-10",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4787273914"
+    },
+    {
+      "isbn": "9784911226087",
+      "title": "なんといふ空",
+      "author": "最相葉月",
+      "publisher": "ミシマ社",
+      "cover": "9784911226087.jpg",
+      "credit": "最相葉月『なんといふ空』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784911226087",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784911226087_600.jpg?lastupdated=2024-08-08T10%3A22%3A26%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784911226087",
+      "sha256": "fa3cdfa960192cb07e9b9cd3dd4fb8caa2446cce360377aa79fa256d798adb14",
+      "published": "2024-08-20",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4911226080"
+    },
+    {
+      "isbn": "9784006023720",
+      "title": "れるられる",
+      "author": "最相葉月",
+      "publisher": "岩波書店",
+      "cover": "9784006023720.jpg",
+      "credit": "最相葉月『れるられる』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006023720",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006023720_600.jpg?lastupdated=2025-09-06T11%3A19%3A37%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006023720",
+      "sha256": "4ba8bf4a356a42803d2559ff99c427d31b447d1ba8006e544ab7387e55c424bd",
+      "published": "2025-09-17",
+      "pages": 190,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006023723"
+    },
+    {
+      "isbn": "9784622096030",
+      "title": "中井久夫 人と仕事",
+      "author": "最相葉月",
+      "publisher": "みすず書房",
+      "cover": "9784622096030.jpg",
+      "credit": "最相葉月『中井久夫 人と仕事』（みすず書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622096030",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784622096030_600.jpg?lastupdated=2023-12-27T07%3A12%3A07%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784622096030",
+      "sha256": "bb7d8842566541da229d3abaf6979d4881e6f1edfd5f90dcd342732181e76d05",
+      "published": "2023-08-03",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/462209603X"
     }
   ]
 }
