@@ -743,6 +743,78 @@
           "reason": "心優しいヤギの魔術師ムッシュ・ムニエルが、町に現れて不思議な呪文を唱える。奇妙な言葉や出来事に、佐々木マキのナンセンスな楽しさが詰まっている。"
         }
       ]
+    },
+    {
+      "id": "onda-riku",
+      "name": "恩田陸",
+      "reading": "おんだりく",
+      "category": "小説",
+      "intro": "学園の日常に潜む不思議や、青春の一瞬、現実が少しずつ揺らぐ物語を描く小説家。青春小説、学園ミステリー、短編集から作風を知る。",
+      "picks": [
+        {
+          "isbn": "9784101234175",
+          "label": "最初の1冊",
+          "reason": "高校最後の歩行祭で夜通し歩く生徒たちと、胸に小さな決意を秘めた貴子の一晩。友人との会話や歩く風景の積み重ねから青春の時間を感じられる。"
+        },
+        {
+          "isbn": "9784101234120",
+          "label": "不穏な物語",
+          "reason": "東北の町の高校生たちに広まる奇妙な噂を、地歴研の仲間たちが調べ始める。日常のわずかな変化が不穏な気配へつながる、恩田陸らしい学園小説。"
+        },
+        {
+          "isbn": "9784101234243",
+          "label": "短編で出会う",
+          "reason": "身近な景色をきっかけにした不思議な出来事や恐怖を描く十八編。ミステリーや幻想小説など、一作ずつ違う味わいを楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "tupera-tupera",
+      "name": "tupera tupera",
+      "reading": "つぺらつぺら",
+      "category": "絵本",
+      "intro": "色や形、紙のしかけを使って、身近なものをあっと驚く遊びに変える作家ユニット。探し絵、物語、しかけの三つの楽しさに出会える。",
+      "picks": [
+        {
+          "isbn": "9784893095473",
+          "label": "最初の1冊",
+          "reason": "パンツをなくしたしろくまが、ねずみと一緒にさがしに出かける。色や柄から持ち主を想像し、めくるたびに驚きが待つしかけを楽しめる。"
+        },
+        {
+          "isbn": "9784871100861",
+          "label": "不思議な日常",
+          "reason": "パンダ専用の銭湯という設定から、よく知っているはずの動物の秘密が次々に明らかになる。身近な場所と大胆な発想が組み合わさる面白さを味わえる。"
+        },
+        {
+          "isbn": "9784893096623",
+          "label": "一緒に遊ぶ",
+          "reason": "ページを折り返すと友達の姿が立ち上がり、好きなものや得意なことを紹介していく。読むだけでなく自分や友達について言葉を作って遊べる。"
+        }
+      ]
+    },
+    {
+      "id": "hasegawa-yoshifumi",
+      "name": "長谷川義史",
+      "reading": "はせがわよしふみ",
+      "category": "絵本",
+      "intro": "日常の小さな出来事や子どもの本音を、勢いのある絵と言葉で描く絵本作家。家族の時間、園生活、ユーモアのある物語を選んだ。",
+      "picks": [
+        {
+          "isbn": "9784893095350",
+          "label": "家族と笑う",
+          "reason": "給料日に家族で回転寿司を食べに行き、お皿の色を見ながら作戦を立てる。暮らしの身近な一場面を大げさな笑いに変える作風を楽しめる。"
+        },
+        {
+          "isbn": "9784494007585",
+          "label": "子どもの気持ち",
+          "reason": "朝、幼稚園に行きたがらない子どもたちがそれぞれの理由を話し出す。子どもの視点をまっすぐ描き、親と子のどちらにも寄り添う作品。"
+        },
+        {
+          "isbn": "9784871101615",
+          "label": "おおらかな物語",
+          "reason": "突然訪ねてきた雷の親子を、おじいちゃんが穏やかにもてなす。予想外の出来事にも動じない言葉の繰り返しを、絵のユーモアとともに楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -2233,6 +2305,150 @@
       "pages": 32,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4871101339"
+    },
+    {
+      "isbn": "9784101234175",
+      "title": "夜のピクニック",
+      "author": "恩田陸",
+      "publisher": "新潮社",
+      "cover": "9784101234175.jpg",
+      "credit": "恩田陸『夜のピクニック』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/123417/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/123417/123417_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "daed2fc5bae7c59aad8b850a63ab2a12fbc2a93e6442545291b2d744745f65f1",
+      "published": "2006-09-07",
+      "pages": 464,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101234175"
+    },
+    {
+      "isbn": "9784101234120",
+      "title": "球形の季節",
+      "author": "恩田陸",
+      "publisher": "新潮社",
+      "cover": "9784101234120.jpg",
+      "credit": "恩田陸『球形の季節』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/123412/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/123412/123412_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "202766a162adeffac01b7d8e1986d6cfb2fd2e21dd19ced75869a142d25a732a",
+      "published": "1999-01-28",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101234124"
+    },
+    {
+      "isbn": "9784101234243",
+      "title": "歩道橋シネマ",
+      "author": "恩田陸",
+      "publisher": "新潮社",
+      "cover": "9784101234243.jpg",
+      "credit": "恩田陸『歩道橋シネマ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/123424/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/123424/123424_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f89d74ea0138bd6515871ff4ecd9526e08136cf9f2b8a4d2d7c408319bc462af",
+      "published": "2022-01-28",
+      "pages": 400,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101234248"
+    },
+    {
+      "isbn": "9784893095473",
+      "title": "しろくまのパンツ",
+      "author": "tupera tupera 作",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095473.jpg",
+      "credit": "tupera tupera 作『しろくまのパンツ』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095473/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095473-640x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "1ba1349a86c529eb62f3d7bb742597ae2b5bc850b57c0b4f4cfa0381c93499c1",
+      "published": "2012-09-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095471"
+    },
+    {
+      "isbn": "9784871100861",
+      "title": "パンダ銭湯",
+      "author": "tupera tupera 作",
+      "publisher": "絵本館",
+      "cover": "9784871100861.png",
+      "credit": "tupera tupera 作『パンダ銭湯』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/086/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2013/06/086.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "ad6f92a5a7b2723fbf2592d8600473148edfb15dece9b4c0e2a4bb11926aee33",
+      "published": "2013-08-15",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871100863"
+    },
+    {
+      "isbn": "9784893096623",
+      "title": "ともだち しょうかい しようかい",
+      "author": "tupera tupera 作",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096623.jpg",
+      "credit": "tupera tupera 作『ともだち しょうかい しようかい』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096623/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096623-790x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "8d8f849591cc00b1f7510f2070cfe6851e4f32eabac5794b89db2d6e47151715",
+      "published": "2019-09-11",
+      "pages": 56,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096621"
+    },
+    {
+      "isbn": "9784893095350",
+      "title": "まわるおすし",
+      "author": "長谷川義史",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095350.jpg",
+      "credit": "長谷川義史『まわるおすし』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095350/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095350-849x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "d02e54f3f5c3d156baec61313f6e78cba1ba73e1d55769bc3d9074fa57a703b7",
+      "published": "2012-03-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095358"
+    },
+    {
+      "isbn": "9784494007585",
+      "title": "ようちえんいやや",
+      "author": "長谷川義史 作・絵",
+      "publisher": "童心社",
+      "cover": "9784494007585.jpg",
+      "credit": "長谷川義史 作・絵『ようちえんいやや』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494007585",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494007585.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "f72171034d48e654838ee64b5d577f06438a8c454e65bf94e0959be3a44f7869",
+      "published": "2012-02-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494007587"
+    },
+    {
+      "isbn": "9784871101615",
+      "title": "いいからいいから",
+      "author": "長谷川義史・作",
+      "publisher": "絵本館",
+      "cover": "9784871101615.png",
+      "credit": "長谷川義史・作『いいからいいから』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/161/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2006/09/161.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "b5aaf760f8dd33dbd73b1b91714d03d4c9155c064d35d5b6431c1e9d079cd528",
+      "published": "2006-10-31",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871101614"
     }
   ]
 }
