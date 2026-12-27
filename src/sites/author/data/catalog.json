@@ -935,6 +935,78 @@
           "reason": "まんじゅうたちが押し合うたび、相手によっていろいろな変化が起きる。だるまの動きとは別の、掛け声と予想外の展開を楽しめる。"
         }
       ]
+    },
+    {
+      "id": "shigematsu-kiyoshi",
+      "name": "重松清",
+      "reading": "しげまつきよし",
+      "category": "小説",
+      "intro": "学校や家庭の中で、人がうまく言葉にできない気持ちを描く小説家。友だち、家族、中年期の揺れを扱う3冊。",
+      "picks": [
+        {
+          "isbn": "9784101349220",
+          "label": "最初の1冊",
+          "reason": "学校生活の中で、子どもたちが友だちとの距離や、誰かと違うことに悩む。親しさを目に見える仲の良さだけで測らない視点を持てる連作小説。"
+        },
+        {
+          "isbn": "9784101349152",
+          "label": "大人の揺れ",
+          "reason": "仕事や家族のなかで中年期を迎えた男性たちの、普段は隠れている心の揺れを描く短編集。誰かを支える側にも不安や孤独があることが伝わる。"
+        },
+        {
+          "isbn": "9784101349367",
+          "label": "時代と家族",
+          "reason": "同じ団地の小学生二人が、それぞれ複雑な家族の事情を抱えながら、互いに助け合う約束を交わす。子ども同士が築くつながりと、大人には見えにくい孤独に目を向ける長編。"
+        }
+      ]
+    },
+    {
+      "id": "nakagawa-hirotaka",
+      "name": "中川ひろたか",
+      "reading": "なかがわひろたか",
+      "category": "絵本",
+      "intro": "言葉のリズムや子どもの遊びを大切にする絵本作家。ごっこ遊び、写真絵本、園での生活を描く作品から、異なる表現を楽しめる。",
+      "picks": [
+        {
+          "isbn": "9784893093332",
+          "label": "最初の1冊",
+          "reason": "椅子を並べたらバスに見立て、動物たちを乗せたり降ろしたりして遊ぶ。身近な道具と言葉だけで想像が広がっていく楽しさがある。"
+        },
+        {
+          "isbn": "9784893094551",
+          "label": "自然を感じる",
+          "reason": "てんとうむしや植物、かえるの写真と、ごく短い言葉で動きを表す。写真の変化を眺め、親子で声や動きをまねして楽しめる。"
+        },
+        {
+          "isbn": "9784494007141",
+          "label": "みんなで祝う",
+          "reason": "園の子どもたちが桜の木の変化を一年間記録して、誕生日が巡る時間を知っていく。季節の移ろいと成長を身近な経験から感じられる物語。"
+        }
+      ]
+    },
+    {
+      "id": "kanno-hitoshi",
+      "name": "菅野仁",
+      "reading": "かんのひとし",
+      "category": "教養・評論",
+      "intro": "人と人との距離や、学校での関係を社会学の視点から考える著者。友だち、時間、教育という三つの身近な入口から、当たり前を問い直す。",
+      "picks": [
+        {
+          "isbn": "9784480687807",
+          "label": "最初の1冊",
+          "reason": "親しい相手とは何でも分かり合うべきだという期待が、かえって関係を苦しくすることがある。互いに違う人間として付き合うための距離感を考える入門書。"
+        },
+        {
+          "isbn": "9784480066947",
+          "label": "時間の使い方",
+          "reason": "まとまった自由時間を待つのではなく、短い時間への集中を積み重ねる考え方を紹介する。時間の長さだけではなく、使い方や手応えを考え直す一冊。"
+        },
+        {
+          "isbn": "9784480688354",
+          "label": "学校と人間関係",
+          "reason": "教師と生徒の関係を、熱意や親密さだけで捉えない教育論。人が互いに距離を保ちながら学び、関わっていく場のあり方を考える。"
+        }
+      ]
     }
   ],
   "books": [
@@ -2809,6 +2881,150 @@
       "pages": 28,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/489309470X"
+    },
+    {
+      "isbn": "9784101349220",
+      "title": "きみの友だち",
+      "author": "重松清",
+      "publisher": "新潮社",
+      "cover": "9784101349220.jpg",
+      "credit": "重松清『きみの友だち』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/134922/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/134922/134922_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "695e6d377acc8cac92bc8a8cccf1bce9a67739cc4c25944a36ad9389cc3af6d2",
+      "published": "2008-06-30",
+      "pages": 448,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101349223"
+    },
+    {
+      "isbn": "9784101349152",
+      "title": "ビタミンＦ",
+      "author": "重松清",
+      "publisher": "新潮社",
+      "cover": "9784101349152.jpg",
+      "credit": "重松清『ビタミンＦ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/134915/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/134915/134915_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4fa8a6de4e35b040507b0c33f6eb9f52dcf004df15419204c45888c0f56eed36",
+      "published": "2003-06-28",
+      "pages": 368,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101349150"
+    },
+    {
+      "isbn": "9784101349367",
+      "title": "一人っ子同盟",
+      "author": "重松清",
+      "publisher": "新潮社",
+      "cover": "9784101349367.jpg",
+      "credit": "重松清『一人っ子同盟』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/134936/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/134936/134936_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "b516a4755a391c6accf295549d8fdddd941f1b3054007cc079481f44c7a5fe10",
+      "published": "2017-06-28",
+      "pages": 480,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101349363"
+    },
+    {
+      "isbn": "9784893093332",
+      "title": "バスなのね",
+      "author": "中川ひろたか 文／100%ORANGE 絵",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893093332.jpg",
+      "credit": "中川ひろたか 文／100%ORANGE 絵『バスなのね』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893093332/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893093332-1024x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "65c098efb0c868c83492cc5184deb9f6919f98ba8551ce2d8b47b6029bc92ff0",
+      "published": "2004-08-01",
+      "pages": 26,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893093339"
+    },
+    {
+      "isbn": "9784893094551",
+      "title": "てんとうむし ぱっ",
+      "author": "中川ひろたか 文 奥田高文 写真",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893094551.jpg",
+      "credit": "中川ひろたか 文 奥田高文 写真『てんとうむし ぱっ』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893094551/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893094551-1024x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "7408e42d8fd0825f7d14eae4b14847b185da1bfba526355582d2a0ef5bf4b6f1",
+      "published": "2009-02-01",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893094556"
+    },
+    {
+      "isbn": "9784494007141",
+      "title": "きょうは たんじょうび",
+      "author": "中川ひろたか 文／ 村上康成 絵",
+      "publisher": "童心社",
+      "cover": "9784494007141.jpg",
+      "credit": "中川ひろたか 文／ 村上康成 絵『きょうは たんじょうび』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494007141",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494007141.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "e357efb2fda8c548890b8c03bcd468931c3dcd05f65f7c761474cb2bced03433",
+      "published": "2017-01-16",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494007145"
+    },
+    {
+      "isbn": "9784480687807",
+      "title": "友だち幻想",
+      "author": "菅野仁",
+      "publisher": "筑摩書房",
+      "cover": "9784480687807.jpg",
+      "credit": "菅野仁『友だち幻想』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480687807/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480687807.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "7103e15bec58b3c836e84a096172fdddcddc32ab4b3593c4d2f5498d2a2105a8",
+      "published": "2008-03-05",
+      "pages": 160,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480687807"
+    },
+    {
+      "isbn": "9784480066947",
+      "title": "１８分集中法 ——時間の「質」を高める",
+      "author": "菅野仁",
+      "publisher": "筑摩書房",
+      "cover": "9784480066947.jpg",
+      "credit": "菅野仁『１８分集中法 ——時間の「質」を高める』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480066947/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480066947.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "a5d726bfc8adff10d1a869b34d415624f8c071c90f539e66130210c50370586e",
+      "published": "2012-12-05",
+      "pages": 192,
+      "format": "ちくま新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480066942"
+    },
+    {
+      "isbn": "9784480688354",
+      "title": "教育幻想 ——クールティーチャー宣言",
+      "author": "菅野仁",
+      "publisher": "筑摩書房",
+      "cover": "9784480688354.jpg",
+      "credit": "菅野仁『教育幻想 ——クールティーチャー宣言』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480688354/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480688354.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "700d3e7197cf46d87dd2a4564454d4dcee9b6239b3d63092d309e53e874986a2",
+      "published": "2010-03-08",
+      "pages": 192,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480688358"
     }
   ]
 }
