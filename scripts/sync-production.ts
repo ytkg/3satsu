@@ -5,21 +5,14 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { siteInfo, catalogSites } from "../src/sites/config.ts";
+import { deploymentTargets, sourceRevision, type ProductionSite as Site } from "./sync-plan.ts";
 
-const sites = [...catalogSites, "author", "apex"] as const;
-type Site = (typeof sites)[number];
 const [toi, ehon, nayami, deployFlag] = process.argv.slice(2);
 assert.ok(
   toi && ehon && nayami,
-  "Usage: npm run sync:production -- TOI EHON NAYAMI [--deploy=toi,ehon,nayami,author,apex]",
+  "Usage: npm run sync:production -- TOI EHON NAYAMI [--deploy=toi,ehon,nayami,author,apex,dashboard]",
 );
-const deploy = deployFlag ? deployFlag.replace(/^--deploy=/, "").split(",") : [];
-assert.ok(
-  !deployFlag ||
-    (deployFlag.startsWith("--deploy=") && deploy.every((s) => sites.includes(s as Site))),
-  "Invalid deployment target",
-);
-assert.equal(new Set(deploy).size, deploy.length, "Duplicate target");
+const deploy = deploymentTargets(deployFlag);
 const wrangler = process.env.WRANGLER_BIN;
 if (deploy.length)
   assert.ok(
@@ -57,16 +50,10 @@ try {
     git(repo, "fetch", "origin", "main");
     revisions[site] = git(repo, "rev-parse", "FETCH_HEAD");
   }
-  const sourceFor = (s: Site) =>
-    s === "author"
-      ? code
-      : s === "apex"
-        ? catalogSites.map((c) => revisions[c]).join(":")
-        : revisions[s];
-  const pending = deploy.filter((s) => {
-    const site = s as Site;
-    return state[site]?.code !== code || state[site]?.source !== sourceFor(site);
-  });
+  const sourceFor = (site: Site) => sourceRevision(site, revisions, code);
+  const pending = deploy.filter(
+    (site) => state[site]?.code !== code || state[site]?.source !== sourceFor(site),
+  );
   if (deploy.length && !pending.length) {
     console.log("All requested production sites are already synchronized.");
   } else {
@@ -90,7 +77,7 @@ try {
     assert.equal(preflight.mode, "production");
     assert.deepEqual(preflight.sourceRevisions, revisions);
     assert.ok(preflight.productionReady);
-    for (const site of pending as Site[]) {
+    for (const site of pending) {
       const config = resolve("dist/production/wrangler." + site + ".json");
       execFileSync(wrangler!, ["deploy", "--config", config], { stdio: "inherit" });
       await verifyProduction(site);
@@ -151,7 +138,7 @@ async function verifyProduction(site: Site) {
   await verify("/", "index.html");
   await verify("/robots.txt", "robots.txt");
   await verify("/sitemap.xml", "sitemap.xml");
-  if (site !== "apex") {
+  if (site !== "apex" && site !== "dashboard") {
     const theme = routes[site].find((p) => /^\/(questions|themes|sets|authors)\/.+\/$/.test(p));
     const book = routes[site].find((p) => /^\/books\/.+\/$/.test(p));
     assert.ok(theme && book);

@@ -25,6 +25,8 @@ import {
 } from "../src/lib/model.ts";
 import { siteInfo, siteKeys, linkedSiteKeys, type SiteKey } from "../src/sites/config.ts";
 import { Layout } from "../src/components/Layout.tsx";
+import { Home as DashboardHome } from "../src/sites/dashboard/pages/Home.tsx";
+import { buildDashboard, snapshotReviews } from "../src/sites/dashboard/lib/stats.ts";
 import { Home as Apex } from "../src/sites/apex/pages/Home.tsx";
 import { Books } from "../src/sites/shared/pages/Books.tsx";
 import { BookDetail } from "../src/sites/shared/pages/BookDetail.tsx";
@@ -103,7 +105,7 @@ export function buildSites(
     assert.ok(!existsSync(file), "Duplicate route " + site + path);
     mkdirSync(dirname(file), { recursive: true });
     const oldFile =
-      site === "apex" || site === "author"
+      site === "apex" || site === "author" || site === "dashboard"
         ? undefined
         : join(
             roots[site],
@@ -120,7 +122,7 @@ export function buildSites(
           site === "toi" ? "https://toi.3satsu.com" : undefined,
         )
       : [];
-    if (site !== "apex" && site !== "author" && indexable) {
+    if (site !== "apex" && site !== "author" && site !== "dashboard" && indexable) {
       assert.ok(legacy?.title && legacy.description, "Missing legacy metadata " + site + path);
     }
     writeFileSync(
@@ -167,12 +169,12 @@ export function buildSites(
     }
     copyFileSync("dist/assets/mast-scroll.js", join(dir, "mast-scroll.js"));
     copyFileSync(
-      "src/favicons/" + (site === "apex" ? "toi" : site) + ".png",
+      "src/favicons/" + (site === "apex" || site === "dashboard" ? "toi" : site) + ".png",
       join(dir, "favicon.png"),
     );
     mkdirSync(join(dir, "assets"), { recursive: true });
     copyFileSync(join(dir, "favicon.png"), join(dir, "assets/favicon.png"));
-    if (site !== "apex")
+    if (site !== "apex" && site !== "dashboard")
       copyFileSync("src/sites/" + site + "/assets/hero.svg", join(dir, "assets/hero.svg"));
     if (site === "ehon") {
       mkdirSync(join(dir, "assets/theme-icons"), { recursive: true });
@@ -582,6 +584,27 @@ export function buildSites(
       '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://3satsu.com/</loc></url></urlset>\n',
     );
   }
+  baseAssets("dashboard");
+  const updateDate = (root: string, path: string) =>
+    execFileSync("git", ["-C", root, "log", "-1", "--format=%cs", "--", path], {
+      encoding: "utf8",
+    }).trim();
+  const dashboard = buildDashboard({ ...all, author }, snapshotReviews(snapshot), {
+    toi: updateDate(roots.toi, "data"),
+    ehon: updateDate(roots.ehon, "data"),
+    nayami: updateDate(roots.nayami, "data"),
+    author: updateDate(".", "src/sites/author/data/catalog.json"),
+  });
+  writePage("dashboard", "/", "選書ダッシュボード", <DashboardHome dashboard={dashboard} />, {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: "選書ダッシュボード",
+    description: siteInfo.dashboard.description,
+  });
+  writeFileSync(
+    join(outRoot, "dashboard/sitemap.xml"),
+    '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://dashboard.3satsu.com/</loc></url></urlset>\n',
+  );
   writeFileSync(
     join(outRoot, "route-manifest.json"),
     JSON.stringify(routeManifest, null, 2) + "\n",
@@ -630,7 +653,7 @@ export function buildSites(
       checkedLinks +
       " local links and assets verified",
   );
-  const inventory = [...siteKeys, "apex", "author"].map((site) => {
+  const inventory = [...siteKeys, "apex", "author", "dashboard"].map((site) => {
     const dir = join(outRoot, site);
     const files = readdirSync(dir, { recursive: true, encoding: "utf8" })
       .map((name) => statSync(join(dir, name)))

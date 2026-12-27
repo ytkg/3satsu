@@ -16,6 +16,7 @@
     "build:production": "vite build && node --import tsx scripts/build-staging.tsx --production",
     "sync:production": "node --import tsx scripts/sync-production.ts",
     "preview:apex": "vite preview --outDir dist/staging/apex",
+    "preview:dashboard": "vite preview --outDir dist/staging/dashboard",
     "test:coverage": "vitest run --coverage",
     "coverage:badge": "node --import tsx scripts/coverage-badge.ts"
   },

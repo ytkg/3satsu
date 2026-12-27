@@ -2,7 +2,7 @@ import type { ReactNode, ComponentType } from "react";
 import type { SiteData, Snapshot, Theme } from "../lib/model.ts";
 import type { CatalogSiteId } from "../lib/snapshot.ts";
 
-export type SiteKey = CatalogSiteId | "apex";
+export type SiteKey = CatalogSiteId | "apex" | "dashboard";
 export interface SiteConfig {
   enabled: boolean;
   categoryPage?: (data: SiteData, theme: Theme) => string;

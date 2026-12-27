@@ -631,3 +631,146 @@ body.site-author {
 body.site-author .editorial-kicker {
   color: var(--accent);
 }
+
+/* Public editorial selection dashboard */
+body.site-dashboard {
+  --paper: #faf9f6;
+  --ink: #242424;
+  --accent: #665744;
+  --line: #dedbd2;
+  --panel: #fffdf9;
+}
+.dashboard-overview,
+.dashboard-site-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem;
+  padding-block: 1.15rem;
+  border-block: 1px solid var(--line);
+}
+.dashboard-overview dt,
+.dashboard-site-metrics dt {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.dashboard-overview dd,
+.dashboard-site-metrics dd {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.35;
+  font-weight: 600;
+  margin-top: 0.4rem;
+}
+.dashboard-overview dd small,
+.dashboard-site-metrics dd small {
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin-inline-start: 0.3rem;
+}
+.dashboard-site {
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border-top: 3px solid var(--accent);
+  min-width: 0;
+}
+.dashboard-site-toi {
+  --accent: #92523f;
+}
+.dashboard-site-ehon {
+  --accent: #285d50;
+}
+.dashboard-site-nayami {
+  --accent: #242424;
+}
+.dashboard-site-author {
+  --accent: #65533b;
+}
+.dashboard-site-metrics {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 1rem 0;
+  gap: 0.6rem;
+}
+.dashboard-progress-list {
+  display: grid;
+  gap: 1rem;
+}
+.dashboard-progress-label,
+.dashboard-publisher-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.15rem 0.75rem;
+  font-size: 0.91rem;
+}
+.dashboard-progress-label > :last-child,
+.dashboard-publisher-label > :last-child {
+  white-space: nowrap;
+}
+.dashboard-progress,
+.dashboard-bar {
+  display: block;
+  width: 100%;
+  height: 0.5rem;
+  margin-top: 0.4rem;
+  overflow: hidden;
+  background: var(--line);
+  border-radius: 2px;
+}
+.dashboard-progress {
+  appearance: none;
+  border: none;
+}
+.dashboard-progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.dashboard-progress::-webkit-progress-value {
+  background: var(--accent);
+}
+.dashboard-progress::-moz-progress-bar {
+  background: var(--accent);
+}
+.dashboard-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+.dashboard-goal-bar {
+  position: relative;
+  overflow: visible;
+}
+.dashboard-goal-bar::after {
+  content: "";
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  left: 50%;
+  width: 2px;
+  background: var(--ink);
+}
+.dashboard-details {
+  margin-top: 1.25rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+}
+.dashboard-details summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-underline-offset: 0.2em;
+  text-decoration: underline;
+}
+.dashboard-distribution {
+  margin-top: 0.8rem;
+}
+.dashboard-publishers {
+  display: grid;
+  gap: 0.75rem;
+  padding-block: 0.8rem;
+}
+.dashboard-overall-publishers {
+  max-width: 44rem;
+}
+@media (min-width: 640px) {
+  .dashboard-overview {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

@@ -16,6 +16,8 @@ src/
     toi/                   pages/、components/、lib/、assets/、config.ts
     ehon/                  pages/、assets/、config.ts
     nayami/                pages/、components/、lib/、assets/、config.ts
+    author/                pages/、components/、lib/、assets/、config.ts
+    dashboard/             pages/、components/、lib/、config.ts
     shared/pages/          共通の本一覧、本詳細、テーマ詳細、Aboutなど
   favicons/
   style.css                共通スタイルとサイト別テーマ

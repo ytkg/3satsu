@@ -381,6 +381,16 @@ test("site build preflight preserves all four sites, legacy routes, affiliates a
     assert.equal(file("ehon/assets/covers/a.jpg"), "synthetic cover");
     assert.match(file("nayami/about.html"), /index,follow/);
     assert.match(file("apex/index.html"), /https:\/\/toi\.3satsu\.com\//);
+    assert.match(file("dashboard/index.html"), /https:\/\/dashboard\.3satsu\.com\//);
+    assert.match(file("dashboard/index.html"), /選書ダッシュボード/);
+    assert.match(file("dashboard/index.html"), /class="site-footer"/);
+    assert.match(file("dashboard/index.html"), /name="robots" content="index,follow"/);
+    assert.match(file("dashboard/sitemap.xml"), /https:\/\/dashboard\.3satsu\.com\//);
+    const dashboardConfig = JSON.parse(file("wrangler.dashboard.json"));
+    assert.deepEqual(dashboardConfig.routes, [
+      { pattern: "dashboard.3satsu.com", custom_domain: true },
+    ]);
+    assert.equal(dashboardConfig.assets.directory, "./dashboard");
     assert.deepEqual(JSON.parse(file("wrangler.apex.json")).routes, [
       { pattern: "3satsu.com", custom_domain: true },
       { pattern: "www.3satsu.com", custom_domain: true },
