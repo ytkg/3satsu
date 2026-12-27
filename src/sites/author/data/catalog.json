@@ -1199,6 +1199,54 @@
           "reason": "精神科医・中井久夫の臨床、研究、執筆や翻訳にわたる仕事をたどる評伝。残された文章と丁寧な取材を通じて、医療における人への向き合い方を知る一冊。"
         }
       ]
+    },
+    {
+      "id": "adachi-mariko",
+      "name": "安達茉莉子",
+      "reading": "あだちまりこ",
+      "category": "暮らし・エッセイ",
+      "intro": "言葉と絵を通じて、自分にとって心地よい暮らしや他者との関係を見つめる作家。日々の暮らしを整える随筆、福祉の取材、自分をいたわる文章の3冊。",
+      "picks": [
+        {
+          "isbn": "9784910954004",
+          "label": "最初の1冊",
+          "reason": "引っ越しや家事、部屋のしつらえを通じ、自分にとって快適な暮らしを手探りしていく随筆。誰かの理想に合わせるのではなく、手が届く範囲から生活を変えていく視点に出会える。"
+        },
+        {
+          "isbn": "9784911495001",
+          "label": "福祉に出会う",
+          "reason": "障害者支援施設などに足を運び、利用者と支援者の暮らしや関係について取材する。自分だけでなく、さまざまな人が生きやすい生活を考える入口になる。"
+        },
+        {
+          "isbn": "9784750519319",
+          "label": "心と体をいたわる",
+          "reason": "頑張りすぎて疲れ果てた経験から、自分の心身の状態に気づき、暮らしを続ける方法を探す。自分に厳しくなりすぎるときに、日々の姿勢を見つめ直せる一冊。"
+        }
+      ]
+    },
+    {
+      "id": "koga-chikako",
+      "name": "古賀及子",
+      "reading": "こがちかこ",
+      "category": "エッセイ",
+      "intro": "家族との暮らしや街で見聞きしたことを、独特の観察と軽やかな文章で記すエッセイスト。日記の実作、書くことをめぐる本、東京散策記を読む3冊。",
+      "picks": [
+        {
+          "isbn": "9784910413105",
+          "label": "最初の1冊",
+          "reason": "母と息子と娘の3人暮らしから2018年から2022年の日記を選んだ本。ごく普通の家事や会話に予想外の面白さを見出す、古賀の観察の仕方を知る入口になる。"
+        },
+        {
+          "isbn": "9784794980236",
+          "label": "日記を書く",
+          "reason": "日々の小さな出来事を覚えておく方法や、公開する日記と編集の関係を、自身の日記を交えながら語る。日記を始めたい人にも、書き続けている人にも参考になる。"
+        },
+        {
+          "isbn": "9784863115064",
+          "label": "街を歩く",
+          "reason": "浅草や上野、東京タワーといった身近な観光地を日帰りで巡る東京散策記。知っている街でも改めて歩けば、いつもの生活を観察するように新しい発見ができる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -3601,6 +3649,102 @@
       "pages": 240,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/462209603X"
+    },
+    {
+      "isbn": "9784910954004",
+      "title": "私の生活改善運動 THIS IS MY LIFE",
+      "author": "安達茉莉子",
+      "publisher": "三輪舎",
+      "cover": "9784910954004.jpg",
+      "credit": "安達茉莉子『私の生活改善運動 THIS IS MY LIFE』（三輪舎刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910954004",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784910954004_600.jpg?lastupdated=2026-10-23T15%3A42%3A16%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784910954004",
+      "sha256": "c05d45d23cf8cf8d00d871f263251b0079a87ab399822b54e109b954e215c146",
+      "published": "2022-09-16",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4910954007"
+    },
+    {
+      "isbn": "9784911495001",
+      "title": "らせんの日々――作家、福祉に出会う",
+      "author": "安達茉莉子 著・社会福祉法人南山城学園 取材協力",
+      "publisher": "ぼくみん出版会",
+      "cover": "9784911495001.jpg",
+      "credit": "安達茉莉子 著・社会福祉法人南山城学園 取材協力『らせんの日々――作家、福祉に出会う』（ぼくみん出版会刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784911495001",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784911495001_600.jpg?lastupdated=2025-03-16T18%3A17%3A08%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784911495001",
+      "sha256": "b07965788905591e1906a5d16e83cb192de0c29da7739d87e5936ff2571dfac1",
+      "published": "2025-03-17",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4911495006"
+    },
+    {
+      "isbn": "9784750519319",
+      "title": "あなたを生かしてくれるもの",
+      "author": "安達茉莉子",
+      "publisher": "亜紀書房",
+      "cover": "9784750519319.jpg",
+      "credit": "安達茉莉子『あなたを生かしてくれるもの』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750519319",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750519319_600.jpg?lastupdated=2026-11-18T12%3A46%3A31%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750519319",
+      "sha256": "626da62c09f6a6bdf0256944e78d68f9e06f58ca5fa602667f5e72372953d138",
+      "published": "2026-11-19",
+      "pages": 248,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750519316"
+    },
+    {
+      "isbn": "9784910413105",
+      "title": "ちょっと踊ったりすぐにかけだす",
+      "author": "古賀及子",
+      "publisher": "素粒社",
+      "cover": "9784910413105.jpg",
+      "credit": "古賀及子『ちょっと踊ったりすぐにかけだす』（素粒社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910413105",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784910413105_600.jpg?lastupdated=2026-06-03T16%3A31%3A16%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784910413105",
+      "sha256": "b2ef27d82f56e8cea582c58d516d3aaf4bbb13de246636fcc834b68bf51e3f22",
+      "published": "2023-02-27",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4910413103"
+    },
+    {
+      "isbn": "9784794980236",
+      "title": "私は私に私が日記をつけていることを秘密にしている",
+      "author": "古賀及子",
+      "publisher": "晶文社",
+      "cover": "9784794980236.jpg",
+      "credit": "古賀及子『私は私に私が日記をつけていることを秘密にしている』（晶文社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794980236",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784794980236_600.jpg?lastupdated=2026-03-11T12%3A16%3A21%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784794980236",
+      "sha256": "04ffa65493258ef6a217f2f97fe7650f46cecd3dbb9182933c410119875a6e86",
+      "published": "2025-10-24",
+      "pages": 280,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/479498023X"
+    },
+    {
+      "isbn": "9784863115064",
+      "title": "遠くまで旅するような顔だけをする",
+      "author": "古賀及子",
+      "publisher": "産業編集センター",
+      "cover": "9784863115064.jpg",
+      "credit": "古賀及子『遠くまで旅するような顔だけをする』（産業編集センター刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863115064",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784863115064_600.jpg?lastupdated=2026-08-03T17%3A11%3A55%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784863115064",
+      "sha256": "dedd2e774f220a794d363d8b4a32aa4a6100c29ad1b372ec3efaab44a6702f98",
+      "published": "2026-09-15",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4863115067"
     }
   ]
 }
