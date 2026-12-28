@@ -3911,6 +3911,78 @@
           "reason": "蒸した海老寿司やクリームパン、温泉旅館の夕食など、日々出会った食べ物を絵と文章で綴るイラストエッセイ集。絵本の外でも、食への好奇心がどのように表現につながるかが伝わる。"
         }
       ]
+    },
+    {
+      "id": "endo-shusaku",
+      "name": "遠藤周作",
+      "reading": "えんどうしゅうさく",
+      "category": "小説・随筆",
+      "intro": "信仰と人間の弱さを問い続けた小説家。戦時下の医師、迫害された異国の司祭、母を思い返す人物を描いた三冊から、善悪の間で揺れる人間への視線を辿る。",
+      "picks": [
+        {
+          "isbn": "9784101123028",
+          "label": "良心と罪",
+          "reason": "戦時下の病院で捕虜を使った人体実験に立ち会う医師たちを描く。周囲に流される弱さや、罪を犯すときの感覚を異なる人物の視点から考えられる。"
+        },
+        {
+          "isbn": "9784101123158",
+          "label": "信仰の揺らぎ",
+          "reason": "キリシタン迫害の時代、日本に渡った宣教師が目の前の苦しみに向き合う。信仰を守る意志と他者の命を救うことの間にある葛藤を描いた長編。"
+        },
+        {
+          "isbn": "9784101123400",
+          "label": "母の記憶",
+          "reason": "両親の離婚をめぐる後悔を描いた表題作など六編を収録。母の記憶や家族への負い目を、作家の中心的な主題と重ねて読むことができる。"
+        }
+      ]
+    },
+    {
+      "id": "takeshita-fumiko",
+      "name": "竹下文子",
+      "reading": "たけしたふみこ",
+      "category": "児童文学・絵本",
+      "intro": "身近な働く車から太古の生き物まで、出来事を子どもが追いかけられる物語にする作家。収集車の日常、救急車の緊張、恐竜の穏やかな一日から、世界への好奇心を育てる文章を楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784032213102",
+          "label": "街を支える仕事",
+          "reason": "早朝の街で収集車がごみを集め、焼却場へ向かう。身近な車の働き方を追いながら、普段気づかない街の仕組みに目を向けられる。"
+        },
+        {
+          "isbn": "9784032213409",
+          "label": "命をつなぐ車",
+          "reason": "急いで現場へ向かう救急車と、山の向こうの病院へ人を運ぶドクターヘリが登場する。緊迫した展開から、人を助ける仕事が連携する様子を知る。"
+        },
+        {
+          "isbn": "9784032213508",
+          "label": "恐竜の日常",
+          "reason": "草食恐竜が食事をしたり、別の恐竜に出会ったりしながら一日を過ごす。大事件ではなく、生き物の目線で太古の日常を描く面白さに触れる。"
+        }
+      ]
+    },
+    {
+      "id": "murai-riko",
+      "name": "村井理子",
+      "reading": "むらいりこ",
+      "category": "随筆・ノンフィクション",
+      "intro": "暮らしや家族を率直に綴る翻訳家・エッセイスト。愛犬との時間、幼少期からの家族の記憶、義父母の介護の日々を描く三冊から、他者と生活を共にする喜びと難しさを見つめる。",
+      "picks": [
+        {
+          "isbn": "9784750517056",
+          "label": "犬との暮らし",
+          "reason": "大型犬ハリーを迎えた暮らしを綴る。犬のいる日常で起きる小さな出来事を通し、家族に新しい関係が生まれる喜びを味わえる。"
+        },
+        {
+          "isbn": "9784750517223",
+          "label": "家族の記憶",
+          "reason": "かつて四人で暮らしていた家族がなぜ離れていったのか、過去の家や街を辿って振り返る。傷ついた記憶と家族への愛情が同時に残る複雑さを見つめる。"
+        },
+        {
+          "isbn": "9784106111419",
+          "label": "介護する側の声",
+          "reason": "義父母の介護を約十年続けた著者が、施設選びや費用だけでなく、介護する側の心の傷について綴る。常に献身できるわけではない人間の本音に触れられる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -11737,6 +11809,150 @@
       "pages": 128,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4480879218"
+    },
+    {
+      "isbn": "9784101123028",
+      "title": "海と毒薬",
+      "author": "遠藤周作",
+      "publisher": "新潮社",
+      "cover": "9784101123028.jpg",
+      "credit": "遠藤周作『海と毒薬』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112302/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112302/112302_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "eb0628833e64989f9d9558f53f72f7b2400eadbb77a276dd2f4ea04d75eb7e47",
+      "published": "1960-07-19",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101123020"
+    },
+    {
+      "isbn": "9784101123158",
+      "title": "沈黙",
+      "author": "遠藤周作",
+      "publisher": "新潮社",
+      "cover": "9784101123158.jpg",
+      "credit": "遠藤周作『沈黙』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112315/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112315/112315_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8faaf45afd77df28e063b638645a5812cf84f7d475f214ca9e796e2ab7f6a4ed",
+      "published": "1981-10-19",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101123152"
+    },
+    {
+      "isbn": "9784101123400",
+      "title": "影に対して―母をめぐる物語―",
+      "author": "遠藤周作",
+      "publisher": "新潮社",
+      "cover": "9784101123400.jpg",
+      "credit": "遠藤周作『影に対して―母をめぐる物語―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112340/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112340/112340_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d90614c5e7f424965d44fefae26857340248953872cb593ba3eb64d711a3076a",
+      "published": "2023-02-25",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101123403"
+    },
+    {
+      "isbn": "9784032213102",
+      "title": "おはよう！しゅうしゅうしゃ",
+      "author": "竹下文子 作・鈴木まもる 絵",
+      "publisher": "偕成社",
+      "cover": "9784032213102.jpg",
+      "credit": "竹下文子 作・鈴木まもる 絵『おはよう！しゅうしゅうしゃ』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784032213102",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784032213102_600.jpg?lastupdated=2024-03-28T18%3A37%3A10%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "ff202e5e16c74d9957f8252177834f91713ba4d36a09d6c9397e5eedf507ceff",
+      "published": "2015-10-21",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4032213100"
+    },
+    {
+      "isbn": "9784032213409",
+      "title": "いそげ！きゅうきゅうしゃ",
+      "author": "竹下文子 作・鈴木まもる 絵",
+      "publisher": "偕成社",
+      "cover": "9784032213409.jpg",
+      "credit": "竹下文子 作・鈴木まもる 絵『いそげ！きゅうきゅうしゃ』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784032213409",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784032213409_600.jpg?lastupdated=2024-03-28T18%3A37%3A08%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "b27df1964dbb6fe13a1ce21c59bd0d740b6e77472ef802080a12df97d686deca",
+      "published": "2017-10-24",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4032213402"
+    },
+    {
+      "isbn": "9784032213508",
+      "title": "トリケラトプスのなんでもないいちにち",
+      "author": "竹下文子 文・鈴木まもる 絵",
+      "publisher": "偕成社",
+      "cover": "9784032213508.jpg",
+      "credit": "竹下文子 文・鈴木まもる 絵『トリケラトプスのなんでもないいちにち』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784032213508",
+      "coverSource": "https://cover.openbd.jp/9784032213508.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "9e307cdad837886fb01277e170b35cc9c4f649af17cbc738d2c8544451ddb4c5",
+      "published": "2020-06-25",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/403221350X"
+    },
+    {
+      "isbn": "9784750517056",
+      "title": "ハリー、大きな幸せ",
+      "author": "村井理子",
+      "publisher": "亜紀書房",
+      "cover": "9784750517056.jpg",
+      "credit": "村井理子『ハリー、大きな幸せ』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517056",
+      "coverSource": "https://cover.openbd.jp/9784750517056.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "54b3d8508dfc2a717bd5241a7f4627474cc921b3fa0cacd12a58088d46161af5",
+      "published": "2021-08-25",
+      "pages": 176,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750517054"
+    },
+    {
+      "isbn": "9784750517223",
+      "title": "家族",
+      "author": "村井理子",
+      "publisher": "亜紀書房",
+      "cover": "9784750517223.jpg",
+      "credit": "村井理子『家族』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517223",
+      "coverSource": "https://cover.openbd.jp/9784750517223.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "45c63d3cde73d3d9cca2691a6de307c7e9e045e8a4d18406fe2c547c2b3132e7",
+      "published": "2022-01-22",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750517224"
+    },
+    {
+      "isbn": "9784106111419",
+      "title": "介護は傷つく",
+      "author": "村井理子",
+      "publisher": "新潮社",
+      "cover": "9784106111419.jpg",
+      "credit": "村井理子『介護は傷つく』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/611141/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/611141/611141_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c65d628c8811cdf969177ef6059913bbd04b7258640953ce52ac0af794adc081",
+      "published": "2026-11-18",
+      "pages": 224,
+      "format": "新潮新書",
+      "amazon": "https://www.amazon.co.jp/dp/4106111411"
     }
   ]
 }
