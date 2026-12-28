@@ -3047,6 +3047,102 @@
           "reason": "鴨長明の『方丈記』を現代語に訳し、自身の暮らしを重ねて考える読み解きの本。古典の無常観が現代の暮らしにどう響くか、実践と読書を結びつけた著者らしい視点を味わえる。"
         }
       ]
+    },
+    {
+      "id": "fujita-chika",
+      "name": "藤田千賀",
+      "reading": "ふじたちか",
+      "category": "絵本",
+      "intro": "ゲームのシナリオを手がける作家。グラフィックキャラクターを主人公に、遊びの中で自然や生き物、世界の文化に触れる絵本の文章を生み出す。",
+      "picks": [
+        {
+          "isbn": "9784909926227",
+          "label": "自然のなかで遊ぶ",
+          "reason": "いたずら好きのキャラクターが虫や植物に姿を変え、原っぱや森でかくれんぼする。どこに隠れているかを探す遊びと、日差しや雨で変わる景色を楽しめる。"
+        },
+        {
+          "isbn": "9784909926258",
+          "label": "海の世界へ",
+          "reason": "空から海へ落ちたメンダコが、浅瀬から深海へと生き物たちに会いにいく。色彩豊かな海の冒険と、海洋生物の多様性を知る科学絵本の一面を感じられる。"
+        },
+        {
+          "isbn": "9784909926333",
+          "label": "世界を旅する",
+          "reason": "長い胴をしたイヌが見失ったしっぽを求めて世界をめぐる。名所や国旗も登場する旅の中で、キャラクターのユーモアを手がかりに異文化への好奇心が広がる。"
+        }
+      ]
+    },
+    {
+      "id": "toyota-kazuhiko",
+      "name": "とよたかずひこ",
+      "reading": "とよたかずひこ",
+      "category": "絵本",
+      "intro": "身近な食べ物や道具、幼い子どもの目線を物語にする絵本作家。短い言葉の繰り返しと、登場人物の思いがけない動きで親子の読み聞かせを楽しくする。",
+      "picks": [
+        {
+          "isbn": "9784494001408",
+          "label": "最初の一冊",
+          "reason": "ももんちゃんが原っぱでかくれんぼを始めると、島や林や雲の陰から意外な友だちが現れる。リズムのよいかけ声と画面の大胆な展開を一緒に楽しめる。"
+        },
+        {
+          "isbn": "9784494022670",
+          "label": "食べ物の物語",
+          "reason": "うどんくんとおそばちゃんがお昼を楽しんでいるところにカラスが現れる。食べ物を生き生きと動かし、友だちを思う気持ちを軽やかな物語にする工夫が見える。"
+        },
+        {
+          "isbn": "9784494007875",
+          "label": "道具が主人公",
+          "reason": "雨の日に色とりどりの傘が集まり、雨が上がると風に吹かれて浮かんでいく。擬人化した道具の動きと音の響きを通じて、外の天気まで楽しく見える一冊。"
+        }
+      ]
+    },
+    {
+      "id": "tokuda-yukihisa",
+      "name": "得田之久",
+      "reading": "とくだゆきひさ",
+      "category": "絵本・児童文学",
+      "intro": "昆虫の観察をもとに生き物の世界を描く一方、ユーモラスな幼児向けの物語も手がける作家。自然への親しみと想像力が作品を支える。",
+      "picks": [
+        {
+          "isbn": "9784494003907",
+          "label": "観察の入口",
+          "reason": "歩くテントウムシに目を向け、どこへ行くのだろうとページをめくる。小さな生き物の行動を追いかける素朴なやり取りから、自然を観察する楽しさに出会える。"
+        },
+        {
+          "isbn": "9784494002672",
+          "label": "昆虫の空想世界",
+          "reason": "カマキリのピエロやダンゴムシの玉乗りなど、昆虫たちの特徴がサーカスの曲芸に置き換わる。実際の生き物の姿を見立てに変える物語作りの面白さを味わえる。"
+        },
+        {
+          "isbn": "9784494015412",
+          "label": "別の一面",
+          "reason": "小さい子のクラスに、滑り台やシーソーのようにもなれるばななせんせいがやってくる。昆虫を題材にした本とは異なる、幼児の遊びを大きく広げる空想の世界を楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "wakayama-ken",
+      "name": "わかやまけん",
+      "reading": "わかやまけん",
+      "category": "絵本",
+      "intro": "はっきりした輪郭と色で、子どもの日常や身近なものを親しみやすい絵本に描く作家。共同制作のこぐまちゃん絵本や、赤ちゃん向けの小さなボードブックを手がけた。",
+      "picks": [
+        {
+          "isbn": "9784772100205",
+          "label": "日常の入口",
+          "reason": "こぐまちゃんが起きて顔を洗い、ご飯を食べ、遊んで眠るまでの一日を描く。身近な生活を簡潔な形と色に置き換える表現が、幼い読者の毎日と重なる。"
+        },
+        {
+          "isbn": "9784772100526",
+          "label": "ことばと形",
+          "reason": "昔ながらの言葉遊びを手がかりに、三角や四角などの形が次々と現れる。単純な図形から身近な物を連想するよう促す、デザインの目を感じる絵本。"
+        },
+        {
+          "isbn": "9784772101257",
+          "label": "赤ちゃんの図鑑",
+          "reason": "身近な猫や犬から動物園で見かける動物まで、一ページごとに描かれる小さなボードブック。物語や説明を離れた絵の明快さを、親子で指さしながら楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -9145,6 +9241,198 @@
       "pages": 248,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4910053263"
+    },
+    {
+      "isbn": "9784909926227",
+      "title": "ビューティフルシャドーのかくれんぼ",
+      "author": "藤田千賀 文／eto 絵",
+      "publisher": "303BOOKS",
+      "cover": "9784909926227.jpg",
+      "credit": "藤田千賀 文／eto 絵『ビューティフルシャドーのかくれんぼ』（303BOOKS刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909926227",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909926227_600.jpg?lastupdated=2023-04-11T10%3A08%3A30%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909926227",
+      "sha256": "e2ea84fdb7079db1607514d156132cff75b9f350fc29182fc6f8f77ea3580774",
+      "published": "2023-04-21",
+      "pages": 24,
+      "format": "大型本",
+      "amazon": "https://www.amazon.co.jp/dp/4909926224"
+    },
+    {
+      "isbn": "9784909926258",
+      "title": "ぷかぷかメンダコ",
+      "author": "藤田千賀 文／紺 絵／新野大 監修",
+      "publisher": "303BOOKS",
+      "cover": "9784909926258.jpg",
+      "credit": "藤田千賀 文／紺 絵／新野大 監修『ぷかぷかメンダコ』（303BOOKS刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909926258",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909926258_600.jpg?lastupdated=2024-01-24T00%3A46%3A20%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909926258",
+      "sha256": "ceea39990df5429911cfa1f60ebec3de162a4b04fc11321f177257e6632e1389",
+      "published": "2023-07-11",
+      "pages": 24,
+      "format": "大型本",
+      "amazon": "https://www.amazon.co.jp/dp/4909926259"
+    },
+    {
+      "isbn": "9784909926333",
+      "title": "ナガスギルイヌのながすぎるたび",
+      "author": "藤田千賀 文／うちだけい 絵",
+      "publisher": "303BOOKS",
+      "cover": "9784909926333.jpg",
+      "credit": "藤田千賀 文／うちだけい 絵『ナガスギルイヌのながすぎるたび』（303BOOKS刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909926333",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909926333_600.jpg?lastupdated=2024-01-11T16%3A12%3A59%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909926333",
+      "sha256": "5d4d60956c81b5d38d3b2151b2db899831d999033d5f379b03b4e6140c0bafce",
+      "published": "2024-03-06",
+      "pages": 24,
+      "format": "大型本",
+      "amazon": "https://www.amazon.co.jp/dp/490992633X"
+    },
+    {
+      "isbn": "9784494001408",
+      "title": "かくれんぼ ももんちゃん",
+      "author": "とよたかずひこ さく・え",
+      "publisher": "童心社",
+      "cover": "9784494001408.jpg",
+      "credit": "とよたかずひこ さく・え『かくれんぼ ももんちゃん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001408",
+      "coverSource": "https://www.doshinsha.co.jp/nakami_imgs/9784494001408_0.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "44dab587c969ae242d1e85c53546eee5d86c64ce8c01261e3e884c1cfc784c98",
+      "published": "2003-04-30",
+      "pages": 24,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001406"
+    },
+    {
+      "isbn": "9784494022670",
+      "title": "うどんくんと おそばちゃんがね‥",
+      "author": "とよたかずひこ さく・え",
+      "publisher": "童心社",
+      "cover": "9784494022670.jpg",
+      "credit": "とよたかずひこ さく・え『うどんくんと おそばちゃんがね‥』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494022670",
+      "coverSource": "https://www.doshinsha.co.jp/nakami_imgs/9784494022670_0.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "fa8de299aaa12348799a177a22e44203b049c8dc2cb847a0891a782d6f6088d4",
+      "published": "2026-10-01",
+      "pages": 24,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494022675"
+    },
+    {
+      "isbn": "9784494007875",
+      "title": "かさちゃんです。",
+      "author": "とよたかずひこ さく・え",
+      "publisher": "童心社",
+      "cover": "9784494007875.jpg",
+      "credit": "とよたかずひこ さく・え『かさちゃんです。』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494007875",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494007875.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "b0e4f2e71383dc99309e76f713e15d06ac463e5967af8f5612708ce8492bb5ee",
+      "published": "2017-04-20",
+      "pages": 24,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494007870"
+    },
+    {
+      "isbn": "9784494003907",
+      "title": "むしさん　どこいくの？",
+      "author": "得田之久 作",
+      "publisher": "童心社",
+      "cover": "9784494003907.jpg",
+      "credit": "得田之久 作『むしさん　どこいくの？』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494003907",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494003907.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "1f947fe4d6249af8d233bbae6824b1125e294d0df39d23b3172d51ed331919e7",
+      "published": "2006-06-20",
+      "pages": 24,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494003905"
+    },
+    {
+      "isbn": "9784494002672",
+      "title": "むしたちのサーカス",
+      "author": "得田之久 文／久住卓也 絵",
+      "publisher": "童心社",
+      "cover": "9784494002672.jpg",
+      "credit": "得田之久 文／久住卓也 絵『むしたちのサーカス』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494002672",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494002672.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "8eccc4efdab357ef8c46e8d23443a287e5aef65f195b0c77effcca5f4022bc93",
+      "published": "2012-10-20",
+      "pages": 32,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494002674"
+    },
+    {
+      "isbn": "9784494015412",
+      "title": "ばななせんせい",
+      "author": "得田之久 文／やましたこうへい 絵",
+      "publisher": "童心社",
+      "cover": "9784494015412.jpg",
+      "credit": "得田之久 文／やましたこうへい 絵『ばななせんせい』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494015412",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494015412.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "3ef8a746563c0c7b0788db41543016436b1472962cef7fb485390b2d7f7a08b2",
+      "published": "2013-03-30",
+      "pages": 24,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494015415"
+    },
+    {
+      "isbn": "9784772100205",
+      "title": "こぐまちゃん おはよう",
+      "author": "わかやまけん 作／もりひさし 作／わだよしおみ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100205.jpg",
+      "credit": "わかやまけん 作／もりひさし 作／わだよしおみ 作『こぐまちゃん おはよう』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/97/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/19111.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "a742072255b15ecb0628d7d69426cc1b7d59bab84fa9ddb95a84d6c363bf170f",
+      "published": "1970-10-01",
+      "pages": 22,
+      "format": "ハードカバー",
+      "amazon": "https://www.amazon.co.jp/dp/4772100202"
+    },
+    {
+      "isbn": "9784772100526",
+      "title": "さよなら さんかく",
+      "author": "わかやまけん 作／もりひさし 作／わだよしおみ 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100526.jpg",
+      "credit": "わかやまけん 作／もりひさし 作／わだよしおみ 作『さよなら さんかく』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/149/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/19511.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "7e4b6a74fe828a2b9594afa98dd365a39a3fb8c20f6ca565890b525315f14c79",
+      "published": "1977-03-01",
+      "pages": 22,
+      "format": "ハードカバー",
+      "amazon": "https://www.amazon.co.jp/dp/4772100520"
+    },
+    {
+      "isbn": "9784772101257",
+      "title": "どうぶつ",
+      "author": "わかやまけん 作",
+      "publisher": "こぐま社",
+      "cover": "9784772101257.jpg",
+      "credit": "わかやまけん 作『どうぶつ』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/187/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/933a900a3488c1edc8e7b8a9a3c986c64dd4a7f2.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "6e37253349125a87ed7c4355002f3b51ea2a9abb23cf7b6bb2bbf9999ea382a1",
+      "published": "1994-01-01",
+      "pages": 12,
+      "format": "ハードカバー",
+      "amazon": "https://www.amazon.co.jp/dp/477210125X"
     }
   ]
 }
