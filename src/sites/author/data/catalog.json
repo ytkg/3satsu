@@ -3767,6 +3767,78 @@
           "reason": "若い頃から晩年までの詩117篇をほぼ制作年代順に収録する。自然や死者の記憶をめぐる言葉の変化を読み比べ、散文だけでは見えない詩人としての営みを知る。"
         }
       ]
+    },
+    {
+      "id": "fujisawa-shuhei",
+      "name": "藤沢周平",
+      "reading": "ふじさわしゅうへい",
+      "category": "小説",
+      "intro": "江戸の町や架空の藩を舞台に、日々の暮らしを営む人と武士の生き方を描いた作家。市井の人の短篇、武士の連作、長篇の三つから、時代小説の多彩な表情を味わう。",
+      "picks": [
+        {
+          "isbn": "9784101247052",
+          "label": "町に生きる人々",
+          "reason": "江戸の橋を舞台に、奉公や家族、別れと再会をめぐる十の物語が展開する。武士だけでなく町の人々の毎日を丹念に見つめる藤沢周平の人情小説を味わえる。"
+        },
+        {
+          "isbn": "9784101247212",
+          "label": "ひそかな強さ",
+          "reason": "病弱な妻のために家路を急ぐ清兵衛をはじめ、人からさえないと思われていた侍たちが大事なときに力を発揮する八篇。武士の強さを名声ではなく日常の姿から描く面白さがある。"
+        },
+        {
+          "isbn": "9784101247014",
+          "label": "長篇を読む",
+          "reason": "脱藩した青江又八郎が江戸で用心棒の仕事を引き受けるうち、赤穂浪人をめぐる動きに巻き込まれる。生活のための仕事と歴史上の事件が絡み合う長篇の構成を楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "nagano-hideko",
+      "name": "長野ヒデ子",
+      "reading": "ながのひでこ",
+      "category": "児童文学・絵本",
+      "intro": "家庭や身近な人との関わりを、温かな絵と言葉で描く絵本作家。赤ちゃんの誕生、好奇心いっぱいのタイの物語、作者の随筆から、暮らしの中の発見に触れる。",
+      "picks": [
+        {
+          "isbn": "9784494008599",
+          "label": "家族のはじまり",
+          "reason": "初めての出産を控えたお母さんの時間を、赤ちゃんを迎える喜びとともに描く。家族が増えるという出来事を子どもと一緒に考えられる、温かな絵本。"
+        },
+        {
+          "isbn": "9784494005703",
+          "label": "小さな冒険",
+          "reason": "何にでも興味を持つタイのたいこさんが初めてデパートへ出かける。言葉遊びと細やかな絵を追いながら、身近な場所にも冒険があると感じられる。"
+        },
+        {
+          "isbn": "9784883440641",
+          "label": "作者の日常",
+          "reason": "鎌倉の暮らしや作品制作、旅、子どもや紙芝居などについて綴る初の随筆集。絵本に通じる好奇心が、作者の身の回りの出来事からどのように生まれるかを知る。"
+        }
+      ]
+    },
+    {
+      "id": "edogawa-ranpo",
+      "name": "江戸川乱歩",
+      "reading": "えどがわらんぽ",
+      "category": "小説",
+      "intro": "日本の探偵小説を切り開いた作家。謎解きと怪奇を凝縮した短篇、謎めいた塔をめぐる長篇、大怪盗と少年探偵の冒険を通じ、その幅広い物語世界に入る。",
+      "picks": [
+        {
+          "isbn": "9784101149011",
+          "label": "短篇の妙",
+          "reason": "「二銭銅貨」や「Ｄ坂の殺人事件」の推理、「人間椅子」や「鏡地獄」の怪奇など、九篇を収めた短篇集。理詰めの謎と日常が不安へ変わる瞬間を読み比べられる。"
+        },
+        {
+          "isbn": "9784000254199",
+          "label": "長篇の謎",
+          "reason": "幽霊が出るという時計塔の噂と、その屋敷をめぐる謎が物語を動かす長篇。宮崎駿による絵も添えられ、乱歩の描く怪奇と冒険の空間を目でも楽しめる。"
+        },
+        {
+          "isbn": "9784862514882",
+          "label": "少年探偵の冒険",
+          "reason": "変装を得意とする怪人二十面相の予告状をきっかけに、明智小五郎と小林少年が事件に挑む。子どもたちに向けた探偵小説の躍動感を、大活字の版で読み進められる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -11305,6 +11377,150 @@
       "pages": 444,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4883442926"
+    },
+    {
+      "isbn": "9784101247052",
+      "title": "橋ものがたり",
+      "author": "藤沢周平",
+      "publisher": "新潮社",
+      "cover": "9784101247052.jpg",
+      "credit": "藤沢周平『橋ものがたり』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/124705/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/124705/124705_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "ab7cc9a8aa0e403ae2ca3a11c66a8b53d8b3d8ea8c46924dde80f340f85be493",
+      "published": "1983-04-27",
+      "pages": 400,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101247056"
+    },
+    {
+      "isbn": "9784101247212",
+      "title": "たそがれ清兵衛",
+      "author": "藤沢周平",
+      "publisher": "新潮社",
+      "cover": "9784101247212.jpg",
+      "credit": "藤沢周平『たそがれ清兵衛』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/124721/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/124721/124721_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "fe917f3e71d34ad4dea93657636fe5837b5263856750aed7ce950630a39fdb2c",
+      "published": "1991-09-30",
+      "pages": 384,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101247218"
+    },
+    {
+      "isbn": "9784101247014",
+      "title": "用心棒日月抄",
+      "author": "藤沢周平",
+      "publisher": "新潮社",
+      "cover": "9784101247014.jpg",
+      "credit": "藤沢周平『用心棒日月抄』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/124701/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/124701/124701_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "049a2f0f24564465e2d3a871f50d279fbba36aa3cdbec4b8213a211794e057a5",
+      "published": "1981-03-27",
+      "pages": 528,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101247013"
+    },
+    {
+      "isbn": "9784494008599",
+      "title": "おかあさんがおかあさんになった日",
+      "author": "長野ヒデ子 さく",
+      "publisher": "童心社",
+      "cover": "9784494008599.jpg",
+      "credit": "長野ヒデ子 さく『おかあさんがおかあさんになった日』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008599",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494008599.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "09e5a670838a77e9f53983547803af04f6e99b992034ea1b407fdb2e71d5c743",
+      "published": "1993-07-15",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494008591"
+    },
+    {
+      "isbn": "9784494005703",
+      "title": "せとうちたいこさん デパートいきタイ",
+      "author": "長野ヒデ子 さく",
+      "publisher": "童心社",
+      "cover": "9784494005703.jpg",
+      "credit": "長野ヒデ子 さく『せとうちたいこさん デパートいきタイ』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494005703",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494005703.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "621fa1d64c0045c8c5fd9b13417158d28a3662f19e53919e0fc4718aeb29b6ae",
+      "published": "1995-11-27",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494005703"
+    },
+    {
+      "isbn": "9784883440641",
+      "title": "ふしぎとうれしい",
+      "author": "長野ヒデ子 文・絵",
+      "publisher": "石風社",
+      "cover": "9784883440641.jpg",
+      "credit": "長野ヒデ子 文・絵『ふしぎとうれしい』（石風社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784883440641",
+      "coverSource": "https://cover.openbd.jp/9784883440641.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "d3d01919394a37f53350069dc0a472fe98b7f84b0ac5d69374aa19d90679f816",
+      "published": "2022-06-16",
+      "pages": 278,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4883440648"
+    },
+    {
+      "isbn": "9784101149011",
+      "title": "江戸川乱歩傑作選",
+      "author": "江戸川乱歩",
+      "publisher": "新潮社",
+      "cover": "9784101149011.jpg",
+      "credit": "江戸川乱歩『江戸川乱歩傑作選』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/114901/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/114901/114901_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "3795c9608f7a9f2d5979c2ffe9f75a4df17dab75e12d267973994f5ffa57f09c",
+      "published": "1960-12-27",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101149011"
+    },
+    {
+      "isbn": "9784000254199",
+      "title": "幽霊塔",
+      "author": "江戸川乱歩 著・宮崎駿 絵",
+      "publisher": "岩波書店",
+      "cover": "9784000254199.jpg",
+      "credit": "江戸川乱歩 著・宮崎駿 絵『幽霊塔』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784000254199",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784000254199_600.jpg?lastupdated=2026-04-10T17%3A23%3A58%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "0babea2f8ff50f08397851444a9affd0608e98e39e7a34c9ba79cd4e9c978eb4",
+      "published": "2015-06-05",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4000254197"
+    },
+    {
+      "isbn": "9784862514882",
+      "title": "江戸川乱歩① 怪人二十面相",
+      "author": "江戸川乱歩 著",
+      "publisher": "三和書籍",
+      "cover": "9784862514882.jpg",
+      "credit": "江戸川乱歩 著『江戸川乱歩① 怪人二十面相』（三和書籍刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784862514882",
+      "coverSource": "https://cover.openbd.jp/9784862514882.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "e4a47d3e78894c226de971a909b9e5dcecc9c66e018bcf5f5d2153b1200f9258",
+      "published": "2023-03-10",
+      "pages": 468,
+      "format": "大活字本",
+      "amazon": "https://www.amazon.co.jp/dp/486251488X"
     }
   ]
 }
