@@ -71,12 +71,12 @@ export function buildDashboard(
         unit: site === "nayami" ? "セット" : site === "toi" ? "問" : "テーマ",
       });
     }
-    if (site !== "toi" && site !== "city") {
+    if (site !== "toi") {
       progress.push({
-        label: site === "author" ? "作家追加" : "テーマ追加",
+        label: site === "author" ? "作家追加" : site === "city" ? "地域追加" : "テーマ追加",
         count: data.themes.length,
-        total: site === "nayami" ? 1000 : 500,
-        unit: site === "author" ? "人" : "テーマ",
+        total: site === "nayami" ? 1000 : site === "city" ? 100 : 500,
+        unit: site === "author" ? "人" : site === "city" ? "地域" : "テーマ",
       });
     }
     return {

@@ -22,7 +22,7 @@ test.each([
   expect(html.includes("dashboard-goal-bar")).toBe(hasUniqueGoal);
 });
 
-test("city shows regional count and publishers, without an invented target", () => {
+test("街の地域追加目標と出版社を表示し、ユニーク率目標は表示しない", () => {
   const html = renderToStaticMarkup(
     <SiteStatsCard
       stats={{
@@ -31,7 +31,7 @@ test("city shows regional count and publishers, without an invented target", () 
         books: 9,
         slots: 9,
         publishers: [{ publisher: "新潮社", count: 9 }],
-        progress: [],
+        progress: [{ label: "地域追加", count: 3, total: 100, unit: "地域" }],
         updated: "2026-12-28",
       }}
     />,
@@ -39,6 +39,8 @@ test("city shows regional count and publishers, without an invented target", () 
   expect(html).toContain("地域");
   expect(html).toContain("出版社の内訳（1社）");
   expect(html).toContain("新潮社");
-  expect(html).not.toContain("目標");
+  expect(html).toContain("地域追加");
+  expect(html).toContain("3 / 100");
+  expect(html).not.toContain("目標 70%");
   expect(html).not.toContain("テーマ追加");
 });

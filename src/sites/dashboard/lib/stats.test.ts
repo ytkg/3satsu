@@ -84,7 +84,7 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
       { label: "テーマ追加", count: 1, total: 1000, unit: "テーマ" },
     ],
     [{ label: "作家追加", count: 1, total: 500, unit: "人" }],
-    [],
+    [{ label: "地域追加", count: 1, total: 100, unit: "地域" }],
   ]);
   expect(percentage(2, 3)).toBeCloseTo(66.67);
   expect(percentage(0, 0)).toBe(0);
