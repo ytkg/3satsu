@@ -2399,6 +2399,78 @@
           "reason": "服を選び着るとき、身体を隠しているのか、むしろ他人に示しているのか。ファッションを通して自分と他者の関係を問い直す身体論。"
         }
       ]
+    },
+    {
+      "id": "horie-toshiyuki",
+      "name": "堀江敏幸",
+      "reading": "ほりえとしゆき",
+      "category": "小説",
+      "intro": "小さな町や異国の街角を舞台に、見過ごしそうな物や人との出会いから、時間や記憶の奥行きを描く小説家。",
+      "picks": [
+        {
+          "isbn": "9784101294728",
+          "label": "最初の1冊",
+          "reason": "山あいの町で閉店を迎えるボウリング場や古いレコード店などを訪ねる連作。小さな出来事から、それぞれの人生を静かに浮かび上がらせる語り口に触れたい。"
+        },
+        {
+          "isbn": "9784101294711",
+          "label": "町の記憶をたどる",
+          "reason": "下町の居酒屋で知り合った印鑑職人と語り手の交流。路面電車の走る街を眺めながら、あとから思い返したくなる人との出会いを描く長編。"
+        },
+        {
+          "isbn": "9784101294735",
+          "label": "時間を味わう",
+          "reason": "異国の岸辺につながれた船で本を読み、訪ねてくる郵便配達夫と話す男。移動しない生活のなかでも考えが遠くへ伸びていく、ゆっくり味わいたい作品。"
+        }
+      ]
+    },
+    {
+      "id": "tove-jansson",
+      "name": "トーベ・ヤンソン",
+      "reading": "とーべやんそん",
+      "category": "絵本・児童文学",
+      "intro": "ムーミンを生み出したフィンランドの作家・画家。ユーモラスな漫画から大人向けの小説まで、自由を愛する人々やその孤独を豊かな表現で描く。",
+      "picks": [
+        {
+          "isbn": "9784480433213",
+          "label": "最初の1冊",
+          "reason": "新聞連載漫画のなかから、ムーミン谷の暮らしを描く四つの物語を選んだ一冊。隣人たちの思いがけない行動に振り回される家族を、絵と会話の可笑しさから楽しめる。"
+        },
+        {
+          "isbn": "9784480422484",
+          "label": "大人向けの長編へ",
+          "reason": "雪に閉ざされた海辺の屋敷で暮らす老画家に、一人の娘が近づく。誠実さと計算高さが同居する人間関係を描く、ムーミンとはひと味違った心理小説。"
+        },
+        {
+          "isbn": "9784845920112",
+          "label": "作家の素顔に触れる",
+          "reason": "芸術家一家に育った幼い日々や、友人、仕事と創作を題材にした晩年の自選短篇集。物語のかたちを通して、ヤンソン自身が大切にした自由と人との関わりを読む。"
+        }
+      ]
+    },
+    {
+      "id": "baek-heena",
+      "name": "ペク・ヒナ",
+      "reading": "ぺくひな",
+      "category": "絵本",
+      "intro": "人形やミニチュアを用いて、日常の物や動物に思いがけない命を吹き込む韓国の絵本作家。家族や隣人と関わる心の変化を、独特の立体的な表現で描く。",
+      "picks": [
+        {
+          "isbn": "9784893096487",
+          "label": "最初の1冊",
+          "reason": "ひとりで遊んでいた少年が、不思議なあめだまを口にすると周囲の声が聞こえはじめる。身近な人の気持ちを少し違った角度から見る作品。"
+        },
+        {
+          "isbn": "9784893096906",
+          "label": "不思議な世界に入る",
+          "reason": "暑い夜、溶けはじめた月のしずくをおばあちゃんが受け止めてシャーベットに。集合住宅の人々の暮らしに幻想が入り込む、涼やかな発想を楽しみたい。"
+        },
+        {
+          "isbn": "9784893097064",
+          "label": "心の変化を読む",
+          "reason": "近所の嫌われ者の猫が、思いがけずヒヨコの世話をすることになる。お世話をする時間を通じて、相手を大切にする気持ちが育つ様子をユーモラスに描く。"
+        }
+      ]
     }
   ],
   "books": [
@@ -7201,6 +7273,150 @@
       "pages": 240,
       "format": "ちくま学芸文庫",
       "amazon": "https://www.amazon.co.jp/dp/4480082441"
+    },
+    {
+      "isbn": "9784101294728",
+      "title": "雪沼とその周辺",
+      "author": "堀江敏幸 著",
+      "publisher": "新潮社",
+      "cover": "9784101294728.jpg",
+      "credit": "堀江敏幸 著『雪沼とその周辺』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/129472/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/129472/129472_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1b6641aa53536dd9dfd0a025258943ce427699dbe17cfb51ffc4813add5c9c50",
+      "published": "2007-07-30",
+      "pages": 208,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101294720"
+    },
+    {
+      "isbn": "9784101294711",
+      "title": "いつか王子駅で",
+      "author": "堀江敏幸 著",
+      "publisher": "新潮社",
+      "cover": "9784101294711.jpg",
+      "credit": "堀江敏幸 著『いつか王子駅で』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/129471/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/129471/129471_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "541436811fd7ce2253f28cb73c702c7a5469393ff1b5889dd8b6ceee89c91847",
+      "published": "2006-08-29",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101294712"
+    },
+    {
+      "isbn": "9784101294735",
+      "title": "河岸忘日抄",
+      "author": "堀江敏幸 著",
+      "publisher": "新潮社",
+      "cover": "9784101294735.jpg",
+      "credit": "堀江敏幸 著『河岸忘日抄』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/129473/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/129473/129473_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "150bc304d2e142cca4cd7a95028ba01b3fb7342512f1cff985389eb56dc0b4ec",
+      "published": "2008-04-25",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101294739"
+    },
+    {
+      "isbn": "9784480433213",
+      "title": "ムーミン・コミックス セレクション１ ムーミン谷へようこそ",
+      "author": "トーベ・ヤンソン 著・ラルス・ヤンソン 著・冨原眞弓 編訳",
+      "publisher": "筑摩書房",
+      "cover": "9784480433213.jpg",
+      "credit": "トーベ・ヤンソン 著・ラルス・ヤンソン 著・冨原眞弓 編訳『ムーミン・コミックス セレクション１ ムーミン谷へようこそ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480433213/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480433213.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "c95eec442e24db5eaa151562c247198d5b32b40d1fea3ecd3d25e52990089d77",
+      "published": "2015-12-09",
+      "pages": 192,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448043321X"
+    },
+    {
+      "isbn": "9784480422484",
+      "title": "誠実な詐欺師",
+      "author": "トーベ・ヤンソン 著・冨原眞弓 訳",
+      "publisher": "筑摩書房",
+      "cover": "9784480422484.jpg",
+      "credit": "トーベ・ヤンソン 著・冨原眞弓 訳『誠実な詐欺師』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480422484/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480422484.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "58803f7a9f53257ffec5d32efac00e6a341358e41aa24ca2fe15998455c060e5",
+      "published": "2006-07-10",
+      "pages": 224,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448042248X"
+    },
+    {
+      "isbn": "9784845920112",
+      "title": "メッセージ トーベ・ヤンソン自選短篇集",
+      "author": "トーベ・ヤンソン 著・久山葉子 訳",
+      "publisher": "フィルムアート社",
+      "cover": "9784845920112.jpg",
+      "credit": "トーベ・ヤンソン 著・久山葉子 訳『メッセージ トーベ・ヤンソン自選短篇集』（フィルムアート社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784845920112",
+      "coverSource": "https://cover.openbd.jp/9784845920112.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784845920112",
+      "sha256": "4aecd88c44b596912ca2f02fafe8e078e16f07fca43f6ef0c6a858bb36231706",
+      "published": "2021-03-26",
+      "pages": 496,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4845920115"
+    },
+    {
+      "isbn": "9784893096487",
+      "title": "あめだま",
+      "author": "ペク・ヒナ 作・長谷川義史 訳",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096487.jpg",
+      "credit": "ペク・ヒナ 作・長谷川義史 訳『あめだま』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096487/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096487-1024x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "8c9c59d41518ca2f5f0a4ac8610e98bc4bd3c535cd8e5a7922c8a7c185de4af3",
+      "published": "2018-08",
+      "pages": 48,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096486"
+    },
+    {
+      "isbn": "9784893096906",
+      "title": "お月さんのシャーベット",
+      "author": "ペク・ヒナ 作・長谷川義史 訳",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096906.jpg",
+      "credit": "ペク・ヒナ 作・長谷川義史 訳『お月さんのシャーベット』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096906/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096906-1022x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "59767e60cfd83f2384813bd11d81fb6950f97a57c0fa893ebf9ed6f98acb3596",
+      "published": "2021-06",
+      "pages": 29,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096907"
+    },
+    {
+      "isbn": "9784893097064",
+      "title": "ピヤキのママ",
+      "author": "ペク・ヒナ 作・長谷川義史 訳",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893097064.jpg",
+      "credit": "ペク・ヒナ 作・長谷川義史 訳『ピヤキのママ』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893097064/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893097064-694x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "7e41d0553667cf06682fa907ad256c0a68b011a7d509d9389958c95fc25036f2",
+      "published": "2022-05",
+      "pages": 36,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893097067"
     }
   ]
 }
