@@ -1,0 +1,258 @@
+{
+  "books": [
+    {
+      "isbn": "9784101002453",
+      "title": "伊豆の踊子",
+      "author": "川端康成",
+      "publisher": "新潮社",
+      "cover": "9784101002453.jpg",
+      "credit": "川端康成『伊豆の踊子』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100245/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100245/100245_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5b99e8c23cf35577c3ecdbf496f9c578a17f732f3b527f7aea31cf9b2f60900b",
+      "published": "2022-06-24",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101002452"
+    },
+    {
+      "isbn": "9784101063126",
+      "title": "しろばんば",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063126.jpg",
+      "credit": "井上靖『しろばんば』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106312/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106312/106312_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a8bf0bc571cf6d4b4b2e7ebe575007de3200ec292605baa7ed113ad3700ce14c",
+      "published": "1965-04-01",
+      "pages": 592,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063125"
+    },
+    {
+      "isbn": "9784101109794",
+      "title": "捜査圏外の条件─初期ミステリ傑作集（三）─",
+      "author": "松本清張",
+      "publisher": "新潮社",
+      "cover": "9784101109794.jpg",
+      "credit": "松本清張『捜査圏外の条件─初期ミステリ傑作集（三）─』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110979/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110979/110979_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "9d62903272312161bf7e32aaface23b18a19cf2f2613c4d2f543f3091a7988e8",
+      "published": "2025-05-28",
+      "pages": 432,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101109796"
+    },
+    {
+      "isbn": "9784101002439",
+      "title": "古都",
+      "author": "川端康成",
+      "publisher": "新潮社",
+      "cover": "9784101002439.jpg",
+      "credit": "川端康成『古都』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100243/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100243/100243_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5131dc4cee629c564d8ef01c9cd5281f8a10abcc79f417ccceae148e12898dcb",
+      "published": "2022-04-25",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101002436"
+    },
+    {
+      "isbn": "9784101290515",
+      "title": "太陽の塔",
+      "author": "森見登美彦",
+      "publisher": "新潮社",
+      "cover": "9784101290515.jpg",
+      "credit": "森見登美彦『太陽の塔』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/129051/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/129051/129051_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "802111e098dd183604d3c3d4bd677e1e22648457681825e15a08ac9f54538a1d",
+      "published": "2006-05-30",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101290512"
+    },
+    {
+      "isbn": "9784101050454",
+      "title": "金閣寺",
+      "author": "三島由紀夫",
+      "publisher": "新潮社",
+      "cover": "9784101050454.jpg",
+      "credit": "三島由紀夫『金閣寺』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105045/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105045/105045_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "3766a03370539d975a0affe570016170a734bc3f4d94e67ad27c730af6e3e016",
+      "published": "2020-10-28",
+      "pages": 400,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101050457"
+    },
+    {
+      "isbn": "9784101361277",
+      "title": "海峡の光",
+      "author": "辻仁成",
+      "publisher": "新潮社",
+      "cover": "9784101361277.jpg",
+      "credit": "辻仁成『海峡の光』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/136127/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136127/136127_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e90a95c787f6eec4c163a051396375b7d8cbd7cf191e326ca0f08a18b551e51b",
+      "published": "2000-02-29",
+      "pages": 176,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101361274"
+    },
+    {
+      "isbn": "9784101162010",
+      "title": "塩狩峠",
+      "author": "三浦綾子",
+      "publisher": "新潮社",
+      "cover": "9784101162010.jpg",
+      "credit": "三浦綾子『塩狩峠』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/116201/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/116201/116201_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "b3233e6ce5de815ba32de7a0d94aca439bff88bc0aae1d1a51b7adfb9875ccd9",
+      "published": "1973-05-29",
+      "pages": 464,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101162018"
+    },
+    {
+      "isbn": "9784101055725",
+      "title": "沈むフランシス",
+      "author": "松家仁之",
+      "publisher": "新潮社",
+      "cover": "9784101055725.jpg",
+      "credit": "松家仁之『沈むフランシス』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105572/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105572/105572_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "87139880b3eb9f06c39d718feeb6fc303a8f2f02c16f8a776ef07f2b6100ee1e",
+      "published": "2025-02-28",
+      "pages": 208,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101055726"
+    }
+  ],
+  "cities": [
+    {
+      "id": "izu-amagi",
+      "name": "伊豆・天城",
+      "prefecture": "静岡県",
+      "scope": "地域",
+      "subregion": "伊豆・天城",
+      "intro": "峠を越える旅人と、山あいで日々を暮らす人。天城を中心に、伊豆の山道と温泉郷が違う表情を見せる3冊です。",
+      "aliases": ["いず", "あまぎ", "ゆがしま", "伊豆市", "河津町", "下田市", "天城峠", "湯ヶ島"],
+      "picks": [
+        {
+          "isbn": "9784101002453",
+          "label": "天城峠から下田へ",
+          "reason": "収録作「伊豆の踊子」。旅芸人の一行と天城峠を越え、下田へ向かう学生の目を通し、旅の途上で出会う人や宿、山道が心に残る。今も続く天城越えを、若者の感覚に寄り添ってたどる一冊。",
+          "settingEvidence": "天城峠を越え、河津・下田方面へ向かう旅の小説。",
+          "settingSource": "https://izugeopark.org/course/course-03/"
+        },
+        {
+          "isbn": "9784101063126",
+          "label": "天城湯ヶ島",
+          "reason": "大正期の湯ヶ島で、おぬい婆さんと暮らす洪作少年の自伝的小説。学校や村人との日常、山村の自然が少年の成長に深く関わり、旅人とは違う、そこで暮らす子どもの目線から伊豆を知ることができる。",
+          "settingEvidence": "新潮社の解説に舞台は大正初期の伊豆湯ヶ島と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/106312/"
+        },
+        {
+          "isbn": "9784101109794",
+          "label": "天城峠",
+          "reason": "収録作「天城越え」は、天城を通る少年が事件に巻き込まれる物語。同じ天城越えでも、川端康成の旅の情景とは異なる、過去の記憶と人間の心の陰を描くミステリとして読み比べたい。",
+          "settingEvidence": "新潮社の目次に「天城越え」、伊豆市観光協会が天城を舞台にした文学作品として明記。",
+          "settingSource": "https://amagigoe.jp/amasyoku/"
+        }
+      ]
+    },
+    {
+      "id": "kyoto",
+      "name": "京都市",
+      "prefecture": "京都府",
+      "scope": "市町村",
+      "subregion": "京都市",
+      "intro": "季節の行事を大切にする暮らし、学生の街、名刹の見え方。京都の同じ街並みに、まったく違う物語が重なります。",
+      "aliases": ["きょうと", "京都", "左京区", "北区", "平安神宮", "金閣寺"],
+      "picks": [
+        {
+          "isbn": "9784101002439",
+          "label": "平安神宮・北山",
+          "reason": "呉服問屋の娘、千重子が抱える秘密を軸に、京都の季節の行事や街並み、北山の情景を描く。行事や風景が単なる背景ではなく、人の暮らしや心のあり方を形づくる様子を味わえる。",
+          "settingEvidence": "出版社紹介が京都の伝統行事、街並みと平安神宮、北山を明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/100243/"
+        },
+        {
+          "isbn": "9784101290515",
+          "label": "京都大学周辺",
+          "reason": "京都の大学で学生生活を送る主人公が、失恋をきっかけに妄想を膨らませ、街を走り回る物語。名所としての古都とは異なる、学生が思い思いに生きる京都の面白さを感じる一冊。",
+          "settingEvidence": "出版社紹介と選評が京都を舞台に京都大学の学生を主人公とする物語と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/129051/"
+        },
+        {
+          "isbn": "9784101050454",
+          "label": "金閣寺",
+          "reason": "金閣の美しさに囚われた青年の内面を描く小説。象徴的な建物が、人によって憧れにも重荷にもなることを考えさせられる。金閣を目にしたときの印象に、物語というもう一つの見方が加わる。",
+          "settingEvidence": "出版社紹介が実際の金閣寺焼失事件を題材に、金閣寺に身を置く青年の物語を描くと明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/105045/"
+        }
+      ]
+    },
+    {
+      "id": "hokkaido",
+      "name": "北海道",
+      "prefecture": "北海道",
+      "scope": "都道府県",
+      "subregion": "北海道全域",
+      "intro": "港町・鉄道の峠・道東の川辺。広い北海道をひとつの風景と決めつけず、距離や季節、そこに生きる人の物語を読み分ける3冊です。",
+      "aliases": [
+        "ほっかいどう",
+        "函館",
+        "函館市",
+        "和寒町",
+        "塩狩峠",
+        "旭川",
+        "札幌",
+        "湧別川",
+        "道南",
+        "道央",
+        "道東"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101361277",
+          "label": "函館",
+          "reason": "青函連絡船の廃航を前に仕事を辞め、函館の刑務所で看守になった主人公が、かつて自分を苦しめた同級生と再会する。海峡を越える交通の時代が変わる街で、過去を抱えて暮らす人を描く。",
+          "settingEvidence": "出版社紹介で青函連絡船と函館の刑務所が物語の中心と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/136127/"
+        },
+        {
+          "isbn": "9784101162010",
+          "label": "塩狩峠・旭川周辺",
+          "reason": "明治末期の青年を主人公に、北海道の塩狩峠で起きた実際の鉄道事故に着想を得て、信仰と生き方を描く。鉄道が人を結ぶ土地で、自分の命と他者の命をどう考えるのかを問う長編。",
+          "settingEvidence": "出版社紹介で北海道の塩狩峠の事故を物語の核とする長編と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/116201/"
+        },
+        {
+          "isbn": "9784101055725",
+          "label": "道東・湧別川周辺",
+          "reason": "都会を離れ、北海道東部で郵便局員として暮らす女性と、川辺で働く男性が出会う物語。川や集落、働く場所との距離が生活を形づくる道東の空気を、身近な暮らしの描写から想像できる。",
+          "settingEvidence": "出版社掲載の著者インタビューで北海道東部の湧別川ほとりと明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/105572/"
+        }
+      ]
+    }
+  ]
+}

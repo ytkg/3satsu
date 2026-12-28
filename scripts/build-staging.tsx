@@ -94,7 +94,7 @@ export function buildSites(
   }
   const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   function writePage(
-    site: SiteKey,
+    site: Exclude<SiteKey, "city">,
     path: string,
     title: string | undefined,
     content: ReactNode,
@@ -275,7 +275,7 @@ export function buildSites(
       })),
     };
   }
-  function bookSchema(site: CatalogSiteId, b: Book) {
+  function bookSchema(site: Exclude<CatalogSiteId, "city">, b: Book) {
     const base = "https://" + siteInfo[site].host;
     const credits: Record<string, unknown[]> = {};
     if (site === "toi")

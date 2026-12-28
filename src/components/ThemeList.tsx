@@ -64,7 +64,7 @@ export function ThemeList({
         )}
         {config.subcategoryFilter && (
           <Filter
-            label="もう少し絞る"
+            label={config.subcategoryLabel ?? "もう少し絞る"}
             field="subcategory"
             mode="chips"
             options={options(themes.map((t) => t.subcategory))}

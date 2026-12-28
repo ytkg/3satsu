@@ -1,10 +1,11 @@
 import type { SiteData, Snapshot } from "../../../lib/model.ts";
-import type { CatalogSiteId, SiteId } from "../../../lib/snapshot.ts";
+import { linkedSiteKeys } from "../../config.ts";
+import type { SiteId } from "../../../lib/snapshot.ts";
 
 export type PublisherCount = { publisher: string; count: number };
 export type Progress = { label: string; count: number; total: number; unit: string };
 export type SiteStats = {
-  site: CatalogSiteId;
+  site: (typeof linkedSiteKeys)[number];
   themes: number;
   books: number;
   slots: number;
@@ -44,13 +45,14 @@ function reviewProgress(data: SiteData, review: Review): number {
 }
 
 export function buildDashboard(
-  catalog: Record<CatalogSiteId, SiteData>,
+  catalog: Record<(typeof linkedSiteKeys)[number], SiteData>,
   reviews: Record<SiteId, unknown>,
-  dates: Record<CatalogSiteId, string>,
+  dates: Record<(typeof linkedSiteKeys)[number], string>,
 ) {
   const unique = new Set<string>();
   const allPublishers: string[] = [];
-  const sites = Object.values(catalog).map((data): SiteStats => {
+  const sites = linkedSiteKeys.map((site): SiteStats => {
+    const data = catalog[site];
     // Only books referenced by the public selections count. The same paper edition is
     // counted once per site, regardless of legacy IDs or how often it was picked.
     const books = new Map<string, string>();
@@ -62,30 +64,30 @@ export function buildDashboard(
     }
     allPublishers.push(...books.values());
     const progress: Progress[] = [];
-    if (data.site !== "author") {
+    if (site !== "author") {
       progress.push({
         label: "選書の見直し",
-        count: reviewProgress(data, reviews[data.site] as Review),
+        count: reviewProgress(data, reviews[site] as Review),
         total: sets.length,
-        unit: data.site === "nayami" ? "セット" : data.site === "toi" ? "問" : "テーマ",
+        unit: site === "nayami" ? "セット" : site === "toi" ? "問" : "テーマ",
       });
     }
-    if (data.site !== "toi") {
+    if (site !== "toi") {
       progress.push({
-        label: data.site === "author" ? "作家追加" : "テーマ追加",
+        label: site === "author" ? "作家追加" : "テーマ追加",
         count: data.themes.length,
-        total: data.site === "nayami" ? 1000 : 500,
-        unit: data.site === "author" ? "人" : "テーマ",
+        total: site === "nayami" ? 1000 : 500,
+        unit: site === "author" ? "人" : "テーマ",
       });
     }
     return {
-      site: data.site,
+      site,
       themes: data.themes.length,
       books: books.size,
       slots: slots.length,
       publishers: distribution([...books.values()]),
       progress,
-      updated: dates[data.site],
+      updated: dates[site],
     };
   });
   return {

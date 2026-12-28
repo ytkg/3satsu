@@ -6,6 +6,8 @@ import { ThemeDetail } from "../sites/nayami/pages/ThemeDetail.tsx";
 import { Questions } from "../sites/toi/pages/Questions.tsx";
 import { Home as ToiHome } from "../sites/toi/pages/Home.tsx";
 import { Books } from "../sites/shared/pages/Books.tsx";
+import { Home as CityHome } from "../sites/city/pages/Home.tsx";
+import { cityData } from "../sites/city/lib/catalog.ts";
 import type { Book, SiteData, Theme } from "./model.ts";
 
 const books: Book[] = Array.from({ length: 3 }, (_, i) => ({
@@ -244,4 +246,27 @@ test("book links still reveal the target when browser storage is unavailable", a
   expect(getItem).toHaveBeenCalledWith("3satsu:book-filter");
   expect(element("#book-book-2").hidden).toBe(false);
   expect(scroll).toHaveBeenCalledWith({ block: "center" });
+});
+
+test("city home lets the reader select a prefecture then its region and find books by their stage", async () => {
+  document.body.innerHTML = renderToStaticMarkup(<CityHome data={cityData()} />);
+  await import("./ui.ts");
+  expect(visibleCards()).toHaveLength(3);
+  expect(element("[data-filter-group=subcategory]").hidden).toBe(true);
+  clickFilter("category", "静岡県");
+  expect(element("[data-filter-group=subcategory]").hidden).toBe(false);
+  expect(visibleCards()).toHaveLength(1);
+  expect(element("[data-filter-button=subcategory][data-filter-value=京都市]").hidden).toBe(true);
+  clickFilter("subcategory", "伊豆・天城");
+  expect(visibleCards()[0].querySelector("[data-theme-path]")?.getAttribute("href")).toBe(
+    "/cities/izu-amagi/",
+  );
+  clickFilter("category", "北海道");
+  expect(element<HTMLSelectElement>("[data-filter=subcategory]").value).toBe("");
+  clickFilter("category", "");
+  query("函館");
+  expect(visibleCards()).toHaveLength(1);
+  expect(visibleCards()[0].querySelector("[data-theme-path]")?.getAttribute("href")).toBe(
+    "/cities/hokkaido/",
+  );
 });

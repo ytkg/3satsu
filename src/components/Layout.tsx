@@ -38,7 +38,9 @@ export function Layout({
         ? [site === "author" ? "作家を探す" : "著者から探す", "/authors/"]
         : path.startsWith("/questions/") && path !== "/questions/"
           ? ["問いを探す", "/questions/"]
-          : undefined;
+          : path.startsWith("/cities/")
+            ? ["街を探す", "/#find"]
+            : undefined;
   const breadcrumbs =
     title && path !== "/"
       ? {

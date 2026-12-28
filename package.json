@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
+    "build:city-preview": "vite build && node --import tsx scripts/build-city-preview.tsx",
     "test": "vitest run",
     "lint": "oxlint --deny-warnings src scripts vite.config.ts",
     "format": "oxfmt --write src scripts vite.config.ts tsconfig.json package.json .oxfmtrc.json .github .oxlintrc.json",

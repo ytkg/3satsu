@@ -25,6 +25,7 @@ export interface SiteConfig {
   categoryLabel: string;
   ageFilter?: boolean;
   subcategoryFilter?: boolean;
+  subcategoryLabel?: string;
   searchFirst?: boolean;
   searchLabel: string;
   searchPlaceholder: string;

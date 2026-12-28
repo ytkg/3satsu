@@ -782,3 +782,15 @@ body.site-dashboard {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+body.site-city {
+  --paper: #f6f5ef;
+  --ink: #263a34;
+  --muted: #56685f;
+  --accent: #47695b;
+  --line: #d5d9cf;
+  --panel: #fffdf7;
+}
+body.site-city .editorial-kicker {
+  color: var(--accent);
+}
