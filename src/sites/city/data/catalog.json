@@ -1055,6 +1055,102 @@
       "pages": 356,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101349789"
+    },
+    {
+      "isbn": "9784101055084",
+      "title": "夜明け前 第一部〔上〕",
+      "author": "島崎藤村",
+      "publisher": "新潮社",
+      "cover": "9784101055084.jpg",
+      "credit": "島崎藤村『夜明け前 第一部〔上〕』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105508/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105508/105508_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6876754abc3feb2807f7ab7b4c751abe1592a79f189f5e09615a7b3639c17628",
+      "published": "1954-12-28",
+      "pages": 464,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101055084"
+    },
+    {
+      "isbn": "9784101152042",
+      "title": "国盗り物語〔一〕",
+      "author": "司馬遼太郎",
+      "publisher": "新潮社",
+      "cover": "9784101152042.jpg",
+      "credit": "司馬遼太郎『国盗り物語〔一〕』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/115204/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/115204/115204_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e7e9661e5e907e60ceb61e08d52b5ef4e80c597f850dcd07aa3c97a85dcd8b68",
+      "published": "1971-12-02",
+      "pages": 544,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101152047"
+    },
+    {
+      "isbn": "9784101389875",
+      "title": "ときはいま─最後の美濃守護大名土岐頼芸─",
+      "author": "早見俊",
+      "publisher": "新潮社",
+      "cover": "9784101389875.jpg",
+      "credit": "早見俊『ときはいま─最後の美濃守護大名土岐頼芸─』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/138987/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/138987/138987_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "357c08813e7128bf8484bd789f0acae6c3939f01745f7205e9117b893ea256b7",
+      "published": "2026-11-28",
+      "pages": 608,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410138987X"
+    },
+    {
+      "isbn": "9784101130019",
+      "title": "海辺の光景",
+      "author": "安岡章太郎",
+      "publisher": "新潮社",
+      "cover": "9784101130019.jpg",
+      "credit": "安岡章太郎『海辺の光景』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113001/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113001/113001_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0537106b62f2f60d0afddddca2595ab6db582ecafdb37eb84c0c527539699738",
+      "published": "1965-04-22",
+      "pages": 336,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101130019"
+    },
+    {
+      "isbn": "9784101285474",
+      "title": "土佐くろしお鉄道殺人事件",
+      "author": "西村京太郎",
+      "publisher": "新潮社",
+      "cover": "9784101285474.jpg",
+      "credit": "西村京太郎『土佐くろしお鉄道殺人事件』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/128547/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/128547/128547_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0bad232a9403276048eb570a15378682b2f62fbc8ca195e04c20bf7026eed60f",
+      "published": "2024-02-28",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101285470"
+    },
+    {
+      "isbn": "9784103551911",
+      "title": "はだかのゆめ",
+      "author": "甫木元空",
+      "publisher": "新潮社",
+      "cover": "9784103551911.jpg",
+      "credit": "甫木元空『はだかのゆめ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/355191/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/355191/355191_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "45b8087f41d0141b953718cb99340e9e9eb1feed0e9d9596c26b99339911e985",
+      "published": "2023-10-18",
+      "pages": 160,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103551917"
     }
   ],
   "cities": [
@@ -1850,6 +1946,79 @@
           "reason": "瀬戸内海の水軍を率いる一族に生まれた景が、合戦前夜の難波へ向かう第一巻。今治沖の潮の流れや島々を思い浮かべ、海が人々の生活と戦いを結んだ時代を想像できる。",
           "settingEvidence": "本州四国連絡高速道路の公式ブログが小説の主な舞台を芸予諸島と大阪湾周辺と明記し、第一章の島々の描写と現在の今治付近を照らし合わせて紹介。",
           "settingSource": "https://www.jb-honshi.co.jp/shimanami/blog/?p=4956"
+        }
+      ]
+    },
+    {
+      "id": "gifu",
+      "name": "岐阜県",
+      "prefecture": "岐阜県",
+      "scope": "都道府県",
+      "subregion": "岐阜県全域",
+      "intro": "馬籠宿の幕末、戦国の美濃をめぐる下剋上と、その渦中で国を追われた守護。岐阜を通して、時代の転換に直面する人々の異なる立場を読む三冊。",
+      "aliases": ["ぎふ", "岐阜", "木曽路", "馬籠宿", "中津川", "美濃", "土岐", "斎藤道三"],
+      "picks": [
+        {
+          "isbn": "9784101055084",
+          "label": "中津川・馬籠宿",
+          "reason": "中山道の馬籠宿で庄屋などを務める家に生まれた青山半蔵。幕末の変動が山あいの宿場に及ぶさまを追うと、今も残る街道の風景に時代の大きなうねりを感じられる。",
+          "settingEvidence": "新潮社の公式紹介が木曽路の馬籠宿を主人公青山半蔵の暮らす場所と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/105508/"
+        },
+        {
+          "isbn": "9784101152042",
+          "label": "美濃・戦国時代",
+          "reason": "京の商人から戦国の美濃へと乗り込んだ斎藤道三。のし上がる人物の目から、美濃の地理や政治が戦国の権力をどう形作ったのかを想像できる。",
+          "settingEvidence": "新潮社公式紹介は道三が美濃国主になる物語と説明し、電子版の紹介に美濃を国盗りの拠点と定める第一巻と明記。",
+          "settingSource": "https://ebook.shinchosha.co.jp/book/E020491/"
+        },
+        {
+          "isbn": "9784101389875",
+          "label": "美濃・土岐家",
+          "reason": "道三に守護の座を追われる土岐頼芸を主役に据えた歴史小説。道三の側から美濃を見た『国盗り物語』と対にして読むと、同じ土地の歴史にも別の正義や価値観があったことが見えてくる。",
+          "settingEvidence": "新潮社公式紹介が美濃の守護大名土岐家の頼芸と道三の対立を描く歴史小説と明記し、章題にも美濃・岐阜がある。",
+          "settingSource": "https://www.shinchosha.co.jp/book/138987/"
+        }
+      ]
+    },
+    {
+      "id": "kochi",
+      "name": "高知県",
+      "prefecture": "高知県",
+      "scope": "都道府県",
+      "subregion": "高知県全域",
+      "intro": "海辺の病院での家族の時間、特急列車の旅、四万十川のそばで重なる生と死の記憶。高知の海や川、鉄道が物語の気配を伝える三冊。",
+      "aliases": [
+        "こうち",
+        "高知",
+        "土佐",
+        "浦戸湾",
+        "宿毛",
+        "四万十川",
+        "土讃線",
+        "土佐くろしお鉄道"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101130019",
+          "label": "高知・海辺の病院",
+          "reason": "海辺の病院を訪ね、母の最期に向き合う信太郎。表題作の息詰まる病室と海辺の景色をたどると、場所が家族の記憶を呼び起こすさまを静かに味わえる。",
+          "settingEvidence": "梼原町立図書館の「今日の一冊」が本作は高知県を舞台とする私小説と明記。",
+          "settingSource": "https://kumonoue-lib.jp/index.php/kyono-issatsu/2169-5-131"
+        },
+        {
+          "isbn": "9784101285474",
+          "label": "高知・宿毛、土佐くろしお鉄道",
+          "reason": "高知から宿毛へ向かう特急列車を発端に、捜査が展開するミステリー。地図で線路と駅を追いながら読むと、移動ルートが物語を動かす旅の面白さを感じられる。",
+          "settingEvidence": "新潮社公式紹介にJR土讃線・土佐くろしお鉄道を高知から宿毛まで走る特急内で事件が発生すると明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/128547/"
+        },
+        {
+          "isbn": "9784103551911",
+          "label": "四万十川のほとり",
+          "reason": "東京を離れて四万十川のそばで暮らす日々に、祖父や母、父の記憶が浮かび上がる。川や山と家の暮らしが重なる風景から、生きている時間を見つめ直す小説。",
+          "settingEvidence": "新潮社の公式紹介が東京から四万十川の辺へたどり着く初小説と明記し、書評も高知・四万十の風景と家族の日常を描くことを説明。",
+          "settingSource": "https://www.shinchosha.co.jp/book/355191/"
         }
       ]
     }
