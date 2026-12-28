@@ -527,6 +527,150 @@
       "pages": 272,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4909045627"
+    },
+    {
+      "isbn": "9784101801964",
+      "title": "コンビニ兄弟―テンダネス門司港こがね村店―",
+      "author": "町田そのこ",
+      "publisher": "新潮社",
+      "cover": "9784101801964.jpg",
+      "credit": "町田そのこ『コンビニ兄弟―テンダネス門司港こがね村店―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/180196/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/180196/180196_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a9cf5fe081f7060a01ba1dc6090957558a4d3b95ff48ae4ff3247b19d75870bb",
+      "published": "2020-07-29",
+      "pages": 352,
+      "format": "新潮文庫nex",
+      "amazon": "https://www.amazon.co.jp/dp/4101801967"
+    },
+    {
+      "isbn": "9784101109183",
+      "title": "点と線",
+      "author": "松本清張",
+      "publisher": "新潮社",
+      "cover": "9784101109183.jpg",
+      "credit": "松本清張『点と線』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110918/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110918/110918_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0c3dba07ed8ff4b37de6d9251e588092a3cbf3e33ba2b6cff15c72b0a2958369",
+      "published": "1971-05-27",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101109184"
+    },
+    {
+      "isbn": "9784101273730",
+      "title": "鬼神の如く―黒田叛臣伝―",
+      "author": "葉室麟",
+      "publisher": "新潮社",
+      "cover": "9784101273730.jpg",
+      "credit": "葉室麟『鬼神の如く―黒田叛臣伝―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/127373/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/127373/127373_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e6c912358a5609c90cd3e677563e31888712f76f944e46f17c67a936a0f9546d",
+      "published": "2018-09-28",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101273731"
+    },
+    {
+      "isbn": "9784003101049",
+      "title": "草枕",
+      "author": "夏目漱石 著・重松泰雄 解説",
+      "publisher": "岩波書店",
+      "cover": "9784003101049.jpg",
+      "credit": "夏目漱石 著・重松泰雄 解説『草枕』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003101049",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003101049_600.jpg?lastupdated=2023-12-08T10%3A25%3A40%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003101049",
+      "sha256": "c05d57ed4a36f0dd62f51b69303890141d39dbb18a46c4f3c6334b7c681d0de4",
+      "published": "1990-04-16",
+      "pages": 240,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003101049"
+    },
+    {
+      "isbn": "9784101490045",
+      "title": "黄泉がえり",
+      "author": "梶尾真治",
+      "publisher": "新潮社",
+      "cover": "9784101490045.jpg",
+      "credit": "梶尾真治『黄泉がえり』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/149004/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/149004/149004_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6d9a9b5bc02f8ee672b8aad0145f4db0ae649afbec1dd1a3ea226eed592144d0",
+      "published": "2002-11-28",
+      "pages": 480,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410149004X"
+    },
+    {
+      "isbn": "9784001140781",
+      "title": "肥後の石工",
+      "author": "今西祐行",
+      "publisher": "岩波書店",
+      "cover": "9784001140781.jpg",
+      "credit": "今西祐行『肥後の石工』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001140781",
+      "coverSource": "https://hondana-image.s3.amazonaws.com/book/image/269553/da3482ad-e977-4560-9f3b-046934c49acb.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001140781",
+      "sha256": "51935f689c0f5f8fd1ad3e94f5b28658974120e493dfb546572751a2fcc28d1e",
+      "published": "2001-02-16",
+      "pages": 256,
+      "format": "岩波少年文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4001140780"
+    },
+    {
+      "isbn": "9784101373379",
+      "title": "水─本の小説─",
+      "author": "北村薫 著・野崎歓 解説",
+      "publisher": "新潮社",
+      "cover": "9784101373379.jpg",
+      "credit": "北村薫 著・野崎歓 解説『水─本の小説─』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/137337/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/137337/137337_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a5e420f1a53d17e0f29e4c4242212d122d9fdd096c01f1c0e53373a135876d6d",
+      "published": "2026-03-30",
+      "pages": 384,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410137337X"
+    },
+    {
+      "isbn": "9784101109169",
+      "title": "ゼロの焦点",
+      "author": "松本清張",
+      "publisher": "新潮社",
+      "cover": "9784101109169.jpg",
+      "credit": "松本清張『ゼロの焦点』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110916/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110916/110916_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "bf5d89bb73113698d19e10f3b2ce4ead023eaa42c0ddef9ded8d3cb6ecf71b1c",
+      "published": "1971-02-23",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101109168"
+    },
+    {
+      "isbn": "9784101194387",
+      "title": "ちよぼ―加賀百万石を照らす月―",
+      "author": "諸田玲子 著・本郷和人 解説",
+      "publisher": "新潮社",
+      "cover": "9784101194387.jpg",
+      "credit": "諸田玲子 著・本郷和人 解説『ちよぼ―加賀百万石を照らす月―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/119438/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/119438/119438_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "080b9149b6cf4dccca9119db64bf37c51aa807f5f244fdf79e972adf8377beeb",
+      "published": "2023-09-28",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101194386"
     }
   ],
   "cities": [
@@ -925,6 +1069,125 @@
           "reason": "江ノ電沿線を舞台とする六編の書き下ろし小説を収めた本。沿線の写真とともにそれぞれの物語を読み、観光地としての風景だけでなく電車のある生活を想像できる。",
           "settingEvidence": "虹色社提供の版元ドットコム紹介が全六編の書き下ろし小説を江ノ電沿線の舞台と明記。全15駅の周辺写真も収録。",
           "settingSource": "https://www.hanmoto.com/bd/isbn/9784909045621"
+        }
+      ]
+    },
+    {
+      "id": "fukuoka",
+      "name": "福岡県",
+      "prefecture": "福岡県",
+      "scope": "都道府県",
+      "subregion": "福岡県全域",
+      "intro": "門司港の商店、博多を起点とする鉄道の謎、筑前福岡藩の歴史。日常のあたたかさから社会派ミステリ、時代小説まで、異なる時代の福岡を歩く。",
+      "aliases": ["ふくおか", "福岡", "博多", "福岡市", "北九州", "門司港", "筑前"],
+      "picks": [
+        {
+          "isbn": "9784101801964",
+          "label": "北九州・門司港",
+          "reason": "門司港にある架空のコンビニを中心に、店員と常連客の交流が織りなす物語。港町の生活圏を、観光地の外にいる人たちの日常から想像できる。",
+          "settingEvidence": "新潮社公式紹介が九州のコンビニチェーンと門司港こがね村店を物語の中心に据えると明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/180196/"
+        },
+        {
+          "isbn": "9784101109183",
+          "label": "福岡・博多周辺",
+          "reason": "博多近くの海岸に端を発する事件を、鉄道の移動と時間から解き明かす社会派ミステリ。博多を出発点に各地へ広がる人の往来と、列車が結ぶ都市の距離を感じながら読める。",
+          "settingEvidence": "新潮社公式紹介が博多付近の海岸の事件を発端とし列車時刻表を駆使する推理小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/110918/"
+        },
+        {
+          "isbn": "9784101273730",
+          "label": "筑前・福岡藩",
+          "reason": "幕府の思惑に揺さぶられる筑前黒田藩を、家老・栗山大膳が守ろうとする歴史小説。福岡の城下町を訪ねる時、江戸初期の藩の存立がどのような選択に懸かっていたかを考えられる。",
+          "settingEvidence": "新潮社公式紹介が筑前黒田藩の家老・栗山大膳と藩主の葛藤を描く歴史小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/127373/"
+        }
+      ]
+    },
+    {
+      "id": "kumamoto",
+      "name": "熊本県",
+      "prefecture": "熊本県",
+      "scope": "都道府県",
+      "subregion": "熊本県全域",
+      "intro": "山あいの温泉、熊本の市街、緑川にかかる石橋。土地に暮らす人やそこに滞在する人を、近代文学・幻想小説・児童文学の三つの視点から読む。",
+      "aliases": [
+        "くまもと",
+        "熊本",
+        "熊本市",
+        "玉名",
+        "小天",
+        "天水",
+        "緑川",
+        "霊台橋",
+        "八代",
+        "肥後"
+      ],
+      "picks": [
+        {
+          "isbn": "9784003101049",
+          "label": "玉名・小天温泉",
+          "reason": "温泉宿へやって来た画家が、美や人間のあり方を思索する小説。那古井のモデルとなった小天温泉では、山路の風景が画家の心にどんな変化をもたらしたか思い浮かべられる。",
+          "settingEvidence": "玉名市公式「草枕の里てんすい」が天水町小天を小説「草枕」の舞台と明記。",
+          "settingSource": "https://www.city.tamana.lg.jp/q/aview/398/2071.html"
+        },
+        {
+          "isbn": "9784101490045",
+          "label": "熊本・現代の暮らし",
+          "reason": "死者が突然戻ってくるという異変に直面する熊本の人々を描く幻想小説。親しい人たちが暮らす身近な街だからこそ、非日常が入り込む驚きや再会を願う気持ちが伝わる。",
+          "settingEvidence": "新潮社公式紹介が熊本で起きる死者の帰還を描いた長編と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/149004/"
+        },
+        {
+          "isbn": "9784001140781",
+          "label": "緑川・霊台橋・種山",
+          "reason": "江戸末期、石橋づくりに技を尽くす岩永三五郎と弟子たちを描いた児童文学。今も緑川に残る霊台橋を見上げながら、橋を築くために受け継がれた知恵や職人たちの人生を想像できる。",
+          "settingEvidence": "岩波書店公式が日本文学小説・物語として、熊本の緑川に架かる霊台橋の建設にまつわる岩永三五郎の物語と明記。",
+          "settingSource": "https://www.iwanami.co.jp/book/b269553.html"
+        }
+      ]
+    },
+    {
+      "id": "ishikawa",
+      "name": "石川県",
+      "prefecture": "石川県",
+      "scope": "都道府県",
+      "subregion": "石川県全域",
+      "intro": "城下町金沢に流れる文化の記憶、荒々しい能登の海、加賀藩の歴史。文学をめぐる小説と推理小説、歴史小説で、山海に囲まれた石川の奥行きを感じる。",
+      "aliases": [
+        "いしかわ",
+        "石川",
+        "金沢",
+        "金沢市",
+        "能登",
+        "能登半島",
+        "志賀町",
+        "巌門",
+        "羽咋",
+        "加賀",
+        "加賀藩"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101373379",
+          "label": "金沢・文学散歩",
+          "reason": "作品や言葉の謎をつなぎ合わせていく「本の名探偵」の小説。その旅が最後に金沢へ向かうことで、泉鏡花らの作品と言葉の連なりを、実際の街に重ねて読む楽しみが生まれる。",
+          "settingEvidence": "新潮社公式紹介が本をめぐる物語の舞台が泉鏡花の故郷・金沢に移ると明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/137337/"
+        },
+        {
+          "isbn": "9784101109169",
+          "label": "能登・北陸のミステリ",
+          "reason": "夫の消息を追う禎子の旅が、戦後の社会の影を浮かび上がらせる推理小説。能登の海岸を訪ねる時、荒天の風景の奥に、登場人物が抱えた過去を想像できる。",
+          "settingEvidence": "能登・志賀町観光協会が松本清張の小説「ゼロの焦点」の舞台となった能登金剛に文学碑があると明記。出版社のあらすじも北陸の旅を確認。",
+          "settingSource": "https://shika-guide.jp/spot/id/1151/"
+        },
+        {
+          "isbn": "9784101194387",
+          "label": "加賀藩・羽咋の妙成寺",
+          "reason": "加賀藩を支えた寿福院の生涯をたどる連作短篇。金沢城や羽咋の妙成寺に残る歴史を、権力の中心で互いに気を遣いながら生きた女性たちの視点から読むことができる。",
+          "settingEvidence": "新潮社公式の紹介と書評が加賀藩で金沢城内に暮らした寿福院の生涯、羽咋の妙成寺の伽藍の建築を描く小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/119438/"
         }
       ]
     }
