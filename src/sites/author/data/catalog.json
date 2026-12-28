@@ -3143,6 +3143,102 @@
           "reason": "身近な猫や犬から動物園で見かける動物まで、一ページごとに描かれる小さなボードブック。物語や説明を離れた絵の明快さを、親子で指さしながら楽しめる。"
         }
       ]
+    },
+    {
+      "id": "miura-shion",
+      "name": "三浦しをん",
+      "reading": "みうらしをん",
+      "category": "小説・エッセイ",
+      "intro": "人が何かに打ち込む姿や、人間関係の多様さを生き生きと描く小説家。長編の疾走感、短編の恋愛描写、日記のユーモアという異なる面から作品を楽しめる。",
+      "picks": [
+        {
+          "isbn": "9784101167589",
+          "label": "長編の入口",
+          "reason": "箱根駅伝を目指す十人の大学生たちが、ばらばらの個性を持つ仲間と一緒に走り始める。競争だけではなく、苦手なことに挑み、他人と歩幅を合わせる過程を描く青春小説。"
+        },
+        {
+          "isbn": "9784101167602",
+          "label": "恋愛の多様さ",
+          "reason": "片想いや友人との予想外の関係など、ひとくちに恋愛と呼べない感情を描く短編集。ひとつの形に収まらない愛情と、登場人物ごとに異なる心の動きを味わえる。"
+        },
+        {
+          "isbn": "9784101167640",
+          "label": "素顔を知る",
+          "reason": "身近な友人や家族、趣味の話題を自意識もろとも笑いに変える日記形式の随筆集。小説とは異なる、日常の些細な出来事を面白く語り直す作家の眼差しが楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "hosoya-isao",
+      "name": "細谷功",
+      "reading": "ほそやいさお",
+      "category": "思考・仕事",
+      "intro": "個々の事例から共通する構造を取り出し、別の場面に応用する思考をテーマに執筆する著述家。思考の仕組み、仕事での実践、他者との言葉のやり取りを順に考えられる。",
+      "picks": [
+        {
+          "isbn": "9784907623104",
+          "label": "最初の一冊",
+          "reason": "身近な言葉や数量、たとえ話を題材に、細部と全体を行き来する思考の働きを解き明かす。物事の捉え方が違う人と話が噛み合わない理由を考える入口にもなる。"
+        },
+        {
+          "isbn": "9784480432469",
+          "label": "仕事で使う",
+          "reason": "若手社員がプロジェクトを進めながら、先輩に問題解決の観点を学ぶ物語形式の本。何が本当に問われているかを見直し、仕事のなかで考える力を使うための実践編。"
+        },
+        {
+          "isbn": "9784907623487",
+          "label": "対話へ広げる",
+          "reason": "漫画編集者との対談を通して、言葉や物語が同じように理解されるという思い込みを問い直す。仕事の問題解決から離れ、具体と抽象の考え方を人間関係や社会の変化へ広げる。"
+        }
+      ]
+    },
+    {
+      "id": "shimada-yasuko",
+      "name": "嶋田泰子",
+      "reading": "しまだやすこ",
+      "category": "科学絵本",
+      "intro": "動物の暮らし方や生き物同士のつながりを、写真や絵を用いた児童書で伝える作家。観察の面白さから、生物が食べて生きる仕組み、自然全体の関係へと視野を広げる3冊。",
+      "picks": [
+        {
+          "isbn": "9784494014255",
+          "label": "生き物を探す",
+          "reason": "葉のような姿のチョウやサンゴに似たタツノオトシゴなど、周囲に溶け込んで身を守る動物が登場する。写真のどこに生き物がいるか探す遊びを通じて、擬態への関心が生まれる。"
+        },
+        {
+          "isbn": "9784494014262",
+          "label": "狩りの工夫",
+          "reason": "花のような姿のカマキリや茂みにまぎれるライオンなど、獲物を捕らえるために身を隠す生き物を写真で紹介する。身を守る側とは反対の立場から動物の姿を観察できる。"
+        },
+        {
+          "isbn": "9784494014286",
+          "label": "生命のつながり",
+          "reason": "チョウ、カマキリ、カエルなど、さまざまな生き物が食べたり食べられたりする関係を絵でたどる。個別の生態の面白さから、自然のなかで互いに支えられる命のつながりへと考えを進められる。"
+        }
+      ]
+    },
+    {
+      "id": "takamine-hideko",
+      "name": "高峰秀子",
+      "reading": "たかみねひでこ",
+      "category": "エッセイ",
+      "intro": "幼いころから映画界で活躍し、引退後も生活の喜びや人との関わりを率直な言葉で綴った女優・随筆家。自分の人生を見つめる文章から、夫婦の日常、装いの美意識までをたどる。",
+      "picks": [
+        {
+          "isbn": "9784480438409",
+          "label": "最初の一冊",
+          "reason": "映画の仕事で出会った人々や家族との関係、旅先での出来事を綴った随筆集。華やかな経歴と素朴な日々の両方を、自分の言葉で率直に語る高峰の文章に出会える。"
+        },
+        {
+          "isbn": "9784480439260",
+          "label": "夫婦の暮らし",
+          "reason": "夫で映画監督の松山善三との生活で大切にしてきた約束や旅の思い出を取り上げ、養女の文章も交えて紹介する。長い共同生活のなかでお互いの個性を尊重する姿勢が伝わる。"
+        },
+        {
+          "isbn": "9784480879103",
+          "label": "装いの美意識",
+          "reason": "残された衣服や着物、小物を写真でたどり、おしゃれについて本人が綴った文章と合わせて読む。持ち物を厳選し、自分の好みを大事にする生活者としての視点を知ることができる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -9433,6 +9529,198 @@
       "pages": 12,
       "format": "ハードカバー",
       "amazon": "https://www.amazon.co.jp/dp/477210125X"
+    },
+    {
+      "isbn": "9784101167589",
+      "title": "風が強く吹いている",
+      "author": "三浦しをん",
+      "publisher": "新潮社",
+      "cover": "9784101167589.jpg",
+      "credit": "三浦しをん『風が強く吹いている』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/116758/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/116758/116758_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c341c3357535a62ba5835d387ee1cbf6ed463b35165a7c3e1d8451fe16a4335c",
+      "published": "2009-06-29",
+      "pages": 672,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101167583"
+    },
+    {
+      "isbn": "9784101167602",
+      "title": "きみはポラリス",
+      "author": "三浦しをん",
+      "publisher": "新潮社",
+      "cover": "9784101167602.jpg",
+      "credit": "三浦しをん『きみはポラリス』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/116760/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/116760/116760_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "17531d92cf095e1f4c37f69c044b37267c9abb846126aa6213adf72ceb50ca52",
+      "published": "2011-02-28",
+      "pages": 400,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101167605"
+    },
+    {
+      "isbn": "9784101167640",
+      "title": "ビロウな話で恐縮です日記",
+      "author": "三浦しをん",
+      "publisher": "新潮社",
+      "cover": "9784101167640.jpg",
+      "credit": "三浦しをん『ビロウな話で恐縮です日記』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/116764/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/116764/116764_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5dc0845bee12f8abfede6be38fb3dddb38343ea10ca6cddae0b47e83481b1c27",
+      "published": "2018-05-29",
+      "pages": 400,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101167648"
+    },
+    {
+      "isbn": "9784907623104",
+      "title": "具体と抽象",
+      "author": "細谷功",
+      "publisher": "dZERO",
+      "cover": "9784907623104.jpg",
+      "credit": "細谷功『具体と抽象』（dZERO刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907623104",
+      "coverSource": "https://cover.openbd.jp/9784907623104.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784907623104",
+      "sha256": "2aefd15b6e986e39332deaab6ad45e8e42827227889ae93127581728320d4f5e",
+      "published": "2014-11-27",
+      "pages": 136,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4907623100"
+    },
+    {
+      "isbn": "9784480432469",
+      "title": "仕事に生かす地頭力 ——問題解決ピラミッドと９つのレッスン",
+      "author": "細谷功",
+      "publisher": "筑摩書房",
+      "cover": "9784480432469.jpg",
+      "credit": "細谷功『仕事に生かす地頭力 ——問題解決ピラミッドと９つのレッスン』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480432469/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480432469.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "b975b8e902f607bd08033ff6f381f89058523391f14506cbde58b4a00eef3c96",
+      "published": "2015-02-09",
+      "pages": 336,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480432469"
+    },
+    {
+      "isbn": "9784907623487",
+      "title": "言葉のズレと共感幻想",
+      "author": "細谷功 著・佐渡島庸平 著",
+      "publisher": "dZERO",
+      "cover": "9784907623487.jpg",
+      "credit": "細谷功 著・佐渡島庸平 著『言葉のズレと共感幻想』（dZERO刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907623487",
+      "coverSource": "https://cover.openbd.jp/9784907623487.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784907623487",
+      "sha256": "3d3522911760a2bfec72ac232acba442b9104c56f887209cc8ac97ce2b584968",
+      "published": "2022-01-28",
+      "pages": 288,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4907623488"
+    },
+    {
+      "isbn": "9784494014255",
+      "title": "いきもの　かくれんぼ",
+      "author": "嶋田泰子 文／海野和男・中村庸夫・ほか 写真",
+      "publisher": "童心社",
+      "cover": "9784494014255.jpg",
+      "credit": "嶋田泰子 文／海野和男・中村庸夫・ほか 写真『いきもの　かくれんぼ』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494014255",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494014255.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "bdfa2ae11bdafeef874ad4aff10a505d2a724ba0a829562adfea7cd5d2cbb897",
+      "published": "2017-09-07",
+      "pages": 35,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494014257"
+    },
+    {
+      "isbn": "9784494014262",
+      "title": "かくれて　ぱくり",
+      "author": "嶋田泰子 文／海野和男・中村庸夫・ほか 写真",
+      "publisher": "童心社",
+      "cover": "9784494014262.jpg",
+      "credit": "嶋田泰子 文／海野和男・中村庸夫・ほか 写真『かくれて　ぱくり』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494014262",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494014262.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "ec11cef5aff7f703ef18a0c8a30a3762bcfa49318165c09a0ddccceeea27e2cb",
+      "published": "2017-09-07",
+      "pages": 35,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494014265"
+    },
+    {
+      "isbn": "9784494014286",
+      "title": "いのちはめぐる",
+      "author": "嶋田泰子 文／佐藤真紀子 絵",
+      "publisher": "童心社",
+      "cover": "9784494014286.jpg",
+      "credit": "嶋田泰子 文／佐藤真紀子 絵『いのちはめぐる』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494014286",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494014286.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "1ef5cbcbf522d093d998b1e8e51556ed61014ad21e15790f9c9a4cf3f0b1c6e5",
+      "published": "2017-09-07",
+      "pages": 31,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494014281"
+    },
+    {
+      "isbn": "9784480438409",
+      "title": "高峰秀子ベスト・エッセイ",
+      "author": "高峰秀子 著・斎藤明美 編",
+      "publisher": "筑摩書房",
+      "cover": "9784480438409.jpg",
+      "credit": "高峰秀子 著・斎藤明美 編『高峰秀子ベスト・エッセイ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480438409/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438409.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "e64701fc1b2c7710682379f61eaf983782e31df5c6d00d0e561eeb659129a475",
+      "published": "2022-10-11",
+      "pages": 336,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480438408"
+    },
+    {
+      "isbn": "9784480439260",
+      "title": "高峰秀子 夫婦の流儀 完全版",
+      "author": "高峰秀子 著・松山善三 著・斎藤明美 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480439260.jpg",
+      "credit": "高峰秀子 著・松山善三 著・斎藤明美 著『高峰秀子 夫婦の流儀 完全版』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439260/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439260.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6499171b555c79b76b0fcd4a9ab8443843ec2170dd2adb903039d58b8fbd4e38",
+      "published": "2024-01-11",
+      "pages": 224,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480439269"
+    },
+    {
+      "isbn": "9784480879103",
+      "title": "高峰秀子 おしゃれの流儀",
+      "author": "高峰秀子 著・斎藤明美 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480879103.jpg",
+      "credit": "高峰秀子 著・斎藤明美 著『高峰秀子 おしゃれの流儀』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480879103/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480879103.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "8469cdc62bcfad597528205928055ecd0c2c6847cf92c7425966273ac2a3c4dc",
+      "published": "2020-04-16",
+      "pages": 144,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4480879102"
     }
   ]
 }
