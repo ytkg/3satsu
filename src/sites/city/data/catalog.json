@@ -767,6 +767,150 @@
       "pages": 242,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/487127716X"
+    },
+    {
+      "isbn": "9784101061412",
+      "title": "成瀬は天下を取りにいく",
+      "author": "宮島未奈",
+      "publisher": "新潮社",
+      "cover": "9784101061412.jpg",
+      "credit": "宮島未奈『成瀬は天下を取りにいく』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106141/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106141/106141_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "289c9d849870f6d7590a65e2716bee14d4321934d8a9c78d38737ce624ef4140",
+      "published": "2025-06-25",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101061416"
+    },
+    {
+      "isbn": "9784883258628",
+      "title": "ふなずしと琵琶湖の女たち",
+      "author": "弟子吉治郎 著・松鳥むう イラスト",
+      "publisher": "サンライズ出版",
+      "cover": "9784883258628.jpg",
+      "credit": "弟子吉治郎 著・松鳥むう イラスト『ふなずしと琵琶湖の女たち』（サンライズ出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784883258628",
+      "coverSource": "https://cover.openbd.jp/9784883258628.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784883258628",
+      "sha256": "1656b4b19f49478c9fa48e9542929f162b70209ce53d9f191258616ac61a9526",
+      "published": "2025-12-24",
+      "pages": 200,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4883258629"
+    },
+    {
+      "isbn": "9784883258871",
+      "title": "焔竜 蒲生氏郷と施薬院全宗",
+      "author": "岡本光夫",
+      "publisher": "サンライズ出版",
+      "cover": "9784883258871.jpg",
+      "credit": "岡本光夫『焔竜 蒲生氏郷と施薬院全宗』（サンライズ出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784883258871",
+      "coverSource": "https://cover.openbd.jp/9784883258871.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784883258871",
+      "sha256": "666c85da4a54829e0a2c4a68feb2401998c8edb87d3a6dc6071828b3e32a3914",
+      "published": "2026-11-03",
+      "pages": 368,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4883258874"
+    },
+    {
+      "isbn": "9784101122144",
+      "title": "八甲田山死の彷徨",
+      "author": "新田次郎",
+      "publisher": "新潮社",
+      "cover": "9784101122144.jpg",
+      "credit": "新田次郎『八甲田山死の彷徨』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112214/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112214/112214_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c35ea21c3d52ae82d23ce7ab4642e391ba52a5315c0aa416b23d24b6333dbf5a",
+      "published": "1978-02-01",
+      "pages": 336,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101122148"
+    },
+    {
+      "isbn": "9784103542810",
+      "title": "神曲",
+      "author": "川村元気",
+      "publisher": "新潮社",
+      "cover": "9784103542810.jpg",
+      "credit": "川村元気『神曲』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/354281/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/354281/354281_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "ad4b9dda9d9a90cbcc0c74a4e02b977e5f769f3160a2910c4bc11d1e866b1cfe",
+      "published": "2021-11-18",
+      "pages": 304,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103542810"
+    },
+    {
+      "isbn": "9784003109083",
+      "title": "晩年",
+      "author": "太宰治 著・安藤宏 注・解説",
+      "publisher": "岩波書店",
+      "cover": "9784003109083.jpg",
+      "credit": "太宰治 著・安藤宏 注・解説『晩年』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003109083",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003109083_600.jpg?lastupdated=2026-05-12T11%3A12%3A38%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003109083",
+      "sha256": "fc166de8fc6575921d08ce43a5a378aded118db403bb6bb88db7ad1adcefa245",
+      "published": "2024-06-18",
+      "pages": 446,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003109082"
+    },
+    {
+      "isbn": "9784101050447",
+      "title": "潮騒",
+      "author": "三島由紀夫",
+      "publisher": "新潮社",
+      "cover": "9784101050447.jpg",
+      "credit": "三島由紀夫『潮騒』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105044/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105044/105044_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "9934a83315749ec0030c9d7e77ad027779f8af1e9ce955df3623091aa30aee72",
+      "published": "2020-10-28",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101050449"
+    },
+    {
+      "isbn": "9784101056012",
+      "title": "歌行燈・高野聖",
+      "author": "泉鏡花",
+      "publisher": "新潮社",
+      "cover": "9784101056012.jpg",
+      "credit": "泉鏡花『歌行燈・高野聖』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105601/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105601/105601_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "33d3e1b64ea4b08e8639ffaa7704d157d576cd437326329020cf31d894273c95",
+      "published": "1950-08-15",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101056013"
+    },
+    {
+      "isbn": "9784101096018",
+      "title": "檸檬",
+      "author": "梶井基次郎",
+      "publisher": "新潮社",
+      "cover": "9784101096018.jpg",
+      "credit": "梶井基次郎『檸檬』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/109601/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/109601/109601_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "22a31d5e1f4a9547ef9bb8579ecad64b364d16cd9e9c41216b797bcaeeff8603",
+      "published": "1967-12-12",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101096015"
     }
   ],
   "cities": [
@@ -1360,6 +1504,102 @@
           "reason": "島の文化や歴史、自然の中で暮らす人々を題材とする四つの短編。八重山の風景を観光の視線から離れて、そこで日々を営む人間の複雑さと向き合いながら読める。",
           "settingEvidence": "沖縄タイムス社の版元ドットコム掲載紹介が石垣島で書き続ける著者による、島の歴史・風俗・自然環境を舞台とする四短編と明記。",
           "settingSource": "https://www.hanmoto.com/bd/isbn/9784871277167"
+        }
+      ]
+    },
+    {
+      "id": "shiga",
+      "name": "滋賀県",
+      "prefecture": "滋賀県",
+      "scope": "都道府県",
+      "subregion": "滋賀県全域",
+      "intro": "湖畔で自分らしく生きる中学生、湖の食文化を受け継ぐ女性たち、戦国の近江を生き抜いた二人。今と昔、琵琶湖の周りに息づく暮らしを知る三冊。",
+      "aliases": ["しが", "滋賀", "大津", "琵琶湖", "近江", "沖島", "竹生島", "日野", "甲賀"],
+      "picks": [
+        {
+          "isbn": "9784101061412",
+          "label": "大津・西武大津店",
+          "reason": "閉店を迎えるデパートに通い、お笑いにも挑戦する成瀬と幼馴染の島崎。実際の大津の日常に溶け込む二人の青春を読めば、いつもの街角が少し違って見える。",
+          "settingEvidence": "新潮社の公式紹介に、主人公が西武大津店に毎日通うことと、大津・琵琶湖を舞台にした青春の物語が明記されている。",
+          "settingSource": "https://www.shinchosha.co.jp/book/106141/"
+        },
+        {
+          "isbn": "9784883258628",
+          "label": "琵琶湖・沖島・海津",
+          "reason": "ふなずし名人の比呂絵をはじめ、湖に暮らす女性と漁師が活躍する物語。食文化を支える人々の関係や沖島・竹生島の風景を通して、琵琶湖を生活の場として感じられる。",
+          "settingEvidence": "サンライズ出版の版元ドットコム掲載紹介が、琵琶湖の沖島、竹生島、海津を舞台にしたふなずしをめぐる小説と明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784883258628"
+        },
+        {
+          "isbn": "9784883258871",
+          "label": "戦国の近江・日野・甲賀",
+          "reason": "武将の蒲生氏郷と医師の施薬院全宗を軸に、戦国から天下統一への変化を描く歴史小説。近江の土地に根ざした二人の異なる生き方から、武家と医療の歴史を見つめられる。",
+          "settingEvidence": "サンライズ出版の版元ドットコム掲載紹介が戦国の近江を駆け抜けた二人を中心とする小説であること、日野・甲賀との関係を明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784883258871"
+        }
+      ]
+    },
+    {
+      "id": "aomori",
+      "name": "青森県",
+      "prefecture": "青森県",
+      "scope": "都道府県",
+      "subregion": "青森県全域",
+      "intro": "厳しい雪山、岩木山やりんご畑の見える町、日本文学の若き書き手が描いた津軽の家。青森の自然と人の記憶に、時代も物語の形も異なる三冊から触れる。",
+      "aliases": ["あおもり", "青森", "八甲田", "弘前", "金木", "五所川原", "津軽", "岩木山"],
+      "picks": [
+        {
+          "isbn": "9784101122144",
+          "label": "八甲田山",
+          "reason": "冬の八甲田を歩く二つの隊を対照的に描いた歴史小説。美しい雪景色の背後にある自然の厳しさと、そこで人が判断を重ねることの重みを感じられる。",
+          "settingEvidence": "新潮社公式紹介が、八甲田山中で行軍する二つの隊を対比した長編小説であることを明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/112214/"
+        },
+        {
+          "isbn": "9784103542810",
+          "label": "弘前・岩木山周辺",
+          "reason": "ある出来事で悲しみに直面した家族の三つの視点から、信じることを問う小説。中間章の弘前をモデルとする風景が、母・響子の心の動きを受け止める舞台になる。",
+          "settingEvidence": "弘前市観光情報が中間章「檀野響子」は弘前を舞台とし、岩木山や神社、りんご農園の風景がモデルになったと記している。",
+          "settingSource": "https://hirosaki-kanko.or.jp/edit.html?id=fc_shinkyoku"
+        },
+        {
+          "isbn": "9784003109083",
+          "label": "金木・青森市",
+          "reason": "収録短編「思ひ出」は、金木で育った少年の目を通して家や学校の記憶を描く。雲祥寺や青森の町を訪ねると、遠い時代の少年が見ていた土地の輪郭に出会える。",
+          "settingEvidence": "青森県公式観光ガイドは「思ひ出」の主要舞台を金木と青森市と明記し、雲祥寺の案内にも作品に登場する後生車を紹介している。",
+          "settingSource": "https://aomori-tourism.com/lsc/upfile/pamphlet/0000/0032/32_101_file.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "id": "mie",
+      "name": "三重県",
+      "prefecture": "三重県",
+      "scope": "都道府県",
+      "subregion": "三重県全域",
+      "intro": "伊勢湾の島、旧東海道の宿場、城跡を見下ろす松阪の町。三重の海辺と人の往来、身近な景色の美しさを異なる三つの物語から読む。",
+      "aliases": ["みえ", "三重", "桑名", "伊勢", "鳥羽", "神島", "伊勢湾", "松阪", "松坂城"],
+      "picks": [
+        {
+          "isbn": "9784101050447",
+          "label": "鳥羽・神島（歌島のモデル）",
+          "reason": "海で働く青年新治と少女初江の恋を、伊勢湾の小島の暮らしとともに描く。神島の坂道や港を思い浮かべながら読むと、海と人が寄り添う世界を鮮やかに感じられる。",
+          "settingEvidence": "鳥羽市公式ホームページが神島を三島由紀夫の小説「潮騒」の舞台と明記。",
+          "settingSource": "https://www.city.toba.mie.jp/gyosei_joho/gaiyo/3/4902.html"
+        },
+        {
+          "isbn": "9784101056012",
+          "label": "桑名・東海道の宿場",
+          "reason": "収録作「歌行燈」は、旅の芸人や芸妓の身の上が交差する明治末の桑名を描く。旅館やうどん屋の情景と謡の響きから、宿場町の夜の空気を文学で味わえる。",
+          "settingEvidence": "三重県観光連盟の公式観光情報が桑名の船津屋を泉鏡花の「歌行燈」の舞台と明記。",
+          "settingSource": "https://www.kankomie.or.jp/spot/4232"
+        },
+        {
+          "isbn": "9784101096018",
+          "label": "松阪・松坂城跡",
+          "reason": "収録短編「城のある町にて」では、姉のもとに滞在する峻が城跡から町を眺める。暮らしの細部と心の揺らぎが織り交ざる夏の松阪を、自分でも歩いてみたくなる。",
+          "settingEvidence": "松阪市公式ホームページが同作は松阪を舞台とし、主人公が城跡から町を見渡すことを明記。",
+          "settingSource": "https://www.city.matsusaka.mie.jp/site/kanko/bushounomiti.html"
         }
       ]
     }
