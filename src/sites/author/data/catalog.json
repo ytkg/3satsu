@@ -3407,6 +3407,102 @@
           "reason": "チーズフェアに一日遅れたことから、時間をさかのぼろうとするネズミの物語。身近な失敗から相対性理論への関心が生まれる。科学と想像のつなぎ方を楽しみたい。"
         }
       ]
+    },
+    {
+      "id": "tanabe-seiko",
+      "name": "田辺聖子",
+      "reading": "たなべせいこ",
+      "category": "小説・エッセイ",
+      "intro": "大阪の言葉とユーモアを生かし、日常の人間関係や恋愛、遠い時代の古典を身近な物語にしてきた作家。趣の異なる二つの短編集と古典案内を読む。",
+      "picks": [
+        {
+          "isbn": "9784480441126",
+          "label": "恋の機微",
+          "reason": "別れた相手との再会や、恋の終わりに揺れる気持ちを描く八編。華やかさよりも、誰かを愛したあとの割り切れない感情を掬い取る筆致に出会える。"
+        },
+        {
+          "isbn": "9784480441133",
+          "label": "人を見る目",
+          "reason": "職場の先輩や年下の恋人など、世間の価値観とは異なる関係を題材にした九編。軽妙なやり取りを追うと、人はなかなか理屈どおりに生きられないという発見がある。"
+        },
+        {
+          "isbn": "9784101175041",
+          "label": "古典へ",
+          "reason": "長く親しんだ古典の名場面や人物を紹介した随筆集。現代小説とは違う時代の言葉を、読む人の気持ちに近づける語り口で、文学を楽しむ視野が広がる。"
+        }
+      ]
+    },
+    {
+      "id": "nishimura-ryo",
+      "name": "西村亨",
+      "reading": "にしむらりょう",
+      "category": "小説",
+      "intro": "現代社会に馴染めない中年男性・柳田譲を追う小説を発表してきた作家。仕事、愛情、住む場所をめぐる別々の長編から、孤独と居場所への視線をたどる。",
+      "picks": [
+        {
+          "isbn": "9784480440532",
+          "label": "最初の1冊",
+          "reason": "勤務先のマッサージ店や家族との関係のなかで、周囲の言動に疲れつつ葛藤する柳田譲を描く。人に交わりたいのにうまく馴染めない主人公の内面を追う、作家の出発点となる小説。"
+        },
+        {
+          "isbn": "9784480441270",
+          "label": "愛情をめぐって",
+          "reason": "人を求めながら関係を結ぶことができない柳田と、彼が出会う三人の女性を描く。孤独と愛情が単純な対立ではないことを、不器用な主人公を通して読む。"
+        },
+        {
+          "isbn": "9784480805355",
+          "label": "居場所を求めて",
+          "reason": "高円寺に住みながら街にも人にも馴染めず、引っ越しを思い立つ柳田譲。土地を変えることと自分の生き方を変えることは同じではないという問いが、具体的な暮らしを通して浮かび上がる。"
+        }
+      ]
+    },
+    {
+      "id": "baba-noboru",
+      "name": "馬場のぼる",
+      "reading": "ばばのぼる",
+      "category": "絵本",
+      "intro": "漫画家としても活躍し、親しみのある動物と愉快な結末を描く絵本作家。冒険、しりとり、空想的な出会いという三つの物語から、絵と言葉のユーモアに触れる。",
+      "picks": [
+        {
+          "isbn": "9784772100045",
+          "label": "最初の1冊",
+          "reason": "おなかをすかせた十一匹の猫が、湖の大きな魚を探しに行く。仲間が一緒になって考え動く楽しさと、最後まで油断できない展開が魅力の一冊。"
+        },
+        {
+          "isbn": "9784772100601",
+          "label": "ことばで遊ぶ",
+          "reason": "単語がしりとりでつながっていくと、絵の中に物語が見えてくる。会話のある猫たちのシリーズとは違い、絵を手掛かりに読み手自身が次を想像できる。"
+        },
+        {
+          "isbn": "9784772100984",
+          "label": "空想の世界へ",
+          "reason": "魚釣りをしていた猫たちが、水玉模様の見慣れない猫と出会う。地上の日常から思いがけず宇宙へと想像が広がる、シリーズの違った面白さを味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "mado-michio",
+      "name": "まど・みちお",
+      "reading": "まどみちお",
+      "category": "詩・絵本",
+      "intro": "身の回りの小さな存在を、口ずさめる短い言葉で見つめた詩人。親子の歌、春の風景、蝶の動きを描く絵本を通して、その詩のやわらかな観察眼に出会う。",
+      "picks": [
+        {
+          "isbn": "9784772102322",
+          "label": "ことばの入口",
+          "reason": "親子の象のやり取りを描くおなじみの童謡を絵本にした一冊。ほかと違う姿をそのまま愛おしむ言葉が、にしまきかやこの絵と響き合う。"
+        },
+        {
+          "isbn": "9784772102353",
+          "label": "自分を見つめる",
+          "reason": "冬ごもりから目覚めた熊が、自分が何者だったかを考える詩を絵本にした作品。春の自然を描いた絵とともに、生きていることの素朴な喜びを感じられる。"
+        },
+        {
+          "isbn": "9784772101905",
+          "label": "音と動き",
+          "reason": "ひらひらと飛ぶ蝶がさまざまな動物にとまる場面を、短い言葉の繰り返しで描く。読む声と指で絵を追う動きが重なる、言葉の遊びを味わえる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -10225,6 +10321,198 @@
       "pages": 119,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4893096885"
+    },
+    {
+      "isbn": "9784480441126",
+      "title": "難儀な恋 田辺聖子傑作短編集",
+      "author": "田辺聖子 著・杉田淳子 編・はるな檸檬 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480441126.jpg",
+      "credit": "田辺聖子 著・杉田淳子 編・はるな檸檬 解説『難儀な恋 田辺聖子傑作短編集』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480441126/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441126.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "b6c608b672f8ded560ba00cee0c060e4701589a66ea883007bc3a9817416b472",
+      "published": "2026-07-09",
+      "pages": 320,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480441123"
+    },
+    {
+      "isbn": "9784480441133",
+      "title": "けったいな関係 田辺聖子傑作短編集",
+      "author": "田辺聖子 著・杉田淳子 編・酒井順子 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480441133.jpg",
+      "credit": "田辺聖子 著・杉田淳子 編・酒井順子 解説『けったいな関係 田辺聖子傑作短編集』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480441133/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441133.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "5bd7196d913c6aae98804e619eadb000b4e3b3a49c296ab58376358af7d1c457",
+      "published": "2026-08-05",
+      "pages": 336,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480441131"
+    },
+    {
+      "isbn": "9784101175041",
+      "title": "文車日記",
+      "author": "田辺聖子",
+      "publisher": "新潮社",
+      "cover": "9784101175041.jpg",
+      "credit": "田辺聖子『文車日記』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/117504/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/117504/117504_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0c7a782338e11701ea45c6d86ef2508b168ed00c315dea2c7c19524f49b66fc5",
+      "published": "1978-07-27",
+      "pages": 368,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101175047"
+    },
+    {
+      "isbn": "9784480440532",
+      "title": "自分以外全員他人",
+      "author": "西村亨 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480440532.jpg",
+      "credit": "西村亨 著『自分以外全員他人』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440532/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440532.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "d920feb105fdbc6c6b0bae53bda4f3ec4f5d3242341c2d4cb8680c49f8b6e800",
+      "published": "2025-09-10",
+      "pages": 160,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480440534"
+    },
+    {
+      "isbn": "9784480441270",
+      "title": "孤独への道は愛で敷き詰められている",
+      "author": "西村亨 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480441270.jpg",
+      "credit": "西村亨 著『孤独への道は愛で敷き詰められている』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480441270/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480441270.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "3b3bd6443047c79fed805e46b9948eb6df59a113d61a5e6c722806575f5eca2f",
+      "published": "2026-09-09",
+      "pages": 176,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480441271"
+    },
+    {
+      "isbn": "9784480805355",
+      "title": "正しい引っ越しの仕方",
+      "author": "西村亨 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480805355.jpg",
+      "credit": "西村亨 著『正しい引っ越しの仕方』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480805355/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480805355.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "aa2abe23b0448b1a0090ae14ee5a7f1cebd99539c41c36370f498c34a3763c70",
+      "published": "2026-12-01",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480805354"
+    },
+    {
+      "isbn": "9784772100045",
+      "title": "11ぴきのねこ",
+      "author": "馬場のぼる 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100045.jpg",
+      "credit": "馬場のぼる 作『11ぴきのねこ』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/155/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/cb0b75fdcdcd15aa452ea5c2d5681534facb664b.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "e932d801c1c95c82b0d2f83257394c57fecb5fd7fe3d77f01404728106fc1ad8",
+      "published": "1967-01-01",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772100040"
+    },
+    {
+      "isbn": "9784772100601",
+      "title": "ぶたたぬききつねねこ",
+      "author": "馬場のぼる 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100601.jpg",
+      "credit": "馬場のぼる 作『ぶたたぬききつねねこ』（こぐま社刊）",
+      "source": "https://www.kogumasha.co.jp/product/222/",
+      "coverSource": "https://www.kogumasha.co.jp/uploads/media/1406.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "1052cdc20433a8ca5e8ea05268e0d120103e32b349fab1e4292d67722f4c6994",
+      "published": "1978-01-01",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772100601"
+    },
+    {
+      "isbn": "9784772100984",
+      "title": "11ぴきのねことへんなねこ",
+      "author": "馬場のぼる 作",
+      "publisher": "こぐま社",
+      "cover": "9784772100984.jpg",
+      "credit": "馬場のぼる 作『11ぴきのねことへんなねこ』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/161/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/1005.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "a33721278ca1849144dede12399aaea3dc4969b1ec588323929b67bec5ad6437",
+      "published": "1989-01-01",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772100989"
+    },
+    {
+      "isbn": "9784772102322",
+      "title": "ぞうさん",
+      "author": "まど・みちお 詩・にしまきかやこ 絵",
+      "publisher": "こぐま社",
+      "cover": "9784772102322.jpg",
+      "credit": "まど・みちお 詩・にしまきかやこ 絵『ぞうさん』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/361/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/7d9bdbee25baa4d84ec9e67475ccf4109febf359.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "8ee5c16d28b6ec2bb13afbfde0058b20fd8da365ce6fa5910619428dea5b1f3c",
+      "published": "2016-03-07",
+      "pages": 22,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772102329"
+    },
+    {
+      "isbn": "9784772102353",
+      "title": "くまさん",
+      "author": "まど・みちお 詩・ましませつこ 絵",
+      "publisher": "こぐま社",
+      "cover": "9784772102353.jpg",
+      "credit": "まど・みちお 詩・ましませつこ 絵『くまさん』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/412/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/aff81a2181d9620b369e3808ea6b03ea25372e8c.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "98c7c96b2c69d8e92a907375ac2972faac4119595551ea86be25cd379fcc32be",
+      "published": "2017-02-17",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4772102353"
+    },
+    {
+      "isbn": "9784772101905",
+      "title": "ちょうちょう ひらひら",
+      "author": "まど・みちお 文・にしまきかやこ 絵",
+      "publisher": "こぐま社",
+      "cover": "9784772101905.jpg",
+      "credit": "まど・みちお 文・にしまきかやこ 絵『ちょうちょう ひらひら』（こぐま社刊）",
+      "source": "https://kogumasha.co.jp/product/179/",
+      "coverSource": "https://kogumasha.co.jp/uploads/media/1118.jpg",
+      "rights": "https://www.kogumasha.co.jp/copyright",
+      "sha256": "80b312a7c5b6bff4d41890d2bb43ac49e1d157107edc877de028ab1e5663de6c",
+      "published": "2008-02-01",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/477210190X"
     }
   ]
 }
