@@ -911,6 +911,150 @@
       "pages": 352,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101096015"
+    },
+    {
+      "isbn": "9784480020338",
+      "title": "泥の河／螢川／道頓堀川",
+      "author": "宮本輝",
+      "publisher": "筑摩書房",
+      "cover": "9784480020338.jpg",
+      "credit": "宮本輝『泥の河／螢川／道頓堀川』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480020338/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/large/9784480020338.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "011cc27d19c85890ec2612a55e8e5381d7f7df056e451376a1c49ea681cb65d2",
+      "published": "1986-01-28",
+      "pages": 408,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480020330"
+    },
+    {
+      "isbn": "9784101039114",
+      "title": "風の盆恋歌",
+      "author": "高橋治",
+      "publisher": "新潮社",
+      "cover": "9784101039114.jpg",
+      "credit": "高橋治『風の盆恋歌』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103911/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103911/103911_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a96f569cc07270896626313ea275e878d024507c69674f83d3549222d9d1c6f0",
+      "published": "1987-08-28",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101039119"
+    },
+    {
+      "isbn": "9784101285412",
+      "title": "富山地方鉄道殺人事件",
+      "author": "西村京太郎",
+      "publisher": "新潮社",
+      "cover": "9784101285412.jpg",
+      "credit": "西村京太郎『富山地方鉄道殺人事件』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/128541/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/128541/128541_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "16cf29a2a70ab9a9cbca6bbb538fb4eaa5396b8c8dc86f7c354e4bdb4cc98446",
+      "published": "2021-02-27",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101285411"
+    },
+    {
+      "isbn": "9784783811213",
+      "title": "アンソロジーしずおか 戦国の城",
+      "author": "秋山香乃・芦辺拓・彩戸ゆめ・蒲原二郎・坂井希久子・杉山大二郎・鈴木英治・永井紗耶子・早見俊・谷津矢車 著",
+      "publisher": "静岡新聞社",
+      "cover": "9784783811213.jpg",
+      "credit": "秋山香乃・芦辺拓・彩戸ゆめ・蒲原二郎・坂井希久子・杉山大二郎・鈴木英治・永井紗耶子・早見俊・谷津矢車 著『アンソロジーしずおか 戦国の城』（静岡新聞社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784783811213",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784783811213_600.jpg?lastupdated=2025-06-18T12%3A51%3A10%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784783811213",
+      "sha256": "cfd05a4965a0331f61d2a83fd35c41f498b9bc8c8c2f9ad53b0b14678f1cf6eb",
+      "published": "2020-09-16",
+      "pages": 440,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4783811210"
+    },
+    {
+      "isbn": "9784101063331",
+      "title": "夏草冬濤〔上〕",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063331.jpg",
+      "credit": "井上靖『夏草冬濤〔上〕』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106333/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106333/106333_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "66af32c7525573895ad5c547f82067b33825b14ad3f5acd903cf0a503a8c30fd",
+      "published": "1989-06-09",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063338"
+    },
+    {
+      "isbn": "9784101074016",
+      "title": "金色夜叉",
+      "author": "尾崎紅葉",
+      "publisher": "新潮社",
+      "cover": "9784101074016.jpg",
+      "credit": "尾崎紅葉『金色夜叉』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/107401/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/107401/107401_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7eefe4da7ef274e7454369c12b6c32f5334fb4a64c7eda36e567633a19d2b091",
+      "published": "1969-11-12",
+      "pages": 592,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101074011"
+    },
+    {
+      "isbn": "9784003101032",
+      "title": "坊っちゃん",
+      "author": "夏目漱石",
+      "publisher": "岩波書店",
+      "cover": "9784003101032.jpg",
+      "credit": "夏目漱石『坊っちゃん』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003101032",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003101032_600.jpg?lastupdated=2026-02-03T11%3A24%3A03%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003101032",
+      "sha256": "432c2c7ed59c97ea88dd53267ca4f14283ae59661a177be5baa5710fa5d65e9d",
+      "published": "1929-07-05",
+      "pages": 160,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003101030"
+    },
+    {
+      "isbn": "9784860373580",
+      "title": "助市の嫁取り",
+      "author": "毛利健一",
+      "publisher": "創風社出版",
+      "cover": "9784860373580.jpg",
+      "credit": "毛利健一『助市の嫁取り』（創風社出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784860373580",
+      "coverSource": "https://cover.openbd.jp/9784860373580.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784860373580",
+      "sha256": "2970c49e73679c004e3d032c35e442f02ab18b03231b45fe796b131b9ca4558c",
+      "published": "2025-09-25",
+      "pages": 56,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4860373588"
+    },
+    {
+      "isbn": "9784101349787",
+      "title": "村上海賊の娘（一）",
+      "author": "和田竜",
+      "publisher": "新潮社",
+      "cover": "9784101349787.jpg",
+      "credit": "和田竜『村上海賊の娘（一）』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/134978/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/134978/134978_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c5014357f7dc113c3b8a5c482a441c6691541c4e962af9638f19d65ffda2dd65",
+      "published": "2016-06-28",
+      "pages": 356,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101349789"
     }
   ],
   "cities": [
@@ -1600,6 +1744,112 @@
           "reason": "収録短編「城のある町にて」では、姉のもとに滞在する峻が城跡から町を眺める。暮らしの細部と心の揺らぎが織り交ざる夏の松阪を、自分でも歩いてみたくなる。",
           "settingEvidence": "松阪市公式ホームページが同作は松阪を舞台とし、主人公が城跡から町を見渡すことを明記。",
           "settingSource": "https://www.city.matsusaka.mie.jp/site/kanko/bushounomiti.html"
+        }
+      ]
+    },
+    {
+      "id": "toyama",
+      "name": "富山県",
+      "prefecture": "富山県",
+      "scope": "都道府県",
+      "subregion": "富山県全域",
+      "intro": "富山の川に舞う蛍、八尾の風の盆、黒部峡谷を走る鉄道。自然の風景と町の文化、そこで暮らす人々の物語が交わる三冊。",
+      "aliases": ["とやま", "富山", "八尾", "おわら風の盆", "黒部", "宇奈月", "欅平"],
+      "picks": [
+        {
+          "isbn": "9784480020338",
+          "label": "富山・蛍の舞う川",
+          "reason": "収録作「螢川」では、富山の川に舞う蛍が出会いと別れの情景を彩る。少年の目に映る淡い光から、北陸の自然と人の心が重なる瞬間を味わえる。",
+          "settingEvidence": "筑摩書房の作品紹介が「螢川」の舞台を北陸・富山と明記し、蛍を背景にした物語であることを紹介。",
+          "settingSource": "https://www.chikumashobo.co.jp/product/9784480020338/"
+        },
+        {
+          "isbn": "9784101039114",
+          "label": "富山・八尾",
+          "reason": "長い歳月を経て再び巡り合う男女の恋。八尾の風の盆の情景を人の思いとともに描く物語を通じて、祭りの音色が持つ余韻にひたれる。",
+          "settingEvidence": "新潮社の公式紹介が金沢、パリ、八尾、白峰を舞台にした長編恋愛小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/103911/"
+        },
+        {
+          "isbn": "9784101285412",
+          "label": "黒部峡谷・富山地方鉄道",
+          "reason": "黒部峡谷のトロッコ列車の終点で発見された女性の死体。十津川警部の捜査に沿って、山あいの駅や鉄道路線をめぐる旅の視点を楽しめる。",
+          "settingEvidence": "新潮社公式紹介に黒部峡谷の終点・欅平で事件が起き、富山地方鉄道へ捜査の舞台が広がると記載。",
+          "settingSource": "https://www.shinchosha.co.jp/book/128541/"
+        }
+      ]
+    },
+    {
+      "id": "shizuoka",
+      "name": "静岡県",
+      "prefecture": "静岡県",
+      "scope": "都道府県",
+      "subregion": "静岡県全域",
+      "intro": "遠江・駿河・伊豆の城、三島から沼津へ通う少年、熱海の海辺の恋。戦国の歴史から近代の町と人の暮らしまで、静岡の多彩な風景に出会う三冊。",
+      "aliases": ["しずおか", "静岡", "遠江", "駿河", "伊豆", "三島", "沼津", "熱海", "掛川"],
+      "picks": [
+        {
+          "isbn": "9784783811213",
+          "label": "遠江・駿河・伊豆の城",
+          "reason": "堀川城、諏訪原城、韮山城など県内の十の城を舞台とする書き下ろし小説集。作家ごとに異なる人間模様を通じて、城跡に残る戦国の記憶を想像できる。",
+          "settingEvidence": "静岡新聞社の版元ドットコム掲載紹介に県内の城を舞台にした全編書き下ろしアンソロジーと明記され、目次に十の城名がある。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784783811213"
+        },
+        {
+          "isbn": "9784101063331",
+          "label": "三島・沼津",
+          "reason": "伊豆湯ケ島を離れた洪作が、三島で下宿して沼津の中学へ通う日々。自由な学校生活や成長する心を描く物語から、昔の街に息づく少年時代の気配を感じられる。",
+          "settingEvidence": "新潮社公式紹介に洪作が三島の伯母の家に下宿し、沼津の中学へ通うと明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/106333/"
+        },
+        {
+          "isbn": "9784101074016",
+          "label": "熱海海岸",
+          "reason": "熱海の海岸で許婚者の心変わりを知る貫一。その別れが人生を変える転機となる物語を読むと、名高い海辺が恋と金銭の葛藤を映す場所として立ち上がる。",
+          "settingEvidence": "熱海市公式案内が連載小説の貫一と宮の別れの舞台を熱海海岸と明記。",
+          "settingSource": "https://www.city.atami.lg.jp/event/bunka/1001209.html"
+        }
+      ]
+    },
+    {
+      "id": "ehime",
+      "name": "愛媛県",
+      "prefecture": "愛媛県",
+      "scope": "都道府県",
+      "subregion": "愛媛県全域",
+      "intro": "松山で奮闘する教師、幕末の宇和島に生きる若い武士、芸予諸島の水軍。愛媛の町と海を舞台に、時代を隔てた三つの生き方に触れる。",
+      "aliases": [
+        "えひめ",
+        "愛媛",
+        "松山",
+        "道後",
+        "宇和島",
+        "今治",
+        "しまなみ海道",
+        "芸予諸島",
+        "能島"
+      ],
+      "picks": [
+        {
+          "isbn": "9784003101032",
+          "label": "松山・道後",
+          "reason": "東京育ちの教師が赴任先の学校で巻き起こす騒動。道後温泉や三津浜港など実際の場所と物語を重ねながら、歯切れのよい語りと明治の松山の空気を楽しめる。",
+          "settingEvidence": "松山市公式の質問回答が、漱石の松山での教師生活をもとにした小説で、道後温泉、三津浜港など市内に舞台となった場所があると明記。",
+          "settingSource": "https://info-faq.city.matsuyama.ehime.jp/faq/show/612?category_id=95&site_domain=default"
+        },
+        {
+          "isbn": "9784860373580",
+          "label": "幕末の宇和島藩",
+          "reason": "御台所方に勤める薄給の若い武士、助市の縁談をめぐる物語。剣術の立ち回りや縁談から、幕末の宇和島藩で暮らした人の身近な事情に目を向けられる。",
+          "settingEvidence": "創風社出版の版元ドットコム掲載紹介が幕末の宇和島藩を舞台にした若い武士の縁談の物語と明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784860373580"
+        },
+        {
+          "isbn": "9784101349787",
+          "label": "芸予諸島・能島",
+          "reason": "瀬戸内海の水軍を率いる一族に生まれた景が、合戦前夜の難波へ向かう第一巻。今治沖の潮の流れや島々を思い浮かべ、海が人々の生活と戦いを結んだ時代を想像できる。",
+          "settingEvidence": "本州四国連絡高速道路の公式ブログが小説の主な舞台を芸予諸島と大阪湾周辺と明記し、第一章の島々の描写と現在の今治付近を照らし合わせて紹介。",
+          "settingSource": "https://www.jb-honshi.co.jp/shimanami/blog/?p=4956"
         }
       ]
     }
