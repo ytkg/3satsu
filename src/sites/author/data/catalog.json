@@ -3983,6 +3983,78 @@
           "reason": "義父母の介護を約十年続けた著者が、施設選びや費用だけでなく、介護する側の心の傷について綴る。常に献身できるわけではない人間の本音に触れられる。"
         }
       ]
+    },
+    {
+      "id": "yuzuki-asako",
+      "name": "柚木麻子",
+      "reading": "ゆずきあさこ",
+      "category": "小説",
+      "intro": "女性同士の連帯と社会の中で生きる難しさを、少女期の友情から現代の人間関係、歴史上の女子教育まで描く小説家。異なる時代や環境にいる登場人物が、自分の道を探す姿を三冊から辿る。",
+      "picks": [
+        {
+          "isbn": "9784101202426",
+          "label": "本を介した友情",
+          "reason": "育った家庭も性格も違うダイアナと彩子が、本を通じて親しくなる。成長とともに二人の進む道が変わる中で、友情が持つ力とすれ違いを描く。"
+        },
+        {
+          "isbn": "9784103355335",
+          "label": "自分を取り戻す",
+          "reason": "炎上したラーメン評論家や孤独な妊婦など、行き詰まった人々を描く短編集。世間の期待と自分の望みとのずれを、軽やかな語り口で考えられる。"
+        },
+        {
+          "isbn": "9784101202440",
+          "label": "時代を越える連帯",
+          "reason": "河井道が教え子の渡辺ゆりとともに、女性が一人の人間として学べる学校を目指して奔走する。明治から昭和までの女子教育を軸に、歴史小説としての魅力が伝わる。"
+        }
+      ]
+    },
+    {
+      "id": "izumi-kyoka",
+      "name": "泉鏡花",
+      "reading": "いずみきょうか",
+      "category": "小説",
+      "intro": "現実と幻想の境界を揺るがす美しい文章を持つ作家。人里離れた山中の怪異、街に生きる人々の恋愛、伝説を描く戯曲を通して、独自の世界を味わう。",
+      "picks": [
+        {
+          "isbn": "9784003600450",
+          "label": "幻想への入口",
+          "reason": "旅の途中で出会った僧が、かつて飛騨の山奥で遭遇した不思議な体験を語る。二編の怪異譚から、語りのリズムと幻想的な風景描写に親しめる。"
+        },
+        {
+          "isbn": "9784003600443",
+          "label": "街と人の情",
+          "reason": "日本橋の芸者や医学士、商人の人間関係が交錯する長編。華やかな街の風景と愛情の陰影が重なる、幻想譚とは異なる鏡花の一面を知る。"
+        },
+        {
+          "isbn": "9784003600610",
+          "label": "舞台に広がる異界",
+          "reason": "伝説の池や城の異界を舞台に、人間の世界との隔たりを描く二つの戯曲。会話と舞台上の動きを想像しながら、幻想的な言葉の力を楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "saito-minako",
+      "name": "斎藤美奈子",
+      "reading": "さいとうみなこ",
+      "category": "教養・評論",
+      "intro": "私たちが当たり前と思っている物語や社会の常識を、身近な言葉で問い直す文芸評論家。文章指南書、ヒロイン像、戦時下の料理という異なる素材から、読むことの面白さを伝える。",
+      "picks": [
+        {
+          "isbn": "9784480424037",
+          "label": "文章指南書を読む",
+          "reason": "名だたる作家たちが文章の書き方を論じてきた歴史を辿る。指南書をありがたい教えとして受け取るのではなく、書き手の価値観や教育の変遷から読み解く視点が得られる。"
+        },
+        {
+          "isbn": "9784480036667",
+          "label": "ヒロインの型を問う",
+          "reason": "アニメや特撮、伝記に登場する女性像を対象に、その役割がどのように作られてきたかを分析。馴染み深い作品を新しい目で見直す楽しさがある。"
+        },
+        {
+          "isbn": "9784006032913",
+          "label": "食卓から時代を読む",
+          "reason": "戦争中に刊行された料理本を手がかりに、限られた材料で食卓を支えた暮らしを辿る。文学以外の資料から社会を読み解く評論の面白さに触れられる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -11953,6 +12025,150 @@
       "pages": 224,
       "format": "新潮新書",
       "amazon": "https://www.amazon.co.jp/dp/4106111411"
+    },
+    {
+      "isbn": "9784101202426",
+      "title": "本屋さんのダイアナ",
+      "author": "柚木麻子",
+      "publisher": "新潮社",
+      "cover": "9784101202426.jpg",
+      "credit": "柚木麻子『本屋さんのダイアナ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/120242/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/120242/120242_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "2e9d102f95b07492d3c8a009cbd51bf3c89d11bfc98a60b8ace2064504e3e5cf",
+      "published": "2016-06-28",
+      "pages": 400,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101202427"
+    },
+    {
+      "isbn": "9784103355335",
+      "title": "あいにくあんたのためじゃない",
+      "author": "柚木麻子",
+      "publisher": "新潮社",
+      "cover": "9784103355335.jpg",
+      "credit": "柚木麻子『あいにくあんたのためじゃない』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/335533/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/335533/335533_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a2f8fd6544293255064a85e2584eddd5d963acee56c6dc959d4b50f6b15bb692",
+      "published": "2024-03-21",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103355336"
+    },
+    {
+      "isbn": "9784101202440",
+      "title": "らんたん",
+      "author": "柚木麻子",
+      "publisher": "新潮社",
+      "cover": "9784101202440.jpg",
+      "credit": "柚木麻子『らんたん』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/120244/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/120244/120244_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "157067a1bdd369915620eaecf00e5d5b2af3d2c4a6dfc26b81431e7f890d4850",
+      "published": "2025-07-29",
+      "pages": 736,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101202443"
+    },
+    {
+      "isbn": "9784003600450",
+      "title": "高野聖・眉かくしの霊",
+      "author": "泉鏡花",
+      "publisher": "岩波書店",
+      "cover": "9784003600450.jpg",
+      "credit": "泉鏡花『高野聖・眉かくしの霊』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003600450",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003600450_600.jpg?lastupdated=2024-10-11T10%3A26%3A57%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "f81c4c87ad5bca622e1e82b8afe8aa3474bb3d7939e7160c26d83e996239a7b6",
+      "published": "2023-09-20",
+      "pages": 180,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003600452"
+    },
+    {
+      "isbn": "9784003600443",
+      "title": "日本橋",
+      "author": "泉鏡花",
+      "publisher": "岩波書店",
+      "cover": "9784003600443.jpg",
+      "credit": "泉鏡花『日本橋』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003600443",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003600443_600.jpg?lastupdated=2024-10-11T10%3A26%3A35%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "cc60a42c997d2f8a17d033f4cb3d5d7df993d82e120480beb82544ad15a08b06",
+      "published": "2023-07-19",
+      "pages": 270,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003600444"
+    },
+    {
+      "isbn": "9784003600610",
+      "title": "夜叉ヶ池・天守物語",
+      "author": "泉鏡花",
+      "publisher": "岩波書店",
+      "cover": "9784003600610.jpg",
+      "credit": "泉鏡花『夜叉ヶ池・天守物語』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003600610",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003600610_600.jpg?lastupdated=2025-09-26T11%3A34%3A30%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "fa5bcfa49d9dacf17854fa998a5788143958ffffa764922bb188daaced57de71",
+      "published": "2025-09-17",
+      "pages": 162,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003600614"
+    },
+    {
+      "isbn": "9784480424037",
+      "title": "文章読本さん江",
+      "author": "斎藤美奈子",
+      "publisher": "筑摩書房",
+      "cover": "9784480424037.jpg",
+      "credit": "斎藤美奈子『文章読本さん江』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480424037/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480424037.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "81b993b5df5ce89f234505b560aaebfa03a0265d9fdbbec19e170bc9705b206c",
+      "published": "2007-12-10",
+      "pages": 368,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480424032"
+    },
+    {
+      "isbn": "9784480036667",
+      "title": "紅一点論",
+      "author": "斎藤美奈子",
+      "publisher": "筑摩書房",
+      "cover": "9784480036667.jpg",
+      "credit": "斎藤美奈子『紅一点論』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480036667/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480036667.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "0354d20d29321bc4bfd0ac635b8d8a37ff20fb861ce88d238c151faeea3b9b42",
+      "published": "2001-09-10",
+      "pages": 336,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480036660"
+    },
+    {
+      "isbn": "9784006032913",
+      "title": "戦下のレシピ",
+      "author": "斎藤美奈子",
+      "publisher": "岩波書店",
+      "cover": "9784006032913.jpg",
+      "credit": "斎藤美奈子『戦下のレシピ』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006032913",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006032913_600.jpg?lastupdated=2026-05-20T11%3A17%3A38%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "d9d0f9c83d8378755a8537c77d0dc0acfcdf49f885899495fecf27dc7aa3b81c",
+      "published": "2015-07-16",
+      "pages": 224,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006032919"
     }
   ]
 }
