@@ -1151,6 +1151,54 @@
       "pages": 160,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4103551917"
+    },
+    {
+      "isbn": "9784101005126",
+      "title": "細雪〔上〕",
+      "author": "谷崎潤一郎",
+      "publisher": "新潮社",
+      "cover": "9784101005126.jpg",
+      "credit": "谷崎潤一郎『細雪〔上〕』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100512/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100512/100512_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8c48c2788a042fcb2e7a77b46267b2b1b2018186e4333f663656e10c7127b254",
+      "published": "1955-11-01",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101005125"
+    },
+    {
+      "isbn": "9784101112039",
+      "title": "アメリカひじき・火垂るの墓",
+      "author": "野坂昭如",
+      "publisher": "新潮社",
+      "cover": "9784101112039.jpg",
+      "credit": "野坂昭如『アメリカひじき・火垂るの墓』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/111203/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/111203/111203_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c28c2b44b089688ed3f5062fcedcb38209f79590765acbf882fc61f7a7bb6345",
+      "published": "1972-02-01",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101112037"
+    },
+    {
+      "isbn": "9784101030050",
+      "title": "小僧の神様・城の崎にて",
+      "author": "志賀直哉",
+      "publisher": "新潮社",
+      "cover": "9784101030050.jpg",
+      "credit": "志賀直哉『小僧の神様・城の崎にて』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103005/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103005/103005_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4837791966ec87590365360c07a94fc5fb7b2f5472751f5be4809d411c5b85a6",
+      "published": "1968-08-01",
+      "pages": 336,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101030057"
     }
   ],
   "cities": [
@@ -2019,6 +2067,38 @@
           "reason": "東京を離れて四万十川のそばで暮らす日々に、祖父や母、父の記憶が浮かび上がる。川や山と家の暮らしが重なる風景から、生きている時間を見つめ直す小説。",
           "settingEvidence": "新潮社の公式紹介が東京から四万十川の辺へたどり着く初小説と明記し、書評も高知・四万十の風景と家族の日常を描くことを説明。",
           "settingSource": "https://www.shinchosha.co.jp/book/355191/"
+        }
+      ]
+    },
+    {
+      "id": "hyogo",
+      "name": "兵庫県",
+      "prefecture": "兵庫県",
+      "scope": "都道府県",
+      "subregion": "兵庫県全域",
+      "intro": "阪神間の四姉妹の暮らし、戦争下を生き抜こうとした神戸の兄妹、城崎の温泉で考える生と死。異なる時代の人々の姿を通して、兵庫の街の記憶と静かな風景を読む三冊。",
+      "aliases": ["ひょうご", "兵庫", "阪神間", "芦屋", "神戸", "三宮", "西宮", "豊岡", "城崎温泉"],
+      "picks": [
+        {
+          "isbn": "9784101005126",
+          "label": "芦屋・阪神間",
+          "reason": "昔から続く商家の四姉妹の暮らしを、縁談や四季の行事を通して描いた大作の第一巻。芦屋川のほとりを歩くとき、戦前の阪神間に育まれた暮らしの美意識に思いを馳せたい。",
+          "settingEvidence": "芦屋市の谷崎潤一郎記念館の案内が、芦屋を『細雪』の原作の舞台と明記。",
+          "settingSource": "https://www.city.ashiya.lg.jp/bijutsu/tanizaki/ivent/kaikan30nenjyoueikai20180415.html"
+        },
+        {
+          "isbn": "9784101112039",
+          "label": "神戸・西宮",
+          "reason": "収録作「火垂るの墓」。戦争末期に親を失った兄と妹の目を通して、神戸の街とその周辺が戦争によって失っていった日常をたどる。今ある駅や住宅地にも重なる記憶に目を向けたい。",
+          "settingEvidence": "新潮社の公式電子版紹介が、収録作の神戸・三宮駅から始まる清太と節子の物語と説明。出版社の紙版紹介と収録作品名も一致。",
+          "settingSource": "https://ebook.shinchosha.co.jp/book/E646191/"
+        },
+        {
+          "isbn": "9784101030050",
+          "label": "豊岡・城崎温泉",
+          "reason": "収録作「城の崎にて」。怪我の療養に訪れた主人公が、小さな生き物の死に心をとめる短篇。湯治場の水辺や道を訪ねる前に読むと、何気ない景色に宿る生命の気配を感じられる。",
+          "settingEvidence": "城崎温泉観光協会公式の文学案内が、短篇の主人公が療養で兵庫県の城崎温泉を訪れると明記。",
+          "settingSource": "https://kinosaki-spa.gr.jp/about/history/literarytown/"
         }
       ]
     }
