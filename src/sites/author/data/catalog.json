@@ -2303,6 +2303,102 @@
           "reason": "雪の降る年の暮れ、笠を売りにいったおじいさんの昔話。繰り返しを生かした語りと冬の情景の中に、人の暮らしと優しさを見つめる視点がある。"
         }
       ]
+    },
+    {
+      "id": "kawakami-hiromi",
+      "name": "川上弘美",
+      "reading": "かわかみひろみ",
+      "category": "小説",
+      "intro": "何気ない暮らしの中に不思議な気配を忍ばせ、人と人との距離や恋心を静かな文体で描く小説家。",
+      "picks": [
+        {
+          "isbn": "9784101292359",
+          "label": "最初の1冊",
+          "reason": "居酒屋で再会したかつての恩師との交流を、食事や散歩、季節の移ろいとともに描く。言葉になりきらない親密さの表現に触れられる。"
+        },
+        {
+          "isbn": "9784101292373",
+          "label": "人の暮らしを描く",
+          "reason": "町の小さな古道具店に集う人々の恋愛と友情。店に並ぶ物や会話の端々から人物の生き方が伝わる、群像を味わう長編。"
+        },
+        {
+          "isbn": "9784101292458",
+          "label": "短篇で別の一面を知る",
+          "reason": "小さな人を救うために猫と対峙する話から、大切な誰かへの思いを描く身近な話まで。現実と空想を自然につなぐ筆致を、十八の短篇で楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "simone-weil",
+      "name": "シモーヌ・ヴェイユ",
+      "reading": "しもーぬゔぇいゆ",
+      "category": "教養・評論",
+      "intro": "工場で働く経験や哲学の思索を通して、抑圧・自由・他者への注意といった問題を考えたフランスの思想家。",
+      "picks": [
+        {
+          "isbn": "9784003369012",
+          "label": "思想の入口",
+          "reason": "労働や社会の仕組みが人の自由をどう制約するのか。抽象的な自由の理念だけでなく、支配の条件を検討するヴェイユの方法を知る。"
+        },
+        {
+          "isbn": "9784622088172",
+          "label": "実体験から読む",
+          "reason": "工場で働いた時期の記録を通して、疲労や時間、労働の指示を受ける身体の感覚に思索が根ざしていく過程をたどる。"
+        },
+        {
+          "isbn": "9784003369043",
+          "label": "別の一面を知る",
+          "reason": "遺された断想から編集された本。社会の制度を考えたヴェイユが、人間の弱さや苦しみ、信仰をどう見つめていたのか、短い文章ごとに読み進められる。"
+        }
+      ]
+    },
+    {
+      "id": "kimura-yuichi",
+      "name": "きむらゆういち",
+      "reading": "きむらゆういち",
+      "category": "絵本・児童文学",
+      "intro": "親子のやりとりを生み出す参加型絵本から動物たちの物語まで、子どもの身近な行動や言葉を生き生きと描く絵本作家。",
+      "picks": [
+        {
+          "isbn": "9784031031400",
+          "label": "最初の1冊",
+          "reason": "かいじゅうさんが布団から草や雲の上へと転がっていく。短い言葉と大胆な動きをまねしながら、親子で体を使って遊べる。"
+        },
+        {
+          "isbn": "9784031311700",
+          "label": "ことばを楽しむ",
+          "reason": "贈りものを受け取ったりボールを拾ってもらったりする場面から、感謝の言葉を覚える絵本。日常の会話へとつながる作風が伝わる。"
+        },
+        {
+          "isbn": "9784031311502",
+          "label": "まねして遊ぶ",
+          "reason": "動物たちの手洗いを見ながら、ごしごしと手を動かして読む。暮らしの習慣を楽しい読み聞かせに変える、作者ならではの工夫がある。"
+        }
+      ]
+    },
+    {
+      "id": "washida-kiyokazu",
+      "name": "鷲田清一",
+      "reading": "わしだきよかず",
+      "category": "教養・評論",
+      "intro": "身にまとう衣服や人の話を聴くことなど、日常に潜む違和感を手がかりに身体と他者の哲学を展開する思想家。",
+      "picks": [
+        {
+          "isbn": "9784004315001",
+          "label": "最初の1冊",
+          "reason": "哲学が専門家だけの議論で終わらず、生活の中で疑問を抱き直す営みになるにはどうすればよいか。臨床哲学の実践から、著者の考え方に入る。"
+        },
+        {
+          "isbn": "9784480096685",
+          "label": "人との関わりを考える",
+          "reason": "苦しみを抱える相手に何かを言って解決するのではなく、ことばを受け止める行為を哲学の問題として考える。ケアの場に向かう著者の視線がわかる。"
+        },
+        {
+          "isbn": "9784480082442",
+          "label": "身体を見つめる",
+          "reason": "服を選び着るとき、身体を隠しているのか、むしろ他人に示しているのか。ファッションを通して自分と他者の関係を問い直す身体論。"
+        }
+      ]
     }
   ],
   "books": [
@@ -6913,6 +7009,198 @@
       "pages": 32,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4494002461"
+    },
+    {
+      "isbn": "9784101292359",
+      "title": "センセイの鞄",
+      "author": "川上弘美 著",
+      "publisher": "新潮社",
+      "cover": "9784101292359.jpg",
+      "credit": "川上弘美 著『センセイの鞄』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/129235/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/129235/129235_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1f1d919840c0ce2289b827a60a5661f66c67f4cd1f924fbd74dd36c5e9e88c97",
+      "published": "2007-09-28",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101292353"
+    },
+    {
+      "isbn": "9784101292373",
+      "title": "古道具 中野商店",
+      "author": "川上弘美 著",
+      "publisher": "新潮社",
+      "cover": "9784101292373.jpg",
+      "credit": "川上弘美 著『古道具 中野商店』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/129237/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/129237/129237_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a8296627aa2f5d327a6677cfda7430be4454eebc5ec96a538092595e899b5f2d",
+      "published": "2008-02-28",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410129237X"
+    },
+    {
+      "isbn": "9784101292458",
+      "title": "ぼくの死体をよろしくたのむ",
+      "author": "川上弘美 著",
+      "publisher": "新潮社",
+      "cover": "9784101292458.jpg",
+      "credit": "川上弘美 著『ぼくの死体をよろしくたのむ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/129245/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/129245/129245_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "bea84ff55810ff28fea277702509847b411fd28d6fd47bf88cade513d1d34aae",
+      "published": "2022-08-29",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101292450"
+    },
+    {
+      "isbn": "9784003369012",
+      "title": "自由と社会的抑圧",
+      "author": "シモーヌ・ヴェイユ 著・冨原眞弓 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003369012.jpg",
+      "credit": "シモーヌ・ヴェイユ 著・冨原眞弓 訳『自由と社会的抑圧』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003369012",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003369012_600.jpg?lastupdated=2025-08-07T11%3A28%3A09%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003369012",
+      "sha256": "1a4713ce94e540dbcafe2d8ddae56377fe86ebef91cdf39743684907939cc88a",
+      "published": "2005-03-16",
+      "pages": 192,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003369017"
+    },
+    {
+      "isbn": "9784622088172",
+      "title": "工場日記",
+      "author": "シモーヌ・ヴェイユ 著・冨原眞弓 訳・佐藤紀子 解説",
+      "publisher": "みすず書房",
+      "cover": "9784622088172.jpg",
+      "credit": "シモーヌ・ヴェイユ 著・冨原眞弓 訳・佐藤紀子 解説『工場日記』（みすず書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622088172",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784622088172_600.jpg?lastupdated=2019-07-05T16%3A14%3A52%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784622088172",
+      "sha256": "0942bc5f9f67384705fa99d56652359b56d5e5cc588bfceb4e747b42bb14db4e",
+      "published": "2019-07-11",
+      "pages": 264,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4622088177"
+    },
+    {
+      "isbn": "9784003369043",
+      "title": "重力と恩寵",
+      "author": "シモーヌ・ヴェイユ 著・冨原眞弓 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003369043.jpg",
+      "credit": "シモーヌ・ヴェイユ 著・冨原眞弓 訳『重力と恩寵』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003369043",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003369043_600.jpg?lastupdated=2024-01-24T00%3A39%3A33%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003369043",
+      "sha256": "80679193e5b5ea9a3971743c40781786b78d863b50c68b69404d1e8adcddb79d",
+      "published": "2017-03-18",
+      "pages": 464,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003369041"
+    },
+    {
+      "isbn": "9784031031400",
+      "title": "ごろごろかいじゅうさん",
+      "author": "きむらゆういち 作・絵",
+      "publisher": "偕成社",
+      "cover": "9784031031400.jpg",
+      "credit": "きむらゆういち 作・絵『ごろごろかいじゅうさん』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784031031400",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784031031400_600.jpg?lastupdated=2024-03-28T18%3A37%3A07%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784031031400",
+      "sha256": "a5df0ef3ea77ca02f29834891ab95eb3688da72f355bc7387492a1000fd10146",
+      "published": "2018-04-11",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4031031408"
+    },
+    {
+      "isbn": "9784031311700",
+      "title": "ありがとうできるかな",
+      "author": "きむらゆういち 作",
+      "publisher": "偕成社",
+      "cover": "9784031311700.jpg",
+      "credit": "きむらゆういち 作『ありがとうできるかな』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784031311700",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784031311700_600.jpg?lastupdated=2024-03-28T18%3A37%3A00%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784031311700",
+      "sha256": "c314628afa5291c3f0f23ab9ba8b2ebaf75f4efb769f13c35e58cc85232947a3",
+      "published": "2023-04-19",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4031311702"
+    },
+    {
+      "isbn": "9784031311502",
+      "title": "てあらいできるかな",
+      "author": "きむらゆういち 作・絵",
+      "publisher": "偕成社",
+      "cover": "9784031311502.jpg",
+      "credit": "きむらゆういち 作・絵『てあらいできるかな』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784031311502",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784031311502_600.jpg?lastupdated=2024-03-28T18%3A37%3A03%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784031311502",
+      "sha256": "dfc8c3208e5bea6cfc4541b2086de55cdd33cb3d5047b36a51b40ea4c907be3f",
+      "published": "2020-10-22",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4031311508"
+    },
+    {
+      "isbn": "9784004315001",
+      "title": "哲学の使い方",
+      "author": "鷲田清一 著",
+      "publisher": "岩波書店",
+      "cover": "9784004315001.jpg",
+      "credit": "鷲田清一 著『哲学の使い方』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004315001",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784004315001_600.jpg?lastupdated=2024-08-28T10%3A08%3A14%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784004315001",
+      "sha256": "acff07138ff300c1dff7f46b387e801342fabc30e2bf8614cc56e70611907c85",
+      "published": "2014-09-19",
+      "pages": 224,
+      "format": "岩波新書",
+      "amazon": "https://www.amazon.co.jp/dp/400431500X"
+    },
+    {
+      "isbn": "9784480096685",
+      "title": "「聴く」ことの力 ——臨床哲学試論",
+      "author": "鷲田清一 著・高橋源一郎 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480096685.jpg",
+      "credit": "鷲田清一 著・高橋源一郎 解説『「聴く」ことの力 ——臨床哲学試論』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480096685/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480096685.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6cd6e289fefae0856b7fe66b2927aa231d489e4bd15fb68c30b31f138d8d03df",
+      "published": "2015-04-08",
+      "pages": 288,
+      "format": "ちくま学芸文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448009668X"
+    },
+    {
+      "isbn": "9784480082442",
+      "title": "モードの迷宮",
+      "author": "鷲田清一 著・植島啓司 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480082442.jpg",
+      "credit": "鷲田清一 著・植島啓司 解説『モードの迷宮』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480082442/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480082442.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "488518bb4ed95f5578f988fa406fa9756cf871b462fa4555c715d88c5c21363d",
+      "published": "1996-01-10",
+      "pages": 240,
+      "format": "ちくま学芸文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480082441"
     }
   ]
 }
