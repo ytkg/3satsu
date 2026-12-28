@@ -671,6 +671,102 @@
       "pages": 304,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101194386"
+    },
+    {
+      "isbn": "9784003109090",
+      "title": "富嶽百景・女生徒 他六篇",
+      "author": "太宰治 著・安藤宏 編・解説・斎藤理生 注",
+      "publisher": "岩波書店",
+      "cover": "9784003109090.jpg",
+      "credit": "太宰治 著・安藤宏 編・解説・斎藤理生 注『富嶽百景・女生徒 他六篇』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003109090",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003109090_600.jpg?lastupdated=2024-10-11T10%3A24%3A28%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003109090",
+      "sha256": "d23152d3683bd3e4e8a4be78e047b98d556d370c0ed5fd56b30dfc0bbdd6ce12",
+      "published": "2024-09-18",
+      "pages": 302,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003109090"
+    },
+    {
+      "isbn": "9784101134260",
+      "title": "山彦乙女",
+      "author": "山本周五郎",
+      "publisher": "新潮社",
+      "cover": "9784101134260.jpg",
+      "credit": "山本周五郎『山彦乙女』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113426/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113426/113426_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a6b8c9434ea5ca6ba198e19e2389617c25c85ef59422d9a466021e0883bbabd6",
+      "published": "1974-10-22",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410113426X"
+    },
+    {
+      "isbn": "9784846316006",
+      "title": "強力 富士山の案内人",
+      "author": "高部務",
+      "publisher": "鹿砦社",
+      "cover": "9784846316006.jpg",
+      "credit": "高部務『強力 富士山の案内人』（鹿砦社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784846316006",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784846316006_600.jpg?lastupdated=2026-05-08T16%3A03%3A40%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784846316006",
+      "sha256": "c05e297f42f6b37024c36d273de114d048cd28d466cf4bfcb71b85fa6fca0397",
+      "published": "2026-04-20",
+      "pages": 216,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4846316009"
+    },
+    {
+      "isbn": "9784101044316",
+      "title": "首里の馬",
+      "author": "高山羽根子",
+      "publisher": "新潮社",
+      "cover": "9784101044316.jpg",
+      "credit": "高山羽根子『首里の馬』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/104431/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/104431/104431_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "aaf164f5a25b10fe0f3a8ab9d7ded6c60fc3bf1501791f27ad8dc5eb9fcc952b",
+      "published": "2022-12-23",
+      "pages": 208,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101044317"
+    },
+    {
+      "isbn": "9784006021894",
+      "title": "カクテル・パーティー",
+      "author": "大城立裕",
+      "publisher": "岩波書店",
+      "cover": "9784006021894.jpg",
+      "credit": "大城立裕『カクテル・パーティー』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006021894",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006021894_600.jpg?lastupdated=2025-02-28T11%3A21%3A23%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006021894",
+      "sha256": "6c6567d50351b7ba4b376101100499d265ddc2b31b251ca8dcb58dee5e641124",
+      "published": "2011-09-16",
+      "pages": 320,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006021895"
+    },
+    {
+      "isbn": "9784871277167",
+      "title": "洞窟から",
+      "author": "竹本真雄",
+      "publisher": "沖縄タイムス社",
+      "cover": "9784871277167.jpg",
+      "credit": "竹本真雄『洞窟から』（沖縄タイムス社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784871277167",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784871277167_600.jpg?lastupdated=2026-03-13T11%3A54%3A26%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784871277167",
+      "sha256": "1985a39abd18506c23d65bf43cffbc9960e14f08533b910a5548002c88d0e215",
+      "published": "2025-02-04",
+      "pages": 242,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/487127716X"
     }
   ],
   "cities": [
@@ -1188,6 +1284,82 @@
           "reason": "加賀藩を支えた寿福院の生涯をたどる連作短篇。金沢城や羽咋の妙成寺に残る歴史を、権力の中心で互いに気を遣いながら生きた女性たちの視点から読むことができる。",
           "settingEvidence": "新潮社公式の紹介と書評が加賀藩で金沢城内に暮らした寿福院の生涯、羽咋の妙成寺の伽藍の建築を描く小説と明記。",
           "settingSource": "https://www.shinchosha.co.jp/book/119438/"
+        }
+      ]
+    },
+    {
+      "id": "yamanashi",
+      "name": "山梨県",
+      "prefecture": "山梨県",
+      "scope": "都道府県",
+      "subregion": "山梨県全域",
+      "intro": "富士山を望む茶屋、甲州の山里、富士講を迎える宿場。富士を身近に見ながら暮らした人や、山に引き寄せられた人を三つの時代の小説で読む。",
+      "aliases": [
+        "やまなし",
+        "山梨",
+        "甲州",
+        "甲府",
+        "富士河口湖",
+        "御坂峠",
+        "天下茶屋",
+        "富士吉田",
+        "上吉田",
+        "富士山",
+        "甘利郷"
+      ],
+      "picks": [
+        {
+          "isbn": "9784003109090",
+          "label": "御坂峠・天下茶屋",
+          "reason": "収録作「富嶽百景」では、創作に行き詰まっていた語り手が山の茶屋に滞在し、人々との交流や富士の眺めに出会う。天下茶屋の前から富士を見ると、同じ山でも心のありようによって違って見えることが伝わってくる。",
+          "settingEvidence": "山梨県公式観光情報が富士河口湖町の御坂峠旧道にある天下茶屋を「富嶽百景」の舞台と明記。",
+          "settingSource": "https://www.yamanashi-kankou.jp/kankou/spot/p1_4616.html"
+        },
+        {
+          "isbn": "9784101134260",
+          "label": "甲府・甲州甘利郷",
+          "reason": "甲府勤番中に失踪した叔父の謎を追う安倍半之助が、武田家再興の悲願を抱えた一族と甲州の山里へ向かう。甲斐の山々とその歴史を、幻想的な時代小説として味わえる。",
+          "settingEvidence": "新潮社公式紹介が甲府勤番、甲州甘利郷と甲州の自然を物語の舞台として明示。",
+          "settingSource": "https://www.shinchosha.co.jp/book/113426/"
+        },
+        {
+          "isbn": "9784846316006",
+          "label": "富士吉田・富士山麓",
+          "reason": "江戸時代、上吉田村で富士登山者の荷を運び案内する強力・陣内権蔵を描く。登る者だけでなく、富士講を支える宿や人々の暮らしから富士山の信仰と生業の歴史を想像できる。",
+          "settingEvidence": "鹿砦社公式紹介が富士山麓の上吉田村の強力・陣内権蔵を中心とする江戸時代の物語であると明記。",
+          "settingSource": "https://www.rokusaisha.com/kikan.php?bookid=000789&group=new"
+        }
+      ]
+    },
+    {
+      "id": "okinawa",
+      "name": "沖縄県",
+      "prefecture": "沖縄県",
+      "scope": "都道府県",
+      "subregion": "沖縄県全域",
+      "intro": "米国統治時代の出来事、郷土資料館に集まる土地の記憶、島に暮らす人々の息づかい。沖縄の歴史・自然・生活が、異なる世代の小説家によって描かれる。",
+      "aliases": ["おきなわ", "沖縄", "那覇", "首里", "沖縄本島", "琉球", "石垣島", "八重山"],
+      "picks": [
+        {
+          "isbn": "9784101044316",
+          "label": "沖縄本島・首里",
+          "reason": "郷土資料館で資料を整理し、遠く離れた人々へのクイズ出題を仕事にする未名子の物語。島の記憶を守る小さな仕事の大切さと、沖縄から世界へつながる想像力を感じられる。",
+          "settingEvidence": "新潮社公式紹介が沖縄の郷土資料館で活動する未名子と島の記録を主題とした小説であると明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/104431/"
+        },
+        {
+          "isbn": "9784006021894",
+          "label": "米国統治時代の沖縄",
+          "reason": "米国統治下の沖縄で開かれる親善パーティーの裏側にある、立場の違う人々の関係を描く表題作などを収録。沖縄の戦後史を、日常の人間関係の中にあった不平等から見つめられる。",
+          "settingEvidence": "岩波書店公式紹介が表題作を米国統治下の沖縄で繰り広げられる物語と明記。",
+          "settingSource": "https://www.iwanami.co.jp/book/b256162.html"
+        },
+        {
+          "isbn": "9784871277167",
+          "label": "八重山・石垣島",
+          "reason": "島の文化や歴史、自然の中で暮らす人々を題材とする四つの短編。八重山の風景を観光の視線から離れて、そこで日々を営む人間の複雑さと向き合いながら読める。",
+          "settingEvidence": "沖縄タイムス社の版元ドットコム掲載紹介が石垣島で書き続ける著者による、島の歴史・風俗・自然環境を舞台とする四短編と明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784871277167"
         }
       ]
     }
