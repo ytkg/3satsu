@@ -2711,6 +2711,78 @@
           "reason": "孤独だった少年ボッセが不思議な国へ赴き、王子として仲間と出会う冒険。親子や友情への願いと勇気を、幻想的な世界を通して描く。"
         }
       ]
+    },
+    {
+      "id": "miyaji-naoko",
+      "name": "宮地尚子",
+      "reading": "みやじなおこ",
+      "category": "教養・評論",
+      "intro": "精神科医・医療人類学者として、心の傷を個人の内面だけでなく、周囲の社会や人間関係の問題として考える。入門、エッセイ、理論という3つの異なる読み方を提案する。",
+      "picks": [
+        {
+          "isbn": "9784004314042",
+          "label": "最初の1冊",
+          "reason": "心の傷が生まれる背景や、傷ついた人と周囲の関係を考えるための入門書。トラウマという言葉の意味と、その経験を一人ひとり異なるものとして捉える視点を得られる。"
+        },
+        {
+          "isbn": "9784480438164",
+          "label": "エッセイを読む",
+          "reason": "さまざまな土地への旅の記憶を手がかりに、傷を抱えて生きることを考える随筆。臨床や理論だけでは伝えきれない感情に、言葉を添える文章が読める。"
+        },
+        {
+          "isbn": "9784622087380",
+          "label": "理論を深める",
+          "reason": "傷を語れない当事者と、支援する人や社会との関係を環状島というモデルで考察する。個人の心理から視野を広げ、傷の語られ方と聞かれ方を深く考えたいときに。"
+        }
+      ]
+    },
+    {
+      "id": "kako-satoshi",
+      "name": "かこさとし",
+      "reading": "かこさとし",
+      "category": "絵本・児童文学",
+      "intro": "化学を学んだ技術者でもあり、子どもの暮らしや疑問に豊かな絵と言葉で応える絵本作家。物語、科学史、地球の自然を描く3冊で作風の幅に触れる。",
+      "picks": [
+        {
+          "isbn": "9784032062106",
+          "label": "最初の1冊",
+          "reason": "パン屋の子がらすだったチョコくんが成長し、お菓子のお店を開く。色や形が楽しいお菓子の絵と、仕事をすることの面白さを一緒に味わえる。"
+        },
+        {
+          "isbn": "9784035271000",
+          "label": "科学者に出会う",
+          "reason": "化学者の誕生日と科学史の出来事を暦に沿って紹介する。身近な花や食べ物から科学の発展までを絵でつなぐ、技術者としての知識も伝わる一冊。"
+        },
+        {
+          "isbn": "9784540231605",
+          "label": "自然を知る",
+          "reason": "山がどう生まれ、火山や風化によってどのように姿を変えるのかを描く。布団を使った身近なたとえから、地球の時間の長さや自然の仕組みを想像できる。"
+        }
+      ]
+    },
+    {
+      "id": "sugiura-hinako",
+      "name": "杉浦日向子",
+      "reading": "すぎうらひなこ",
+      "category": "漫画・エッセイ",
+      "intro": "江戸の風俗や人の心を、漫画と随筆で生き生きと描いた作家。暮らしの案内、歴史の転換点、怪異の世界という異なる角度から江戸の人々に出会う。",
+      "picks": [
+        {
+          "isbn": "9784101149172",
+          "label": "最初の1冊",
+          "reason": "江戸の人の衣食住や職業、趣味、将軍の暮らしなどをイラスト付きで紹介する。現代の読者が江戸に住むことを想像するような案内で、当時の日常を近く感じられる。"
+        },
+        {
+          "isbn": "9784480021922",
+          "label": "歴史漫画を読む",
+          "reason": "江戸から明治へ移る時代の上野戦争を、彰義隊の若者たちの生き方を通じて描く。時代の変化を制度や年表だけでなく、人の選択として感じられる漫画。"
+        },
+        {
+          "isbn": "9784101149134",
+          "label": "怪異の世界",
+          "reason": "奇怪なものに出会った江戸の人々の姿を、短い怪異譚として描く漫画集。恐怖だけではなく、怪しさの中にある滑稽さや人情にも目を向ける著者の作風が楽しめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -8137,6 +8209,150 @@
       "pages": 222,
       "format": "児童書",
       "amazon": "https://www.amazon.co.jp/dp/400115742X"
+    },
+    {
+      "isbn": "9784004314042",
+      "title": "トラウマ",
+      "author": "宮地尚子 著",
+      "publisher": "岩波書店",
+      "cover": "9784004314042.jpg",
+      "credit": "宮地尚子 著『トラウマ』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004314042",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784004314042_600.jpg?lastupdated=2025-11-06T11%3A36%3A55%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784004314042",
+      "sha256": "25f81c1162a21097e6f15cd9ac6f87e70e1fec6ee74337ebbfaea75f9c6bba24",
+      "published": "2013-01-22",
+      "pages": 288,
+      "format": "岩波新書",
+      "amazon": "https://www.amazon.co.jp/dp/4004314046"
+    },
+    {
+      "isbn": "9784480438164",
+      "title": "傷を愛せるか　増補新版",
+      "author": "宮地尚子 著・天童荒太 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480438164.jpg",
+      "credit": "宮地尚子 著・天童荒太 解説『傷を愛せるか　増補新版』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480438164/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438164.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "99ead71d8331668beebab7747f26abffaa5fd425045477e88612fd1dde6d667c",
+      "published": "2022-09-08",
+      "pages": 256,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480438165"
+    },
+    {
+      "isbn": "9784622087380",
+      "title": "環状島=トラウマの地政学 新装版",
+      "author": "宮地尚子 著",
+      "publisher": "みすず書房",
+      "cover": "9784622087380.jpg",
+      "credit": "宮地尚子 著『環状島=トラウマの地政学 新装版』（みすず書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622087380",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784622087380_600.jpg?lastupdated=2018-06-26T11%3A09%3A47%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784622087380",
+      "sha256": "37b46fcd80ccdcf327cc94767eb28a79413f764fc2e3e75664b8c83e513ec2f4",
+      "published": "2018-07-05",
+      "pages": 238,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4622087383"
+    },
+    {
+      "isbn": "9784032062106",
+      "title": "からすのおかしやさん",
+      "author": "かこさとし 作・絵",
+      "publisher": "偕成社",
+      "cover": "9784032062106.jpg",
+      "credit": "かこさとし 作・絵『からすのおかしやさん』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784032062106",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784032062106_600.jpg?lastupdated=2024-03-28T18%3A37%3A14%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784032062106",
+      "sha256": "4cce8d69afe164ea4fc4967ebd812e7e70fd2cc1b6980ead0538bfa22c189cc6",
+      "published": "2013-04-16",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4032062102"
+    },
+    {
+      "isbn": "9784035271000",
+      "title": "世界の化学者12か月",
+      "author": "かこさとし 作・絵",
+      "publisher": "偕成社",
+      "cover": "9784035271000.jpg",
+      "credit": "かこさとし 作・絵『世界の化学者12か月』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784035271000",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784035271000_600.jpg?lastupdated=2024-03-28T18%3A37%3A09%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784035271000",
+      "sha256": "6530ef78fa76a995b025c00dee5b6593af1d3c9cca79c61226afcf2218cfe1c4",
+      "published": "2016-06-14",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4035271004"
+    },
+    {
+      "isbn": "9784540231605",
+      "title": "やまをつくったもの　やまをこわしたもの　山のはなし",
+      "author": "かこさとし 文・絵",
+      "publisher": "農山漁村文化協会",
+      "cover": "9784540231605.jpg",
+      "credit": "かこさとし 文・絵『やまをつくったもの　やまをこわしたもの　山のはなし』（農山漁村文化協会刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784540231605",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784540231605_600.jpg?lastupdated=2024-06-01T05%3A01%3A05%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784540231605",
+      "sha256": "0ccbff8ec9ea1c8d42c85a548714615c882cc36fedbbf785d2dcf4979672370d",
+      "published": "2023-09-25",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/454023160X"
+    },
+    {
+      "isbn": "9784101149172",
+      "title": "一日江戸人",
+      "author": "杉浦日向子 著",
+      "publisher": "新潮社",
+      "cover": "9784101149172.jpg",
+      "credit": "杉浦日向子 著『一日江戸人』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/114917/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/114917/114917_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c825d023d9d6c83ea25a38d31eea6d9d4099ac87f6f3b08ab78c9d0aaad15a63",
+      "published": "2005-03-27",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101149178"
+    },
+    {
+      "isbn": "9784480021922",
+      "title": "合葬",
+      "author": "杉浦日向子 著・小沢信男 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480021922.jpg",
+      "credit": "杉浦日向子 著・小沢信男 解説『合葬』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480021922/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480021922.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "48e707aae685c24366529299de5cf4470557faea9f5a2c388b1c4c53cea29d7a",
+      "published": "1987-12-01",
+      "pages": 208,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480021922"
+    },
+    {
+      "isbn": "9784101149134",
+      "title": "百物語",
+      "author": "杉浦日向子 著・高橋義夫 解説",
+      "publisher": "新潮社",
+      "cover": "9784101149134.jpg",
+      "credit": "杉浦日向子 著・高橋義夫 解説『百物語』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/114913/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/114913/114913_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "9eecb33a5745d1978821565c223da4bf18620de78913fcbd6da62994076f4fc1",
+      "published": "1995-11-30",
+      "pages": 672,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101149135"
     }
   ]
 }
