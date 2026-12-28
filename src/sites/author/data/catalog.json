@@ -2855,6 +2855,102 @@
           "reason": "若い頃の留学と帰国、戦争の経験、戦後の思想誌編集や市民運動などを対話形式で振り返る。哲学を文章だけのものとせず、どのように日々の選択につなげてきたのかを知る自伝的な一冊。"
         }
       ]
+    },
+    {
+      "id": "yoshida-atsuhiro",
+      "name": "吉田篤弘",
+      "reading": "よしだあつひろ",
+      "category": "小説",
+      "intro": "いつもの街の片隅や、暮らしの中に眠っている小さな物語を描く小説家。装幀やデザインの仕事も手がけ、手に取る本のあり方にも想像力を広げる。",
+      "picks": [
+        {
+          "isbn": "9784000223201",
+          "label": "短い物語から",
+          "reason": "お菓子屋を訪れた青年が置いていった種から、店主は一冊の本の記憶をたぐり寄せる。ごく身近な物や出来事がささやかな冒険の入口になる、吉田文学の持ち味が詰まった短篇と随筆。"
+        },
+        {
+          "isbn": "9784480436917",
+          "label": "街と記憶を読む",
+          "reason": "消えていく音を拾い、使われなくなった言葉を集める人々と作家の出会いを描く。いつもの街の違う姿を想像することが、その中を生きる人々へのまなざしにもつながる物語。"
+        },
+        {
+          "isbn": "9784480684271",
+          "label": "書くことを知る",
+          "reason": "作者が自分の小説の舞台である月舟町へ出かけ、登場人物たちと物語について話し合う。作品ができるまでの迷いや試行錯誤を知ると、いつもの小説を違う角度から読み直せる。"
+        }
+      ]
+    },
+    {
+      "id": "tawada-yoko",
+      "name": "多和田葉子",
+      "reading": "たわだようこ",
+      "category": "小説・エッセイ",
+      "intro": "日本語とドイツ語で作品を発表する小説家。言葉の響きや文化の違いを楽しみながら、国境や人間と動物の境界を軽やかに越える物語を描く。",
+      "picks": [
+        {
+          "isbn": "9784101255811",
+          "label": "最初の1冊",
+          "reason": "自伝を書く祖母、サーカスで活躍する娘、動物園で育つ孫というホッキョクグマ三代の物語。人間以外の目で社会や歴史を見る発想と意外な語り口に、多和田作品の入口として出会える。"
+        },
+        {
+          "isbn": "9784101255828",
+          "label": "異邦人の街を歩く",
+          "reason": "あの人を求めてベルリンの通りを歩く語り手が、地名や看板、歴史の記憶に次々と考えをめぐらせる。街をただ移動するのでなく、言葉を通して世界を発見する小説。"
+        },
+        {
+          "isbn": "9784006022112",
+          "label": "言葉の旅へ",
+          "reason": "母語以外の言葉に出会ったとき、慣れ親しんだ表現がどんなふうに聞こえ直すかを考えるエッセイ集。多言語の間を行き来する作家の、言葉や発想への向き合い方を知ることができる。"
+        }
+      ]
+    },
+    {
+      "id": "sano-yoko",
+      "name": "佐野洋子",
+      "reading": "さのようこ",
+      "category": "絵本・エッセイ",
+      "intro": "絵本や童話、エッセイを書いた作家。きれいごとに収まらない人の気持ちをまっすぐな言葉で綴り、悲しさの中にもおかしみを見つけた。",
+      "picks": [
+        {
+          "isbn": "9784480031532",
+          "label": "最初の1冊",
+          "reason": "人付き合いや結婚、忘れがたい幼い頃の出来事など、いろいろな生活の場面を綴ったエッセイ。周囲の常識に合わせず、自分の目で確かめたことを率直に言う作家の魅力が伝わる。"
+        },
+        {
+          "isbn": "9784101354156",
+          "label": "家族について読む",
+          "reason": "幼い頃から苦手だった母と、その母を看取るまでの自分の気持ちを綴る。愛したい気持ちと愛せない気持ちが同居する親子関係を、簡単な答えにまとめずに描く一冊。"
+        },
+        {
+          "isbn": "9784480424938",
+          "label": "老いと生きること",
+          "reason": "年を重ねていく自分や、老いた母、病気になった猫との暮らしに目を向けたエッセイ。日々の笑いと、生き物として誰もが避けられない老いや死の実感が隣り合う。"
+        }
+      ]
+    },
+    {
+      "id": "takayama-naomi",
+      "name": "高山なおみ",
+      "reading": "たかやまなおみ",
+      "category": "料理・エッセイ",
+      "intro": "料理家であり文筆家。食べものの味や手触り、人との出会いをじっくりと感じ取りながら、料理本やエッセイ、絵本を生み出してきた。",
+      "picks": [
+        {
+          "isbn": "9784766001822",
+          "label": "日々の料理を楽しむ",
+          "reason": "暮らしの中で生まれた素朴な料理のレシピと、その日の気分や出来事を綴ったエッセイ。料理は毎日の決まった仕事であるだけでなく、心と体の調子に合わせて楽しめるものだと思わせてくれる。"
+        },
+        {
+          "isbn": "9784910387093",
+          "label": "暮らしのエッセイ",
+          "reason": "神戸でのひとり暮らしを、2021年から三年間、地元の新聞に綴った文章を集める。食べものや散歩、人との小さなやりとりから、新しい土地に居場所ができていく過程を味わえる。"
+        },
+        {
+          "isbn": "9784893096678",
+          "label": "子どもと一緒に",
+          "reason": "お米を炊いて塩おにぎりを握るまでを、写真を追いながら一緒に楽しめる絵本。料理を難しい技術として教えるのではなく、だれもが身近な手仕事としてごはんを作れることを伝える。"
+        }
+      ]
     }
   ],
   "books": [
@@ -8569,6 +8665,198 @@
       "pages": 672,
       "format": "ちくま文庫",
       "amazon": "https://www.amazon.co.jp/dp/4480437924"
+    },
+    {
+      "isbn": "9784000223201",
+      "title": "エデンの裏庭",
+      "author": "吉田篤弘 著",
+      "publisher": "岩波書店",
+      "cover": "9784000223201.jpg",
+      "credit": "吉田篤弘 著『エデンの裏庭』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784000223201",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784000223201_600.jpg?lastupdated=2026-01-20T11%3A20%3A02%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784000223201",
+      "sha256": "5412524b2b24f80b3f2e85e37bde564bcdd2fc1d241fc4d97eb8b14d23eb1e1f",
+      "published": "2026-01-27",
+      "pages": 206,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4000223208"
+    },
+    {
+      "isbn": "9784480436917",
+      "title": "遠くの街に犬の吠える",
+      "author": "吉田篤弘 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480436917.jpg",
+      "credit": "吉田篤弘 著『遠くの街に犬の吠える』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436917/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436917.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "dfc18e009ca3f7b6896b50f40838783c96df961dd398672908edae1914528934",
+      "published": "2020-09-10",
+      "pages": 256,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448043691X"
+    },
+    {
+      "isbn": "9784480684271",
+      "title": "物語のあるところ 月舟町ダイアローグ",
+      "author": "吉田篤弘 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480684271.jpg",
+      "credit": "吉田篤弘 著『物語のあるところ 月舟町ダイアローグ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684271/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684271.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "f69233278551548fb447b41858e908f601aec68fcdfe43604e877ca7c03cbef6",
+      "published": "2022-04-05",
+      "pages": 144,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480684271"
+    },
+    {
+      "isbn": "9784101255811",
+      "title": "雪の練習生",
+      "author": "多和田葉子 著",
+      "publisher": "新潮社",
+      "cover": "9784101255811.jpg",
+      "credit": "多和田葉子 著『雪の練習生』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125581/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125581/125581_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5e28f411fb15e887b2139b1c12c3b3440be8f6e4073bcbaa6a2e0b4a02c88d01",
+      "published": "2013-11-28",
+      "pages": 336,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101255814"
+    },
+    {
+      "isbn": "9784101255828",
+      "title": "百年の散歩",
+      "author": "多和田葉子 著",
+      "publisher": "新潮社",
+      "cover": "9784101255828.jpg",
+      "credit": "多和田葉子 著『百年の散歩』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125582/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125582/125582_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "2683fcd2ab18e74ab3d92836a54324118392bc334a997fa1e5661004c6bb15b8",
+      "published": "2019-12-25",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101255822"
+    },
+    {
+      "isbn": "9784006022112",
+      "title": "エクソフォニー 母語の外へ出る旅",
+      "author": "多和田葉子 著",
+      "publisher": "岩波書店",
+      "cover": "9784006022112.jpg",
+      "credit": "多和田葉子 著『エクソフォニー 母語の外へ出る旅』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006022112",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006022112_600.jpg?lastupdated=2024-05-31T16%3A10%3A26%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006022112",
+      "sha256": "bb1f77df281a1c5a569164a4f416b0228c1266ce84695890a137261c861ff9be",
+      "published": "2012-10-16",
+      "pages": 288,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006022115"
+    },
+    {
+      "isbn": "9784480031532",
+      "title": "私はそうは思わない",
+      "author": "佐野洋子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480031532.jpg",
+      "credit": "佐野洋子 著『私はそうは思わない』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480031532/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480031532.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "eae69af10dd9d4049dc049607097fbb585fde9b1471a3fde13b8aaf634bbf765",
+      "published": "1996-02-22",
+      "pages": 304,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480031537"
+    },
+    {
+      "isbn": "9784101354156",
+      "title": "シズコさん",
+      "author": "佐野洋子 著",
+      "publisher": "新潮社",
+      "cover": "9784101354156.jpg",
+      "credit": "佐野洋子 著『シズコさん』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/135415/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/135415/135415_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e9bf966189a3318bb2682552ce7d47336473bade5185b112e812d19fcfa18863",
+      "published": "2010-09-29",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101354154"
+    },
+    {
+      "isbn": "9784480424938",
+      "title": "神も仏もありませぬ",
+      "author": "佐野洋子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480424938.jpg",
+      "credit": "佐野洋子 著『神も仏もありませぬ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480424938/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480424938.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "f16cad485d99845b65f3097a0d8b91dd6c55a1b1788533620aba52918b673011",
+      "published": "2008-11-10",
+      "pages": 240,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480424938"
+    },
+    {
+      "isbn": "9784766001822",
+      "title": "気ぬけごはん",
+      "author": "高山なおみ 著",
+      "publisher": "暮しの手帖社",
+      "cover": "9784766001822.jpg",
+      "credit": "高山なおみ 著『気ぬけごはん』（暮しの手帖社刊）",
+      "source": "https://www.kurashi-no-techo.co.jp/books/b_1158.html",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784766001822_600.jpg?lastupdated=2016-09-11T22%3A30%3A59%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784766001822",
+      "sha256": "ba8ea641ef1128d5f040b43bd2914723046c1325959144b52a748ae90a0227be",
+      "published": "2013-11",
+      "pages": 176,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4766001826"
+    },
+    {
+      "isbn": "9784910387093",
+      "title": "毎日のことこと",
+      "author": "高山なおみ 著",
+      "publisher": "信陽堂",
+      "cover": "9784910387093.jpg",
+      "credit": "高山なおみ 著『毎日のことこと』（信陽堂刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910387093",
+      "coverSource": "https://cover.openbd.jp/9784910387093.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784910387093",
+      "sha256": "58abcf4f30010f36bc561c381efb240cfb37854fa2387c06980232c3d74cf63d",
+      "published": "2024-07-25",
+      "pages": 196,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4910387099"
+    },
+    {
+      "isbn": "9784893096678",
+      "title": "おにぎりをつくる",
+      "author": "高山なおみ 文・長野陽一 写真",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096678.jpg",
+      "credit": "高山なおみ 文・長野陽一 写真『おにぎりをつくる』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096678/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096678-977x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "4c672f5c72a204d03f7cb422b8b3f6b4797f310476dbfb9712eb0680cc4e22d0",
+      "published": "2020-01-09",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096672"
     }
   ]
 }
