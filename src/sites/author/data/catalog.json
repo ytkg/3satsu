@@ -3671,6 +3671,102 @@
           "reason": "箱をかぶって街を歩く男が、覗き窓から外の世界を見る。語り手の立場や視点が揺らぐ構成は、見ることと見られることの関係に疑問を投げかける。"
         }
       ]
+    },
+    {
+      "id": "yoshimura-akira",
+      "name": "吉村昭",
+      "reading": "よしむらあきら",
+      "category": "小説",
+      "intro": "綿密な取材や史料の調査をもとに、歴史上の出来事とそこに身を置いた人々を描く作家。難工事、監獄、戦時下の造船を通して、個人の行動と時代の関係を読む。",
+      "picks": [
+        {
+          "isbn": "9784101117034",
+          "label": "記録文学の入口",
+          "reason": "黒部峡谷でのトンネル工事を取材し、過酷な自然環境に挑む作業者の姿を再現する。仕事への執着と生命の危うさを、抑制された筆致で描く吉村文学の入口。"
+        },
+        {
+          "isbn": "9784101117218",
+          "label": "人間と制度",
+          "reason": "実在の無期刑囚をモデルに、戦時から戦後にかけての監獄の内部を描く。刑務官と囚人の関係を追うと、社会の混乱が人を管理する制度にも及んでいたことが見えてくる。"
+        },
+        {
+          "isbn": "9784101117010",
+          "label": "時代の群像",
+          "reason": "軍艦の建造に関わった人々を中心に、その計画が始まり終結するまでを記録文学としてたどる。個人の働きが巨大な国家の事業へ組み込まれる過程を読みたい。"
+        }
+      ]
+    },
+    {
+      "id": "cho-shinta",
+      "name": "長新太",
+      "reading": "ちょうしんた",
+      "category": "絵本",
+      "intro": "身の回りのものを思いがけない方向へ動かし、理屈では説明できない楽しさを生み出す絵本作家。椅子、ゴムの頭を持つ少年、みみずという三つの登場人物からナンセンスな絵本の魅力を知る。",
+      "picks": [
+        {
+          "isbn": "9784750514864",
+          "label": "ものの気持ち",
+          "reason": "いつも人に座られる椅子が、自分も何かに座ってみたいと思って出かけていく。身近な家具の視点を逆転させる、自由な発想に出会える一冊。"
+        },
+        {
+          "isbn": "9784494008810",
+          "label": "飛び出す想像力",
+          "reason": "ゴムの頭を持つポンたろうは、何かにぶつかるたびに別の場所へ飛んでいく。ページをめくるたびに変わる風景と音のリズムが、長新太ならではの遊びになる。"
+        },
+        {
+          "isbn": "9784494009442",
+          "label": "色彩の世界",
+          "reason": "町が流れ出した色でいっぱいになると、小さなみみずがそれらを食べ始める。奇妙な出来事を鮮烈な色で描き、笑いのなかから環境と生き物の関係も感じ取れる。"
+        }
+      ]
+    },
+    {
+      "id": "aman-kimiko",
+      "name": "あまんきみこ",
+      "reading": "あまんきみこ",
+      "category": "児童文学・絵本",
+      "intro": "子どもがふと日常から不思議な世界に入る瞬間や、失われたものへの思いを静かな言葉で描く童話作家。幻想的な物語、戦争を描いた絵本、記憶の随筆を通してそのまなざしに触れる。",
+      "picks": [
+        {
+          "isbn": "9784494016235",
+          "label": "不思議な世界へ",
+          "reason": "にわか雨の道で少女がきつねたちに出会い、協力して遊具を運ぶことになる。普段の風景のすぐ隣に広がる不思議な世界と、そこに通うやさしさを味わえる。"
+        },
+        {
+          "isbn": "9784251030115",
+          "label": "戦争と子ども",
+          "reason": "戦争のさなかの幼い少女を、空に映す影の遊びを手がかりに描く。子どもの大切にしていた日常が奪われる悲しみを、絵と静かな語りで伝える作品。"
+        },
+        {
+          "isbn": "9784494021376",
+          "label": "創作の背景",
+          "reason": "作者が母と過ごした幼い頃の記憶や、季節の光景を綴った随筆集。物語に繰り返し現れる空や自然、家族の記憶が、どのような体験から育ったのかを考えられる。"
+        }
+      ]
+    },
+    {
+      "id": "ishimure-michiko",
+      "name": "石牟礼道子",
+      "reading": "いしむれみちこ",
+      "category": "詩・エッセイ",
+      "intro": "不知火海の風景とそこに暮らす人々の声を礎に、自然と人の関わりや近代のあり方を問い続けた作家。思い出を綴る随筆、前半生の自伝、詩集から言葉の多彩さを知る。",
+      "picks": [
+        {
+          "isbn": "9784863292857",
+          "label": "暮らしの記憶",
+          "reason": "幼い日の暮らしや懐かしい人々を振り返る随筆集。身近な道具や風景を描く文章を通して、近代化のなかで見過ごされてきた生活のかたちに目を向ける。"
+        },
+        {
+          "isbn": "9784894349407",
+          "label": "作家の原点",
+          "reason": "不知火海のそばで育った子ども時代から戦時下の経験を経て、『苦海浄土』を執筆する頃までをたどる自伝。人々の暮らしと水俣病を題材とした文学がつながっていく道のりを知る。"
+        },
+        {
+          "isbn": "9784883442928",
+          "label": "詩の言葉",
+          "reason": "若い頃から晩年までの詩117篇をほぼ制作年代順に収録する。自然や死者の記憶をめぐる言葉の変化を読み比べ、散文だけでは見えない詩人としての営みを知る。"
+        }
+      ]
     }
   ],
   "books": [
@@ -11017,6 +11113,198 @@
       "pages": 248,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101121168"
+    },
+    {
+      "isbn": "9784101117034",
+      "title": "高熱隧道",
+      "author": "吉村昭",
+      "publisher": "新潮社",
+      "cover": "9784101117034.jpg",
+      "credit": "吉村昭『高熱隧道』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/111703/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/111703/111703_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6b2df3014d93b1c23c51c72367eb6f390f35bb89634b93454a70f2d2eb52d5b6",
+      "published": "1975-07-29",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101117039"
+    },
+    {
+      "isbn": "9784101117218",
+      "title": "破獄",
+      "author": "吉村昭",
+      "publisher": "新潮社",
+      "cover": "9784101117218.jpg",
+      "credit": "吉村昭『破獄』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/111721/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/111721/111721_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c44be9cb6f9a28ec42e2e90ab3498432d2a0687b3c090a78b4f7540c8938e0d8",
+      "published": "1986-12-23",
+      "pages": 448,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101117217"
+    },
+    {
+      "isbn": "9784101117010",
+      "title": "戦艦武蔵",
+      "author": "吉村昭",
+      "publisher": "新潮社",
+      "cover": "9784101117010.jpg",
+      "credit": "吉村昭『戦艦武蔵』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/111701/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/111701/111701_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "3ae9d182e21472fc32ea40d40f77120a960ceb62487e7d18e87bc8f5f965ad64",
+      "published": "1971-08-17",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101117012"
+    },
+    {
+      "isbn": "9784750514864",
+      "title": "ぼくはイスです",
+      "author": "長新太",
+      "publisher": "亜紀書房",
+      "cover": "9784750514864.jpg",
+      "credit": "長新太『ぼくはイスです』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750514864",
+      "coverSource": "https://cover.openbd.jp/9784750514864.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "181adbea8d41b1507024a9362b54c40393eb7fe9d1b75ee0de51e70efa45b115",
+      "published": "2016-09-27",
+      "pages": 56,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4750514861"
+    },
+    {
+      "isbn": "9784494008810",
+      "title": "ゴムあたまポンたろう",
+      "author": "長新太 作",
+      "publisher": "童心社",
+      "cover": "9784494008810.jpg",
+      "credit": "長新太 作『ゴムあたまポンたろう』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008810",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494008810.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "6c2fd004d1292cf7363ebcaa35af7ce0dbf4ea0a8bf1987045b65ab7e1888656",
+      "published": "1998-03-25",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494008818"
+    },
+    {
+      "isbn": "9784494009442",
+      "title": "みみずのオッサン",
+      "author": "長新太 さく",
+      "publisher": "童心社",
+      "cover": "9784494009442.jpg",
+      "credit": "長新太 さく『みみずのオッサン』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494009442",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494009442.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "88b4dd0e02b906bd438fcd8e9d30b5f1b43a95d11ca7a5b8e595e78ba8fd9491",
+      "published": "2003-09-10",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/449400944X"
+    },
+    {
+      "isbn": "9784494016235",
+      "title": "きつねみちは、天のみち",
+      "author": "あまんきみこ 作・松成真理子 絵",
+      "publisher": "童心社",
+      "cover": "9784494016235.jpg",
+      "credit": "あまんきみこ 作・松成真理子 絵『きつねみちは、天のみち』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494016235",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494016235.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "f0c9beec6e0836adf6a3b240df6e56833888cf4fa7497e9fc886137e55e23a28",
+      "published": "2016-09-15",
+      "pages": 41,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494016233"
+    },
+    {
+      "isbn": "9784251030115",
+      "title": "ちいちゃんのかげおくり",
+      "author": "あまんきみこ 著・上野紀子 絵",
+      "publisher": "あかね書房",
+      "cover": "9784251030115.jpg",
+      "credit": "あまんきみこ 著・上野紀子 絵『ちいちゃんのかげおくり』（あかね書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251030115",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784251030115_600.jpg?lastupdated=2025-04-01T11%3A29%3A35%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "5609304dad370ce22d6f9581b0777a779c97c16c195570e9e7c57e39db65e1fb",
+      "published": "1982-01-01",
+      "pages": 56,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4251030117"
+    },
+    {
+      "isbn": "9784494021376",
+      "title": "空の絵本",
+      "author": "あまんきみこ 文・松成真理子 絵",
+      "publisher": "童心社",
+      "cover": "9784494021376.jpg",
+      "credit": "あまんきみこ 文・松成真理子 絵『空の絵本』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494021376",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494021376.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "24cb9b4fb1262e22f69128853126480e0a795dd1f5cb62299fe96c5e82ce3f9a",
+      "published": "2008-03-15",
+      "pages": 64,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4494021377"
+    },
+    {
+      "isbn": "9784863292857",
+      "title": "《新装版》花いちもんめ",
+      "author": "石牟礼道子 著",
+      "publisher": "弦書房",
+      "cover": "9784863292857.jpg",
+      "credit": "石牟礼道子 著『《新装版》花いちもんめ』（弦書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784863292857",
+      "coverSource": "https://cover.openbd.jp/9784863292857.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "be0d90a46c41185db794e92faf1be17c358b8455e5a7ea299e087201f845fc0d",
+      "published": "2024-05-30",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4863292856"
+    },
+    {
+      "isbn": "9784894349407",
+      "title": "葭の渚 石牟礼道子自伝",
+      "author": "石牟礼道子 著",
+      "publisher": "藤原書店",
+      "cover": "9784894349407.jpg",
+      "credit": "石牟礼道子 著『葭の渚 石牟礼道子自伝』（藤原書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784894349407",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784894349407_600.jpg?lastupdated=2015-08-13T15%3A41%3A19%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "f0cac91977509b1916da9d5d510e9c4ed28b66fd5dc76a1b71692134755c9928",
+      "published": "2014-01-21",
+      "pages": 391,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/489434940X"
+    },
+    {
+      "isbn": "9784883442928",
+      "title": "［完全版］石牟礼道子全詩集",
+      "author": "石牟礼道子 著",
+      "publisher": "石風社",
+      "cover": "9784883442928.jpg",
+      "credit": "石牟礼道子 著『［完全版］石牟礼道子全詩集』（石風社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784883442928",
+      "coverSource": "https://cover.openbd.jp/9784883442928.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "2a53e4f9b041ab20e528e5673d34411962e7d62aa7bdc0fe7eae4724f9f5808c",
+      "published": "2020-02-10",
+      "pages": 444,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4883442926"
     }
   ]
 }
