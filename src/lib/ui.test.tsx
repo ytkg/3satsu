@@ -252,7 +252,14 @@ test("city home lets the reader select a prefecture then its region and find boo
   const data = cityData();
   document.body.innerHTML = renderToStaticMarkup(<CityHome data={data} />);
   await import("./ui.ts");
-  expect(visibleCards()).toHaveLength(data.themes.length);
+  expect(visibleCards()).toHaveLength(Math.min(24, data.themes.length));
+  const more = element<HTMLButtonElement>("[data-more]");
+  for (let shown = 24; shown < data.themes.length; shown += 24) {
+    expect(more.hidden).toBe(false);
+    more.click();
+    expect(visibleCards()).toHaveLength(Math.min(shown + 24, data.themes.length));
+  }
+  expect(more.hidden).toBe(true);
   expect(element("[data-filter-group=subcategory]").hidden).toBe(true);
   clickFilter("category", "静岡県");
   expect(element("[data-filter-group=subcategory]").hidden).toBe(false);
