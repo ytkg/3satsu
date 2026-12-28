@@ -2519,6 +2519,78 @@
           "reason": "家族から受け継いだ言葉、英語、新たに身につけたイタリア語。翻訳や言語を変えて書く体験を、自身の人生と重ねて振り返るエッセイ。"
         }
       ]
+    },
+    {
+      "id": "takabatake-jun",
+      "name": "高畠純",
+      "reading": "たかばたけじゅん",
+      "category": "絵本",
+      "intro": "動物の顔やしぐさ、ページをめくる間で笑いを生む絵本作家。驚き、のんびりした旅、あたたかな日常という3つの表情を楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784871105293",
+          "label": "最初の1冊",
+          "reason": "後ろ姿だけで仲間を想像し、ページをめくって動物のとぼけた顔に出会う。ごく少ない言葉と絵の間で笑いを生む作風がわかる。"
+        },
+        {
+          "isbn": "9784871101882",
+          "label": "想像の旅",
+          "reason": "水の中を漂うすいかに、ラッコやタコがそれぞれ違う使い方を見つける。動物たちのしぐさから発想の遊びを楽しめる。"
+        },
+        {
+          "isbn": "9784871101776",
+          "label": "静かな一面",
+          "reason": "日なたでのんびりしている犬と、そこにやってくる動物たち。大きな事件がなくても表情と空気で読者を引き込む絵の力を味わう。"
+        }
+      ]
+    },
+    {
+      "id": "maruyama-seiji",
+      "name": "丸山誠司",
+      "reading": "まるやませいじ",
+      "category": "絵本",
+      "intro": "ことばの響きや思いがけない変身、とぼけた動物たちで日常を遊びに変える絵本作家。声に出して読む楽しさから、表情で伝える物語まで。",
+      "picks": [
+        {
+          "isbn": "9784871105187",
+          "label": "最初の1冊",
+          "reason": "家族がハンバーガーを食べる何気ない場面が、動物への変身に結びつく。声の勢いと絵の意外さが一緒になったユーモアを味わう。"
+        },
+        {
+          "isbn": "9784871105378",
+          "label": "音で遊ぶ",
+          "reason": "ぞうが動物の出す音から濁点などを取り除いて静かにする。文字の小さな変化が絵と音の両方に表れる仕掛けを楽しめる。"
+        },
+        {
+          "isbn": "9784871105330",
+          "label": "違う一面",
+          "reason": "男の子と犬の思いがけない出会いを描く。ひとくせある犬の顔や二人の距離感に注目すると、言葉遊びだけではない作家の魅力が見える。"
+        }
+      ]
+    },
+    {
+      "id": "arimoto-yoko",
+      "name": "有元葉子",
+      "reading": "ありもとようこ",
+      "category": "暮らし・エッセイ",
+      "intro": "食材の持ち味を生かし、作って食べて片づけるところまで料理を考える料理家。台所で使える技術、素材への観察眼、暮らしの哲学という3つの角度から読む。",
+      "picks": [
+        {
+          "isbn": "9784480878939",
+          "label": "最初の1冊",
+          "reason": "ひとり分だからと特別なレシピを考えるのではなく、食べやすい量を残したり作りおきを食卓に出したりする工夫から、台所を無理なく回す考え方が見える。"
+        },
+        {
+          "isbn": "9784480878779",
+          "label": "食材を知る",
+          "reason": "野菜ごとの味や性質に合わせた料理を考える本。レシピの手順だけでなく、食材に合う調理法を選ぶ観察眼に触れられる。"
+        },
+        {
+          "isbn": "9784480432551",
+          "label": "暮らしの哲学",
+          "reason": "調味料や道具の選び方、食べ物をおいしくする手順を短い文章で伝える。特定の献立を越えて、毎日食べることを大切にする生活の考え方を知る。"
+        }
+      ]
     }
   ],
   "books": [
@@ -7561,6 +7633,150 @@
       "pages": 192,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4105901990"
+    },
+    {
+      "isbn": "9784871105293",
+      "title": "おっ！",
+      "author": "高畠純 作",
+      "publisher": "絵本館",
+      "cover": "9784871105293.png",
+      "credit": "高畠純 作『おっ！』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/529/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2025/06/529.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "b429d106243a2408f1ff3273d9eb42207e4e9dbbf7a30226d8f8de286750539c",
+      "published": "2025-08-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871105296"
+    },
+    {
+      "isbn": "9784871101882",
+      "title": "すいかのたび",
+      "author": "高畠純 作",
+      "publisher": "絵本館",
+      "cover": "9784871101882.png",
+      "credit": "高畠純 作『すいかのたび』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/188/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2011/05/188.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "14b51e432fed584682e2c61ddf4ca40c96ec11d59c16c909ce1dd38de3609fd3",
+      "published": "2011-06-01",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871101886"
+    },
+    {
+      "isbn": "9784871101776",
+      "title": "ひなたぼっこです",
+      "author": "高畠純 作",
+      "publisher": "絵本館",
+      "cover": "9784871101776.png",
+      "credit": "高畠純 作『ひなたぼっこです』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/177/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2009/09/177.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "13cfacba3a4d8fdeda4115aeb4edfe934b569fe2f31728263ca56d7d93f2359c",
+      "published": "2009-10-30",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871101770"
+    },
+    {
+      "isbn": "9784871105187",
+      "title": "ハンバーガオー",
+      "author": "丸山誠司 作",
+      "publisher": "絵本館",
+      "cover": "9784871105187.png",
+      "credit": "丸山誠司 作『ハンバーガオー』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/518/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2024/11/518.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "12932d29b205013475151202993955549aa90f8766802a58a6cb2be9f8dc998f",
+      "published": "2024-12-11",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871105180"
+    },
+    {
+      "isbn": "9784871105378",
+      "title": "うるさいぞう！",
+      "author": "丸山誠司 作",
+      "publisher": "絵本館",
+      "cover": "9784871105378.png",
+      "credit": "丸山誠司 作『うるさいぞう！』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/537/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2026/05/537.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "9aec88da240d8a07bf2c178755bbcb0f2dc36e76a4bdac34768198591b35ce15",
+      "published": "2026-06-12",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871105377"
+    },
+    {
+      "isbn": "9784871105330",
+      "title": "いぬがいた",
+      "author": "丸山誠司 作",
+      "publisher": "絵本館",
+      "cover": "9784871105330.png",
+      "credit": "丸山誠司 作『いぬがいた』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/533/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2025/11/533.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "9d746756f897f85065a61f2a5bde320ded237541329d214d000fe54f9ed37380",
+      "published": "2025-12-22",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871105334"
+    },
+    {
+      "isbn": "9784480878939",
+      "title": "有元葉子の台所術 ——たのしいひとり暮らしは料理から",
+      "author": "有元葉子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480878939.jpg",
+      "credit": "有元葉子 著『有元葉子の台所術 ——たのしいひとり暮らしは料理から』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878939/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878939.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "778a82447eed97347c999d8b74ec9747e3a3d9fad79069e8e60bccb8b44e9c56",
+      "published": "2018-01-25",
+      "pages": 184,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480878939"
+    },
+    {
+      "isbn": "9784480878779",
+      "title": "この野菜にこの料理 ——大好きな素材を３倍おいしく",
+      "author": "有元葉子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480878779.jpg",
+      "credit": "有元葉子 著『この野菜にこの料理 ——大好きな素材を３倍おいしく』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878779/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878779.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "e5c7bab2903851fd48f79331b854a0f862e9793071fad6963b2cca34baaaa8d3",
+      "published": "2014-09-25",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480878777"
+    },
+    {
+      "isbn": "9784480432551",
+      "title": "ちゃんと食べてる？ ——おいしさへの５１の知恵",
+      "author": "有元葉子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480432551.jpg",
+      "credit": "有元葉子 著『ちゃんと食べてる？ ——おいしさへの５１の知恵』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480432551/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480432551.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "dd0a08e29670d35d027c9e990c76ce904f9a787eaa8355df291b669e71740c6a",
+      "published": "2015-05-08",
+      "pages": 256,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480432558"
     }
   ]
 }
