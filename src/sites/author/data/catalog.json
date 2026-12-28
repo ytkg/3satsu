@@ -3239,6 +3239,102 @@
           "reason": "残された衣服や着物、小物を写真でたどり、おしゃれについて本人が綴った文章と合わせて読む。持ち物を厳選し、自分の好みを大事にする生活者としての視点を知ることができる。"
         }
       ]
+    },
+    {
+      "id": "yoshimoto-banana",
+      "name": "吉本ばなな",
+      "reading": "よしもとばなな",
+      "category": "小説・エッセイ",
+      "intro": "身近な暮らしの感触や喪失を抱える人々の姿から、日常の中にある不思議な力を描く小説家。初期の中編、さまざまな人物を描く短編集、自身の記憶を語る随筆を選んだ。",
+      "picks": [
+        {
+          "isbn": "9784101359137",
+          "label": "最初の一冊",
+          "reason": "祖母を亡くしたみかげが、温かな台所を持つ他人の家で新たな暮らしを始める。食事や部屋に差す光などの感覚を手がかりに、孤独と人に受け入れられることを描く文章の魅力に出会える。"
+        },
+        {
+          "isbn": "9784101359441",
+          "label": "短編の世界",
+          "reason": "失われた時間や人を抱えて暮らすさまざまな「さきちゃん」が登場する短編集。人が互いに心配しあう小さな場面や、先の見えない日々を過ごす登場人物の変化に目を向けた一冊。"
+        },
+        {
+          "isbn": "9784101359458",
+          "label": "本人の言葉",
+          "reason": "幼いころの記憶や仕事、家族、旅先での出来事を綴った81篇の随筆。小説で描かれる日常の細部が、作家自身の時間の積み重ねから生まれていることを感じられる。"
+        }
+      ]
+    },
+    {
+      "id": "kishimoto-sachiko",
+      "name": "岸本佐知子",
+      "reading": "きしもとさちこ",
+      "category": "エッセイ・翻訳",
+      "intro": "海外文学の訳者として活躍しながら、記憶と想像が交じりあう文章を綴るエッセイスト。身の回りから広がる妄想、実際に訪ねた場所、本を読み訳す仕事という三つの面を楽しめる。",
+      "picks": [
+        {
+          "isbn": "9784480426734",
+          "label": "最初の一冊",
+          "reason": "気になって仕方のない小さな出来事から、ありそうでなさそうな空想へと文章が展開する。身近な言い回しやものの形から思考を飛躍させ、日常の見え方を変える作家のユーモアを味わえる。"
+        },
+        {
+          "isbn": "9784101056418",
+          "label": "記憶を旅する",
+          "reason": "出不精と語る著者が、思い出の街や以前から気になっていた土地を訪ね歩く見聞録。目の前の風景に昔の自分の記憶が重なり、何気ない場所も物語に変わってゆく過程が面白い。"
+        },
+        {
+          "isbn": "9784560092866",
+          "label": "作家と翻訳家",
+          "reason": "前世をめぐる想像や行ったことのない場所の描写に加え、昔読んだ本の再読、書評、翻訳に関わる文章などを集めた本。独特の空想の力と、言葉や物語を読む仕事の両方に触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "yasuda-noboru",
+      "name": "安田登",
+      "reading": "やすだのぼる",
+      "category": "古典・芸能・小説",
+      "intro": "能楽師として舞台に立つ一方、古典の言葉や身体感覚をめぐる文章を執筆する作家。能の仕組みを知る本、世界を旅する随筆、古代文字を題材にした小説という幅を楽しめる。",
+      "picks": [
+        {
+          "isbn": "9784106107320",
+          "label": "能を知る",
+          "reason": "能が世阿弥の時代から受け継がれてきた理由を、舞台の仕掛けや演じる側の経験から読み解く。難しい古典という印象を持っていても、表現の工夫や現代にも通じる身体の使い方に注目して読める。"
+        },
+        {
+          "isbn": "9784750516943",
+          "label": "旅と古典",
+          "reason": "国内外への旅や漱石、三島由紀夫、芭蕉などの作品をきっかけに、場所に残る記憶や目に見えないものについて考える随筆。舞台の経験が旅先や文学の読み方にどうつながるのかが見えてくる。"
+        },
+        {
+          "isbn": "9784750517339",
+          "label": "物語から古代へ",
+          "reason": "小学五年生のたつきが古代文字を刻んだ骨に出会い、祖父とともにその意味を探る冒険小説。能や古典についての解説とは違い、文字の由来への好奇心が物語を動かす一冊。"
+        }
+      ]
+    },
+    {
+      "id": "lydia-davis",
+      "name": "リディア・デイヴィス",
+      "reading": "りでぃあでいゔぃす",
+      "category": "海外小説",
+      "intro": "言葉を細かく観察し、記憶や人間関係を独特の短さと形式で描くアメリカの作家。長編の緻密な構成、多様な形式の短編集、さらに凝縮された言葉の作品集から読む。",
+      "picks": [
+        {
+          "isbn": "9784560072455",
+          "label": "長編の入口",
+          "reason": "かつての恋愛を思い出す語り手が、過去を正確に書こうと繰り返し試みる長編。確かな物語にまとめようとするほど記憶の曖昧さが浮かび上がる作家の観察力が感じられる。"
+        },
+        {
+          "isbn": "9784560072462",
+          "label": "多様な短編",
+          "reason": "男女の関係を費用対効果のような視点から考える表題作や、語学の例文のような形式を使った話などを収録。小説、寓話、回想録の境界を行き来する発想を楽しめる短編集。"
+        },
+        {
+          "isbn": "9784560072479",
+          "label": "凝縮された言葉",
+          "reason": "読書中に出会った言葉や日々のささやかな観察を手がかりにした短編56篇を収録。ごく短い文章にも人物の感情や思いがけない発見を残す、作家の研ぎ澄まされた文体に触れられる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -9721,6 +9817,198 @@
       "pages": 144,
       "format": "単行本（ソフトカバー）",
       "amazon": "https://www.amazon.co.jp/dp/4480879102"
+    },
+    {
+      "isbn": "9784101359137",
+      "title": "キッチン",
+      "author": "吉本ばなな",
+      "publisher": "新潮社",
+      "cover": "9784101359137.jpg",
+      "credit": "吉本ばなな『キッチン』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/135913/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/135913/135913_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "46d51619a01176b76db80b46d3bdf3f396340ec49a2c18871c6705acb3c159bf",
+      "published": "2002-06-28",
+      "pages": 208,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410135913X"
+    },
+    {
+      "isbn": "9784101359441",
+      "title": "さきちゃんたちの夜",
+      "author": "吉本ばなな（よしもとばなな名義）",
+      "publisher": "新潮社",
+      "cover": "9784101359441.jpg",
+      "credit": "よしもとばなな『さきちゃんたちの夜』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/135944/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/135944/135944_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "2981759c60b9616c69c3e801c14300dd12e8110d32ff47c534a265d6c8328289",
+      "published": "2015-08-28",
+      "pages": 256,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410135944X"
+    },
+    {
+      "isbn": "9784101359458",
+      "title": "イヤシノウタ",
+      "author": "吉本ばなな",
+      "publisher": "新潮社",
+      "cover": "9784101359458.jpg",
+      "credit": "吉本ばなな『イヤシノウタ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/135945/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/135945/135945_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "448f6a9c2024949c1f8546eaab369656795bd7407dbd480086c62b51bee9a721",
+      "published": "2018-10-27",
+      "pages": 240,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101359458"
+    },
+    {
+      "isbn": "9784480426734",
+      "title": "ねにもつタイプ",
+      "author": "岸本佐知子",
+      "publisher": "筑摩書房",
+      "cover": "9784480426734.jpg",
+      "credit": "岸本佐知子『ねにもつタイプ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480426734/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480426734.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "ee8f7abb3e248eda5cda67e481584d720d4ef935a54796fbba40c1d836b99514",
+      "published": "2010-01-06",
+      "pages": 240,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480426736"
+    },
+    {
+      "isbn": "9784101056418",
+      "title": "死ぬまでに行きたい海",
+      "author": "岸本佐知子",
+      "publisher": "新潮社",
+      "cover": "9784101056418.jpg",
+      "credit": "岸本佐知子『死ぬまでに行きたい海』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105641/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105641/105641_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "966748fc59ab631ab97ee7a146419de17ca7b13ad4fcf4075e44bdec714719cc",
+      "published": "2025-01-29",
+      "pages": 224,
+      "format": "文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101056412"
+    },
+    {
+      "isbn": "9784560092866",
+      "title": "わからない",
+      "author": "岸本佐知子",
+      "publisher": "白水社",
+      "cover": "9784560092866.jpg",
+      "credit": "岸本佐知子『わからない』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560092866",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560092866_600.jpg?lastupdated=2024-05-17T10%3A08%3A20%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560092866",
+      "sha256": "57dd64a93011affc6360832814257f9e54681aa67e8f8193cd9f3710ee466e43",
+      "published": "2024-05-24",
+      "pages": 384,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4560092869"
+    },
+    {
+      "isbn": "9784106107320",
+      "title": "能―650年続いた仕掛けとは―",
+      "author": "安田登",
+      "publisher": "新潮社",
+      "cover": "9784106107320.jpg",
+      "credit": "安田登『能―650年続いた仕掛けとは―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/610732/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/610732/610732_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4ded9dba33300254430c277c00931d08a56530bef5c230515a1273165a867a99",
+      "published": "2017-09-15",
+      "pages": 224,
+      "format": "新書",
+      "amazon": "https://www.amazon.co.jp/dp/4106107325"
+    },
+    {
+      "isbn": "9784750516943",
+      "title": "見えないものを探す旅",
+      "author": "安田登",
+      "publisher": "亜紀書房",
+      "cover": "9784750516943.jpg",
+      "credit": "安田登『見えないものを探す旅』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750516943",
+      "coverSource": "https://cover.openbd.jp/9784750516943.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750516943",
+      "sha256": "71680df8a1e7ea035f79f70a7b99821087bcc19a79090e9550f5f24af871f19b",
+      "published": "2021-06-02",
+      "pages": 160,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4750516945"
+    },
+    {
+      "isbn": "9784750517339",
+      "title": "魔法のほね",
+      "author": "安田登",
+      "publisher": "亜紀書房",
+      "cover": "9784750517339.jpg",
+      "credit": "安田登『魔法のほね』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517339",
+      "coverSource": "https://cover.openbd.jp/9784750517339.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784750517339",
+      "sha256": "5b11c21ad1655dc3e192f3da41468389ab163683df27a68dbfd9a7f6ef4bef97",
+      "published": "2022-05-25",
+      "pages": 224,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/475051733X"
+    },
+    {
+      "isbn": "9784560072455",
+      "title": "話の終わり",
+      "author": "リディア・デイヴィス 著・岸本佐知子 訳",
+      "publisher": "白水社",
+      "cover": "9784560072455.jpg",
+      "credit": "リディア・デイヴィス 著・岸本佐知子 訳『話の終わり』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072455",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560072455_600.jpg?lastupdated=2022-12-20T10%3A06%3A15%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560072455",
+      "sha256": "509afefb72864e97e4ee94b7209ca75868caac794e4c6b2287d15bfcfcee2d2b",
+      "published": "2022-12-28",
+      "pages": 298,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4560072450"
+    },
+    {
+      "isbn": "9784560072462",
+      "title": "分解する",
+      "author": "リディア・デイヴィス 著・岸本佐知子 訳",
+      "publisher": "白水社",
+      "cover": "9784560072462.jpg",
+      "credit": "リディア・デイヴィス 著・岸本佐知子 訳『分解する』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072462",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560072462_600.jpg?lastupdated=2023-02-08T10%3A11%3A19%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560072462",
+      "sha256": "fb4cc85e764e755162df62ae4a80e216594de165566aa9a1ffe468067386305b",
+      "published": "2023-01-31",
+      "pages": 212,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4560072469"
+    },
+    {
+      "isbn": "9784560072479",
+      "title": "サミュエル・ジョンソンが怒っている",
+      "author": "リディア・デイヴィス 著・岸本佐知子 訳",
+      "publisher": "白水社",
+      "cover": "9784560072479.jpg",
+      "credit": "リディア・デイヴィス 著・岸本佐知子 訳『サミュエル・ジョンソンが怒っている』（白水社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784560072479",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784560072479_600.jpg?lastupdated=2023-03-09T10%3A09%3A19%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784560072479",
+      "sha256": "acf862b89d0893405ad62c2f83f1a623c5dc20ec422fc70bc69249d6cd821dd9",
+      "published": "2023-02-27",
+      "pages": 266,
+      "format": "単行本（ソフトカバー）",
+      "amazon": "https://www.amazon.co.jp/dp/4560072477"
     }
   ]
 }
