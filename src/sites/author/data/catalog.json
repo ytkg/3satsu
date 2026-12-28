@@ -2591,6 +2591,78 @@
           "reason": "調味料や道具の選び方、食べ物をおいしくする手順を短い文章で伝える。特定の献立を越えて、毎日食べることを大切にする生活の考え方を知る。"
         }
       ]
+    },
+    {
+      "id": "charlotte-zolotow",
+      "name": "シャーロット・ゾロトウ",
+      "reading": "しゃーろっとぞろとう",
+      "category": "絵本",
+      "intro": "幼い子どもの眼差しで家族や動物を見つめ、日常の小さな変化を言葉にする絵本作家。3人の画家による絵も異なり、子どもの成長、自然へのまなざし、親子の思いやりに触れられる。",
+      "picks": [
+        {
+          "isbn": "9784751529515",
+          "label": "最初の1冊",
+          "reason": "いつも姉を追いかけていた妹が少しずつ成長する。酒井駒子の絵とともに、姉妹の距離が変わる繊細な瞬間を味わえる。"
+        },
+        {
+          "isbn": "9784001112443",
+          "label": "声に出して",
+          "reason": "魚、馬、鳥など、それぞれの眠り方を静かに語りかける。自然をよく観察する視点と、眠る前に心地よく響く言葉を楽しむ。"
+        },
+        {
+          "isbn": "9784769205128",
+          "label": "親子を描く",
+          "reason": "子どもが大きくなったら母にしてあげたいことを想像する。大胆な空想に込められた親子の愛情や、自分で何かを成し遂げたい気持ちが伝わる。"
+        }
+      ]
+    },
+    {
+      "id": "hirose-katsuya",
+      "name": "広瀬克也",
+      "reading": "ひろせかつや",
+      "category": "絵本",
+      "intro": "細部を探す楽しみと、声に出したくなる音のリズムが魅力の絵本作家。妖怪の物語、恐竜の迫力、猫のしぐさという異なる題材を通して、絵の表情を読み取る。",
+      "picks": [
+        {
+          "isbn": "9784871105286",
+          "label": "最初の1冊",
+          "reason": "妖怪たちが銭湯で起きた事件を追う捕物絵本。町に描き込まれた小物や妖怪の姿を探しながら、物語を何度でも楽しめる。"
+        },
+        {
+          "isbn": "9784871103589",
+          "label": "スケールを楽しむ",
+          "reason": "現代に姿を現す大小73種の恐竜。迫力のある絵と擬音で楽しみながら、恐竜の姿を一頭ずつ観察できる。"
+        },
+        {
+          "isbn": "9784871104265",
+          "label": "違う一面",
+          "reason": "集まってきた猫たちが踊りだす。それぞれの身ぶりや表情、猫の言葉のようなリズムを追って、作家の身近な動物への親しみを感じたい。"
+        }
+      ]
+    },
+    {
+      "id": "fujihara-kazuhiro",
+      "name": "藤原和博",
+      "reading": "ふじはらかずひろ",
+      "category": "教養・評論",
+      "intro": "企業での経験を経て学校教育に携わった著者が、正解が一つでない時代の学び方と生き方を考える。若い世代の仕事、30代以降の選択、家庭の中での学びを読み比べる。",
+      "picks": [
+        {
+          "isbn": "9784480436900",
+          "label": "最初の1冊",
+          "reason": "仕事が変化する社会で情報を組み合わせ、小さな信頼を積み重ねるには何が必要か。これから社会に出る人に向けた、学び方を考える入口になる。"
+        },
+        {
+          "isbn": "9784480437365",
+          "label": "人生を組み立てる",
+          "reason": "仕事や組織の中で培った力を、これからの自分の居場所づくりにどう使うか。職場選びだけでなく長い人生を自分で組み立てる考え方を知る。"
+        },
+        {
+          "isbn": "9784480437846",
+          "label": "家庭での学び",
+          "reason": "自分の子どもと向き合うなかで、大人の常識や会社の論理を家庭に持ち込んでいないか問い直す。教育論だけでなく、父親自身の成長を記録した一冊。"
+        }
+      ]
     }
   ],
   "books": [
@@ -7777,6 +7849,150 @@
       "pages": 256,
       "format": "ちくま文庫",
       "amazon": "https://www.amazon.co.jp/dp/4480432558"
+    },
+    {
+      "isbn": "9784751529515",
+      "title": "ねえさんといもうと",
+      "author": "シャーロット・ゾロトウ 著・酒井駒子 絵・訳",
+      "publisher": "あすなろ書房",
+      "cover": "9784751529515.jpg",
+      "credit": "シャーロット・ゾロトウ 著・酒井駒子 絵・訳『ねえさんといもうと』（あすなろ書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751529515",
+      "coverSource": "https://cover.openbd.jp/9784751529515.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784751529515",
+      "sha256": "100c788e1cb7f63f5990481d52e09637509962310fa09b0f32f0b37d2bd639c5",
+      "published": "2019-04-08",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/475152951X"
+    },
+    {
+      "isbn": "9784001112443",
+      "title": "おやすみ　おやすみ",
+      "author": "シャーロット・ゾロトウ 文・ウラジーミル・ボブリ 絵・ふしみみさを 訳",
+      "publisher": "岩波書店",
+      "cover": "9784001112443.jpg",
+      "credit": "シャーロット・ゾロトウ 文・ウラジーミル・ボブリ 絵・ふしみみさを 訳『おやすみ　おやすみ』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001112443",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001112443_600.jpg?lastupdated=2015-08-20T11%3A47%3A18%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001112443",
+      "sha256": "1777315e4e2d0aa567e419af172b962b707668f83a643dbddefb82f7c2dd4efd",
+      "published": "2014-03-18",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4001112442"
+    },
+    {
+      "isbn": "9784769205128",
+      "title": "おかあさん、いいこと おしえてあげる",
+      "author": "シャーロット・ゾロトウ 文・ジュリー・モースタッド 絵・福本友美子 訳",
+      "publisher": "工学図書",
+      "cover": "9784769205128.jpg",
+      "credit": "シャーロット・ゾロトウ 文・ジュリー・モースタッド 絵・福本友美子 訳『おかあさん、いいこと おしえてあげる』（工学図書刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784769205128",
+      "coverSource": "https://cover.openbd.jp/9784769205128.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784769205128",
+      "sha256": "678f71a619e356099fcf9a7b9e6887736d7d2d3074303b5100e1fc78ce9b8ae7",
+      "published": "2025-03-11",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4769205120"
+    },
+    {
+      "isbn": "9784871105286",
+      "title": "妖怪横丁捕物帖",
+      "author": "広瀬克也 作",
+      "publisher": "絵本館",
+      "cover": "9784871105286.png",
+      "credit": "広瀬克也 作『妖怪横丁捕物帖』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/528/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2025/06/528.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "6cb9cdc29e1e1cda19ad41ed4f4ca621fd00fee8924a53eefdd92ecdc668675c",
+      "published": "2025-07-15",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871105288"
+    },
+    {
+      "isbn": "9784871103589",
+      "title": "きょうりゅうどーん",
+      "author": "広瀬克也 作",
+      "publisher": "絵本館",
+      "cover": "9784871103589.png",
+      "credit": "広瀬克也 作『きょうりゅうどーん』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/358/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2016/10/358.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "acd5b9df984870bd3f715c5c41fed2aa7fcb504985e71696bf49e6676eef80bc",
+      "published": "2016-10-31",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871103587"
+    },
+    {
+      "isbn": "9784871104265",
+      "title": "ねこ おどる",
+      "author": "広瀬克也 作",
+      "publisher": "絵本館",
+      "cover": "9784871104265.png",
+      "credit": "広瀬克也 作『ねこ おどる』（絵本館刊）",
+      "source": "https://ehonkan.co.jp/ehon/426/",
+      "coverSource": "https://ehonkan.co.jp/wp/wp-content/uploads/2019/08/426.png",
+      "rights": "https://ehonkan.co.jp/company/copyright/",
+      "sha256": "f28ba6fb0e3567e165eed5702ecb01ac82a171cc80118a64ce43371588722744",
+      "published": "2019-09-30",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4871104265"
+    },
+    {
+      "isbn": "9784480436900",
+      "title": "１０年後、君に仕事はあるのか？",
+      "author": "藤原和博 著・橘玲 特典エッセイ",
+      "publisher": "筑摩書房",
+      "cover": "9784480436900.jpg",
+      "credit": "藤原和博 著・橘玲 特典エッセイ『１０年後、君に仕事はあるのか？』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436900/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436900.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "5f08cb5b9a6c2fc53771d15e522d8ecf8476848a5b9ef546faa89c1ec2b2afc0",
+      "published": "2020-09-10",
+      "pages": 304,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480436901"
+    },
+    {
+      "isbn": "9784480437365",
+      "title": "３５歳の教科書 ——今から始める戦略的人生計画",
+      "author": "藤原和博 著・古市憲寿 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480437365.jpg",
+      "credit": "藤原和博 著・古市憲寿 解説『３５歳の教科書 ——今から始める戦略的人生計画』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437365/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437365.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "7d67032c52309400c9318b3d7a997b55140879f76b758e4c0fd24c884f7cf755",
+      "published": "2021-03-10",
+      "pages": 224,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437363"
+    },
+    {
+      "isbn": "9784480437846",
+      "title": "父親になるということ",
+      "author": "藤原和博 著・宮台真司 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480437846.jpg",
+      "credit": "藤原和博 著・宮台真司 解説『父親になるということ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437846/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437846.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6cf57eefae8e2a5132867756fc320b449c9b016e4c083eae009ced8a1d1c2f34",
+      "published": "2021-12-09",
+      "pages": 304,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437843"
     }
   ]
 }
