@@ -2951,6 +2951,102 @@
           "reason": "お米を炊いて塩おにぎりを握るまでを、写真を追いながら一緒に楽しめる絵本。料理を難しい技術として教えるのではなく、だれもが身近な手仕事としてごはんを作れることを伝える。"
         }
       ]
+    },
+    {
+      "id": "tamura-setsuko",
+      "name": "田村セツコ",
+      "reading": "たむらせつこ",
+      "category": "漫画・エッセイ",
+      "intro": "少女漫画やイラスト、エッセイで長く独自の世界を描いてきた作家。年齢や暮らし方にとらわれず、身の回りに小さな楽しみを見つける視点が魅力。",
+      "picks": [
+        {
+          "isbn": "9784480440136",
+          "label": "漫画から出会う",
+          "reason": "おちゃめで夢見がちなリブちゃんの四コマ漫画を集めた文庫。長年親しまれたイラストだけでなく、意外な発想で日常を笑いに変える漫画家としての田村セツコに出会える。"
+        },
+        {
+          "isbn": "9784877233396",
+          "label": "猫との日々",
+          "reason": "黒猫のにゃん太との暮らしや、かつて一緒に過ごした猫たちのことを綴る。動物と暮らす大変さも含めて、何でもない一日をいとおしむ著者の眼差しが伝わる。"
+        },
+        {
+          "isbn": "9784877233600",
+          "label": "歳を重ねる楽しみ",
+          "reason": "服を楽しむ工夫から日記の書き方、ひとりで過ごす時間まで。流行や他人の評価を基準にするのではなく、自分の好きなものとともに歳を重ねるための軽やかなヒントが詰まっている。"
+        }
+      ]
+    },
+    {
+      "id": "nakajima-kyoko",
+      "name": "中島京子",
+      "reading": "なかじまきょうこ",
+      "category": "小説",
+      "intro": "家族や社会を取り巻く習慣、歴史の影にひそむ記憶を、意外性のある物語に仕立てる小説家。文学の遊び心と、何気ない生活を見つめる観察眼を併せ持つ。",
+      "picks": [
+        {
+          "isbn": "9784101022314",
+          "label": "最初の1冊",
+          "reason": "人づきあいが苦手だった少女が喫茶店の片隅から聞いた、大人たちの奇妙な話。語りの真実と作り話が溶け合う世界を通じ、日常が物語になる中島作品の楽しさを味わえる。"
+        },
+        {
+          "isbn": "9784480427717",
+          "label": "家族と社会を読む",
+          "reason": "成人式、縁結び、社葬、故郷の盆といった行事の裏で、思いがけない人間模様が浮かぶ四つの物語。形式の中から人それぞれの事情を掘り出す作家の観察眼を感じられる。"
+        },
+        {
+          "isbn": "9784480435866",
+          "label": "文学の遊び心",
+          "reason": "古今東西の名作を手がかりに、新たな物語へと作り替えた短篇集。元の作品を知っていれば別の読み方が生まれ、知らなくても短篇として楽しめる。作家の文学的な遊び心に触れる一冊。"
+        }
+      ]
+    },
+    {
+      "id": "doi-yoshiharu",
+      "name": "土井善晴",
+      "reading": "どいよしはる",
+      "category": "料理・エッセイ",
+      "intro": "日本とフランスの料理を学び、家庭料理の意味を伝え続ける料理研究家。食卓を立派に整えることより、作る人や食べる人が無理なく暮らすことを大切にする。",
+      "picks": [
+        {
+          "isbn": "9784101033815",
+          "label": "家庭料理の入口",
+          "reason": "ご飯と汁物を中心にした食事を軸として、家庭料理を毎日続けるための考え方を伝える。献立を完璧にしなければという重荷を下ろして、台所に立つ意味を考え直す入口になる。"
+        },
+        {
+          "isbn": "9784106109508",
+          "label": "料理人の歩み",
+          "reason": "父の料理学校から欧州と日本での修業、家庭料理の研究へ。プロの料理と家庭で作る食事の違いを、自身の経験をたどりながら考え抜いた道筋が読める。"
+        },
+        {
+          "isbn": "9784909394941",
+          "label": "食卓から世界を見る",
+          "reason": "雑誌『ちゃぶ台』の連載をまとめた随筆集。レシピの通りに仕上げることに閉じず、素材や偶然、自然に向き合う家庭料理のあり方を考える。料理人としての思想がより深く伝わる。"
+        }
+      ]
+    },
+    {
+      "id": "ohara-henri",
+      "name": "大原扁理",
+      "reading": "おおはらへんり",
+      "category": "暮らし・エッセイ",
+      "intro": "少ない収入で働く日数を抑える暮らしを実践し、エッセイに綴る作家。誰もが同じ豊かさを求めなくてもいいという視点を、自分の生活の試行錯誤から伝えている。",
+      "picks": [
+        {
+          "isbn": "9784480436078",
+          "label": "最初の1冊",
+          "reason": "収入や仕事の量を減らしながら、読書や散歩、家事を自分のペースで続ける著者の記録。常識的な成功の尺度と、実感としての満足は別のものだと考える入口になる。"
+        },
+        {
+          "isbn": "9784902800678",
+          "label": "暮らしの実験を読む",
+          "reason": "日本で築いた隠居生活を離れ、言葉も勝手も違う台湾で新たな居場所を作っていく。生活の仕組みを一から考え直す過程を通じて、著者の柔らかな適応力や他者との関わり方を知る。"
+        },
+        {
+          "isbn": "9784910053264",
+          "label": "古典を自分の言葉で",
+          "reason": "鴨長明の『方丈記』を現代語に訳し、自身の暮らしを重ねて考える読み解きの本。古典の無常観が現代の暮らしにどう響くか、実践と読書を結びつけた著者らしい視点を味わえる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -8857,6 +8953,198 @@
       "pages": 24,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4893096672"
+    },
+    {
+      "isbn": "9784480440136",
+      "title": "となりのリブちゃん",
+      "author": "田村セツコ 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480440136.jpg",
+      "credit": "田村セツコ 著『となりのリブちゃん』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440136/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440136.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "fd4d8daf62ca8eb3343919ca27db159088fbf3ce05ee1a14bf5148e5b5fb7a8c",
+      "published": "2025-04-10",
+      "pages": 192,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480440135"
+    },
+    {
+      "isbn": "9784877233396",
+      "title": "おばあさんと猫 ─87歳で、猫と楽しく暮らす47の方法",
+      "author": "田村セツコ 著",
+      "publisher": "興陽館",
+      "cover": "9784877233396.jpg",
+      "credit": "田村セツコ 著『おばあさんと猫 ─87歳で、猫と楽しく暮らす47の方法』（興陽館刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784877233396",
+      "coverSource": "https://cover.openbd.jp/9784877233396.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784877233396",
+      "sha256": "0cbf8b3085022da54398b61928944676a4e13a878e99ecc4645456b3d1472d26",
+      "published": "2025-05-13",
+      "pages": 183,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4877233393"
+    },
+    {
+      "isbn": "9784877233600",
+      "title": "おしゃれなおばあさんになる本",
+      "author": "田村セツコ 著",
+      "publisher": "興陽館",
+      "cover": "9784877233600.jpg",
+      "credit": "田村セツコ 著『おしゃれなおばあさんになる本』（興陽館刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784877233600",
+      "coverSource": "https://cover.openbd.jp/9784877233600.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784877233600",
+      "sha256": "1ab9ca22caed48525a27c84dfc78943bbd5cea3d51848e9354ba0538c6a3cdd4",
+      "published": "2026-12-14",
+      "pages": 208,
+      "format": "ミラクル新書",
+      "amazon": "https://www.amazon.co.jp/dp/4877233601"
+    },
+    {
+      "isbn": "9784101022314",
+      "title": "樽とタタン",
+      "author": "中島京子 著",
+      "publisher": "新潮社",
+      "cover": "9784101022314.jpg",
+      "credit": "中島京子 著『樽とタタン』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/102231/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/102231/102231_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e1e88da82d0f1c3caa4a79f3b87e38f86a6e16623fb24892abc33659205b7864",
+      "published": "2020-08-28",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101022313"
+    },
+    {
+      "isbn": "9784480427717",
+      "title": "冠・婚・葬・祭",
+      "author": "中島京子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480427717.jpg",
+      "credit": "中島京子 著『冠・婚・葬・祭』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480427717/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427717.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "042429cbc2c508c095dc9c2fe37686cbc70e301da06723dbe2493058e7fb5e46",
+      "published": "2010-09-08",
+      "pages": 256,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480427716"
+    },
+    {
+      "isbn": "9784480435866",
+      "title": "パスティス 大人のアリスと三月兎のお茶会",
+      "author": "中島京子 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480435866.jpg",
+      "credit": "中島京子 著『パスティス 大人のアリスと三月兎のお茶会』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480435866/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435866.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "ccae58ca14048426d48d5711aab11756e068aefbd87dc3f1347a5d84799b0f33",
+      "published": "2019-04-09",
+      "pages": 240,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480435867"
+    },
+    {
+      "isbn": "9784101033815",
+      "title": "一汁一菜でよいという提案",
+      "author": "土井善晴 著",
+      "publisher": "新潮社",
+      "cover": "9784101033815.jpg",
+      "credit": "土井善晴 著『一汁一菜でよいという提案』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/103381/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103381/103381_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8870a333f2c2d976a5dc9da7a4fa00be30277cf2941823a448e059dd4ce3778a",
+      "published": "2021-10-28",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101033811"
+    },
+    {
+      "isbn": "9784106109508",
+      "title": "一汁一菜でよいと至るまで",
+      "author": "土井善晴 著",
+      "publisher": "新潮社",
+      "cover": "9784106109508.jpg",
+      "credit": "土井善晴 著『一汁一菜でよいと至るまで』（新潮新書刊）",
+      "source": "https://www.shinchosha.co.jp/book/610950/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/610950/610950_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "645bb53e31762055ded2e2bd35f274f0c5a7fc802a3f1aa233c526ae4bf575a2",
+      "published": "2022-05-18",
+      "pages": 240,
+      "format": "新潮新書",
+      "amazon": "https://www.amazon.co.jp/dp/4106109506"
+    },
+    {
+      "isbn": "9784909394941",
+      "title": "味つけはせんでええんです",
+      "author": "土井善晴 著",
+      "publisher": "ミシマ社",
+      "cover": "9784909394941.jpg",
+      "credit": "土井善晴 著『味つけはせんでええんです』（ミシマ社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909394941",
+      "coverSource": "https://cover.openbd.jp/9784909394941.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909394941",
+      "sha256": "91d671cf08ce67afb5eee5fe5e83cd619b617c96311c7d208c830edbdaff3486",
+      "published": "2023-10-20",
+      "pages": 208,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/490939494X"
+    },
+    {
+      "isbn": "9784480436078",
+      "title": "年収90万円でハッピーライフ",
+      "author": "大原扁理 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480436078.jpg",
+      "credit": "大原扁理 著『年収90万円でハッピーライフ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480436078/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480436078.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "85f92314e220dcd2236da20848bf0dc93f2dd6ce8dad60614ecf7ac489cb75e5",
+      "published": "2019-07-09",
+      "pages": 256,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480436073"
+    },
+    {
+      "isbn": "9784902800678",
+      "title": "いま、台湾で隠居してます",
+      "author": "大原扁理 著",
+      "publisher": "Ｋ＆Ｂパブリッシャーズ",
+      "cover": "9784902800678.jpg",
+      "credit": "大原扁理 著『いま、台湾で隠居してます』（Ｋ＆Ｂパブリッシャーズ刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784902800678",
+      "coverSource": "https://cover.openbd.jp/9784902800678.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784902800678",
+      "sha256": "b5ecd08a0a22b1b93940dabb1eed048aa4976e509df6271f34802efcb1b71cb2",
+      "published": "2020-12-13",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4902800675"
+    },
+    {
+      "isbn": "9784910053264",
+      "title": "フツーに方丈記",
+      "author": "大原扁理 著・訳（鴨長明 原著）",
+      "publisher": "百万年書房",
+      "cover": "9784910053264.jpg",
+      "credit": "大原扁理 著・訳（鴨長明 原著）『フツーに方丈記』（百万年書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910053264",
+      "coverSource": "https://cover.openbd.jp/9784910053264.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784910053264",
+      "sha256": "abb1b2a33d0d458e5b4bc85183e4eb82e380cb54efa0992dfcfd7bc5a781ceca",
+      "published": "2022-02-15",
+      "pages": 248,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4910053263"
     }
   ]
 }
