@@ -2783,6 +2783,78 @@
           "reason": "奇怪なものに出会った江戸の人々の姿を、短い怪異譚として描く漫画集。恐怖だけではなく、怪しさの中にある滑稽さや人情にも目を向ける著者の作風が楽しめる。"
         }
       ]
+    },
+    {
+      "id": "hermann-hesse",
+      "name": "ヘルマン・ヘッセ",
+      "reading": "へるまんへっせ",
+      "category": "海外文学",
+      "intro": "ドイツに生まれ、後にスイスで活動した小説家・詩人。周囲と自分のあいだで揺れ動く心を描き、自分自身を知ることの意味を問い続けた。",
+      "picks": [
+        {
+          "isbn": "9784003243527",
+          "label": "最初の1冊",
+          "reason": "神学校に進んだ少年ハンスが、厳しい規則と周囲の期待のあいだで追い詰められていく。社会の求める優等生像と自分の心のずれを、身近な青春の物語から考えられる。"
+        },
+        {
+          "isbn": "9784003243558",
+          "label": "自分自身を探す",
+          "reason": "少年シンクレールが謎めいた友人デミアンと出会い、それまで信じていた善悪の区別に疑問を抱く。外から与えられた価値観にとらわれない生き方を探る、心理的な成長物語。"
+        },
+        {
+          "isbn": "9784102001110",
+          "label": "思想小説を読む",
+          "reason": "求道者のシッダールタが修行や世俗の生活を通して、自分なりの道を探し続ける。教えを受け入れるだけでは得られない、生きることへの理解を物語のかたちで味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "fyodor-dostoevsky",
+      "name": "フョードル・ドストエフスキー",
+      "reading": "ふょーどるどすとえふすきー",
+      "category": "海外文学",
+      "intro": "19世紀ロシアの小説家。矛盾を抱えた人間の意識や、社会の中でぶつかり合う欲望を、切迫した言葉とドラマで描いた。",
+      "picks": [
+        {
+          "isbn": "9784003261323",
+          "label": "初期の幻想小説",
+          "reason": "出世を望みながらも人付き合いに苦労する小役人の前に、自分と瓜二つの人物が現れる。自尊心と他者からの評価の葛藤を、不穏で滑稽な幻想を通して描く初期作品。"
+        },
+        {
+          "isbn": "9784102010099",
+          "label": "内面の声を読む",
+          "reason": "世間から距離を置いた元小官吏が、理性に従って生きることへの反発や自分自身の矛盾を語る。独白のなかに、後の大作にもつながる人間心理への鋭い問いが現れる。"
+        },
+        {
+          "isbn": "9784102010075",
+          "label": "人間関係を読む",
+          "reason": "深夜の訪問をきっかけに、かつて同じ女性と関わった二人の男が再び向き合う。遠慮や屈辱、対抗心が交錯する会話の不穏さから、関係の中で変わる人の心理を味わえる。"
+        }
+      ]
+    },
+    {
+      "id": "tsurumi-shunsuke",
+      "name": "鶴見俊輔",
+      "reading": "つるみしゅんすけ",
+      "category": "哲学・思想",
+      "intro": "戦後日本の思想家・哲学者。専門家だけに閉じない思想を求め、教育や日々の暮らし、人との出会いを通して考えることを実践した。",
+      "picks": [
+        {
+          "isbn": "9784006031992",
+          "label": "身近な問題から",
+          "reason": "自らの少年時代の経験も手がかりに、学校の枠の外まで教育の意味を広げて考える。教える側、学ぶ側が共に生活の中で学び合うことを重視する著者の思想への入口。"
+        },
+        {
+          "isbn": "9784865780505",
+          "label": "人へのまなざし",
+          "reason": "姉の鶴見和子や、石牟礼道子、小田実など、生涯に関わった人々をめぐる文章を集めた一冊。親しい人や先人の生き方を通して自分の考えを深める、著者ならではの人物論に触れられる。"
+        },
+        {
+          "isbn": "9784480437921",
+          "label": "生涯と思想をたどる",
+          "reason": "若い頃の留学と帰国、戦争の経験、戦後の思想誌編集や市民運動などを対話形式で振り返る。哲学を文章だけのものとせず、どのように日々の選択につなげてきたのかを知る自伝的な一冊。"
+        }
+      ]
     }
   ],
   "books": [
@@ -8353,6 +8425,150 @@
       "pages": 672,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101149135"
+    },
+    {
+      "isbn": "9784003243527",
+      "title": "車輪の下",
+      "author": "ヘルマン・ヘッセ 著・実吉捷郎 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003243527.jpg",
+      "credit": "ヘルマン・ヘッセ 著・実吉捷郎 訳『車輪の下』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003243527",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003243527_600.jpg?lastupdated=2026-11-26T11%3A12%3A34%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003243527",
+      "sha256": "0f9909b5fa00a17b362a75a2dd55b1cb61ce060ed0cfe20298bd3d96e2b3975e",
+      "published": "1958-01-07",
+      "pages": 234,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003243528"
+    },
+    {
+      "isbn": "9784003243558",
+      "title": "デミアン",
+      "author": "ヘルマン・ヘッセ 著・実吉捷郎 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003243558.jpg",
+      "credit": "ヘルマン・ヘッセ 著・実吉捷郎 訳『デミアン』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003243558",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003243558_600.jpg?lastupdated=2026-04-11T11%3A12%3A05%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003243558",
+      "sha256": "959146eed5637a22d4f46b46172544aef19f3f5f91bb873020d39443fffe998c",
+      "published": "1959-04-05",
+      "pages": 228,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003243552"
+    },
+    {
+      "isbn": "9784102001110",
+      "title": "シッダールタ",
+      "author": "ヘルマン・ヘッセ 著・高橋健二 訳",
+      "publisher": "新潮社",
+      "cover": "9784102001110.jpg",
+      "credit": "ヘルマン・ヘッセ 著・高橋健二 訳『シッダールタ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/200111/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/200111/200111_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1afc1f04c2bcca697d859c89e1f3c501ba46011b4d0ecb9394069be32606c7b5",
+      "published": "1959-05-04",
+      "pages": 208,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4102001115"
+    },
+    {
+      "isbn": "9784003261323",
+      "title": "二重人格",
+      "author": "フョードル・ドストエフスキー 著・小沼文彦 訳",
+      "publisher": "岩波書店",
+      "cover": "9784003261323.jpg",
+      "credit": "フョードル・ドストエフスキー 著・小沼文彦 訳『二重人格』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003261323",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784003261323_600.jpg?lastupdated=2026-02-03T11%3A22%3A56%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003261323",
+      "sha256": "ebae2652ace20f4b8d18ba54684166055da5bde8c34621837124cc2b97213549",
+      "published": "1981-08-17",
+      "pages": 328,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003261321"
+    },
+    {
+      "isbn": "9784102010099",
+      "title": "地下室の手記",
+      "author": "フョードル・ドストエフスキー 著・江川卓 訳",
+      "publisher": "新潮社",
+      "cover": "9784102010099.jpg",
+      "credit": "フョードル・ドストエフスキー 著・江川卓 訳『地下室の手記』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/201009/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/201009/201009_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "cece09ffac01d747f36fc1782db8004459ae1fde67fe45574225e8a3250113ad",
+      "published": "1970-01-01",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4102010092"
+    },
+    {
+      "isbn": "9784102010075",
+      "title": "永遠の夫",
+      "author": "フョードル・ドストエフスキー 著・千種堅 訳",
+      "publisher": "新潮社",
+      "cover": "9784102010075.jpg",
+      "credit": "フョードル・ドストエフスキー 著・千種堅 訳『永遠の夫』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/201007/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/201007/201007_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e61ee2798d57e1be568b2b5974d89ef4c00dd3cd60d6c2878a155b63be4602b4",
+      "published": "1979-07-03",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4102010076"
+    },
+    {
+      "isbn": "9784006031992",
+      "title": "教育再定義への試み",
+      "author": "鶴見俊輔 著",
+      "publisher": "岩波書店",
+      "cover": "9784006031992.jpg",
+      "credit": "鶴見俊輔 著『教育再定義への試み』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006031992",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006031992_600.jpg?lastupdated=2024-06-07T16%3A09%3A19%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006031992",
+      "sha256": "38886b2939b3c5eb6c1f8ae861a9f5f08ef01fdec984f9b6b799b7d1b7a4770d",
+      "published": "2010-03-16",
+      "pages": 200,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006031998"
+    },
+    {
+      "isbn": "9784865780505",
+      "title": "まなざし",
+      "author": "鶴見俊輔 著",
+      "publisher": "藤原書店",
+      "cover": "9784865780505.jpg",
+      "credit": "鶴見俊輔 著『まなざし』（藤原書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865780505",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784865780505_600.jpg?lastupdated=2015-11-25T10%3A02%3A25%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784865780505",
+      "sha256": "269d3a6ef624c7af0cc544acee78e7265bbdf1c43c730a3294c37608c8521703",
+      "published": "2015-11-24",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865780505"
+    },
+    {
+      "isbn": "9784480437921",
+      "title": "期待と回想",
+      "author": "鶴見俊輔 著・黒川創 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480437921.jpg",
+      "credit": "鶴見俊輔 著・黒川創 解説『期待と回想』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437921/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437921.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "4ac1548d0f87a08c05d4fa66201f0847dae40648e84d7c283ea5ea0b631e84e3",
+      "published": "2022-02-09",
+      "pages": 672,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437924"
     }
   ]
 }
