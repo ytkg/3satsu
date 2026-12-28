@@ -239,6 +239,150 @@
       "pages": 304,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/410107271X"
+    },
+    {
+      "isbn": "9784101123158",
+      "title": "沈黙",
+      "author": "遠藤周作",
+      "publisher": "新潮社",
+      "cover": "9784101123158.jpg",
+      "credit": "遠藤周作『沈黙』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112315/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112315/112315_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8faaf45afd77df28e063b638645a5812cf84f7d475f214ca9e796e2ab7f6a4ed",
+      "published": "1981-10-19",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101123152"
+    },
+    {
+      "isbn": "9784103520245",
+      "title": "長崎出島かれいどすこうぷ",
+      "author": "永井紗耶子",
+      "publisher": "新潮社",
+      "cover": "9784103520245.jpg",
+      "credit": "永井紗耶子『長崎出島かれいどすこうぷ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/352024/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/352024/352024_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "546c52aaf75bead3373f44b057f23883a7a3efcdc1c63bdd477a07a05633a516",
+      "published": "2026-09-30",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103520248"
+    },
+    {
+      "isbn": "9784480434340",
+      "title": "文明開化　灯台一直線！",
+      "author": "土橋章宏 著・不動まゆう 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480434340.jpg",
+      "credit": "土橋章宏 著・不動まゆう 解説『文明開化　灯台一直線！』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480434340/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434340.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "e64302266a7ed72874656c7b2aef32c68c84ec5a149528b6a03d17efe9da0120",
+      "published": "2017-03-08",
+      "pages": 288,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480434348"
+    },
+    {
+      "isbn": "9784101250267",
+      "title": "ゴールデンスランバー",
+      "author": "伊坂幸太郎 著・木村俊介 解説",
+      "publisher": "新潮社",
+      "cover": "9784101250267.jpg",
+      "credit": "伊坂幸太郎 著・木村俊介 解説『ゴールデンスランバー』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/125026/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125026/125026_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "761d3c7bbc0da9a043479f6736b2bb3f32c2b82dc0e0b6316a0cca71b4434dcc",
+      "published": "2010-11-29",
+      "pages": 704,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410125026X"
+    },
+    {
+      "isbn": "9784101059617",
+      "title": "荒地の家族",
+      "author": "佐藤厚志",
+      "publisher": "新潮社",
+      "cover": "9784101059617.jpg",
+      "credit": "佐藤厚志『荒地の家族』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105961/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105961/105961_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7faaa44c55455e0650eb6a63e72242fbb9fd223609b9cd26c86590aae98116ac",
+      "published": "2025-05-28",
+      "pages": 176,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101059616"
+    },
+    {
+      "isbn": "9784846025304",
+      "title": "とびきりの笑顔は永遠の復讐　最凶の女刑事・友永花紀Ⅱ",
+      "author": "高清水涼",
+      "publisher": "論創社",
+      "cover": "9784846025304.jpg",
+      "credit": "高清水涼『とびきりの笑顔は永遠の復讐　最凶の女刑事・友永花紀Ⅱ』（論創社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784846025304",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784846025304_0.jpg?lastupdated=2025-10-27T11%3A24%3A20%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784846025304",
+      "sha256": "f007d4979353763d2dbe827275331f055bc65467ac3dc9d8bfc38dbfc63504bb",
+      "published": "2025-11-03",
+      "pages": 308,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4846025306"
+    },
+    {
+      "isbn": "9784101144412",
+      "title": "秘花",
+      "author": "瀬戸内寂聴",
+      "publisher": "新潮社",
+      "cover": "9784101144412.jpg",
+      "credit": "瀬戸内寂聴『秘花』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/114441/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/114441/114441_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c2ec6d72bdcc1e7dede31e6a183d69b3b1c6e90dd8c5776c97800ee7a173a03f",
+      "published": "2009-12-24",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101144419"
+    },
+    {
+      "isbn": "9784101002446",
+      "title": "雪国",
+      "author": "川端康成",
+      "publisher": "新潮社",
+      "cover": "9784101002446.jpg",
+      "credit": "川端康成『雪国』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100244/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100244/100244_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "83ebe3308fe6c8de3c8bd4ce54c73ec0a403d434d53b7e0df3c2cb60fc29116a",
+      "published": "2022-05-27",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101002444"
+    },
+    {
+      "isbn": "9784879844705",
+      "title": "ニコの海",
+      "author": "福嶋伸洋",
+      "publisher": "松籟社",
+      "cover": "9784879844705.jpg",
+      "credit": "福嶋伸洋『ニコの海』（松籟社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784879844705",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784879844705_0.jpg?lastupdated=2025-11-19T13%3A50%3A25%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784879844705",
+      "sha256": "d8586e4bdb527e3bdf9f1a936bf8d97b90c89a92d2fffb70ab2f6a1fdfb97956",
+      "published": "2025-11-18",
+      "pages": 136,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4879844705"
     }
   ],
   "cities": [
@@ -433,6 +577,102 @@
           "reason": "岸和田に暮らす小畑とし子が、困っている人の心に遠慮なく入り込む連作小説。だんじり祭や道頓堀も登場し、土地への親しみと、知らない人にも声をかける距離感を味わえる。",
           "settingEvidence": "新潮社公式紹介で主人公が岸和田在住、目次に岸和田・道頓堀・だんじり祭を明記。",
           "settingSource": "https://www.shinchosha.co.jp/book/107271/"
+        }
+      ]
+    },
+    {
+      "id": "nagasaki",
+      "name": "長崎県",
+      "prefecture": "長崎県",
+      "scope": "都道府県",
+      "subregion": "長崎県全域",
+      "intro": "外海の信仰、出島の異文化交流、伊王島の灯台建設。海の向こうとの関わりが人々の生き方を変えてきた長崎を、江戸から明治へとたどる三つの物語。",
+      "aliases": ["ながさき", "長崎", "長崎市", "外海", "黒崎", "島原", "出島", "伊王島"],
+      "picks": [
+        {
+          "isbn": "9784101123158",
+          "label": "江戸・外海",
+          "reason": "キリシタン禁制の時代、長崎へ潜入したポルトガル人司祭が信徒の苦難を目の当たりにする。外海の集落に残る信仰の歴史を、人は何を支えに生きるのかという問いとともに感じられる。",
+          "settingEvidence": "長崎市遠藤周作文学館が長崎市外海地区を小説『沈黙』の舞台と明記。",
+          "settingSource": "https://www.city.nagasaki.lg.jp/site/endou/"
+        },
+        {
+          "isbn": "9784103520245",
+          "label": "江戸・出島",
+          "reason": "オランダ語を操る内通詞となった光太が、出島で亡くなった母の秘密に迫る。幕府が管理する小さな島で異なる言葉や立場の人々が交わる姿から、江戸の長崎ならではの暮らしを想像できる。",
+          "settingEvidence": "新潮社公式紹介が内通詞の主人公と出島で亡くなった母をめぐる時代小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/352024/"
+        },
+        {
+          "isbn": "9784480434340",
+          "label": "明治・伊王島",
+          "reason": "外国人技師と通訳、発明家が伊王島で灯台を造るために協力する。明治の海辺で言葉や技術の違いを乗り越える人々を通じ、長崎の海路を照らす近代灯台の成り立ちに親しめる。",
+          "settingEvidence": "筑摩書房公式紹介が明治2年の長崎伊王島での近代灯台建設を描く歴史小説と明記。",
+          "settingSource": "https://www.chikumashobo.co.jp/product/9784480434340/"
+        }
+      ]
+    },
+    {
+      "id": "miyagi",
+      "name": "宮城県",
+      "prefecture": "宮城県",
+      "scope": "都道府県",
+      "subregion": "宮城県全域",
+      "intro": "仙台を駆ける人々と、海辺の亘理で生活を続ける人。都市の緊張と日常の傷を、逃走劇、純文学、警察小説という異なる角度から読む。",
+      "aliases": ["みやぎ", "宮城", "仙台", "仙台市", "杜の都", "亘理", "亘理町", "阿武隈川"],
+      "picks": [
+        {
+          "isbn": "9784101250267",
+          "label": "仙台・逃走劇",
+          "reason": "仙台の街で事件の濡れ衣を着せられた青柳雅春は、かつての友人や出会った人々とのつながりを頼りに逃げる。都市をただ移動するのではなく、街角に残る記憶や人との信頼が生き抜く力になる物語。",
+          "settingEvidence": "同作品の新潮社単行本公式紹介が事件の起点を仙台の凱旋パレードと明記。文庫は同作品。",
+          "settingSource": "https://www.shinchosha.co.jp/book/459603/"
+        },
+        {
+          "isbn": "9784101059617",
+          "label": "亘理町・海辺の生活",
+          "reason": "災厄のあとも亘理町にとどまり、植木職人を続ける坂井祐治。変わった海岸の風景に重なる家族や友人との記憶を通じ、復興の言葉だけでは語り切れない生活の時間を見つめる。",
+          "settingEvidence": "新潮社公式受賞紹介が津波の被害を受けた宮城県亘理町で生きる男性の物語と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/news/article/2996/"
+        },
+        {
+          "isbn": "9784846025304",
+          "label": "仙台・県警",
+          "reason": "宮城県警の刑事・友永が仙台の山中で見つかった遺体を端緒に、長く隠されていた事件を追う。都市と自然が隣り合う仙台を背景に、地元の警察官の視点で街の見えにくい面に迫るシリーズ第二作。",
+          "settingEvidence": "論創社提供の版元ドットコム紹介が宮城県警捜査一課の主人公、仙台の山中での遺体発見、仙台を走る捜査を明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784846025304"
+        }
+      ]
+    },
+    {
+      "id": "niigata",
+      "name": "新潟県",
+      "prefecture": "新潟県",
+      "scope": "都道府県",
+      "subregion": "新潟県全域",
+      "intro": "佐渡に流された芸能者の晩年、湯沢の温泉街に交わる心、長岡の高校時代。海から雪深い山へ、新潟の異なる土地と歳月を味わう3冊。",
+      "aliases": ["にいがた", "新潟", "佐渡", "佐渡島", "湯沢", "越後湯沢", "長岡", "越後"],
+      "picks": [
+        {
+          "isbn": "9784101144412",
+          "label": "佐渡・世阿弥の晩年",
+          "reason": "老境で佐渡へ流された能の大成者・世阿弥が、自らの芸と人生に向き合う。都を離れた逆境のなかでなお生き、表現し続ける人を描く本で、佐渡の配流の歴史に思いを巡らせられる。",
+          "settingEvidence": "新潮社公式掲載の著者対談が、作品後半を佐渡に着いた世阿弥の晩年として描くと明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/114441/"
+        },
+        {
+          "isbn": "9784101002446",
+          "label": "越後湯沢・温泉街",
+          "reason": "山あいの温泉街を訪れる島村と駒子、葉子の心の距離を、季節が移る風景のなかに描く。湯沢の雪や光、温泉街の暮らしを、旅人と土地に根を下ろす人の異なる目線から感じたいときに。",
+          "settingEvidence": "湯沢町歴史民俗資料館「雪国館」が湯沢を小説『雪国』の舞台と明記。",
+          "settingSource": "https://www.e-yuzawa.gr.jp/yukigunikan/info/"
+        },
+        {
+          "isbn": "9784879844705",
+          "label": "長岡・高校時代",
+          "reason": "表題作では、長岡で過ごした高校時代が90年代の音楽や故郷の波音とともによみがえる。過ぎた時間と現在の距離を感じながら、青春の思い出のなかで育つ新潟の風景を読む小説集。",
+          "settingEvidence": "松籟社提供の版元ドットコム紹介が表題作を新潟・長岡での高校時代を振り返る小説と明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784879844705"
         }
       ]
     }
