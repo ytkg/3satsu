@@ -52,21 +52,22 @@ export function SiteStatsCard({ stats }: { stats: SiteStats }) {
         {stats.progress.map((progress) => (
           <ProgressBar key={progress.label} progress={progress} />
         ))}
-        {stats.site === "nayami" && (
-          <div>
-            <div className="dashboard-progress-label">
-              <span>書籍のユニーク率</span>
-              <strong className="tabular-nums">{uniqueRate.toFixed(1)}%</strong>
-            </div>
-            <div aria-hidden="true" className="dashboard-bar dashboard-goal-bar">
-              <span style={{ width: uniqueRate + "%" }} />
-            </div>
-            <p className="editorial-meta mt-1">
-              {stats.books.toLocaleString("ja-JP")} ISBN ÷ {stats.slots.toLocaleString("ja-JP")}{" "}
-              選書枠・目標 50%
-            </p>
+        <div>
+          <div className="dashboard-progress-label">
+            <span>書籍のユニーク率</span>
+            <strong className="tabular-nums">{uniqueRate.toFixed(1)}%</strong>
           </div>
-        )}
+          <div
+            aria-hidden="true"
+            className={"dashboard-bar" + (stats.site === "nayami" ? " dashboard-goal-bar" : "")}
+          >
+            <span style={{ width: uniqueRate + "%" }} />
+          </div>
+          <p className="editorial-meta mt-1">
+            {stats.books.toLocaleString("ja-JP")} ISBN ÷ {stats.slots.toLocaleString("ja-JP")}{" "}
+            選書枠{stats.site === "nayami" && "・目標 50%"}
+          </p>
+        </div>
       </div>
       <details className="dashboard-details">
         <summary>出版社の内訳（{stats.publishers.length}社）</summary>
