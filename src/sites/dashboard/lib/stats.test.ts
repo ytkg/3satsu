@@ -67,7 +67,10 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
   ]);
   expect(dashboard.sites.map((site) => site.progress)).toEqual([
     [{ label: "選書の見直し", count: 1, total: 1, unit: "問" }],
-    [{ label: "選書の見直し", count: 1, total: 1, unit: "テーマ" }],
+    [
+      { label: "選書の見直し", count: 1, total: 1, unit: "テーマ" },
+      { label: "テーマ追加", count: 1, total: 500, unit: "テーマ" },
+    ],
     [
       { label: "選書の見直し", count: 0, total: 1, unit: "セット" },
       { label: "テーマ追加", count: 1, total: 1000, unit: "テーマ" },

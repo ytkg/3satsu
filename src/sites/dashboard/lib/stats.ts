@@ -70,12 +70,12 @@ export function buildDashboard(
         unit: data.site === "nayami" ? "セット" : data.site === "toi" ? "問" : "テーマ",
       });
     }
-    if (data.site === "nayami" || data.site === "author") {
+    if (data.site !== "toi") {
       progress.push({
-        label: data.site === "nayami" ? "テーマ追加" : "作家追加",
+        label: data.site === "author" ? "作家追加" : "テーマ追加",
         count: data.themes.length,
         total: data.site === "nayami" ? 1000 : 500,
-        unit: data.site === "nayami" ? "テーマ" : "人",
+        unit: data.site === "author" ? "人" : "テーマ",
       });
     }
     return {

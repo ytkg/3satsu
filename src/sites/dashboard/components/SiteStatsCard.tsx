@@ -6,6 +6,7 @@ import { PublisherDistribution } from "./PublisherDistribution.tsx";
 export function SiteStatsCard({ stats }: { stats: SiteStats }) {
   const info = siteInfo[stats.site];
   const uniqueRate = percentage(stats.books, stats.slots);
+  const hasUniqueGoal = stats.site === "ehon" || stats.site === "nayami";
   return (
     <article className={"ui-card dashboard-site dashboard-site-" + stats.site}>
       <header>
@@ -59,13 +60,13 @@ export function SiteStatsCard({ stats }: { stats: SiteStats }) {
           </div>
           <div
             aria-hidden="true"
-            className={"dashboard-bar" + (stats.site === "nayami" ? " dashboard-goal-bar" : "")}
+            className={"dashboard-bar" + (hasUniqueGoal ? " dashboard-goal-bar" : "")}
           >
             <span style={{ width: uniqueRate + "%" }} />
           </div>
           <p className="editorial-meta mt-1">
             {stats.books.toLocaleString("ja-JP")} ISBN ÷ {stats.slots.toLocaleString("ja-JP")}{" "}
-            選書枠{stats.site === "nayami" && "・目標 50%"}
+            選書枠{hasUniqueGoal && "・目標 70%"}
           </p>
         </div>
       </div>

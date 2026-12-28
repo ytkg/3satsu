@@ -16,6 +16,7 @@ test.each([
   expect(html).toContain("書籍のユニーク率");
   expect(html).toContain(rate);
   expect(html).toContain(books + " ISBN ÷ " + slots + " 選書枠");
-  expect(html.includes("目標 50%")).toBe(site === "nayami");
-  expect(html.includes("dashboard-goal-bar")).toBe(site === "nayami");
+  const hasUniqueGoal = site === "ehon" || site === "nayami";
+  expect(html.includes("目標 70%")).toBe(hasUniqueGoal);
+  expect(html.includes("dashboard-goal-bar")).toBe(hasUniqueGoal);
 });

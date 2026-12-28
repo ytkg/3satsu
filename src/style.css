@@ -751,7 +751,7 @@ body.site-dashboard {
   position: absolute;
   top: -3px;
   bottom: -3px;
-  left: 50%;
+  left: 70%;
   width: 2px;
   background: var(--ink);
 }
