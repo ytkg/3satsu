@@ -12,6 +12,7 @@ import { ThemeCard } from "../components/ThemeCard.tsx";
 import { Filter } from "../components/Filter.tsx";
 import { ThemeDetail } from "./nayami/pages/ThemeDetail.tsx";
 import { Questions } from "./toi/pages/Questions.tsx";
+import { authorsOf } from "./toi/lib/authors.ts";
 import { Header } from "../components/Header.tsx";
 import { Footer } from "../components/Footer.tsx";
 import { Home as ApexHome } from "./apex/pages/Home.tsx";
@@ -127,6 +128,18 @@ const sampleBook: Book = {
   source: "https://example.com/book",
   raw: { entry: { title: "本の名前" }, cover: { file: "a.jpg" }, metadata: {} },
 };
+test("book contributor roles do not become part of the reverse-lookup names", () => {
+  const book = {
+    ...sampleBook,
+    author: "日本認知科学会 監修／山田歩 著／内村直之 ファシリテータ／植田一博 アドバイザー",
+  };
+  expect(authorsOf(book).map(({ name, role }) => ({ name, role }))).toEqual([
+    { name: "日本認知科学会", role: "監修" },
+    { name: "山田歩", role: "著" },
+    { name: "内村直之", role: "ファシリテータ" },
+    { name: "植田一博", role: "アドバイザー" },
+  ]);
+});
 const picks = Array.from({ length: 3 }, () => ({
   legacyId: "book",
   isbn: sampleBook.isbn,

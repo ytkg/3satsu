@@ -19,10 +19,15 @@ export function authorsOf(book: Book) {
         .flatMap((part) => {
           const match = part
             .trim()
-            .match(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/);
+            .match(
+              /\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真|ファシリテータ|アドバイザー)$/,
+            );
           const name = part
             .trim()
-            .replace(/\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真)$/, "");
+            .replace(
+              /\s+(著|訳|編|編著|編訳|監訳|絵|監修|構成|責任編集|解説|文・写真|写真|ファシリテータ|アドバイザー)$/,
+              "",
+            );
           return (coCredits.get(name) ?? [name]).map((n) => ({
             name: n,
             role: match?.[1],

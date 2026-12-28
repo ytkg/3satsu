@@ -288,6 +288,8 @@ export function buildSites(
             責任編集: ["editor"],
             解説: ["contributor"],
             監修: ["contributor"],
+            ファシリテータ: ["contributor"],
+            アドバイザー: ["contributor"],
             構成: ["contributor"],
             編訳: ["editor", "translator"],
             監訳: ["contributor"],
