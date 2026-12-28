@@ -383,6 +383,150 @@
       "pages": 136,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4879844705"
+    },
+    {
+      "isbn": "9784101015545",
+      "title": "厳島",
+      "author": "武内涼",
+      "publisher": "新潮社",
+      "cover": "9784101015545.jpg",
+      "credit": "武内涼『厳島』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/101554/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/101554/101554_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "efe15410147fe41e12cc37482dbbb4e4f4f5063322bbcf7fd7a3f00afcee5483",
+      "published": "2025-09-29",
+      "pages": 544,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101015546"
+    },
+    {
+      "isbn": "9784101034065",
+      "title": "黒い雨",
+      "author": "井伏鱒二",
+      "publisher": "新潮社",
+      "cover": "9784101034065.jpg",
+      "credit": "井伏鱒二『黒い雨』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103406/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103406/103406_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "b15d1560507d4171a4ab26e194c838c2ed3ad5c211d95213d42cf89369ae59f2",
+      "published": "1970-06-29",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101034060"
+    },
+    {
+      "isbn": "9784003110812",
+      "title": "小説集　夏の花",
+      "author": "原民喜",
+      "publisher": "岩波書店",
+      "cover": "9784003110812.jpg",
+      "credit": "原民喜『小説集　夏の花』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784003110812",
+      "coverSource": "https://hondana-image.s3.amazonaws.com/book/image/248818/0f67b9cb-565b-4d14-842e-ef112a77b111.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784003110812",
+      "sha256": "2d6d975d181416bfc1fb2b8762219cf5b4484bb5c97dc86c49e6609318392c94",
+      "published": "1988-06-16",
+      "pages": 214,
+      "format": "岩波文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4003110811"
+    },
+    {
+      "isbn": "9784101063102",
+      "title": "氷壁",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063102.jpg",
+      "credit": "井上靖『氷壁』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106310/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106310/106310_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "87f09aff0aac436672aca48fe37ae349435cc75ab38e558c9618bbc2c8522867",
+      "published": "1963-11-07",
+      "pages": 640,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063109"
+    },
+    {
+      "isbn": "9784101055077",
+      "title": "破戒",
+      "author": "島崎藤村",
+      "publisher": "新潮社",
+      "cover": "9784101055077.jpg",
+      "credit": "島崎藤村『破戒』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105507/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105507/105507_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7c6baddaa12d0647fd89c2764784ae4c1a38db8617428127effe066df569036f",
+      "published": "1954-12-28",
+      "pages": 512,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101055076"
+    },
+    {
+      "isbn": "9784101004020",
+      "title": "風立ちぬ・美しい村",
+      "author": "堀辰雄",
+      "publisher": "新潮社",
+      "cover": "9784101004020.jpg",
+      "credit": "堀辰雄『風立ちぬ・美しい村』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100402/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100402/100402_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6de76e9d7ee3a8797b031f712ead2b1cefe42b1f9d90ec6a58b6d3d4ae9cb279",
+      "published": "1951-01-29",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101004021"
+    },
+    {
+      "isbn": "9784101321646",
+      "title": "清明―隠蔽捜査8―",
+      "author": "今野敏",
+      "publisher": "新潮社",
+      "cover": "9784101321646.jpg",
+      "credit": "今野敏『清明―隠蔽捜査8―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/132164/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/132164/132164_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0a2cf48bd2c304755f20d5b651521d5498c09b478e4689e5750825cd6f479f5a",
+      "published": "2022-05-30",
+      "pages": 432,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101321647"
+    },
+    {
+      "isbn": "9784861828676",
+      "title": "尼将軍",
+      "author": "三田誠広",
+      "publisher": "作品社",
+      "cover": "9784861828676.jpg",
+      "credit": "三田誠広『尼将軍』（作品社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784861828676",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784861828676_0.jpg?lastupdated=2022-12-22T16%3A12%3A04%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784861828676",
+      "sha256": "e8e6f707e48d7d77181bbeea2e3455e8e6178a51b9e78bfddae883e95690e6d6",
+      "published": "2021-09-18",
+      "pages": 296,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4861828678"
+    },
+    {
+      "isbn": "9784909045621",
+      "title": "江ノ電物語　～藤沢ー鎌倉 Photos&Novels～",
+      "author": "栗山直樹 著・赤司琴梨 著・大岡和摩 著・齋藤圭介 著・熨斗克信 著・長谷川美緒 著",
+      "publisher": "虹色社",
+      "cover": "9784909045621.jpg",
+      "credit": "栗山直樹 著・赤司琴梨 著・大岡和摩 著・齋藤圭介 著・熨斗克信 著・長谷川美緒 著『江ノ電物語　～藤沢ー鎌倉 Photos&Novels～』（虹色社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909045621",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909045621_600.jpg?lastupdated=2023-12-26T15%3A59%3A34%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909045621",
+      "sha256": "a137d08f1f99acd4e2243cc81f6ae37e8384f8dda698af7df272526607593538",
+      "published": "2023-09-04",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4909045627"
     }
   ],
   "cities": [
@@ -673,6 +817,114 @@
           "reason": "表題作では、長岡で過ごした高校時代が90年代の音楽や故郷の波音とともによみがえる。過ぎた時間と現在の距離を感じながら、青春の思い出のなかで育つ新潟の風景を読む小説集。",
           "settingEvidence": "松籟社提供の版元ドットコム紹介が表題作を新潟・長岡での高校時代を振り返る小説と明記。",
           "settingSource": "https://www.hanmoto.com/bd/isbn/9784879844705"
+        }
+      ]
+    },
+    {
+      "id": "hiroshima",
+      "name": "広島県",
+      "prefecture": "広島県",
+      "scope": "都道府県",
+      "subregion": "広島県全域",
+      "intro": "厳島の歴史と、戦争によって変わった広島の市民生活。瀬戸内の土地に積み重なった時間を、歴史小説と原爆文学の三冊からたどる。",
+      "aliases": ["ひろしま", "広島", "広島市", "厳島", "宮島", "安芸", "瀬戸内"],
+      "picks": [
+        {
+          "isbn": "9784101015545",
+          "label": "厳島・戦国時代",
+          "reason": "毛利元就と対立する大内方の武将たちを描く歴史小説。宮島へ渡るとき、海に囲まれた島がかつて人々の運命を左右した土地であったことに思いを巡らせられる。",
+          "settingEvidence": "新潮社公式紹介が戦国時代の厳島の戦いを描く歴史小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/101554/"
+        },
+        {
+          "isbn": "9784101034065",
+          "label": "広島・被爆後の日常",
+          "reason": "被爆した姪とその家族が痛みや不安に向き合う日常を描く。街の歴史を出来事の記録としてだけでなく、そこで暮らしていた人々の生活の側から考えられる。",
+          "settingEvidence": "新潮社公式紹介が原爆の広島を市民の暮らしを通じて描いた小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/103406/"
+        },
+        {
+          "isbn": "9784003110812",
+          "label": "広島・原爆文学",
+          "reason": "原民喜が広島での体験を小説に結晶させた作品集。表題作「夏の花」を通して、街の変貌を目撃した一人の人間の視点と、失われた日常を伝える言葉の重みを受け取れる。",
+          "settingEvidence": "岩波書店公式紹介が広島で被爆した原民喜による「夏の花」「廃墟から」「壊滅の序曲」などの小説集と明記。",
+          "settingSource": "https://www.iwanami.co.jp/book/b248818.html"
+        }
+      ]
+    },
+    {
+      "id": "nagano",
+      "name": "長野県",
+      "prefecture": "長野県",
+      "scope": "都道府県",
+      "subregion": "長野県全域",
+      "intro": "上高地の山々、飯山の寺町、富士見・軽井沢の高原。自然と暮らしの距離が異なる信州を、山岳小説、近代文学、愛の物語から読む。",
+      "aliases": ["ながの", "長野", "信州", "松本", "上高地", "穂高", "飯山", "軽井沢", "富士見"],
+      "picks": [
+        {
+          "isbn": "9784101063102",
+          "label": "上高地・穂高岳",
+          "reason": "登山仲間の死の真相を追う魚津の姿を、山と都会の対照のなかに描く長編。上高地から見上げる穂高の険しさと、山に向かう人の友情や葛藤を想像する一冊。",
+          "settingEvidence": "上高地公式観光サイトが徳沢から望む前穂高東壁を舞台とする長編山岳小説と明記。",
+          "settingSource": "https://www.kamikochi.or.jp/learn/spots/1406/"
+        },
+        {
+          "isbn": "9784101055077",
+          "label": "飯山・寺町",
+          "reason": "自分の出自を隠して教師となった瀬川丑松の葛藤を描く近代小説。蓮華寺のモデルが残る飯山で、風景の向こうにあった社会の仕組みと、差別に抗う人の尊厳を考えられる。",
+          "settingEvidence": "信州いいやま観光局が飯山市の真宗寺を小説「破戒」の蓮華寺のモデルと明記。",
+          "settingSource": "https://www.iiyama-ouendan.net/tourism/shinshuji/"
+        },
+        {
+          "isbn": "9784101004020",
+          "label": "富士見・軽井沢",
+          "reason": "「風立ちぬ」では高原の療養所で婚約者と過ごす限られた時間を、「美しい村」では軽井沢に滞在する若い小説家の心の動きを描く。信州の静かな季節の移ろいを、愛する人への思いとともに味わえる。",
+          "settingEvidence": "長野県博物館協議会の富士見町高原のミュージアム紹介が富士見高原療養所を「風立ちぬ」の舞台と明記。新潮社は「美しい村」の軽井沢を明記。",
+          "settingSource": "https://www.nagano-museum.com/info/detail.php?fno=123"
+        }
+      ]
+    },
+    {
+      "id": "kanagawa",
+      "name": "神奈川県",
+      "prefecture": "神奈川県",
+      "scope": "都道府県",
+      "subregion": "神奈川県全域",
+      "intro": "横浜の街、古都鎌倉、藤沢から鎌倉へ走る江ノ電。港町と武家の都、海辺の生活を、それぞれ現代の警察小説・歴史小説・沿線の短篇集から読む。",
+      "aliases": [
+        "かながわ",
+        "神奈川",
+        "横浜",
+        "横浜市",
+        "中華街",
+        "鎌倉",
+        "鎌倉市",
+        "藤沢",
+        "藤沢市",
+        "江ノ電",
+        "湘南"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101321646",
+          "label": "横浜・県警",
+          "reason": "神奈川県警へ赴任した竜崎伸也が、都県境の事件をめぐって横浜中華街に足を運ぶ。県警の仕事を軸に、港町が持つ国際的な顔や東京との近さを感じられる警察小説。",
+          "settingEvidence": "新潮社公式紹介が神奈川県警の刑事部長に就任した主人公と横浜中華街での捜査を明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/132164/"
+        },
+        {
+          "isbn": "9784861828676",
+          "label": "鎌倉・武家政権",
+          "reason": "源頼朝の死後、将軍の母として御家人たちを束ねる北条政子を描く歴史小説。寺社の残る鎌倉を、政子が選び取った生き方と武家政権の歴史から見つめ直せる。",
+          "settingEvidence": "作品社提供の紹介が書き下ろし長篇歴史小説であること、および頼朝没後の鎌倉幕府を差配する北条政子を描くことを明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784861828676"
+        },
+        {
+          "isbn": "9784909045621",
+          "label": "藤沢・鎌倉・江ノ電沿線",
+          "reason": "江ノ電沿線を舞台とする六編の書き下ろし小説を収めた本。沿線の写真とともにそれぞれの物語を読み、観光地としての風景だけでなく電車のある生活を想像できる。",
+          "settingEvidence": "虹色社提供の版元ドットコム紹介が全六編の書き下ろし小説を江ノ電沿線の舞台と明記。全15駅の周辺写真も収録。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784909045621"
         }
       ]
     }
