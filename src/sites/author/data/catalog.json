@@ -3839,6 +3839,78 @@
           "reason": "変装を得意とする怪人二十面相の予告状をきっかけに、明智小五郎と小林少年が事件に挑む。子どもたちに向けた探偵小説の躍動感を、大活字の版で読み進められる。"
         }
       ]
+    },
+    {
+      "id": "koda-aya",
+      "name": "幸田文",
+      "reading": "こうだあや",
+      "category": "小説・随筆",
+      "intro": "身の回りの物や身近な人々に細やかなまなざしを向けた作家。芸者置屋で働く女性の物語、きものを通した成長の記録、樹木をめぐる随筆から、暮らしを言葉で伝える力を味わう。",
+      "picks": [
+        {
+          "isbn": "9784101116020",
+          "label": "暮らしの人間模様",
+          "reason": "芸者置屋に女中として勤める梨花が、台所から見える女たちの生活を観察する。華やかな表舞台ではなく、働く人々の日常から人間関係が浮かび上がる小説。"
+        },
+        {
+          "isbn": "9784101116082",
+          "label": "身につける知恵",
+          "reason": "着心地にこだわる少女るつ子は、祖母との暮らしを通して衣服にまつわる知恵や人付き合いを学ぶ。大正期の女性の生き方を、きものという身近な切り口から辿れる。"
+        },
+        {
+          "isbn": "9784101116129",
+          "label": "自然を見つめる",
+          "reason": "倒木から新たに育つえぞ松や屋久島の杉など、木の長い時間に目を向けた随筆集。樹木を観察する文章を通じて、作家の暮らしや生き物に対する感覚に触れる。"
+        }
+      ]
+    },
+    {
+      "id": "sugiyama-kanayo",
+      "name": "スギヤマカナヨ",
+      "reading": "すぎやまかなよ",
+      "category": "児童文学・絵本",
+      "intro": "子どもと大人が一緒に本を開き、言葉や絵を通して交流することを大切にする絵本作家。手話で出会う友達の話、眠りの前の空想、絵本を使ったワークショップの実践から、その多彩な表現に触れる。",
+      "picks": [
+        {
+          "isbn": "9784751532225",
+          "label": "手話で出会う",
+          "reason": "ろう者のハルとコーダのレオが紙飛行機をきっかけに出会う。二人の会話を手話で辿り、音声だけではない言葉の豊かさを物語から知る。"
+        },
+        {
+          "isbn": "9784910543000",
+          "label": "おやすみの旅",
+          "reason": "布団に入ったぼくが、くまちゃんと空想の世界へ飛んでいく。チョークで描いた柔らかな色彩が、眠る前の時間を空想の旅へ変えてくれる。"
+        },
+        {
+          "isbn": "9784864122283",
+          "label": "絵本から広がる遊び",
+          "reason": "スイカの手紙を作ったり、図書館のカルタで遊んだり、絵本を使ったワークショップの具体例を紹介する。読み聞かせから、子ども自身が表現する活動へ広がる作者の取り組みがわかる。"
+        }
+      ]
+    },
+    {
+      "id": "harapekomegane",
+      "name": "はらぺこめがね",
+      "reading": "はらぺこめがね",
+      "category": "児童文学・絵本",
+      "intro": "原田しんやと関かおりによる夫婦イラストユニット。食べ物と人をテーマに、果物を描くデビュー絵本、にぎやかな料理の物語、食の日常を描いたエッセイから、その表現の幅を楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784908683008",
+          "label": "果物のみずみずしさ",
+          "reason": "小さな女の子と不思議な生き物が、果物をめぐる冒険に出かけるデビュー作。鮮やかな果物と食材を表す楽しい音から、二人の絵本づくりの原点を味わえる。"
+        },
+        {
+          "isbn": "9784251098931",
+          "label": "料理がつなぐ人々",
+          "reason": "焼きそばを作っていたおばあさんが去ったあと、コックや旅人などが次々に料理に手を加える。食べ物の絵の迫力と、人が加わるたびに展開が変わる面白さを楽しめる。"
+        },
+        {
+          "isbn": "9784480879219",
+          "label": "食いしん坊の日々",
+          "reason": "蒸した海老寿司やクリームパン、温泉旅館の夕食など、日々出会った食べ物を絵と文章で綴るイラストエッセイ集。絵本の外でも、食への好奇心がどのように表現につながるかが伝わる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -11521,6 +11593,150 @@
       "pages": 468,
       "format": "大活字本",
       "amazon": "https://www.amazon.co.jp/dp/486251488X"
+    },
+    {
+      "isbn": "9784101116020",
+      "title": "流れる",
+      "author": "幸田文",
+      "publisher": "新潮社",
+      "cover": "9784101116020.jpg",
+      "credit": "幸田文『流れる』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/111602/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/111602/111602_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7908fe9ca7ff4ae4c70195cde9bc578a188be18a76b53b8a5ecb052703c1648f",
+      "published": "1957-12-27",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101116024"
+    },
+    {
+      "isbn": "9784101116082",
+      "title": "きもの",
+      "author": "幸田文",
+      "publisher": "新潮社",
+      "cover": "9784101116082.jpg",
+      "credit": "幸田文『きもの』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/111608/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/111608/111608_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "ea1ef849b168e0ef1976b388b9fb4e63b968d683f44020d6eb8fb90c28e3f017",
+      "published": "1996-11-29",
+      "pages": 448,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101116083"
+    },
+    {
+      "isbn": "9784101116129",
+      "title": "木",
+      "author": "幸田文",
+      "publisher": "新潮社",
+      "cover": "9784101116129.jpg",
+      "credit": "幸田文『木』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/111612/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/111612/111612_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "2b90c9cf3d366df9df8e172c0dd6955c6fc05c98de83c93dac7a8776d4a80ffa",
+      "published": "2022-03-03",
+      "pages": 176,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101116121"
+    },
+    {
+      "isbn": "9784751532225",
+      "title": "ともだち",
+      "author": "スギヤマカナヨ 作・吉岡昌子 手話監修",
+      "publisher": "あすなろ書房",
+      "cover": "9784751532225.jpg",
+      "credit": "スギヤマカナヨ 作・吉岡昌子 手話監修『ともだち』（あすなろ書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751532225",
+      "coverSource": "https://cover.openbd.jp/9784751532225.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "800dbc7c6edcebdb31a6fb27b901dc3f71e9d005e1ef61e11baa19247e370386",
+      "published": "2024-10-22",
+      "pages": 60,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4751532227"
+    },
+    {
+      "isbn": "9784910543000",
+      "title": "おやすみとおはようのあいだ",
+      "author": "スギヤマカナヨ 作",
+      "publisher": "めくるむ",
+      "cover": "9784910543000.jpg",
+      "credit": "スギヤマカナヨ 作『おやすみとおはようのあいだ』（めくるむ刊）",
+      "source": "https://www01.hanmoto.com/bd/isbn/9784910543000",
+      "coverSource": "https://cover.openbd.jp/9784910543000.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "6d6ef8f5869b8bc44dabf60ad9dae8178d5ab1f41b015ffecf67d09968f06ad8",
+      "published": "2021-07-08",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4910543007"
+    },
+    {
+      "isbn": "9784864122283",
+      "title": "スギヤマカナヨのワークショップ 絵本まるごといただきま～す！",
+      "author": "スギヤマカナヨ 著",
+      "publisher": "子どもの未来社",
+      "cover": "9784864122283.jpg",
+      "credit": "スギヤマカナヨ 著『スギヤマカナヨのワークショップ 絵本まるごといただきま～す！』（子どもの未来社刊）",
+      "source": "https://www01.hanmoto.com/bd/isbn/9784864122283",
+      "coverSource": "https://cover.openbd.jp/9784864122283.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "a9eac972e676475f5deae4331b865ee8d01adca73355d8bd263ed4cadf3b5192",
+      "published": "2023-01-20",
+      "pages": 48,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4864122288"
+    },
+    {
+      "isbn": "9784908683008",
+      "title": "フルーツポンチ",
+      "author": "はらぺこめがね 著",
+      "publisher": "ニジノ絵本屋",
+      "cover": "9784908683008.jpg",
+      "credit": "はらぺこめがね 著『フルーツポンチ』（ニジノ絵本屋刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784908683008",
+      "coverSource": "https://cover.openbd.jp/9784908683008.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "c1fad4ec1950dd8991e86c82c18576fc396b55f993a3e73f83cd579bea1a0b38",
+      "published": "2012-07-20",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/490868300X"
+    },
+    {
+      "isbn": "9784251098931",
+      "title": "やきそばばんばん",
+      "author": "はらぺこめがね 著",
+      "publisher": "あかね書房",
+      "cover": "9784251098931.jpg",
+      "credit": "はらぺこめがね 著『やきそばばんばん』（あかね書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251098931",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784251098931_600.jpg?lastupdated=2026-08-28T17%3A20%3A27%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "674eaa06a1a043967af39d884c26db8e105cdc8bdf697239cfa84e6677b0e127",
+      "published": "2016-07-30",
+      "pages": 31,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4251098935"
+    },
+    {
+      "isbn": "9784480879219",
+      "title": "明けても暮れても食べて食べて",
+      "author": "はらぺこめがね 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480879219.jpg",
+      "credit": "はらぺこめがね 著『明けても暮れても食べて食べて』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480879219/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480879219.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "288923d4a9379c72086f195a7fb7565d997da1d71e20eede5811ff543f7838d8",
+      "published": "2024-09-19",
+      "pages": 128,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480879218"
     }
   ]
 }
