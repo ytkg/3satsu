@@ -28,7 +28,15 @@ export function SiteStatsCard({ stats }: { stats: SiteStats }) {
       </header>
       <dl className="dashboard-site-metrics">
         <div>
-          <dt>{info.themeUnit === "問" ? "問い" : info.themeUnit === "人" ? "作家" : "テーマ"}</dt>
+          <dt>
+            {info.themeUnit === "問"
+              ? "問い"
+              : info.themeUnit === "人"
+                ? "作家"
+                : info.themeUnit === "地域"
+                  ? "地域"
+                  : "テーマ"}
+          </dt>
           <dd>
             {stats.themes.toLocaleString("ja-JP")}
             <small>{info.themeUnit}</small>

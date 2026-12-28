@@ -794,3 +794,7 @@ body.site-city {
 body.site-city .editorial-kicker {
   color: var(--accent);
 }
+
+.dashboard-site-city {
+  --accent: #47695b;
+}

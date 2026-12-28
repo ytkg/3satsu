@@ -236,14 +236,16 @@ test("Toi masthead keeps two primary destinations and brand mark, without favori
 });
 
 test("shared footer uses a plain series heading and opens sister sites in separate tabs", () => {
-  for (const site of ["apex", "toi", "ehon", "nayami", "author"] as const) {
+  for (const site of ["apex", "toi", "ehon", "nayami", "author", "city"] as const) {
     const html = renderToStaticMarkup(<Footer site={site} />);
     expect(html).toContain('<p class="font-semibold">3冊シリーズ</p>');
     expect(html).not.toContain('href="https://3satsu.com/"');
     const links = [
-      ...html.matchAll(/<a[^>]+href="https:\/\/(?:toi|ehon|nayami|author)\.3satsu\.com\/"[^>]*>/g),
+      ...html.matchAll(
+        /<a[^>]+href="https:\/\/(?:toi|ehon|nayami|author|city)\.3satsu\.com\/"[^>]*>/g,
+      ),
     ];
-    expect(links).toHaveLength(site === "apex" ? 4 : 3);
+    expect(links).toHaveLength(site === "apex" ? 5 : 4);
     for (const [link] of links) {
       expect(link).toContain('target="_blank"');
       expect(link).toContain('rel="noopener noreferrer"');
@@ -251,7 +253,7 @@ test("shared footer uses a plain series heading and opens sister sites in separa
   }
 });
 
-test("apex links to the author site with the author count", () => {
+test("apex links to author and city with their counts", () => {
   const html = renderToStaticMarkup(
     <ApexHome
       counts={{
@@ -259,12 +261,16 @@ test("apex links to the author site with the author count", () => {
         ehon: { themes: 5, books: 22 },
         nayami: { themes: 5, books: 22 },
         author: { themes: 7, books: 21 },
+        city: { themes: 3, books: 9 },
       }}
     />,
   );
   expect(html).toContain('href="https://author.3satsu.com/"');
   expect(html).toContain('src="/icons/author.png"');
   expect(html).toContain("7人・21冊");
+  expect(html).toContain('href="https://city.3satsu.com/"');
+  expect(html).toContain('src="/icons/city.png"');
+  expect(html).toContain("3地域・9冊");
 });
 
 test("Ehon home offers theme discovery before filtering", () => {
@@ -436,6 +442,7 @@ test("each actual site has its own canonical domain and the same base assets", (
     ["toi", "toi.3satsu.com"],
     ["ehon", "ehon.3satsu.com"],
     ["nayami", "nayami.3satsu.com"],
+    ["city", "city.3satsu.com"],
   ] as const) {
     const html = renderToStaticMarkup(
       <Layout site={site} path="/" indexable>

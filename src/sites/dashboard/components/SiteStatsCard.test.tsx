@@ -7,6 +7,7 @@ test.each([
   ["ehon", 5, 6, "83.3%"],
   ["nayami", 4, 9, "44.4%"],
   ["author", 3, 3, "100.0%"],
+  ["city", 9, 9, "100.0%"],
 ] as const)("shows the unique ISBN rate for %s", (site, books, slots, rate) => {
   const html = renderToStaticMarkup(
     <SiteStatsCard
@@ -19,4 +20,25 @@ test.each([
   const hasUniqueGoal = site === "ehon" || site === "nayami";
   expect(html.includes("目標 70%")).toBe(hasUniqueGoal);
   expect(html.includes("dashboard-goal-bar")).toBe(hasUniqueGoal);
+});
+
+test("city shows regional count and publishers, without an invented target", () => {
+  const html = renderToStaticMarkup(
+    <SiteStatsCard
+      stats={{
+        site: "city",
+        themes: 3,
+        books: 9,
+        slots: 9,
+        publishers: [{ publisher: "新潮社", count: 9 }],
+        progress: [],
+        updated: "2026-12-28",
+      }}
+    />,
+  );
+  expect(html).toContain("地域");
+  expect(html).toContain("出版社の内訳（1社）");
+  expect(html).toContain("新潮社");
+  expect(html).not.toContain("目標");
+  expect(html).not.toContain("テーマ追加");
 });

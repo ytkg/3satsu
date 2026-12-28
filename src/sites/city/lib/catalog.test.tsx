@@ -39,14 +39,14 @@ test("each prefecture, municipality or region has three distinct paper fiction e
   }
 });
 
-test("city preview identifies the stage rather than the writer's hometown, links both ways, and is not public or monetized", () => {
+test("city identifies the stage rather than the writer's hometown, links both ways, and has no affiliate link in either build", () => {
   const data = cityData();
   const izu = data.themes.find((t) => t.id === "izu-amagi")!;
   const hokkaido = data.themes.find((t) => t.id === "hokkaido")!;
   expect(matchesSearch(searchText(data, izu), "湯ヶ島")).toBe(true);
   expect(matchesSearch(searchText(data, hokkaido), "函館")).toBe(true);
   expect(matchesSearch(searchText(data, izu), "松本清張")).toBe(true);
-  expect(linkedSiteKeys).not.toContain("city");
+  expect(linkedSiteKeys).toContain("city");
   const home = renderToStaticMarkup(
     <Layout site="city" path="/">
       <Home data={data} />
@@ -74,5 +74,20 @@ test("city preview identifies the stage rather than the writer's hometown, links
   expect(book).toContain('href="/cities/izu-amagi/"');
   const about = renderToStaticMarkup(<About data={data} />);
   expect(about).toContain("作家の出身地や映画のロケ地だけでは選びません");
-  expect(about).toContain("この検証版のAmazonリンクには紹介料が発生しません");
+  expect(about).toContain("掲載中のAmazonリンクには紹介料が発生しません");
+});
+
+test("production city uses canonical indexable URLs without affiliate disclosure or links", () => {
+  const data = cityData();
+  const theme = data.themes.find((t) => t.id === "izu-amagi")!;
+  const html = renderToStaticMarkup(
+    <Layout site="city" path={theme.path} title={theme.title} indexable>
+      <ThemeDetail data={data} theme={theme} />
+    </Layout>,
+  );
+  expect(html).toContain('name="robots" content="index,follow"');
+  expect(html).toContain('rel="canonical" href="https://city.3satsu.com/cities/izu-amagi/"');
+  expect(html).not.toContain("tag=ytkg04-22");
+  expect(html).not.toContain("紹介料が入ることがあります");
+  expect(html).not.toContain("Amazonのアソシエイトとして");
 });

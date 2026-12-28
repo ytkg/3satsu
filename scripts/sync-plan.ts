@@ -1,7 +1,12 @@
 import assert from "node:assert/strict";
-import { catalogSites } from "../src/sites/config.ts";
+import { catalogSites, standaloneSiteKeys } from "../src/sites/config.ts";
 
-export const productionSites = [...catalogSites, "author", "apex", "dashboard"] as const;
+export const productionSites = [
+  ...catalogSites,
+  ...standaloneSiteKeys,
+  "apex",
+  "dashboard",
+] as const;
 export type ProductionSite = (typeof productionSites)[number];
 
 export function deploymentTargets(flag: string | undefined): ProductionSite[] {
@@ -21,7 +26,7 @@ export function sourceRevision(
   revisions: Record<string, string>,
   code: string,
 ) {
-  return site === "author"
+  return site === "author" || site === "city"
     ? code
     : site === "apex" || site === "dashboard"
       ? catalogSites.map((catalog) => revisions[catalog]).join(":")

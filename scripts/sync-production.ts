@@ -10,7 +10,7 @@ import { verifyLive } from "./verify-live.ts";
 const [toi, ehon, nayami, deployFlag] = process.argv.slice(2);
 assert.ok(
   toi && ehon && nayami,
-  "Usage: npm run sync:production -- TOI EHON NAYAMI [--deploy=toi,ehon,nayami,author,apex,dashboard]",
+  "Usage: npm run sync:production -- TOI EHON NAYAMI [--deploy=toi,ehon,nayami,author,city,apex,dashboard]",
 );
 const deploy = deploymentTargets(deployFlag);
 const wrangler = process.env.WRANGLER_BIN;
@@ -114,12 +114,14 @@ async function verifyProduction(site: Site) {
   await verify("/robots.txt", "robots.txt");
   await verify("/sitemap.xml", "sitemap.xml");
   if (site !== "apex" && site !== "dashboard") {
-    const theme = routes[site].find((p) => /^\/(questions|themes|sets|authors)\/.+\/$/.test(p));
+    const theme = routes[site].find((p) =>
+      /^\/(questions|themes|sets|authors|cities)\/.+\/$/.test(p),
+    );
     const book = routes[site].find((p) => /^\/books\/.+\/$/.test(p));
     assert.ok(theme && book);
     for (const path of [theme, book]) await verify(path, path.slice(1) + "index.html");
     const cover =
-      site === "author"
+      site === "author" || site === "city"
         ? readFileSync(join(dir, book.slice(1) + "index.html"), "utf8").match(
             /src="(\/covers\/[^"]+)"/,
           )?.[1]

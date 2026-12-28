@@ -1,11 +1,10 @@
 import type { SiteData, Snapshot } from "../../../lib/model.ts";
-import { linkedSiteKeys } from "../../config.ts";
-import type { SiteId } from "../../../lib/snapshot.ts";
+import type { CatalogSiteId, SiteId } from "../../../lib/snapshot.ts";
 
 export type PublisherCount = { publisher: string; count: number };
 export type Progress = { label: string; count: number; total: number; unit: string };
 export type SiteStats = {
-  site: (typeof linkedSiteKeys)[number];
+  site: CatalogSiteId;
   themes: number;
   books: number;
   slots: number;
@@ -45,14 +44,14 @@ function reviewProgress(data: SiteData, review: Review): number {
 }
 
 export function buildDashboard(
-  catalog: Record<(typeof linkedSiteKeys)[number], SiteData>,
+  catalog: Record<CatalogSiteId, SiteData>,
   reviews: Record<SiteId, unknown>,
-  dates: Record<(typeof linkedSiteKeys)[number], string>,
+  dates: Record<CatalogSiteId, string>,
 ) {
   const unique = new Set<string>();
   const allPublishers: string[] = [];
-  const sites = linkedSiteKeys.map((site): SiteStats => {
-    const data = catalog[site];
+  const sites = Object.values(catalog).map((data): SiteStats => {
+    const { site } = data;
     // Only books referenced by the public selections count. The same paper edition is
     // counted once per site, regardless of legacy IDs or how often it was picked.
     const books = new Map<string, string>();
@@ -64,7 +63,7 @@ export function buildDashboard(
     }
     allPublishers.push(...books.values());
     const progress: Progress[] = [];
-    if (site !== "author") {
+    if (site !== "author" && site !== "city") {
       progress.push({
         label: "選書の見直し",
         count: reviewProgress(data, reviews[site] as Review),
@@ -72,7 +71,7 @@ export function buildDashboard(
         unit: site === "nayami" ? "セット" : site === "toi" ? "問" : "テーマ",
       });
     }
-    if (site !== "toi") {
+    if (site !== "toi" && site !== "city") {
       progress.push({
         label: site === "author" ? "作家追加" : "テーマ追加",
         count: data.themes.length,

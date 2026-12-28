@@ -5,6 +5,7 @@ import type { CatalogSiteId } from "../lib/snapshot.ts";
 export type SiteKey = CatalogSiteId | "apex" | "dashboard";
 export interface SiteConfig {
   enabled: boolean;
+  affiliate?: boolean;
   categoryPage?: (data: SiteData, theme: Theme) => string;
   recommendThemes?: (data: SiteData, theme: Theme) => Theme[];
   clientScript?: string;

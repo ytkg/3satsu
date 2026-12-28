@@ -39,6 +39,7 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
     ehon: data("ehon"),
     nayami: data("nayami"),
     author: data("author"),
+    city: data("city"),
   };
   const dashboard = buildDashboard(
     catalog,
@@ -47,19 +48,26 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
       ehon: { visible: { selected: ["a", "b", "c"] } },
       nayami: { "visible|change": { after: ["a", "c", "private"] } },
     },
-    { toi: "2026-12-27", ehon: "2026-12-27", nayami: "2026-12-27", author: "2026-12-27" },
+    {
+      toi: "2026-12-27",
+      ehon: "2026-12-27",
+      nayami: "2026-12-27",
+      author: "2026-12-27",
+      city: "2026-12-28",
+    },
   );
-  expect(dashboard.books).toBe(8);
+  expect(dashboard.books).toBe(10);
   expect(dashboard.uniqueBooks).toBe(2);
-  expect(dashboard.slots).toBe(12);
+  expect(dashboard.slots).toBe(15);
   expect(dashboard.publishers).toEqual(
     expect.arrayContaining([
-      { publisher: "新潮社", count: 4 },
-      { publisher: "岩波書店", count: 4 },
+      { publisher: "新潮社", count: 5 },
+      { publisher: "岩波書店", count: 5 },
     ]),
   );
   expect(dashboard.publishers).toHaveLength(2);
   expect(dashboard.sites.map((site) => [site.books, site.slots])).toEqual([
+    [2, 3],
     [2, 3],
     [2, 3],
     [2, 3],
@@ -76,6 +84,7 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
       { label: "テーマ追加", count: 1, total: 1000, unit: "テーマ" },
     ],
     [{ label: "作家追加", count: 1, total: 500, unit: "人" }],
+    [],
   ]);
   expect(percentage(2, 3)).toBeCloseTo(66.67);
   expect(percentage(0, 0)).toBe(0);

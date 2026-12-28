@@ -11,6 +11,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { registerRoutes } from "../src/sites/toi/lib/routes.tsx";
 import { buildSites } from "./build-staging.tsx";
 import { siteInfo } from "../src/sites/config.ts";
+import { cityData } from "../src/sites/city/lib/catalog.ts";
 import { authorData } from "../src/sites/author/lib/catalog.ts";
 import type { SiteId } from "../src/lib/snapshot.ts";
 
@@ -268,7 +269,7 @@ test("Toi archive registers pagination, author and tag routes without exposing u
   }
 });
 
-test("site build preflight preserves all four sites, legacy routes, affiliates and indexing", () => {
+test("site build preflight preserves all five catalog sites, legacy routes, affiliates and indexing", () => {
   const f = fixture();
   try {
     const snapshot = importSnapshots(f.roots);
@@ -363,16 +364,49 @@ test("site build preflight preserves all four sites, legacy routes, affiliates a
     const preflight = JSON.parse(file("migration-preflight.json"));
     assert.equal(preflight.productionReady, true);
     const writerData = authorData();
-    assert.equal(preflight.checkedSelectionCards, 9 + writerData.themes.length * 3);
+    const placeData = cityData();
+    assert.equal(
+      preflight.checkedSelectionCards,
+      9 + (writerData.themes.length + placeData.themes.length) * 3,
+    );
     assert.equal(
       preflight.checkedPurchasePages,
-      12 + writerData.themes.length + writerData.books.length,
+      12 +
+        writerData.themes.length +
+        writerData.books.length +
+        placeData.themes.length +
+        placeData.books.length,
     );
     assert.match(file("author/authors/wataya-risa/index.html"), /tag=ytkg04-22/);
     assert.match(file("author/robots.txt"), /Allow: \//);
     assert.deepEqual(JSON.parse(file("wrangler.author.json")).routes, [
       { pattern: "author.3satsu.com", custom_domain: true },
     ]);
+    assert.match(file("city/robots.txt"), /Allow: \//);
+    const cityConfig = JSON.parse(file("wrangler.city.json"));
+    assert.equal(cityConfig.name, "3satsu-city");
+    assert.equal(cityConfig.assets.directory, "./city");
+    assert.deepEqual(cityConfig.routes, [{ pattern: "city.3satsu.com", custom_domain: true }]);
+    assert.equal(cityConfig.workers_dev, false);
+    const cityTheme = file("city/cities/izu-amagi/index.html");
+    assert.match(cityTheme, /index,follow/);
+    assert.match(cityTheme, /https:\/\/city\.3satsu\.com\/cities\/izu-amagi\//);
+    assert.match(cityTheme, /"@type":"CollectionPage"/);
+    assert.match(cityTheme, /"@type":"ItemList"/);
+    assert.match(cityTheme, /収録作「天城越え」/);
+    assert.doesNotMatch(cityTheme, /tag=ytkg04-22|Amazonのアソシエイトとして/);
+    const cityBook = file("city/books/9784101109794/index.html");
+    assert.match(cityBook, /"@type":"Book"/);
+    assert.match(cityBook, /"isbn":"9784101109794"/);
+    assert.doesNotMatch(cityBook, /tag=ytkg04-22/);
+    assert.match(file("city/sitemap.xml"), /https:\/\/city\.3satsu\.com\/cities\/izu-amagi\//);
+    assert.equal(
+      (file("city/sitemap.xml").match(/<url>/g) ?? []).length,
+      3 + placeData.themes.length + placeData.books.length,
+    );
+    assert.match(file("apex/index.html"), /https:\/\/city\.3satsu\.com\//);
+    assert.match(file("toi/index.html"), /https:\/\/city\.3satsu\.com\//);
+    assert.match(file("dashboard/index.html"), /dashboard-site-city/);
     assert.match(file("toi/questions/q/index.html"), /旧タイトル/);
     assert.match(file("toi/books/old/index.html"), /0;url=\/books\/a\//);
     assert.match(file("toi/questions/draft/index.html"), /noindex,nofollow/);
@@ -402,6 +436,13 @@ test("site build preflight preserves all four sites, legacy routes, affiliates a
     assert.equal(JSON.parse(file("wrangler.toi.json")).routes, undefined);
     assert.equal(JSON.parse(file("wrangler.author.json")).routes, undefined);
     assert.doesNotMatch(file("author/authors/wataya-risa/index.html"), /tag=ytkg04-22/);
+    assert.match(file("city/robots.txt"), /Disallow: \//);
+    assert.match(file("city/_headers"), /noindex, nofollow/);
+    assert.match(file("city/index.html"), /noindex,nofollow/);
+    assert.doesNotMatch(file("city/cities/izu-amagi/index.html"), /tag=ytkg04-22/);
+    const stageCity = JSON.parse(file("wrangler.city.json"));
+    assert.equal(stageCity.routes, undefined);
+    assert.equal(stageCity.name, "3satsu-stage-city");
   } finally {
     f.cleanup();
   }

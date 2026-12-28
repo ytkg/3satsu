@@ -4,7 +4,6 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
-    "build:city-preview": "vite build && node --import tsx scripts/build-city-preview.tsx",
     "test": "vitest run",
     "lint": "oxlint --deny-warnings src scripts vite.config.ts",
     "format": "oxfmt --write src scripts vite.config.ts tsconfig.json package.json .oxfmtrc.json .github .oxlintrc.json",
@@ -17,6 +16,7 @@
     "build:production": "vite build && node --import tsx scripts/build-staging.tsx --production",
     "sync:production": "node --import tsx scripts/sync-production.ts",
     "preview:apex": "vite preview --outDir dist/staging/apex",
+    "preview:city": "vite preview --outDir dist/staging/city",
     "preview:dashboard": "vite preview --outDir dist/staging/dashboard",
     "test:coverage": "vitest run --coverage",
     "coverage:badge": "node --import tsx scripts/coverage-badge.ts"

@@ -23,7 +23,13 @@ import {
   type Book,
   type Theme,
 } from "../src/lib/model.ts";
-import { siteInfo, siteKeys, linkedSiteKeys, type SiteKey } from "../src/sites/config.ts";
+import {
+  siteInfo,
+  siteKeys,
+  linkedSiteKeys,
+  standaloneSiteKeys,
+  type SiteKey,
+} from "../src/sites/config.ts";
 import { Layout } from "../src/components/Layout.tsx";
 import { Home as DashboardHome } from "../src/sites/dashboard/pages/Home.tsx";
 import { buildDashboard, snapshotReviews } from "../src/sites/dashboard/lib/stats.ts";
@@ -43,6 +49,8 @@ import {
 import type { CatalogSiteId, SiteId } from "../src/lib/snapshot.ts";
 import { authorData } from "../src/sites/author/lib/catalog.ts";
 import { Home as AuthorHome } from "../src/sites/author/pages/Home.tsx";
+import { cityData } from "../src/sites/city/lib/catalog.ts";
+import { Home as CityHome } from "../src/sites/city/pages/Home.tsx";
 import { Authors } from "../src/sites/author/pages/Authors.tsx";
 import { ThemeDetail as SharedThemeDetail } from "../src/sites/shared/pages/ThemeDetail.tsx";
 
@@ -94,7 +102,7 @@ export function buildSites(
   }
   const xml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   function writePage(
-    site: Exclude<SiteKey, "city">,
+    site: SiteKey,
     path: string,
     title: string | undefined,
     content: ReactNode,
@@ -105,7 +113,7 @@ export function buildSites(
     assert.ok(!existsSync(file), "Duplicate route " + site + path);
     mkdirSync(dirname(file), { recursive: true });
     const oldFile =
-      site === "apex" || site === "author" || site === "dashboard"
+      site === "apex" || site === "author" || site === "city" || site === "dashboard"
         ? undefined
         : join(
             roots[site],
@@ -122,7 +130,13 @@ export function buildSites(
           site === "toi" ? "https://toi.3satsu.com" : undefined,
         )
       : [];
-    if (site !== "apex" && site !== "author" && site !== "dashboard" && indexable) {
+    if (
+      site !== "apex" &&
+      site !== "author" &&
+      site !== "city" &&
+      site !== "dashboard" &&
+      indexable
+    ) {
       assert.ok(legacy?.title && legacy.description, "Missing legacy metadata " + site + path);
     }
     writeFileSync(
@@ -275,7 +289,7 @@ export function buildSites(
       })),
     };
   }
-  function bookSchema(site: Exclude<CatalogSiteId, "city">, b: Book) {
+  function bookSchema(site: CatalogSiteId, b: Book) {
     const base = "https://" + siteInfo[site].host;
     const credits: Record<string, unknown[]> = {};
     if (site === "toi")
@@ -310,13 +324,13 @@ export function buildSites(
       "@type": "Book",
       "@id": base + "/books/" + b.id + "/#book",
       ...credits,
-      ...(site === "nayami" || site === "author" ? { author: b.author } : {}),
+      ...(site === "nayami" || site === "author" || site === "city" ? { author: b.author } : {}),
       name: b.title,
       description: [
         b.title,
         b.author,
         b.publisher,
-        site === "author" ? undefined : all[site].introductions?.[b.id],
+        site === "author" || site === "city" ? undefined : all[site].introductions?.[b.id],
       ]
         .filter(Boolean)
         .join("。"),
@@ -504,29 +518,36 @@ export function buildSites(
     );
   }
   const author = authorData(production);
-  {
-    const data = author;
-    baseAssets("author");
-    mkdirSync(join(outRoot, "author/covers"), { recursive: true });
+  const city = cityData();
+  const standalone = { author, city };
+  for (const site of standaloneSiteKeys) {
+    const data = standalone[site];
+    baseAssets(site);
+    mkdirSync(join(outRoot, site, "covers"), { recursive: true });
     for (const b of data.books) {
-      const path = join("src/sites/author/assets/covers", String(b.raw.cover.file));
+      const path = join("src/sites", site, "assets/covers", String(b.raw.cover.file));
       const bytes = readFileSync(path);
       assert.equal(createHash("sha256").update(bytes).digest("hex"), b.raw.cover.sha256);
-      copyFileSync(path, join(outRoot, "author", b.cover.slice(1)));
+      copyFileSync(path, join(outRoot, site, b.cover.slice(1)));
     }
-    writePage("author", "/", undefined, <AuthorHome data={data} />);
-    writePage("author", "/authors/", "作家の一覧", <Authors data={data} />);
-    writePage("author", "/books/", "本の一覧", <Books data={data} />);
-    writePage("author", "/about/", "このサイトについて", <About data={data} />);
+    writePage(
+      site,
+      "/",
+      undefined,
+      site === "author" ? <AuthorHome data={data} /> : <CityHome data={data} />,
+    );
+    if (site === "author") writePage(site, "/authors/", "作家の一覧", <Authors data={data} />);
+    writePage(site, "/books/", "本の一覧", <Books data={data} />);
+    writePage(site, "/about/", "このサイトについて", <About data={data} />);
     for (const t of data.themes) {
       writePage(
-        "author",
+        site,
         t.path,
-        t.title + "のおすすめ3冊",
+        t.title + (site === "author" ? "のおすすめ3冊" : "を舞台にした3冊"),
         <SharedThemeDetail data={data} theme={t} />,
         themeSchema(data, t),
       );
-      const html = readFileSync(outputFile("author", t.path), "utf8");
+      const html = readFileSync(outputFile(site, t.path), "utf8");
       const cards = visibleSelectionCards(html);
       assert.deepEqual(
         amazonDestinations(html),
@@ -542,21 +563,21 @@ export function buildSites(
     }
     for (const b of data.books) {
       writePage(
-        "author",
+        site,
         "/books/" + b.id + "/",
         b.title,
         <BookDetail data={data} book={b} />,
-        bookSchema("author", b),
+        bookSchema(site, b),
       );
-      const html = readFileSync(outputFile("author", "/books/" + b.id + "/"), "utf8");
+      const html = readFileSync(outputFile(site, "/books/" + b.id + "/"), "utf8");
       assert.deepEqual(amazonDestinations(html), [b.amazon]);
       checkedPurchasePages++;
     }
     writeFileSync(
-      join(outRoot, "author/sitemap.xml"),
+      join(outRoot, site, "sitemap.xml"),
       '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-        routeManifest.author
-          .map((p) => "<url><loc>https://author.3satsu.com" + xml(p) + "</loc></url>")
+        routeManifest[site]
+          .map((p) => "<url><loc>https://" + siteInfo[site].host + xml(p) + "</loc></url>")
           .join("") +
         "</urlset>",
     );
@@ -577,6 +598,7 @@ export function buildSites(
           siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
         ),
         author: { themes: author.themes.length, books: author.books.length },
+        city: { themes: city.themes.length, books: city.books.length },
       }}
     />,
   );
@@ -591,11 +613,12 @@ export function buildSites(
     execFileSync("git", ["-C", root, "log", "-1", "--format=%cs", "--", path], {
       encoding: "utf8",
     }).trim();
-  const dashboard = buildDashboard({ ...all, author }, snapshotReviews(snapshot), {
+  const dashboard = buildDashboard({ ...all, author, city }, snapshotReviews(snapshot), {
     toi: updateDate(roots.toi, "data"),
     ehon: updateDate(roots.ehon, "data"),
     nayami: updateDate(roots.nayami, "data"),
     author: updateDate(".", "src/sites/author/data/catalog.json"),
+    city: updateDate(".", "src/sites/city/data/catalog.json"),
   });
   writePage("dashboard", "/", "選書ダッシュボード", <DashboardHome dashboard={dashboard} />, {
     "@context": "https://schema.org",
@@ -655,7 +678,7 @@ export function buildSites(
       checkedLinks +
       " local links and assets verified",
   );
-  const inventory = [...siteKeys, "apex", "author", "dashboard"].map((site) => {
+  const inventory = [...siteKeys, ...standaloneSiteKeys, "apex", "dashboard"].map((site) => {
     const dir = join(outRoot, site);
     const files = readdirSync(dir, { recursive: true, encoding: "utf8" })
       .map((name) => statSync(join(dir, name)))
