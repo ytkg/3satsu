@@ -4151,6 +4151,78 @@
           "reason": "複数の事件現場に残された鳴子こけしを手がかりに、十津川警部が各地を訪ねる。鉄道そのものだけでなく、旅先の文化や物が事件の鍵となる作品。"
         }
       ]
+    },
+    {
+      "id": "miyajima-mina",
+      "name": "宮島未奈",
+      "reading": "みやじまみな",
+      "category": "小説",
+      "intro": "滋賀県大津市から京都へと広がる成瀬あかりの青春を、周囲の人々の目も借りながら描く小説家。三冊で主人公が暮らす街と出会う人々の変化を追える。",
+      "picks": [
+        {
+          "isbn": "9784101061412",
+          "label": "成瀬との出会い",
+          "reason": "閉店間近の百貨店に毎日通い、漫才にも取り組む中学生の成瀬。地元の風景の中で自分の関心をまっすぐ追いかける主人公の魅力に触れる。"
+        },
+        {
+          "isbn": "9784101061429",
+          "label": "周囲の人の目から",
+          "reason": "親子や地元の小学生、大学生らと成瀬の人生が交差する。第一作の主人公を別の人物の目から見つめることで、日常の交流を描く作家の筆致がわかる。"
+        },
+        {
+          "isbn": "9784103549536",
+          "label": "新しい街へ",
+          "reason": "京都で大学生活を始めた成瀬が初めて会う人々との関係を広げていく。地元を離れた友人との距離にも目を向けながら、シリーズの終幕を読み届けたい。"
+        }
+      ]
+    },
+    {
+      "id": "kudo-noriko",
+      "name": "工藤ノリコ",
+      "reading": "くどうのりこ",
+      "category": "絵本",
+      "intro": "旅先での小さな冒険や食べ物、身近な道具まで丁寧に描き込む絵本作家。ペンギンの三きょうだいと異なる乗り物で旅をする三冊で、絵の細部を眺める楽しみと物語の展開を味わう。",
+      "picks": [
+        {
+          "isbn": "9784893095220",
+          "label": "海の旅",
+          "reason": "船旅で海の生き物や船長の料理に出会うきょうだい。船の中の生活と南の海の風景を一緒に追って、旅の楽しみが絵の細部から伝わる。"
+        },
+        {
+          "isbn": "9784893095527",
+          "label": "空の旅",
+          "reason": "初めて乗る飛行機で離陸や機内食を経験した三きょうだい。空港での乗り換えも物語の一部となり、移動そのものに新しい発見が詰まっている。"
+        },
+        {
+          "isbn": "9784893095947",
+          "label": "陸の旅",
+          "reason": "バスに乗って旅の終着点へ向かうシリーズ最終巻。乗り物の楽しさに加えて、目的地での再会を待つ気持ちをきょうだいと分かち合える。"
+        }
+      ]
+    },
+    {
+      "id": "okada-jun",
+      "name": "岡田淳",
+      "reading": "おかだじゅん",
+      "category": "児童文学・絵本",
+      "intro": "児童文学の不思議な発想に通じる漫画を、長く描き続けた作家。研究室の教授と助手の世界を短い漫画と物語でたどり、発明に託されたユーモアから社会への視線まで楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784990064525",
+          "label": "発想の原点へ",
+          "reason": "長年の連載から54作品を選んだ短い漫画集。研究室で遭遇する奇想天外な出来事は、岡田淳の児童文学にも流れる想像力の原点に触れる入口になる。"
+        },
+        {
+          "isbn": "9784990064532",
+          "label": "別の漫画作品へ",
+          "reason": "前作に収まらなかった連載作品を中心とした続編。見開きの短い形式で、同じ研究室から次々に新しい笑いが生まれる作家の発想力を味わえる。"
+        },
+        {
+          "isbn": "9784990064556",
+          "label": "物語で社会を考える",
+          "reason": "戦争や環境汚染などのニュースを前に、教授と助手が世の中を変えようとする物語。漫画ではなく改稿した物語を中心に、発明と社会への問いを結びつけるもう一つの表現が読める。"
+        }
+      ]
     }
   ],
   "books": [
@@ -12457,6 +12529,150 @@
       "pages": 272,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101285446"
+    },
+    {
+      "isbn": "9784101061412",
+      "title": "成瀬は天下を取りにいく",
+      "author": "宮島未奈",
+      "publisher": "新潮社",
+      "cover": "9784101061412.jpg",
+      "credit": "宮島未奈『成瀬は天下を取りにいく』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106141/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106141/106141_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "289c9d849870f6d7590a65e2716bee14d4321934d8a9c78d38737ce624ef4140",
+      "published": "2025-06-25",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101061416"
+    },
+    {
+      "isbn": "9784101061429",
+      "title": "成瀬は信じた道をいく",
+      "author": "宮島未奈",
+      "publisher": "新潮社",
+      "cover": "9784101061429.jpg",
+      "credit": "宮島未奈『成瀬は信じた道をいく』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106142/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106142/106142_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "622bf9232eeb7679c5dbb655f2d69c6e2e8a814fe731d6c7d5df67574f34d3d0",
+      "published": "2026-06-24",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101061424"
+    },
+    {
+      "isbn": "9784103549536",
+      "title": "成瀬は都を駆け抜ける",
+      "author": "宮島未奈",
+      "publisher": "新潮社",
+      "cover": "9784103549536.jpg",
+      "credit": "宮島未奈『成瀬は都を駆け抜ける』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/354953/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/354953/354953_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e10d01f3dce1a187cf59fb1acf17667f07ef89e5304e74701089b92baf09961d",
+      "published": "2025-12-01",
+      "pages": 240,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/410354953X"
+    },
+    {
+      "isbn": "9784893095220",
+      "title": "ペンギンきょうだい ふねのたび",
+      "author": "工藤ノリコ 文・絵",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095220.jpg",
+      "credit": "工藤ノリコ 文・絵『ペンギンきょうだい ふねのたび』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095220/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095220-1024x897.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "513564076e958761fad3d1a1da03e031c98efa1fb39b1cbc86bc5fa42a3a9a40",
+      "published": "2011-06-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095226"
+    },
+    {
+      "isbn": "9784893095527",
+      "title": "ペンギンきょうだい そらのたび",
+      "author": "工藤ノリコ 文・絵",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095527.jpg",
+      "credit": "工藤ノリコ 文・絵『ペンギンきょうだい そらのたび』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095527/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095527-1024x896.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "33da1057eff391ac3da6402e5f59b7d7bb45dd870552d0cfbf0c8e8b74be427d",
+      "published": "2012-10-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095528"
+    },
+    {
+      "isbn": "9784893095947",
+      "title": "ペンギンきょうだい バスのたび",
+      "author": "工藤ノリコ 文・絵",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095947.jpg",
+      "credit": "工藤ノリコ 文・絵『ペンギンきょうだい バスのたび』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095947/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095947-1024x896.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "b43d09ffa94ec1fd6f83d4d2f0b747a89d502bc83f88f7722c2f2b41d24cf756",
+      "published": "2015-01-09",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095943"
+    },
+    {
+      "isbn": "9784990064525",
+      "title": "プロフェッサーPの研究室",
+      "author": "岡田淳",
+      "publisher": "17出版",
+      "cover": "9784990064525.jpg",
+      "credit": "岡田淳『プロフェッサーPの研究室』（17出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784990064525",
+      "coverSource": "https://cover.openbd.jp/9784990064525.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "6671f2a808bc1d416792ec4c32d8b457a100d48971c89445038c69c1f07d8504",
+      "published": "2000-07-17",
+      "pages": null,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4990064526"
+    },
+    {
+      "isbn": "9784990064532",
+      "title": "ふたたびプロフェッサーPの研究室",
+      "author": "岡田淳",
+      "publisher": "17出版",
+      "cover": "9784990064532.jpg",
+      "credit": "岡田淳『ふたたびプロフェッサーPの研究室』（17出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784990064532",
+      "coverSource": "https://cover.openbd.jp/9784990064532.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "7aaae8f2ced5120476d9b0d68d5fb2834747a9a79c01ce3d1175565ec30e256d",
+      "published": "2002-08-16",
+      "pages": 84,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4990064534"
+    },
+    {
+      "isbn": "9784990064556",
+      "title": "人類やりなおし装置",
+      "author": "岡田淳 著・絵",
+      "publisher": "17出版",
+      "cover": "9784990064556.jpg",
+      "credit": "岡田淳 著・絵『人類やりなおし装置』（17出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784990064556",
+      "coverSource": "https://cover.openbd.jp/9784990064556.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "599d6a2fecf0b57d3ab1c7b83122c377ef77da1df1b3c1eb830b7bd3c709b0bc",
+      "published": "2008-05-17",
+      "pages": 80,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4990064550"
     }
   ]
 }
