@@ -249,13 +249,16 @@ test("book links still reveal the target when browser storage is unavailable", a
 });
 
 test("city home lets the reader select a prefecture then its region and find books by their stage", async () => {
-  document.body.innerHTML = renderToStaticMarkup(<CityHome data={cityData()} />);
+  const data = cityData();
+  document.body.innerHTML = renderToStaticMarkup(<CityHome data={data} />);
   await import("./ui.ts");
-  expect(visibleCards()).toHaveLength(3);
+  expect(visibleCards()).toHaveLength(data.themes.length);
   expect(element("[data-filter-group=subcategory]").hidden).toBe(true);
   clickFilter("category", "静岡県");
   expect(element("[data-filter-group=subcategory]").hidden).toBe(false);
-  expect(visibleCards()).toHaveLength(1);
+  expect(visibleCards()).toHaveLength(
+    data.themes.filter((theme) => theme.category === "静岡県").length,
+  );
   expect(element("[data-filter-button=subcategory][data-filter-value=京都市]").hidden).toBe(true);
   clickFilter("subcategory", "伊豆・天城");
   expect(visibleCards()[0].querySelector("[data-theme-path]")?.getAttribute("href")).toBe(
@@ -265,8 +268,7 @@ test("city home lets the reader select a prefecture then its region and find boo
   expect(element<HTMLSelectElement>("[data-filter=subcategory]").value).toBe("");
   clickFilter("category", "");
   query("函館");
-  expect(visibleCards()).toHaveLength(1);
-  expect(visibleCards()[0].querySelector("[data-theme-path]")?.getAttribute("href")).toBe(
-    "/cities/hokkaido/",
-  );
+  expect(
+    visibleCards().map((card) => card.querySelector("[data-theme-path]")?.getAttribute("href")),
+  ).toContain("/cities/hokkaido/");
 });

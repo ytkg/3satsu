@@ -143,6 +143,102 @@
       "pages": 208,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101055726"
+    },
+    {
+      "isbn": "9784101020013",
+      "title": "雁",
+      "author": "森鴎外",
+      "publisher": "新潮社",
+      "cover": "9784101020013.jpg",
+      "credit": "森鴎外『雁』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/102001/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/102001/102001_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7b1532d907c20de33b370000b9371cffbc3d89f7175373bbdec375d9dbfef6af",
+      "published": "1948-12-07",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101020019"
+    },
+    {
+      "isbn": "9784480440945",
+      "title": "私の東京地図",
+      "author": "佐多稲子 著・佐久間文子 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480440945.jpg",
+      "credit": "佐多稲子 著・佐久間文子 解説『私の東京地図』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440945/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440945.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "572142bef01963be7fa711e8b6989304c452d2ea5743ec8fc42e61ba52ec77a3",
+      "published": "2026-03-10",
+      "pages": 288,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480440941"
+    },
+    {
+      "isbn": "9784480805355",
+      "title": "正しい引っ越しの仕方",
+      "author": "西村亨 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480805355.jpg",
+      "credit": "西村亨 著『正しい引っ越しの仕方』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480805355/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480805355.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "aa2abe23b0448b1a0090ae14ee5a7f1cebd99539c41c36370f498c34a3763c70",
+      "published": "2026-12-01",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480805354"
+    },
+    {
+      "isbn": "9784101104027",
+      "title": "ぼんち",
+      "author": "山崎豊子",
+      "publisher": "新潮社",
+      "cover": "9784101104027.jpg",
+      "credit": "山崎豊子『ぼんち』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110402/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110402/110402_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d93f5b63628605fb2b17ba05cbd44a043b1c78692e534729e8c79f30e7b23edb",
+      "published": "1961-02-02",
+      "pages": 656,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101104026"
+    },
+    {
+      "isbn": "9784101128023",
+      "title": "日本三文オペラ",
+      "author": "開高健",
+      "publisher": "新潮社",
+      "cover": "9784101128023.jpg",
+      "credit": "開高健『日本三文オペラ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112802/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112802/112802_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e9502cbdbe99fa45efaf5a48d9a27ed95439924b10184d61e335a7a2d172a535",
+      "published": "1971-07-02",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101128022"
+    },
+    {
+      "isbn": "9784101072715",
+      "title": "おばちゃんに言うてみ？",
+      "author": "泉ゆたか 著・秋吉久美子 解説",
+      "publisher": "新潮社",
+      "cover": "9784101072715.jpg",
+      "credit": "泉ゆたか 著・秋吉久美子 解説『おばちゃんに言うてみ？』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/107271/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/107271/107271_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6b5f3d4f452164de0283f0c58bcb159c39e7ff9c070b7000750006c7815c5a36",
+      "published": "2026-10-28",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410107271X"
     }
   ],
   "cities": [
@@ -251,6 +347,92 @@
           "reason": "都会を離れ、北海道東部で郵便局員として暮らす女性と、川辺で働く男性が出会う物語。川や集落、働く場所との距離が生活を形づくる道東の空気を、身近な暮らしの描写から想像できる。",
           "settingEvidence": "出版社掲載の著者インタビューで北海道東部の湧別川ほとりと明記。",
           "settingSource": "https://www.shinchosha.co.jp/book/105572/"
+        }
+      ]
+    },
+    {
+      "id": "tokyo",
+      "name": "東京都",
+      "prefecture": "東京都",
+      "scope": "都道府県",
+      "subregion": "東京都全域",
+      "intro": "無縁坂から向島・上野、日本橋を経て、現代の高円寺・阿佐ヶ谷へ。明治、大正・昭和、現代の小説を通して、東京の街で生きる人たちの目に映る風景を読む。",
+      "aliases": [
+        "とうきょう",
+        "東京",
+        "本郷",
+        "無縁坂",
+        "不忍池",
+        "向島",
+        "上野",
+        "日本橋",
+        "高円寺",
+        "阿佐ヶ谷",
+        "杉並区"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101020013",
+          "label": "明治・無縁坂",
+          "reason": "明治の東京で、生活のために囲われたお玉が、無縁坂を歩く学生に心を寄せる。坂道や不忍池の道筋をたどりながら、同じ町に暮らす人の間にあった社会的な隔たりを考える小説。",
+          "settingEvidence": "文京区公式の両門町会紹介が、小説「雁」の登場人物と無縁坂・不忍池との関係を明記。",
+          "settingSource": "https://www.city.bunkyo.lg.jp/b011/p001336.html"
+        },
+        {
+          "isbn": "9784480440945",
+          "label": "大正・昭和の東京",
+          "reason": "向島の工場、上野池之端の料理屋、日本橋の書店などで働く日々を振り返る連作短篇集。震災や戦争によって変わりゆく街の姿を、名所ではなく働く人の記憶を通して読む。",
+          "settingEvidence": "筑摩書房の内容紹介で向島の工場・上野池之端の料理屋・日本橋丸善を舞台とする連作短篇集と明記。",
+          "settingSource": "https://www.chikumashobo.co.jp/product/9784480440945/"
+        },
+        {
+          "isbn": "9784480805355",
+          "label": "現代・高円寺から阿佐ヶ谷へ",
+          "reason": "家賃の値上げをきっかけに、住み慣れた高円寺を出ようと考える柳田譲。公共施設や近所の店との距離を手掛かりに、自分に合う居場所を探す現代の東京の住宅街を読む。",
+          "settingEvidence": "筑摩書房紹介で高円寺からの引っ越しを決意し阿佐ヶ谷編が始まる小説と明記。",
+          "settingSource": "https://www.chikumashobo.co.jp/product/9784480805355/"
+        }
+      ]
+    },
+    {
+      "id": "osaka",
+      "name": "大阪府",
+      "prefecture": "大阪府",
+      "scope": "都道府県",
+      "subregion": "大阪府全域",
+      "intro": "商家の文化が息づく船場、戦後の大阪を生き抜く人々、岸和田の人情。大阪の街に流れる時間と人のつながりを、異なる時代と描き方の3冊から見つめる。",
+      "aliases": [
+        "おおさか",
+        "大阪",
+        "大阪市",
+        "船場",
+        "旧陸軍工廠",
+        "大阪城",
+        "岸和田",
+        "だんじり祭",
+        "道頓堀"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101104027",
+          "label": "船場の商家",
+          "reason": "足袋問屋の一人息子・喜久治を中心に、船場の商家の家族制度や暮らしのしきたりを描く長編。大阪の商いの文化を、立派な店の表側とその奥で生きる人たちの双方から感じられる。",
+          "settingEvidence": "新潮社公式の内容紹介が大阪・船場の商家の家族制度と風習を描く長編と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/110402/"
+        },
+        {
+          "isbn": "9784101128023",
+          "label": "戦後の大阪・旧工廠跡",
+          "reason": "大阪の旧工廠の跡地に残った鉄材を狙う人々の活動を描く小説。戦後の街の華やかな再建とは別の視点から、廃墟に集まり生き抜こうとする人々のたくましさと哀愁に触れる。",
+          "settingEvidence": "新潮社公式の内容紹介が大阪を舞台とし、旧陸軍工廠の跡地を物語の中心と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/112802/"
+        },
+        {
+          "isbn": "9784101072715",
+          "label": "岸和田・道頓堀",
+          "reason": "岸和田に暮らす小畑とし子が、困っている人の心に遠慮なく入り込む連作小説。だんじり祭や道頓堀も登場し、土地への親しみと、知らない人にも声をかける距離感を味わえる。",
+          "settingEvidence": "新潮社公式紹介で主人公が岸和田在住、目次に岸和田・道頓堀・だんじり祭を明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/107271/"
         }
       ]
     }
