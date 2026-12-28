@@ -3503,6 +3503,78 @@
           "reason": "ひらひらと飛ぶ蝶がさまざまな動物にとまる場面を、短い言葉の繰り返しで描く。読む声と指で絵を追う動きが重なる、言葉の遊びを味わえる。"
         }
       ]
+    },
+    {
+      "id": "inoue-yasushi",
+      "name": "井上靖",
+      "reading": "いのうえやすし",
+      "category": "小説",
+      "intro": "少年期の記憶と人の成長を描く一方、歴史の大きな流れの中で生きる人物にもまなざしを向けた作家。故郷の風景、自分の未来を探る青春、古代の旅という三つの入口から読む。",
+      "picks": [
+        {
+          "isbn": "9784101063126",
+          "label": "故郷の風景",
+          "reason": "伊豆湯ヶ島の自然の中で、おぬい婆さんと暮らしながら成長する洪作少年。周囲の大人たちの事情も少しずつ見えてくる、少年の視点で読む自伝的な長編。"
+        },
+        {
+          "isbn": "9784101063058",
+          "label": "夢と青春",
+          "reason": "少年鮎太が北国で青春を過ごし、やがて新聞記者になるまでを女性たちとの交流を軸に描く。夢と現実の距離に立ち止まり、自分の生き方を考えさせる小説。"
+        },
+        {
+          "isbn": "9784101063119",
+          "label": "歴史への旅",
+          "reason": "唐へ渡った留学僧たちの長い年月を描き、鑑真を日本に迎える史実の背後にいた人々を浮かび上がらせる。個人の運命と歴史が交わるところに井上靖らしい視野の広さを感じる。"
+        }
+      ]
+    },
+    {
+      "id": "iwamura-kazuo",
+      "name": "いわむらかずお",
+      "reading": "いわむらかずお",
+      "category": "絵本",
+      "intro": "森や野原に暮らす小さな生き物を描いてきた絵本作家。家族の暮らし、植物と虫、動物の新しい命をめぐる物語を通して、描き込まれた自然の豊かさを楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784494006274",
+          "label": "家族の冬",
+          "reason": "雪の降る日、ねずみたちは暖かな家で道具を作り、おやつを楽しむ。家族がそれぞれの役割で冬を過ごす様子を、絵の細かな描写からじっくり眺めたい。"
+        },
+        {
+          "isbn": "9784494001965",
+          "label": "野原の発見",
+          "reason": "野うさぎの兄妹が黄色い花のそばに集まる蝶や蜂と出会う。花が実らせた種を風が運ぶ仕組みを、二人の名前の由来に重ねて描く。"
+        },
+        {
+          "isbn": "9784494001958",
+          "label": "命を見つめる",
+          "reason": "野原で牛のおばさんに出会い、そのおなかに赤ちゃんがいることを知る兄妹。身近な生き物を観察する喜びから、命の始まりへと視野が広がる。"
+        }
+      ]
+    },
+    {
+      "id": "teramura-teruo",
+      "name": "寺村輝夫",
+      "reading": "てらむらてるお",
+      "category": "児童文学・絵本",
+      "intro": "子どもの素朴な疑問や願いを、意外な出来事へ発展させる児童文学作家。和歌山静子が絵を手がけた三つのたまごの物語から、空想とユーモアに触れる。",
+      "picks": [
+        {
+          "isbn": "9784251000637",
+          "label": "謎を追う",
+          "reason": "木の下で見つかったたまごの持ち主を探して、鳥だけでなくさまざまな動物を訪ねる。次の相手を想像しながら読み進められる、問いかけを楽しむ絵本。"
+        },
+        {
+          "isbn": "9784251000644",
+          "label": "空想を広げる",
+          "reason": "みんなにごちそうしたい気持ちから、小さなたまごを土に埋めると不思議な木が育つ。ありえない展開を自然に受け入れさせる、寺村輝夫の自由な発想が楽しい。"
+        },
+        {
+          "isbn": "9784251000620",
+          "label": "きょうだいの物語",
+          "reason": "同じ服や靴をそろえても、ふたごのひよこはやがてけんかを始める。よく似た二人が巻き起こす騒動を、和歌山静子の絵とともに味わう。"
+        }
+      ]
     }
   ],
   "books": [
@@ -10513,6 +10585,150 @@
       "pages": 24,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/477210190X"
+    },
+    {
+      "isbn": "9784101063126",
+      "title": "しろばんば",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063126.jpg",
+      "credit": "井上靖『しろばんば』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106312/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106312/106312_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a8bf0bc571cf6d4b4b2e7ebe575007de3200ec292605baa7ed113ad3700ce14c",
+      "published": "1965-04-01",
+      "pages": 592,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063125"
+    },
+    {
+      "isbn": "9784101063058",
+      "title": "あすなろ物語",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063058.jpg",
+      "credit": "井上靖『あすなろ物語』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106305/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106305/106305_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "fbae1a95202b47921fca2a7000f8093c1d56942fcad200b55f7175137324183c",
+      "published": "1958-12-02",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063052"
+    },
+    {
+      "isbn": "9784101063119",
+      "title": "天平の甍",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063119.jpg",
+      "credit": "井上靖『天平の甍』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106311/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106311/106311_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f54b9a8c46fa50a0337ea25b6e4ea40553d20bb385b319e8cd660691bdb7ab69",
+      "published": "1964-03-24",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063117"
+    },
+    {
+      "isbn": "9784494006274",
+      "title": "14ひきのさむいふゆ",
+      "author": "いわむらかずお 作",
+      "publisher": "童心社",
+      "cover": "9784494006274.jpg",
+      "credit": "いわむらかずお 作『14ひきのさむいふゆ』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494006274",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494006274.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "8109155af740ae65fabdfd3e8be8714b202b69dc2fd9ab96ee0e717650f7810f",
+      "published": "1985-11-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494006270"
+    },
+    {
+      "isbn": "9784494001965",
+      "title": "ふうと はなと たんぽぽ",
+      "author": "いわむらかずお 作",
+      "publisher": "童心社",
+      "cover": "9784494001965.jpg",
+      "credit": "いわむらかずお 作『ふうと はなと たんぽぽ』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001965",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494001965.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "29216cbac8e7e1281ff5165d8c49a9d0d9dca71c840eb41ba4d41f8b4fc3626f",
+      "published": "2011-04-20",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001961"
+    },
+    {
+      "isbn": "9784494001958",
+      "title": "ふうと はなと うし",
+      "author": "いわむらかずお 作",
+      "publisher": "童心社",
+      "cover": "9784494001958.jpg",
+      "credit": "いわむらかずお 作『ふうと はなと うし』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001958",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494001958.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "90ef84be436ff811508c28932379ff600cb4b44e09aff80bcd81afa6257a17df",
+      "published": "2010-10-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001953"
+    },
+    {
+      "isbn": "9784251000637",
+      "title": "だれの たまごかな",
+      "author": "寺村輝夫 作・和歌山静子 絵",
+      "publisher": "あかね書房",
+      "cover": "9784251000637.jpg",
+      "credit": "寺村輝夫 作・和歌山静子 絵『だれの たまごかな』（あかね書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251000637",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784251000637_600.jpg?lastupdated=2018-01-24T11%3A58%3A19%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784251000637",
+      "sha256": "e3248be53fd212a18c31c7a9be126093741192029d2f17293aa7a225b38a3469",
+      "published": "2003-06-25",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4251000633"
+    },
+    {
+      "isbn": "9784251000644",
+      "title": "おおきな たまご",
+      "author": "寺村輝夫 作・和歌山静子 絵",
+      "publisher": "あかね書房",
+      "cover": "9784251000644.jpg",
+      "credit": "寺村輝夫 作・和歌山静子 絵『おおきな たまご』（あかね書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251000644",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784251000644_600.jpg?lastupdated=2018-01-24T11%3A58%3A20%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784251000644",
+      "sha256": "0e1176a9290e29ce8ab9a2607c6a4520c5ac3e48eb8f69d0d82f55990bf0b1a6",
+      "published": "2003-12-10",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4251000641"
+    },
+    {
+      "isbn": "9784251000620",
+      "title": "ふたごの たまご",
+      "author": "寺村輝夫 作・和歌山静子 絵",
+      "publisher": "あかね書房",
+      "cover": "9784251000620.jpg",
+      "credit": "寺村輝夫 作・和歌山静子 絵『ふたごの たまご』（あかね書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251000620",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784251000620_600.jpg?lastupdated=2018-01-24T11%3A58%3A23%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784251000620",
+      "sha256": "876a2f0b39bb22c3c49e62f7af10e7a07bcbd6f35253d424cba74042b149e145",
+      "published": "2003-12-10",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4251000625"
     }
   ]
 }
