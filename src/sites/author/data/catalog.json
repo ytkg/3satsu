@@ -3575,6 +3575,102 @@
           "reason": "同じ服や靴をそろえても、ふたごのひよこはやがてけんかを始める。よく似た二人が巻き起こす騒動を、和歌山静子の絵とともに味わう。"
         }
       ]
+    },
+    {
+      "id": "kawabata-yasunari",
+      "name": "川端康成",
+      "reading": "かわばたやすなり",
+      "category": "小説",
+      "intro": "季節の移ろいや風景の細部から、人の心の機微や孤独を描き出す作家。伊豆の旅、雪深い温泉地、京都の街並みをめぐる三作で、その静謐な文体とまなざしに触れる。",
+      "picks": [
+        {
+          "isbn": "9784101002453",
+          "label": "旅と青春",
+          "reason": "伊豆を旅する学生と旅芸人の少女の出会いを描く。旅の道のりと心を通わせる小さな瞬間を追うなかで、若さゆえの孤独がほぐれていくさまに触れられる。"
+        },
+        {
+          "isbn": "9784101002446",
+          "label": "情景の奥へ",
+          "reason": "雪深い土地へ通う島村と、そこで出会う駒子や葉子。厳しい冬の風景と人物の思いが重なり、説明しきらない余韻を残す川端文学の奥行きに浸れる。"
+        },
+        {
+          "isbn": "9784101002439",
+          "label": "街と人の記憶",
+          "reason": "京都で育った千重子は、祭の夜に自分によく似た娘と出会う。織物や年中行事の描写に包まれながら、人が生まれ育った場所や家族をどう受け止めるのかを考える物語。"
+        }
+      ]
+    },
+    {
+      "id": "nakaya-miwa",
+      "name": "なかやみわ",
+      "reading": "なかやみわ",
+      "category": "絵本",
+      "intro": "クレヨンなど身近なものを、子どものような心を持つ登場人物として描く絵本作家。色の違い、年下の友だちとの交流、新しい画材の発見を通して、遊びと成長が一緒に描かれる三作。",
+      "picks": [
+        {
+          "isbn": "9784494008926",
+          "label": "違いを楽しむ",
+          "reason": "絵を描くクレヨンたちのなかで、黒だけが仲間に入れない。シャープペンのお兄さんとの出会いをきっかけに、黒だからこそできる表現を見つけていく。"
+        },
+        {
+          "isbn": "9784494015542",
+          "label": "小さな友だち",
+          "reason": "迷子になった小さな白いクレヨンを仲間に迎えるくろくんたち。相手の事情を思いやる姿と、白い色を生かしたお絵かきが物語の中で自然につながっていく。"
+        },
+        {
+          "isbn": "9784494023509",
+          "label": "絵から広がる世界",
+          "reason": "いつもと違う紙に絵を描くと、下にあるものの模様が現れる。クレヨンたちの発見をたどりながら、こすり出しの技法を実際に試したくなる絵本。"
+        }
+      ]
+    },
+    {
+      "id": "iwasa-yuko",
+      "name": "いわさゆうこ",
+      "reading": "いわさゆうこ",
+      "category": "絵本",
+      "intro": "身近な野菜や植物の形と育つ過程を、丁寧な絵と弾む言葉で紹介する絵本作家。赤く色づくトマト、さまざまな姿のなす、土の中でふくらむたまねぎから、食卓のものを生き物として見直す。",
+      "picks": [
+        {
+          "isbn": "9784494001651",
+          "label": "実と種を観察",
+          "reason": "緑の実が赤くなっていく過程から、中にある種とその先の成長まで描く。食べる前に断面や色を見比べる楽しさを教えてくれる。"
+        },
+        {
+          "isbn": "9784494001620",
+          "label": "野菜の個性",
+          "reason": "丸いものや細長いもの、白や緑のなすが次々と顔を出す。なすの仲間をリズミカルな言葉で紹介するので、植物の多様な形や色に自然と目がいく。"
+        },
+        {
+          "isbn": "9784494001682",
+          "label": "土の中の成長",
+          "reason": "芽が出たたまねぎを植えたり、種をまいたりすると、普段見えない成長の様子がわかる。台所の身近な野菜から、食べている部分がどのように育つのかを学びたい。"
+        }
+      ]
+    },
+    {
+      "id": "abe-kobo",
+      "name": "安部公房",
+      "reading": "あべこうぼう",
+      "category": "小説",
+      "intro": "ありふれた現実の中に奇妙な状況を忍ばせ、人物が自分を保てなくなる過程を描いた作家。抜け出せない砂の穴、顔を覆う仮面、街を歩く箱男という異なる仕掛けから、自由や自己のあり方を考える。",
+      "picks": [
+        {
+          "isbn": "9784101121154",
+          "label": "不条理の入口",
+          "reason": "昆虫採集に出かけた男が砂穴の家に閉じこめられ、女とともに砂をかき続けることになる。脱出をめぐる緊張感のある物語から、自由や日常生活の意味を問い直せる。"
+        },
+        {
+          "isbn": "9784101121017",
+          "label": "自己を問う",
+          "reason": "事故で顔を失った男が別人の顔を模した仮面を作り、妻との関係を取り戻そうとする。外見と他者との関係が自分の認識をどこまで左右するのかを考えさせる長編。"
+        },
+        {
+          "isbn": "9784101121161",
+          "label": "実験的な語り",
+          "reason": "箱をかぶって街を歩く男が、覗き窓から外の世界を見る。語り手の立場や視点が揺らぐ構成は、見ることと見られることの関係に疑問を投げかける。"
+        }
+      ]
     }
   ],
   "books": [
@@ -10729,6 +10825,198 @@
       "pages": 28,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4251000625"
+    },
+    {
+      "isbn": "9784101002453",
+      "title": "伊豆の踊子",
+      "author": "川端康成",
+      "publisher": "新潮社",
+      "cover": "9784101002453.jpg",
+      "credit": "川端康成『伊豆の踊子』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100245/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100245/100245_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5b99e8c23cf35577c3ecdbf496f9c578a17f732f3b527f7aea31cf9b2f60900b",
+      "published": "2022-06-24",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101002452"
+    },
+    {
+      "isbn": "9784101002446",
+      "title": "雪国",
+      "author": "川端康成",
+      "publisher": "新潮社",
+      "cover": "9784101002446.jpg",
+      "credit": "川端康成『雪国』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100244/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100244/100244_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "83ebe3308fe6c8de3c8bd4ce54c73ec0a403d434d53b7e0df3c2cb60fc29116a",
+      "published": "2022-05-27",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101002444"
+    },
+    {
+      "isbn": "9784101002439",
+      "title": "古都",
+      "author": "川端康成",
+      "publisher": "新潮社",
+      "cover": "9784101002439.jpg",
+      "credit": "川端康成『古都』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100243/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100243/100243_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5131dc4cee629c564d8ef01c9cd5281f8a10abcc79f417ccceae148e12898dcb",
+      "published": "2022-04-25",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101002436"
+    },
+    {
+      "isbn": "9784494008926",
+      "title": "くれよんのくろくん",
+      "author": "なかやみわ さく・え",
+      "publisher": "童心社",
+      "cover": "9784494008926.jpg",
+      "credit": "なかやみわ さく・え『くれよんのくろくん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008926",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494008926.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "1b34e6681e53d1f9f2d23b64d5a7d96c08edfcb4b84b28bc507ad54c3c2dd161",
+      "published": "2001-10-15",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494008923"
+    },
+    {
+      "isbn": "9784494015542",
+      "title": "くろくんとちいさいしろくん",
+      "author": "なかやみわ さく・え",
+      "publisher": "童心社",
+      "cover": "9784494015542.jpg",
+      "credit": "なかやみわ さく・え『くろくんとちいさいしろくん』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494015542",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494015542.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "9917ab15c56d960bb6a1de2ba1b55e27053e43ec1dec534e5d73fb2239416593",
+      "published": "2017-09-06",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494015547"
+    },
+    {
+      "isbn": "9784494023509",
+      "title": "くろくんたちのすてきなおえかき",
+      "author": "なかやみわ さく・え",
+      "publisher": "童心社",
+      "cover": "9784494023509.jpg",
+      "credit": "なかやみわ さく・え『くろくんたちのすてきなおえかき』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494023509",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494023509.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "2db1d04360333a317194e0bdcf743aabedda5902206ca6c246341fd758d0840b",
+      "published": "2026-02-28",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494023507"
+    },
+    {
+      "isbn": "9784494001651",
+      "title": "まっかっか トマト",
+      "author": "いわさゆうこ さく",
+      "publisher": "童心社",
+      "cover": "9784494001651.jpg",
+      "credit": "いわさゆうこ さく『まっかっか トマト』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001651",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494001651.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "d47dbb2894513c9376044c1c49d6a699b5684721ee4a15f304f5606dfb9816da",
+      "published": "2015-06-20",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001651"
+    },
+    {
+      "isbn": "9784494001620",
+      "title": "つやっつや なす",
+      "author": "いわさゆうこ さく",
+      "publisher": "童心社",
+      "cover": "9784494001620.jpg",
+      "credit": "いわさゆうこ さく『つやっつや なす』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001620",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494001620.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "4120c58e9f2f7af7bf11ac99ece6b24c4df2d03826f3424eeecbf362c809408c",
+      "published": "2012-07-20",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001627"
+    },
+    {
+      "isbn": "9784494001682",
+      "title": "ごろりん たまねぎ",
+      "author": "いわさゆうこ さく",
+      "publisher": "童心社",
+      "cover": "9784494001682.jpg",
+      "credit": "いわさゆうこ さく『ごろりん たまねぎ』（童心社刊）",
+      "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001682",
+      "coverSource": "https://www.doshinsha.co.jp/book_imgs/9784494001682.jpg",
+      "rights": "https://www.doshinsha.co.jp/copyright/",
+      "sha256": "0f8632167fc68b826d95d5c837b13933ed7133574cb571e757ba9085dc9e778d",
+      "published": "2018-07-10",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4494001686"
+    },
+    {
+      "isbn": "9784101121154",
+      "title": "砂の女",
+      "author": "安部公房",
+      "publisher": "新潮社",
+      "cover": "9784101121154.jpg",
+      "credit": "安部公房『砂の女』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112115/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112115/112115_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "2caf806dd6145b46e7dd13c245808e1d456c5a9b0d9e7505f01b484ed31db0b4",
+      "published": "1981-02-27",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410112115X"
+    },
+    {
+      "isbn": "9784101121017",
+      "title": "他人の顔",
+      "author": "安部公房",
+      "publisher": "新潮社",
+      "cover": "9784101121017.jpg",
+      "credit": "安部公房『他人の顔』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112101/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112101/112101_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "dd05db98c88182c2b5939deef1094517d6517445de3623536ab1d05ac8691de6",
+      "published": "1968-12-24",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410112101X"
+    },
+    {
+      "isbn": "9784101121161",
+      "title": "箱男",
+      "author": "安部公房",
+      "publisher": "新潮社",
+      "cover": "9784101121161.jpg",
+      "credit": "安部公房『箱男』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112116/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112116/112116_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1202bf58e62a38fe645c83bbf5e6dbfacdca08b4b6058a8579373b661b97f906",
+      "published": "1982-10-27",
+      "pages": 248,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101121168"
     }
   ]
 }
