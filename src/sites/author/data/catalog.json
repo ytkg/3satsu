@@ -3335,6 +3335,78 @@
           "reason": "読書中に出会った言葉や日々のささやかな観察を手がかりにした短編56篇を収録。ごく短い文章にも人物の感情や思いがけない発見を残す、作家の研ぎ澄まされた文体に触れられる。"
         }
       ]
+    },
+    {
+      "id": "russ-harris",
+      "name": "ラス・ハリス",
+      "reading": "らすはりす",
+      "category": "教養・評論",
+      "intro": "心理療法ACT（アクセプタンス＆コミットメント・セラピー）の実践を伝える医師・著述家。考え方の解説から自信、人間関係という具体的なテーマへ進む3冊。",
+      "picks": [
+        {
+          "isbn": "9784480843265",
+          "label": "考え方の入口",
+          "reason": "心の中に浮かぶ思考や感情とどう付き合い、何を大切にして行動するかを考える入門書。ACTの全体像を知ってから自分の生活に当てはめたい。"
+        },
+        {
+          "isbn": "9784480843210",
+          "label": "一歩踏み出すために",
+          "reason": "失敗を恐れたり自信がつくのを待ったりするとき、何が行動を妨げているのかに焦点を当てる。心の不安を抱えたままでも次の行動を選ぶという視点を具体的に学べる。"
+        },
+        {
+          "isbn": "9784480843180",
+          "label": "人との関係へ",
+          "reason": "パートナーとの関係で生まれる苛立ちや期待を題材に、ACTの考え方を応用する。自分自身の反応に目を向け、関係の中で何を大切にしたいかを考えるきっかけになる。"
+        }
+      ]
+    },
+    {
+      "id": "okada-yoshitaka",
+      "name": "岡田よしたか",
+      "reading": "おかだよしたか",
+      "category": "絵本",
+      "intro": "食べものたちが当たり前のように暮らす町を、関西弁の会話と意外な展開で描く絵本作家。仕事、漫才、読書好きという違う主人公の3冊。",
+      "picks": [
+        {
+          "isbn": "9784893095503",
+          "label": "最初の1冊",
+          "reason": "出前に出かけるうどんが、道で出会った食材たちをどんぶりに迎えながら走る。食べものの性質がそのまま登場人物の行動になる、おかしな世界の入り口。"
+        },
+        {
+          "isbn": "9784893095619",
+          "label": "会話を楽しむ",
+          "reason": "漫才師になりたい昆布巻きが、相方を探してオーディションを開く。食材の組み合わせと掛け合いが重なり、関西弁のリズムを声に出して楽しめる。"
+        },
+        {
+          "isbn": "9784893097002",
+          "label": "違う主人公で",
+          "reason": "本を読むのが好きなさつまいもが、たこに誘われてしぶしぶ外へ出る。家にいたい主人公が思いがけない成り行きに巻き込まれる姿が、食べものの世界をさらに広げる。"
+        }
+      ]
+    },
+    {
+      "id": "torben-kuhlmann",
+      "name": "トーベン・クールマン",
+      "reading": "とーべんくーるまん",
+      "category": "科学絵本",
+      "intro": "小さなネズミを主人公に、科学史への好奇心を緻密な絵と冒険に変えるドイツの絵本作家。宇宙、深海、時間をテーマに発見までの道のりを読む。",
+      "picks": [
+        {
+          "isbn": "9784893096289",
+          "label": "空を越える冒険",
+          "reason": "月を観察した一匹のネズミが、周囲の常識を疑って宇宙へ向かう。試行錯誤する探究心と、細部まで描かれた機械や街の風景を楽しめる。"
+        },
+        {
+          "isbn": "9784893096586",
+          "label": "海の底へ",
+          "reason": "祖先の手紙を手掛かりに、ネズミ大学の教授と海底の沈没船を目指す物語。発明の道具や深海の描写を追いながら、歴史の謎を解く面白さを味わう。"
+        },
+        {
+          "isbn": "9784893096883",
+          "label": "時間を考える",
+          "reason": "チーズフェアに一日遅れたことから、時間をさかのぼろうとするネズミの物語。身近な失敗から相対性理論への関心が生まれる。科学と想像のつなぎ方を楽しみたい。"
+        }
+      ]
     }
   ],
   "books": [
@@ -10009,6 +10081,150 @@
       "pages": 266,
       "format": "単行本（ソフトカバー）",
       "amazon": "https://www.amazon.co.jp/dp/4560072477"
+    },
+    {
+      "isbn": "9784480843265",
+      "title": "定本 ハピネス・トラップ",
+      "author": "ラス・ハリス 著・岩下慶一 訳",
+      "publisher": "筑摩書房",
+      "cover": "9784480843265.jpg",
+      "credit": "ラス・ハリス 著・岩下慶一 訳『定本 ハピネス・トラップ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480843265/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480843265.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "28c75c36b3bd5febe7563c64734d142fe0332c06dcf0e4a9ef3b79ef1a812d4a",
+      "published": "2023-02-27",
+      "pages": 400,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480843264"
+    },
+    {
+      "isbn": "9784480843210",
+      "title": "自信がなくても行動すれば自信はあとからついてくる",
+      "author": "ラス・ハリス 著・岩下慶一 訳",
+      "publisher": "筑摩書房",
+      "cover": "9784480843210.jpg",
+      "credit": "ラス・ハリス 著・岩下慶一 訳『自信がなくても行動すれば自信はあとからついてくる』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480843210/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480843210.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "7a57505163dafa267b80107d5acf2de18a07ce2f5764e279c82d9239822b46de",
+      "published": "2021-01-26",
+      "pages": 288,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480843213"
+    },
+    {
+      "isbn": "9784480843180",
+      "title": "相手は変えられない ならば自分が変わればいい",
+      "author": "ラス・ハリス 著・岩下慶一 訳",
+      "publisher": "筑摩書房",
+      "cover": "9784480843180.jpg",
+      "credit": "ラス・ハリス 著・岩下慶一 訳『相手は変えられない ならば自分が変わればいい』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480843180/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480843180.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "529bed577c7dd360cf7c9af216f5d177f090c85d7d743880229501cb0cb30dc8",
+      "published": "2019-05-24",
+      "pages": 288,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480843183"
+    },
+    {
+      "isbn": "9784893095503",
+      "title": "うどんのうーやん",
+      "author": "岡田よしたか",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095503.jpg",
+      "credit": "岡田よしたか『うどんのうーやん』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095503/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095503-1024x833.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "73b9a06a8fb557c14d20a4ca855e6eec4ee94b67519164d6f8cdf9c79983c743",
+      "published": "2012-08",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095501"
+    },
+    {
+      "isbn": "9784893095619",
+      "title": "こんぶのぶーさん",
+      "author": "岡田よしたか",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893095619.jpg",
+      "credit": "岡田よしたか『こんぶのぶーさん』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893095619/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893095619-1024x833.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "52a075852aa069b3c7fadefec3890379eee6e49527974287f55320653f2c7a24",
+      "published": "2013-03",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893095617"
+    },
+    {
+      "isbn": "9784893097002",
+      "title": "おいものもーさん",
+      "author": "岡田よしたか",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893097002.jpg",
+      "credit": "岡田よしたか『おいものもーさん』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893097002/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893097002-1024x835.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "a64e6a15c1a100c2f588966235627980f29f6fbcc3ffc4032030cf3cca191f2a",
+      "published": "2021-11",
+      "pages": 28,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893097008"
+    },
+    {
+      "isbn": "9784893096289",
+      "title": "アームストロング 宙飛ぶネズミの大冒険",
+      "author": "トーベン・クールマン 作・金原瑞人 訳",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096289.jpg",
+      "credit": "トーベン・クールマン 作・金原瑞人 訳『アームストロング 宙飛ぶネズミの大冒険』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096289/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096289-792x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "d4cedf555f00c3183d7a1e5f2051e8d49be163a7b5a070cb60bbd4f869328600",
+      "published": "2017-04",
+      "pages": 117,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096281"
+    },
+    {
+      "isbn": "9784893096586",
+      "title": "エジソン ネズミの海底大冒険",
+      "author": "トーベン・クールマン 作・金原瑞人 訳",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096586.jpg",
+      "credit": "トーベン・クールマン 作・金原瑞人 訳『エジソン ネズミの海底大冒険』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096586/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096586-792x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "da7a287135b6d154bb1114124c00e42c25aadbe156903a2d625c1b0e6cc37101",
+      "published": "2019-05",
+      "pages": 103,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096583"
+    },
+    {
+      "isbn": "9784893096883",
+      "title": "アインシュタイン 時をかけるネズミの大冒険",
+      "author": "トーベン・クールマン 作・金原瑞人 訳",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096883.jpg",
+      "credit": "トーベン・クールマン 作・金原瑞人 訳『アインシュタイン 時をかけるネズミの大冒険』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096883/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096883-792x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "82440c13864da50cbc265a57989631cc51207e18cb7edb768bb66f9b0d584a29",
+      "published": "2021-05",
+      "pages": 119,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4893096885"
     }
   ]
 }
