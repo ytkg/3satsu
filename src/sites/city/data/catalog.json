@@ -1199,6 +1199,102 @@
       "pages": 336,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101030057"
+    },
+    {
+      "isbn": "9784101196312",
+      "title": "海峡［海峡 幼年篇］",
+      "author": "伊集院静",
+      "publisher": "新潮社",
+      "cover": "9784101196312.jpg",
+      "credit": "伊集院静『海峡［海峡 幼年篇］』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/119631/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/119631/119631_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6f73491845339d04d6e08170489b0ccf3f80aa010f7317259ecb77a4baff30ac",
+      "published": "2002-06-28",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101196311"
+    },
+    {
+      "isbn": "9784103362142",
+      "title": "藍を継ぐ海",
+      "author": "伊与原新",
+      "publisher": "新潮社",
+      "cover": "9784103362142.jpg",
+      "credit": "伊与原新『藍を継ぐ海』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/336214/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/336214/336214_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "02e1a211c9324cd2d675aa24528ff1c70c17b3c74218a0a314d97e290ca77d0c",
+      "published": "2024-09-26",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103362146"
+    },
+    {
+      "isbn": "9784101152189",
+      "title": "花神〔中〕",
+      "author": "司馬遼太郎",
+      "publisher": "新潮社",
+      "cover": "9784101152189.jpg",
+      "credit": "司馬遼太郎『花神〔中〕』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/115218/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/115218/115218_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "098720f4cc010dddf9347602ac1385260e9d3fa81fbdcc6f9010715b645b8bf0",
+      "published": "1976-09-01",
+      "pages": 512,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101152187"
+    },
+    {
+      "isbn": "9784101063195",
+      "title": "額田女王",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063195.jpg",
+      "credit": "井上靖『額田女王』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106319/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106319/106319_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "ec686a836506b480c860bd308977989c10351a608d4e6e56b78c91113d067858",
+      "published": "1972-11-01",
+      "pages": 624,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063192"
+    },
+    {
+      "isbn": "9784103520818",
+      "title": "大和維新",
+      "author": "植松三十里",
+      "publisher": "新潮社",
+      "cover": "9784103520818.jpg",
+      "credit": "植松三十里『大和維新』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/352081/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/352081/352081_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7db02d9abde616e5de303bdf46e64ae8a366cdb37d8dc2cf5c037ac646aefebc",
+      "published": "2018-09-21",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103520817"
+    },
+    {
+      "isbn": "9784101043517",
+      "title": "銀花の蔵",
+      "author": "遠田潤子",
+      "publisher": "新潮社",
+      "cover": "9784101043517.jpg",
+      "credit": "遠田潤子『銀花の蔵』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/104351/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/104351/104351_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "db2e29ea1019477e631caab4e150a64427f8727c37889039961186a1f31be5e6",
+      "published": "2022-10-28",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101043515"
     }
   ],
   "cities": [
@@ -2099,6 +2195,70 @@
           "reason": "収録作「城の崎にて」。怪我の療養に訪れた主人公が、小さな生き物の死に心をとめる短篇。湯治場の水辺や道を訪ねる前に読むと、何気ない景色に宿る生命の気配を感じられる。",
           "settingEvidence": "城崎温泉観光協会公式の文学案内が、短篇の主人公が療養で兵庫県の城崎温泉を訪れると明記。",
           "settingSource": "https://kinosaki-spa.gr.jp/about/history/literarytown/"
+        }
+      ]
+    },
+    {
+      "id": "yamaguchi",
+      "name": "山口県",
+      "prefecture": "山口県",
+      "scope": "都道府県",
+      "subregion": "山口県全域",
+      "intro": "瀬戸内の港町で育つ少年、見島で出会う二人、幕末に生きる医師。海に囲まれた山口の土地を、時代も立場も異なる三つの物語から眺める。",
+      "aliases": ["やまぐち", "山口", "瀬戸内", "長州", "周防", "萩", "見島"],
+      "picks": [
+        {
+          "isbn": "9784101196312",
+          "label": "瀬戸内の港町",
+          "reason": "瀬戸内の小さな港町で育つ少年と家族の物語。港のそばに暮らす人々の生活と、父との関わりを通して、土地の記憶を読む。",
+          "settingEvidence": "山口県立山口図書館が自伝的長編「海峡」三部作を地元山口県などが舞台と紹介。出版社の紙版紹介では幼年篇の舞台を瀬戸内の小さな港町と説明。",
+          "settingSource": "https://library.pref.yamaguchi.lg.jp/news/news-20231126-tsuitou_ijuinshizuka/"
+        },
+        {
+          "isbn": "9784103362142",
+          "label": "萩・見島",
+          "reason": "収録作「夢化けの島」。見島で出会う地質研究者と萩焼の土を探す人物を通じて、島の地質や焼き物の土地との結びつきに目を向ける。",
+          "settingEvidence": "出版社の作品紹介が、収録作「夢化けの島」の山口県の見島を訪れる人物と出会いを説明。",
+          "settingSource": "https://www.shinchosha.co.jp/book/336214/"
+        },
+        {
+          "isbn": "9784101152189",
+          "label": "長州・周防",
+          "reason": "周防の村医から歩み出した蔵六の人生を描く歴史小説の第二巻。幕末の長州という土地に身を置いたことが、個人の人生と大きな時代の変化をつないでいく。",
+          "settingEvidence": "出版社の中巻公式電子版紹介が、長州に属した蔵六の運命の変化を説明。紙版の作品と巻が一致する。",
+          "settingSource": "https://ebook.shinchosha.co.jp/book/E020671/"
+        }
+      ]
+    },
+    {
+      "id": "nara",
+      "name": "奈良県",
+      "prefecture": "奈良県",
+      "scope": "都道府県",
+      "subregion": "奈良県全域",
+      "intro": "古代の歌人、明治の大和の人々、昭和から続く醤油蔵の家族。奈良を古都としてだけでなく、時代を越えて暮らしが受け継がれてきた土地として読む三冊。",
+      "aliases": ["なら", "奈良", "大和", "飛鳥", "安堵", "醤油蔵"],
+      "picks": [
+        {
+          "isbn": "9784101063195",
+          "label": "古代大和",
+          "reason": "万葉の歌人・額田女王の生涯をたどる歴史小説。古代の宮廷を生きた一人の女性の心を通して、奈良に今も残る万葉の風景を想像する。",
+          "settingEvidence": "奈良県立図書情報館の「奈良を舞台にした文学作品」資料リストに井上靖「額田女王」が掲載され、出版社も歴史小説と説明している。",
+          "settingSource": "https://www.library.pref.nara.jp/reference/honbako/nara_bungaku.html"
+        },
+        {
+          "isbn": "9784103520818",
+          "label": "大和・安堵",
+          "reason": "明治の県統廃合によって一度は消えた奈良県を再び独立させようとする今村勤三の物語。県の成り立ちを地域で暮らす人々の視点から見る一冊。",
+          "settingEvidence": "新潮社の公式紹介と掲載書評が、奈良県の再独立を求める物語で、大和の国＝奈良県を舞台として描いたと明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/352081/"
+        },
+        {
+          "isbn": "9784101043517",
+          "label": "奈良の醤油蔵",
+          "reason": "父の実家の醤油蔵で暮らすことになった少女が、一族の秘密や家業を受け継ぐ難しさと向き合う。暮らしの味や家族の歴史がつながる土地の姿を読む。",
+          "settingEvidence": "新潮社の紙版作品紹介が、少女銀花が父の実家である奈良の由緒ある醤油蔵で暮らすと明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/104351/"
         }
       ]
     }
