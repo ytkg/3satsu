@@ -2663,6 +2663,54 @@
           "reason": "自分の子どもと向き合うなかで、大人の常識や会社の論理を家庭に持ち込んでいないか問い直す。教育論だけでなく、父親自身の成長を記録した一冊。"
         }
       ]
+    },
+    {
+      "id": "brady-mikako",
+      "name": "ブレイディみかこ",
+      "reading": "ぶれいでぃみかこ",
+      "category": "評論・エッセイ",
+      "intro": "英国で暮らし、保育士として働いた経験から、社会の制度と人々の生活を結びつけて書く。保育の現場、街と文化、政治の時評という異なる角度で英国社会を見つめる。",
+      "picks": [
+        {
+          "isbn": "9784622086031",
+          "label": "最初の1冊",
+          "reason": "英国の無料託児所で子どもや親たちと暮らしに触れる中で、貧困や社会の分断が膨らむ様子を描く。政策を身近な人の生活から考える著者の視点に出会える。"
+        },
+        {
+          "isbn": "9784480434524",
+          "label": "街と文化",
+          "reason": "移民、パンクの音楽、家政婦の仕事など、英国の街と自身の経験をユーモアを交えて描く。社会問題を扱う著者の文章に独特の笑いや勢いがあることを知る。"
+        },
+        {
+          "isbn": "9784006033309",
+          "label": "政治を見つめる",
+          "reason": "EU離脱や格差、コロナ禍などの変化を時評で追う。個々人の暮らしに見える問題を政治や資本の動きと結びつけ、視野を広げたいときに。"
+        }
+      ]
+    },
+    {
+      "id": "astrid-lindgren",
+      "name": "アストリッド・リンドグレーン",
+      "reading": "あすとりっどりんどぐれーん",
+      "category": "絵本・児童文学",
+      "intro": "子どもの自由な視点を尊重しながら、日々の遊びから推理や幻想の冒険まで幅広く描いたスウェーデンの作家。異なる物語を通して子ども自身が世界を切り開く魅力を楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784001141214",
+          "label": "推理の冒険",
+          "reason": "名探偵に憧れる少年カッレが、身近な大人の怪しい動きに気づき、仲間とともに事件を追う。子どもたちの好奇心が本物の推理につながる面白さがある。"
+        },
+        {
+          "isbn": "9784001157352",
+          "label": "子どもの日常",
+          "reason": "小さな村に暮らす6人の子どもが、季節の行事や遊びを満喫する。大人にとっては何気ない季節の変化を、子どもの目では大きな冒険として読み直せる。"
+        },
+        {
+          "isbn": "9784001157420",
+          "label": "幻想の世界",
+          "reason": "孤独だった少年ボッセが不思議な国へ赴き、王子として仲間と出会う冒険。親子や友情への願いと勇気を、幻想的な世界を通して描く。"
+        }
+      ]
     }
   ],
   "books": [
@@ -7993,6 +8041,102 @@
       "pages": 304,
       "format": "ちくま文庫",
       "amazon": "https://www.amazon.co.jp/dp/4480437843"
+    },
+    {
+      "isbn": "9784622086031",
+      "title": "子どもたちの階級闘争",
+      "author": "ブレイディみかこ 著",
+      "publisher": "みすず書房",
+      "cover": "9784622086031.jpg",
+      "credit": "ブレイディみかこ 著『子どもたちの階級闘争』（みすず書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784622086031",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784622086031_600.jpg?lastupdated=2017-04-19T16%3A27%3A42%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784622086031",
+      "sha256": "c51621964e850159dd1baf5c3b58a10997d3e87e1be57465108cd88daa72314a",
+      "published": "2017-04-19",
+      "pages": 296,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4622086034"
+    },
+    {
+      "isbn": "9784480434524",
+      "title": "花の命はノー・フューチャー ——ＤＥＬＵＸＥ　ＥＤＩＴＩＯＮ",
+      "author": "ブレイディみかこ 著・栗原康 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480434524.jpg",
+      "credit": "ブレイディみかこ 著・栗原康 解説『花の命はノー・フューチャー ——ＤＥＬＵＸＥ　ＥＤＩＴＩＯＮ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480434524/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434524.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "cb1ef222cc18bbf01cfd457e8ced419045283a9b80119810792d483af642a992",
+      "published": "2017-06-06",
+      "pages": 320,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480434526"
+    },
+    {
+      "isbn": "9784006033309",
+      "title": "ヨーロッパ・コーリング・リターンズ",
+      "author": "ブレイディみかこ 著",
+      "publisher": "岩波書店",
+      "cover": "9784006033309.jpg",
+      "credit": "ブレイディみかこ 著『ヨーロッパ・コーリング・リターンズ』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784006033309",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784006033309_600.jpg?lastupdated=2024-10-11T10%3A25%3A06%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784006033309",
+      "sha256": "7357ae9e844a46d27adea86f971ba219bfb2813a4105c446fb639fc7def8d825",
+      "published": "2021-11-16",
+      "pages": 492,
+      "format": "岩波現代文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4006033303"
+    },
+    {
+      "isbn": "9784001141214",
+      "title": "名探偵カッレくん",
+      "author": "アストリッド・リンドグレーン 著・尾崎義 訳・エーヴァ・ラウレル 絵",
+      "publisher": "岩波書店",
+      "cover": "9784001141214.jpg",
+      "credit": "アストリッド・リンドグレーン 著・尾崎義 訳・エーヴァ・ラウレル 絵『名探偵カッレくん』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001141214",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001141214_600.jpg?lastupdated=2026-06-02T11%3A23%3A03%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001141214",
+      "sha256": "3beb66d982aeef87fe8ba213d770796175c6ebdab24800b41d6049e24bcddd15",
+      "published": "2005-02-16",
+      "pages": 272,
+      "format": "岩波少年文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4001141213"
+    },
+    {
+      "isbn": "9784001157352",
+      "title": "やかまし村の春夏秋冬",
+      "author": "アストリッド・リンドグレーン 著・石井登志子 訳・イングリッド・ヴァン・ニイマン 絵",
+      "publisher": "岩波書店",
+      "cover": "9784001157352.jpg",
+      "credit": "アストリッド・リンドグレーン 著・石井登志子 訳・イングリッド・ヴァン・ニイマン 絵『やかまし村の春夏秋冬』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001157352",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001157352_600.jpg?lastupdated=2024-04-25T16%3A11%3A44%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001157352",
+      "sha256": "7be40786502577f2df43c5d538fcba34197f68576f1f9a2e178f4157d098b8c9",
+      "published": "2019-12-19",
+      "pages": 182,
+      "format": "児童書",
+      "amazon": "https://www.amazon.co.jp/dp/4001157357"
+    },
+    {
+      "isbn": "9784001157420",
+      "title": "ミオよ，わたしのミオ",
+      "author": "アストリッド・リンドグレーン 著・菱木晃子 訳・酒井駒子 絵",
+      "publisher": "岩波書店",
+      "cover": "9784001157420.jpg",
+      "credit": "アストリッド・リンドグレーン 著・菱木晃子 訳・酒井駒子 絵『ミオよ，わたしのミオ』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001157420",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001157420_600.jpg?lastupdated=2026-02-04T11%3A53%3A46%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784001157420",
+      "sha256": "a89fd7915b9aee0f812d094d702b9113ed0ac8afa4c393b4e8afbcf207225530",
+      "published": "2026-01-27",
+      "pages": 222,
+      "format": "児童書",
+      "amazon": "https://www.amazon.co.jp/dp/400115742X"
     }
   ]
 }
