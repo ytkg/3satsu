@@ -2471,6 +2471,54 @@
           "reason": "近所の嫌われ者の猫が、思いがけずヒヨコの世話をすることになる。お世話をする時間を通じて、相手を大切にする気持ちが育つ様子をユーモラスに描く。"
         }
       ]
+    },
+    {
+      "id": "awa-naoko",
+      "name": "安房直子",
+      "reading": "あわなおこ",
+      "category": "絵本・児童文学",
+      "intro": "山や森、町の日常に不思議な出来事を織り込み、動物と人間の出会いや別れを静かに描いた童話作家。",
+      "picks": [
+        {
+          "isbn": "9784030164109",
+          "label": "最初の1冊",
+          "reason": "雪の季節、おでんの屋台で繰り広げられる不思議な物語。あたたかな食べ物のそばに切なさがある、安房童話の豊かな情感を絵とともに味わいたい。"
+        },
+        {
+          "isbn": "9784751532010",
+          "label": "山の不思議に触れる",
+          "reason": "峠の茶店の男が、寒い夕暮れにイノシシに大根を分けるところから始まる。相手を思いやる身近な行為を、つつましい山の風景の中に描く童話。"
+        },
+        {
+          "isbn": "9784751532041",
+          "label": "さみしさと物語を読む",
+          "reason": "一人で雑貨屋を営むおばあさんのもとに、ある日、孫を名乗る少女がやってくる。孤独な暮らしに物語の力が入り込む、安房作品の別の魅力を知りたい。"
+        }
+      ]
+    },
+    {
+      "id": "jhumpa-lahiri",
+      "name": "ジュンパ・ラヒリ",
+      "reading": "じゅんぱらひり",
+      "category": "小説・エッセイ",
+      "intro": "ベンガル系アメリカ人の作家。家族や他者との距離、異なる土地と言語に生きる人の孤独を繊細に描き、イタリア語でも創作する。",
+      "picks": [
+        {
+          "isbn": "9784105901592",
+          "label": "最初の1冊",
+          "reason": "イタリアの町に暮らす女性が、日々の居場所を歩く短い章の連なり。大きな事件よりも日常の微細な変化から心を描く作家の手つきに触れられる。"
+        },
+        {
+          "isbn": "9784105902100",
+          "label": "短篇の幅を楽しむ",
+          "reason": "貸別荘の管理人の娘やパーティーで見知らぬ女性に出会う男など、同じ街にいながら異なる生活を送る人々が登場する九つの短篇。場所と人間関係を描く眼差しを比べて読みたい。"
+        },
+        {
+          "isbn": "9784105901998",
+          "label": "言葉への思いを知る",
+          "reason": "家族から受け継いだ言葉、英語、新たに身につけたイタリア語。翻訳や言語を変えて書く体験を、自身の人生と重ねて振り返るエッセイ。"
+        }
+      ]
     }
   ],
   "books": [
@@ -7417,6 +7465,102 @@
       "pages": 36,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4893097067"
+    },
+    {
+      "isbn": "9784030164109",
+      "title": "雪窓",
+      "author": "安房直子 作・山本孝 絵",
+      "publisher": "偕成社",
+      "cover": "9784030164109.jpg",
+      "credit": "安房直子 作・山本孝 絵『雪窓』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784030164109",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784030164109_600.jpg?lastupdated=2024-03-28T18%3A37%3A22%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784030164109",
+      "sha256": "9ab180c76bbcaeaf998c4705403362dcd1764db311af849034e88eb0107d5ced",
+      "published": "2006-02-01",
+      "pages": 48,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4030164102"
+    },
+    {
+      "isbn": "9784751532010",
+      "title": "ふろふき大根のゆうべ",
+      "author": "安房直子 文・アヤ井アキコ 絵",
+      "publisher": "あすなろ書房",
+      "cover": "9784751532010.jpg",
+      "credit": "安房直子 文・アヤ井アキコ 絵『ふろふき大根のゆうべ』（あすなろ書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751532010",
+      "coverSource": "https://cover.openbd.jp/9784751532010.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784751532010",
+      "sha256": "11684572813d83058bb988c541085ee5ea776fab01abe947e380c5ab8ef0344e",
+      "published": "2024-04-18",
+      "pages": 48,
+      "format": "児童書",
+      "amazon": "https://www.amazon.co.jp/dp/4751532014"
+    },
+    {
+      "isbn": "9784751532041",
+      "title": "遠い野ばらの村",
+      "author": "安房直子 文・高橋和枝 絵",
+      "publisher": "あすなろ書房",
+      "cover": "9784751532041.jpg",
+      "credit": "安房直子 文・高橋和枝 絵『遠い野ばらの村』（あすなろ書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751532041",
+      "coverSource": "https://cover.openbd.jp/9784751532041.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784751532041",
+      "sha256": "81b1191a66840f30365d254c92153551069b493ad7b0e092e910a6929bd77c40",
+      "published": "2024-06-03",
+      "pages": 48,
+      "format": "児童書",
+      "amazon": "https://www.amazon.co.jp/dp/4751532049"
+    },
+    {
+      "isbn": "9784105901592",
+      "title": "わたしのいるところ",
+      "author": "ジュンパ・ラヒリ 著・中嶋浩郎 訳",
+      "publisher": "新潮社",
+      "cover": "9784105901592.jpg",
+      "credit": "ジュンパ・ラヒリ 著・中嶋浩郎 訳『わたしのいるところ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/590159/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/590159/590159_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6a16409877f43558b8cbd17447186853031b1518a98135c4a1eeb33d6af41a51",
+      "published": "2019-08-23",
+      "pages": 168,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4105901591"
+    },
+    {
+      "isbn": "9784105902100",
+      "title": "ローマ物語",
+      "author": "ジュンパ・ラヒリ 著・中嶋浩郎 訳",
+      "publisher": "新潮社",
+      "cover": "9784105902100.jpg",
+      "credit": "ジュンパ・ラヒリ 著・中嶋浩郎 訳『ローマ物語』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/590210/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/590210/590210_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f32341edcc25e8a5536127acb21a31f919f19ae6224f704f6ffb94b80b80d792",
+      "published": "2026-07-29",
+      "pages": 232,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4105902105"
+    },
+    {
+      "isbn": "9784105901998",
+      "title": "翻訳する私",
+      "author": "ジュンパ・ラヒリ 著・小川高義 訳",
+      "publisher": "新潮社",
+      "cover": "9784105901998.jpg",
+      "credit": "ジュンパ・ラヒリ 著・小川高義 訳『翻訳する私』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/590199/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/590199/590199_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "631b4a46589ac9cb70ef3885e3a97448fc8a667d8eefc178b205a4f5a2bae074",
+      "published": "2025-04-24",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4105901990"
     }
   ]
 }
