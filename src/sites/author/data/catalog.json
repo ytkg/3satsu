@@ -4055,6 +4055,102 @@
           "reason": "戦争中に刊行された料理本を手がかりに、限られた材料で食卓を支えた暮らしを辿る。文学以外の資料から社会を読み解く評論の面白さに触れられる。"
         }
       ]
+    },
+    {
+      "id": "kawabata-makoto",
+      "name": "川端誠",
+      "reading": "かわばたまこと",
+      "category": "絵本",
+      "intro": "日本の話芸を絵本へと運ぶ作家。人情噺と滑稽噺、繰り返しが生む笑いを三冊で読み比べると、場面の構図やことばの間を生かした独自の表現が見えてくる。",
+      "picks": [
+        {
+          "isbn": "9784867610138",
+          "label": "思惑を読み合う",
+          "reason": "茶店の猫の皿を巡って、目利きの骨董屋がひと儲けを企む。絵から登場人物の表情や本音を読み取り、会話の妙を楽しめる落語絵本。"
+        },
+        {
+          "isbn": "9784867610107",
+          "label": "人情噺の温かさ",
+          "reason": "屑屋と二人の武士が古い仏像の売買を巡って思いがけない関係を持つ。正直な人たちが譲り合うほど話が複雑になる人情噺を、表情豊かな絵で味わう。"
+        },
+        {
+          "isbn": "9784867610343",
+          "label": "繰り返しの可笑しさ",
+          "reason": "辰五郎が眠りから覚めると、夢の内容を聞きたがる人が次々に現れる。問いかけが大騒動へと膨らむ語りを、ページをめくる間と一緒に楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "matsumoto-seicho",
+      "name": "松本清張",
+      "reading": "まつもとせいちょう",
+      "category": "小説",
+      "intro": "犯罪の謎を社会の構造や人間の来歴へと結びつけた小説家。列車時刻表を用いた推理、戦後を背景とした長編、異なる人間の欲望を描く短編集で、その射程を辿る。",
+      "picks": [
+        {
+          "isbn": "9784101109183",
+          "label": "社会派推理への入口",
+          "reason": "九州の海岸で起きた事件を追う刑事たちが、列車を使った移動とアリバイの矛盾を考える。緻密な推理の先に、社会の仕組みに根差した問題が立ち上がる。"
+        },
+        {
+          "isbn": "9784101109169",
+          "label": "戦後の生活と謎",
+          "reason": "新婚の夫が姿を消し、禎子は冬の北陸を訪ねてその足取りをたどる。個人の来歴を解きほぐす過程で、戦後の混乱が残した人々の生きづらさが見えてくる。"
+        },
+        {
+          "isbn": "9784101109039",
+          "label": "短編の幅を知る",
+          "reason": "基地の街を描く表題作や、美術界の贋作をめぐる「真贋の森」などが収められた短編集。一つの捜査物語だけでなく、異なる社会の閉塞や個人の欲望を読むことができる。"
+        }
+      ]
+    },
+    {
+      "id": "shimazaki-toson",
+      "name": "島崎藤村",
+      "reading": "しまざきとうそん",
+      "category": "小説",
+      "intro": "明治の人々が自分の生き方を探す姿を、抒情詩と小説の両方で描いた作家。近代詩の響き、個人と社会の葛藤、自身の青春を映した物語で文章の異なる魅力を味わう。",
+      "picks": [
+        {
+          "isbn": "9784101055169",
+          "label": "詩のことば",
+          "reason": "「初恋」「千曲川旅情の歌」「椰子の実」などを収めた詩集。風景に青春の日々の思いを重ねることばのリズムを、一篇ずつ味わえる。"
+        },
+        {
+          "isbn": "9784101055077",
+          "label": "個人と社会の葛藤",
+          "reason": "差別を受ける出自を隠して教員となった瀬川丑松が、自分を偽って生きることに苦しむ。時代の偏見と人間の尊厳をめぐる葛藤を描いた長編。"
+        },
+        {
+          "isbn": "9784101055039",
+          "label": "青春の思索",
+          "reason": "教え子への思いや友人との関係の間で苦悩する岸本捨吉らを描いた自伝的小説。自分の生き方を探す若い知識人たちの理想と現実の距離を読み取れる。"
+        }
+      ]
+    },
+    {
+      "id": "nishimura-kyotaro",
+      "name": "西村京太郎",
+      "reading": "にしむらきょうたろう",
+      "category": "小説",
+      "intro": "日本各地の旅の風景や交通網を謎解きの舞台にしたミステリー作家。地方鉄道の地理、列車内の事件、旅先から広がる連続事件を追い、十津川警部シリーズの読み味を楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784101285412",
+          "label": "地方鉄道の地理",
+          "reason": "若手官僚の失踪と女性記者の死を追い、十津川警部が宇奈月や黒部に向かう。終着駅の地理が謎と結びつく、地方鉄道ミステリーの魅力が伝わる。"
+        },
+        {
+          "isbn": "9784101285474",
+          "label": "特急の事件を追う",
+          "reason": "高知から宿毛へ走る特急の車内での事件に始まり、各地で続く謎を十津川警部が追う。鉄道を舞台とする推理と、動機の背景を考える楽しさがある。"
+        },
+        {
+          "isbn": "9784101285443",
+          "label": "土地の文化と謎",
+          "reason": "複数の事件現場に残された鳴子こけしを手がかりに、十津川警部が各地を訪ねる。鉄道そのものだけでなく、旅先の文化や物が事件の鍵となる作品。"
+        }
+      ]
     }
   ],
   "books": [
@@ -12169,6 +12265,198 @@
       "pages": 224,
       "format": "岩波現代文庫",
       "amazon": "https://www.amazon.co.jp/dp/4006032919"
+    },
+    {
+      "isbn": "9784867610138",
+      "title": "ねこのさら",
+      "author": "川端誠 作",
+      "publisher": "ロクリン社",
+      "cover": "9784867610138.jpg",
+      "credit": "川端誠 作『ねこのさら』（ロクリン社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867610138",
+      "coverSource": "https://cover.openbd.jp/9784867610138.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "97c603903223074274b94f820c2de3ce77db362dc1a81c56d95a214fe03603dd",
+      "published": "2024-03-07",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4867610135"
+    },
+    {
+      "isbn": "9784867610107",
+      "title": "井戸の茶わん",
+      "author": "川端誠 作",
+      "publisher": "ロクリン社",
+      "cover": "9784867610107.jpg",
+      "credit": "川端誠 作『井戸の茶わん』（ロクリン社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867610107",
+      "coverSource": "https://cover.openbd.jp/9784867610107.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "fac35dcf3324d6a6166411fb7766eb2a5346057cb1aba513a90cce6334874947",
+      "published": "2023-11-01",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4867610100"
+    },
+    {
+      "isbn": "9784867610343",
+      "title": "天狗裁き",
+      "author": "川端誠 作",
+      "publisher": "ロクリン社",
+      "cover": "9784867610343.jpg",
+      "credit": "川端誠 作『天狗裁き』（ロクリン社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784867610343",
+      "coverSource": "https://cover.openbd.jp/9784867610343.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "17ea1dad4e985a6a8d5e8c6762c9b0c8b0b9720d5bb375d5967174fee1d465b4",
+      "published": "2025-08-29",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4867610348"
+    },
+    {
+      "isbn": "9784101109183",
+      "title": "点と線",
+      "author": "松本清張",
+      "publisher": "新潮社",
+      "cover": "9784101109183.jpg",
+      "credit": "松本清張『点と線』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110918/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110918/110918_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0c3dba07ed8ff4b37de6d9251e588092a3cbf3e33ba2b6cff15c72b0a2958369",
+      "published": "1971-05-27",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101109184"
+    },
+    {
+      "isbn": "9784101109169",
+      "title": "ゼロの焦点",
+      "author": "松本清張",
+      "publisher": "新潮社",
+      "cover": "9784101109169.jpg",
+      "credit": "松本清張『ゼロの焦点』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110916/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110916/110916_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "bf5d89bb73113698d19e10f3b2ce4ead023eaa42c0ddef9ded8d3cb6ecf71b1c",
+      "published": "1971-02-23",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101109168"
+    },
+    {
+      "isbn": "9784101109039",
+      "title": "黒地の絵 傑作短編集〔二〕",
+      "author": "松本清張",
+      "publisher": "新潮社",
+      "cover": "9784101109039.jpg",
+      "credit": "松本清張『黒地の絵 傑作短編集〔二〕』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110903/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110903/110903_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "5df21fe7052a734aa12d037dc5a5e6880de0ace1ae9228daad0127764a02a85f",
+      "published": "1965-10-19",
+      "pages": 512,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101109036"
+    },
+    {
+      "isbn": "9784101055169",
+      "title": "藤村詩集",
+      "author": "島崎藤村",
+      "publisher": "新潮社",
+      "cover": "9784101055169.jpg",
+      "credit": "島崎藤村『藤村詩集』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105516/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105516/105516_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1b6e1127533513be3e5a04a09ba7481660c9f69c1a5acf4ffc0d7c915121f890",
+      "published": "1968-02-13",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101055165"
+    },
+    {
+      "isbn": "9784101055077",
+      "title": "破戒",
+      "author": "島崎藤村",
+      "publisher": "新潮社",
+      "cover": "9784101055077.jpg",
+      "credit": "島崎藤村『破戒』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105507/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105507/105507_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7c6baddaa12d0647fd89c2764784ae4c1a38db8617428127effe066df569036f",
+      "published": "1954-12-28",
+      "pages": 512,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101055076"
+    },
+    {
+      "isbn": "9784101055039",
+      "title": "春",
+      "author": "島崎藤村",
+      "publisher": "新潮社",
+      "cover": "9784101055039.jpg",
+      "credit": "島崎藤村『春』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105503/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105503/105503_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "9a6a504375f3a19d2425656058470e751334851e27a9bd3746ad7d1b26e68ed9",
+      "published": "1950-12-04",
+      "pages": 400,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101055033"
+    },
+    {
+      "isbn": "9784101285412",
+      "title": "富山地方鉄道殺人事件",
+      "author": "西村京太郎",
+      "publisher": "新潮社",
+      "cover": "9784101285412.jpg",
+      "credit": "西村京太郎『富山地方鉄道殺人事件』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/128541/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/128541/128541_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "16cf29a2a70ab9a9cbca6bbb538fb4eaa5396b8c8dc86f7c354e4bdb4cc98446",
+      "published": "2021-02-27",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101285411"
+    },
+    {
+      "isbn": "9784101285474",
+      "title": "土佐くろしお鉄道殺人事件",
+      "author": "西村京太郎",
+      "publisher": "新潮社",
+      "cover": "9784101285474.jpg",
+      "credit": "西村京太郎『土佐くろしお鉄道殺人事件』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/128547/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/128547/128547_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0bad232a9403276048eb570a15378682b2f62fbc8ca195e04c20bf7026eed60f",
+      "published": "2024-02-28",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101285470"
+    },
+    {
+      "isbn": "9784101285443",
+      "title": "十津川警部 鳴子こけし殺人事件",
+      "author": "西村京太郎",
+      "publisher": "新潮社",
+      "cover": "9784101285443.jpg",
+      "credit": "西村京太郎『十津川警部 鳴子こけし殺人事件』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/128544/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/128544/128544_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "fea243743984964fd093133770c9cfe56880aa71042f0ec2d6811dd0601083fe",
+      "published": "2022-08-29",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101285446"
     }
   ]
 }
