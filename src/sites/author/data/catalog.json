@@ -4511,6 +4511,102 @@
           "reason": "緑内障を抱えながら生きる経験を、医師や友人との対話、瞳にまつわる短歌の解説とともに語る。表現の背景にある弱さや生きることへの思いを知る。"
         }
       ]
+    },
+    {
+      "id": "ishikawa-naoki",
+      "name": "石川直樹",
+      "reading": "いしかわなおき",
+      "category": "写真絵本・自然",
+      "intro": "山々を訪ねる冒険家・写真家の石川直樹。ヒマラヤの人々を描いた絵本、想像の宇宙へと広がる絵本、旅や身体を考える随筆から、未知の場所に向かう視点をたどる。",
+      "picks": [
+        {
+          "isbn": "9784001126907",
+          "label": "ヒマラヤに暮らす人々",
+          "reason": "山を登る人を支えるシェルパの少年ポルパが、自らエベレストの山頂をめざす。冒険を支える人々に目を向ける作家の視点が伝わる。"
+        },
+        {
+          "isbn": "9784001126983",
+          "label": "想像の山へ",
+          "reason": "エベレストより高い火星の山に興味を抱いたポルパは、ヤクのプモリと宇宙へ旅立つ。現実の登山を出発点に想像力を広げる絵本。"
+        },
+        {
+          "isbn": "9784788516144",
+          "label": "冒険を言葉で考える",
+          "reason": "世界の山々を訪ねてきた写真家が、旅の背景にある身体や知性について考える。冒険が何をもたらすのかを、絵本とは異なる表現で読む。"
+        }
+      ]
+    },
+    {
+      "id": "hasegawa-satomi",
+      "name": "はせがわさとみ",
+      "reading": "はせがわさとみ",
+      "category": "絵本・児童文学",
+      "intro": "動物たちの会話を通じて互いの違いを受け入れる気持ちを描く絵童話と、幼い読者が声に出して楽しめる絵本。はせがわさとみの親しみやすい文章の魅力に触れる。",
+      "picks": [
+        {
+          "isbn": "9784251011015",
+          "label": "好意をどう届けるか",
+          "reason": "仲間が喜ぶものを庭で育てようと悩むあなぐま。相手を思う気持ちと自分の好きなことの両方を大事にする姿を読む。"
+        },
+        {
+          "isbn": "9784251011060",
+          "label": "期待と自分らしさ",
+          "reason": "新しい土地に移ったやまねこは、近所の動物たちの期待に応えようと張り切る。気まずさや心配をやさしい会話に包んで描く。"
+        },
+        {
+          "isbn": "9784909926159",
+          "label": "声に出す楽しさ",
+          "reason": "寿司をかたどった乗り物たちが散歩に出る絵本。たいっちゃんの絵に添えられたリズミカルな文章を声に出して楽しめる。"
+        }
+      ]
+    },
+    {
+      "id": "iyohara-shin",
+      "name": "伊与原新",
+      "reading": "いよはらしん",
+      "category": "小説",
+      "intro": "地球惑星科学を学んだ伊与原新は、科学の知識を人々の生活や感情に結びつけて小説を描く。青春長編、短編集、実在した科学者の人生を描く長編からその表現を味わう。",
+      "picks": [
+        {
+          "isbn": "9784101801827",
+          "label": "地学と青春",
+          "reason": "岩手を自転車で旅する高校生たちのひと夏。宮沢賢治ゆかりの自然を訪れる過程と、彼らが抱える悩みが重なる。"
+        },
+        {
+          "isbn": "9784103362142",
+          "label": "長い時間を感じる短編",
+          "reason": "ウミガメや隕石、焼き物の土などを題材にした五編。科学的な時間の流れが人間の暮らしにどうつながるかを見る。"
+        },
+        {
+          "isbn": "9784103362159",
+          "label": "科学者の生涯",
+          "reason": "実在の科学者・猿橋勝子の人生を描く長編。女性が科学を学ぶ機会の限られた時代から研究を続けた姿を通じ、科学への情熱を知る。"
+        }
+      ]
+    },
+    {
+      "id": "ishii-kota",
+      "name": "石井光太",
+      "reading": "いしいこうた",
+      "category": "随筆・ノンフィクション",
+      "intro": "国内外の社会問題を現場で取材してきたノンフィクション作家。難病の子を支える人々、感染症流行下の社会、これから世界へ踏み出す若者への言葉という三つの入り口から、その仕事に触れる。",
+      "picks": [
+        {
+          "isbn": "9784897755045",
+          "label": "難病の子どもの日常",
+          "reason": "難病を抱える子どもと家族の生活を支えようとする人々を取材する。治療だけではない医療の役割と、残された時間をどう過ごすかを考える。"
+        },
+        {
+          "isbn": "9784480818584",
+          "label": "制度からこぼれた声",
+          "reason": "感染症流行により危機に直面した高齢者施設、保育園、音楽会場などを訪ねる。制度の隙間で人々がどう暮らしを守ったかを知る。"
+        },
+        {
+          "isbn": "9784480689009",
+          "label": "取材する視点を学ぶ",
+          "reason": "海外に出るとはどういうことか、事実をどう学ぶか、支援をどう考えるか。若い読者への問い答えから、著者の取材姿勢が見えてくる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -13537,6 +13633,198 @@
       "pages": 256,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4897754925"
+    },
+    {
+      "isbn": "9784001126907",
+      "title": "シェルパのポルパ エベレストにのぼる",
+      "author": "石川直樹 文／梨木羊 絵",
+      "publisher": "岩波書店",
+      "cover": "9784001126907.jpg",
+      "credit": "石川直樹 文／梨木羊 絵『シェルパのポルパ エベレストにのぼる』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001126907",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001126907_600.jpg?lastupdated=2020-05-12T10%3A26%3A11%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "b6bedf0ed7cb7f2b27357c278fa5523c3ec8e179583aebd4752984aa684619fe",
+      "published": "2020-05-18",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4001126907"
+    },
+    {
+      "isbn": "9784001126983",
+      "title": "シェルパのポルパ 火星の山にのぼる",
+      "author": "石川直樹 文／梨木羊 絵",
+      "publisher": "岩波書店",
+      "cover": "9784001126983.jpg",
+      "credit": "石川直樹 文／梨木羊 絵『シェルパのポルパ 火星の山にのぼる』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784001126983",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784001126983_600.jpg?lastupdated=2022-01-26T10%3A17%3A56%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "58ebe3fb8078b57c062fb9c4a6934e0f8fd18d994de1dfdb3bcf16bbdec8e452",
+      "published": "2022-02-01",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4001126982"
+    },
+    {
+      "isbn": "9784788516144",
+      "title": "いま生きているという冒険 増補新版",
+      "author": "石川直樹",
+      "publisher": "新曜社",
+      "cover": "9784788516144.jpg",
+      "credit": "石川直樹『いま生きているという冒険 増補新版』（新曜社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784788516144",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784788516144_600.jpg?lastupdated=2019-07-11T11%3A30%3A50%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "fa1fbece13c3c29ebd6c69d9db4eb6cc1716586c038c46befcb124516944fa15",
+      "published": "2019-05-15",
+      "pages": 320,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4788516144"
+    },
+    {
+      "isbn": "9784251011015",
+      "title": "きみ、なにがすき？",
+      "author": "はせがわさとみ",
+      "publisher": "あかね書房",
+      "cover": "9784251011015.jpg",
+      "credit": "はせがわさとみ『きみ、なにがすき？』（あかね書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251011015",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784251011015_600.jpg?lastupdated=2017-10-23T16%3A26%3A49%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "c41774a6641c913a3c9256cf5981785f446fbb9b8441a56f283e330a3758b0e8",
+      "published": "2017-10-20",
+      "pages": 63,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4251011015"
+    },
+    {
+      "isbn": "9784251011060",
+      "title": "やまねこのこんにちは",
+      "author": "はせがわさとみ",
+      "publisher": "あかね書房",
+      "cover": "9784251011060.jpg",
+      "credit": "はせがわさとみ『やまねこのこんにちは』（あかね書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784251011060",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784251011060_600.jpg?lastupdated=2019-09-26T16%3A16%3A19%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "574e4fef96d31f81747150b1edb2f1398428d138e3e40465a699f7e9c4f37b3b",
+      "published": "2019-10-21",
+      "pages": 63,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4251011066"
+    },
+    {
+      "isbn": "9784909926159",
+      "title": "おさんぽスシトレイン",
+      "author": "たいっちゃん 作・絵／はせがわさとみ 文",
+      "publisher": "303BOOKS",
+      "cover": "9784909926159.jpg",
+      "credit": "たいっちゃん 作・絵／はせがわさとみ 文『おさんぽスシトレイン』（303BOOKS刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909926159",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909926159_600.jpg?lastupdated=2022-06-24T16%3A13%3A03%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "021c5e6674bd6ee86effb7b0d868d95516a0661b532c7326fe6c0470e43e980a",
+      "published": "2022-07-08",
+      "pages": 24,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4909926151"
+    },
+    {
+      "isbn": "9784101801827",
+      "title": "青ノ果テ―花巻農芸高校地学部の夏―",
+      "author": "伊与原新",
+      "publisher": "新潮社",
+      "cover": "9784101801827.jpg",
+      "credit": "伊与原新『青ノ果テ―花巻農芸高校地学部の夏―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/180182/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/180182/180182_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f76aa8e183194c45010b9277a476c03ab72a1fdfc6faf0cde7b7c8f7e19296a1",
+      "published": "2020-01-29",
+      "pages": 288,
+      "format": "新潮文庫nex",
+      "amazon": "https://www.amazon.co.jp/dp/4101801827"
+    },
+    {
+      "isbn": "9784103362142",
+      "title": "藍を継ぐ海",
+      "author": "伊与原新",
+      "publisher": "新潮社",
+      "cover": "9784103362142.jpg",
+      "credit": "伊与原新『藍を継ぐ海』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/336214/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/336214/336214_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "02e1a211c9324cd2d675aa24528ff1c70c17b3c74218a0a314d97e290ca77d0c",
+      "published": "2024-09-26",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103362146"
+    },
+    {
+      "isbn": "9784103362159",
+      "title": "翠雨の人",
+      "author": "伊与原新",
+      "publisher": "新潮社",
+      "cover": "9784103362159.jpg",
+      "credit": "伊与原新『翠雨の人』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/336215/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/336215/336215_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f6d8724602e17143258f55b9c7fb416f73b150321c75511faab3d63551ab742a",
+      "published": "2025-07-30",
+      "pages": 288,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103362154"
+    },
+    {
+      "isbn": "9784897755045",
+      "title": "最期は一日中抱っこさせて",
+      "author": "石井光太",
+      "publisher": "ライフサイエンス出版",
+      "cover": "9784897755045.jpg",
+      "credit": "石井光太『最期は一日中抱っこさせて』（ライフサイエンス出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784897755045",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784897755045_600.jpg?lastupdated=2025-10-23T11%3A58%3A16%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "a912fca801a0a082c1e97ad14a68114e44ff1c1ed7875d3e35711b1b85ddd41d",
+      "published": "2025-10-25",
+      "pages": 292,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4897755042"
+    },
+    {
+      "isbn": "9784480818584",
+      "title": "ルポ 自助2020－",
+      "author": "石井光太",
+      "publisher": "筑摩書房",
+      "cover": "9784480818584.jpg",
+      "credit": "石井光太『ルポ 自助2020－』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480818584/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480818584.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "5fd51ace338967444a5e5f13f9ec6804ab483078b23f90efcae919e204788b25",
+      "published": "2022-01-31",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480818588"
+    },
+    {
+      "isbn": "9784480689009",
+      "title": "僕らが世界に出る理由",
+      "author": "石井光太",
+      "publisher": "筑摩書房",
+      "cover": "9784480689009.jpg",
+      "credit": "石井光太『僕らが世界に出る理由』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689009/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689009.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "3d83cf35b3f4e21b50913814a0e2b6501fbdeee1eb3ccc49b069b5adcdd69c32",
+      "published": "2013-07-08",
+      "pages": 224,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480689001"
     }
   ]
 }
