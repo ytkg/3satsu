@@ -1535,6 +1535,54 @@
       "pages": 564,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4901602810"
+    },
+    {
+      "isbn": "9784101247298",
+      "title": "義民が駆ける",
+      "author": "藤沢周平",
+      "publisher": "新潮社",
+      "cover": "9784101247298.jpg",
+      "credit": "藤沢周平『義民が駆ける』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/124729/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/124729/124729_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0eb8e232b97fde0ad6043bb457724d33ec2e2a8370597ea01508e42fc1f926e3",
+      "published": "2023-03-29",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101247293"
+    },
+    {
+      "isbn": "9784101247083",
+      "title": "春秋山伏記",
+      "author": "藤沢周平",
+      "publisher": "新潮社",
+      "cover": "9784101247083.jpg",
+      "credit": "藤沢周平『春秋山伏記』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/124708/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/124708/124708_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e70894aea4dcb79d6f4ddfaa7bbde06540a6cb586d8df1f5776300cb1f8428c1",
+      "published": "1984-02-28",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101247080"
+    },
+    {
+      "isbn": "9784103814061",
+      "title": "ミチノオク",
+      "author": "佐伯一麦",
+      "publisher": "新潮社",
+      "cover": "9784103814061.jpg",
+      "credit": "佐伯一麦『ミチノオク』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/381406/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/381406/381406_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "98cec4d0be9e73898e51e54dde927970a59133fb57cb1e9687074996f6458f7a",
+      "published": "2024-06-27",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103814063"
     }
   ],
   "cities": [
@@ -2659,6 +2707,38 @@
           "reason": "陸奥の人々の暮らしを守ろうとした安倍貞任を中心に、遠い時代の岩手を描く歴史長編。物語を通じて、今も盛岡の街に残る厨川や安倍館という地名を、歴史の跡として読み直せます。",
           "settingEvidence": "版元提供の紹介・前書きが、前九年の役と盛岡に残る厨川・安倍館などの地名を結ぶ歴史長編小説と示す。",
           "settingSource": "https://www.hanmoto.com/bd/isbn/9784901602815"
+        }
+      ]
+    },
+    {
+      "id": "yamagata",
+      "name": "山形県",
+      "prefecture": "山形県",
+      "scope": "都道府県",
+      "subregion": "山形県全域",
+      "intro": "藩主の転封に揺れる庄内の村、羽黒山からやってくる山伏、今の東北を巡る旅人。人々の暮らしと信仰、旅の風景を通して、山形の土地に積み重なる時間を読みます。",
+      "aliases": ["やまがた", "山形", "庄内", "鶴岡", "酒田", "出羽三山", "羽黒山", "月山", "飛島"],
+      "picks": [
+        {
+          "isbn": "9784101247298",
+          "label": "庄内の村々",
+          "reason": "江戸の幕府が藩主を交代させようとしたとき、庄内の百姓たちはこれに抗う。自分たちの生活と結びつく土地や藩への思いが物語を動かし、今の庄内を訪ねるときの歴史の入口になる一冊です。",
+          "settingEvidence": "新潮社公式紹介が荘内の百姓による駕籠訴を中心とする天保義民事件の歴史長編と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/124729/"
+        },
+        {
+          "isbn": "9784101247083",
+          "label": "羽黒山と庄内",
+          "reason": "村に現れた里山伏が人々の警戒を解き、病や難事に向き合っていく。山を拠り所にした信仰が村の暮らしにどのようにかかわるかを、身近な人間模様の中に見つけられます。",
+          "settingEvidence": "新潮社公式紹介が山形県荘内地方の修験者を描く小説と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/124708/"
+        },
+        {
+          "isbn": "9784103814061",
+          "label": "酒田・飛島、月山",
+          "reason": "収録作「飛島」「月山道」では、東北を旅する私小説作家が風景と人々の記憶をめぐる。海に浮かぶ島と山の道を一冊で行き来しながら、土地を訪れることとその歴史を知ることのつながりを考えたい。",
+          "settingEvidence": "新潮社公式紹介が東北を再発見する旅を描いた紀行小説集とし、目次に「飛島」「月山道」を明記。飛島は酒田市公式情報でも山形県内の離島。",
+          "settingSource": "https://www.shinchosha.co.jp/book/381406/"
         }
       ]
     }
