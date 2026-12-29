@@ -1775,6 +1775,54 @@
       "pages": 260,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4909045848"
+    },
+    {
+      "isbn": "9784908957024",
+      "title": "いつか来る季節 名古屋タクシー物語",
+      "author": "広小路尚祈",
+      "publisher": "桜山社",
+      "cover": "9784908957024.jpg",
+      "credit": "広小路尚祈『いつか来る季節 名古屋タクシー物語』（桜山社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784908957024",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784908957024_600.jpg?lastupdated=2020-06-01T22%3A10%3A14%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784908957024",
+      "sha256": "f7dcc231d2cf90c0131b26d4105f9fbfe4e0979d416f1174c634bc995153c2ff",
+      "published": "2017-10-06",
+      "pages": 296,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4908957029"
+    },
+    {
+      "isbn": "9784101133171",
+      "title": "冬の派閥",
+      "author": "城山三郎",
+      "publisher": "新潮社",
+      "cover": "9784101133171.jpg",
+      "credit": "城山三郎『冬の派閥』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113317/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113317/113317_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "7e334421a6e80b1a147cb653b5cc2e3daa9b56edc80a2f878c5c53bce7ff8c19",
+      "published": "1985-11-27",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101133174"
+    },
+    {
+      "isbn": "9784101134819",
+      "title": "日本婦道記",
+      "author": "山本周五郎",
+      "publisher": "新潮社",
+      "cover": "9784101134819.jpg",
+      "credit": "山本周五郎『日本婦道記』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113481/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113481/113481_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f2dbd880de158db4ce7aa23ca6d03c6a4a964a2d970e760e53a97833643b8061",
+      "published": "2018-10-27",
+      "pages": 736,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101134812"
     }
   ],
   "cities": [
@@ -3079,6 +3127,38 @@
           "reason": "宇都宮の街を走るライトレールの沿線を題材に六人の作家が書き下ろした小説集。収録された写真とあわせて読むと、普段の通勤や通学で通り過ぎる車窓の向こうにも、それぞれの日常や物語があることを思い描けます。",
           "settingEvidence": "版元提供の紹介が宇都宮ライトレールの沿線を舞台にした六人の作家の書き下ろし小説と写真を収録すると明記。",
           "settingSource": "https://www.hanmoto.com/bd/isbn/9784909045843"
+        }
+      ]
+    },
+    {
+      "id": "aichi",
+      "name": "愛知県",
+      "prefecture": "愛知県",
+      "scope": "都道府県",
+      "subregion": "愛知県全域",
+      "intro": "名古屋の街を走るタクシーの窓から見える人々、幕末の尾張藩で難しい選択を迫られた人々、三河の城下町に暮らした女性たち。時代ごとに表情を変える愛知の街と暮らしを描いた三冊です。",
+      "aliases": ["あいち", "愛知", "尾張", "名古屋", "三河", "岡崎", "豊橋", "吉田"],
+      "picks": [
+        {
+          "isbn": "9784908957024",
+          "label": "名古屋市各区",
+          "reason": "タクシーの運転手の目に映る名古屋の街と、車内で交わされるさまざまな人の物語。名古屋の各区を舞台にした短編を、その土地を紹介する文章や写真とともに読めば、よく知る街にも見過ごしていた日常が息づいていることに気づきます。",
+          "settingEvidence": "版元提供の紹介が名古屋16話を含む、街を描いたタクシードライバー視点の短編小説集と明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784908957024"
+        },
+        {
+          "isbn": "9784101133171",
+          "label": "名古屋・尾張藩",
+          "reason": "幕末に藩主徳川慶勝が直面したのは、異なる考えを持つ藩士たちの対立だった。新しい時代の訪れに揺れる尾張藩の複雑な事情と、結論を急がずに情勢を見つめる慶勝の姿を通して、歴史の中の名古屋を読み解けます。",
+          "settingEvidence": "名古屋市図書館の「小説で読む名古屋」が最も名古屋との関係の深い三つ星を付与し、幕末尾張藩が舞台の作品として掲載。",
+          "settingSource": "https://www.library.city.nagoya.jp/img/reference/nagoyanovel_202609.pdf"
+        },
+        {
+          "isbn": "9784101134819",
+          "label": "三河・豊橋と岡崎",
+          "reason": "収録作の「箭竹」では、幼子を連れたみよが、仕える水野家の移封に伴って吉田と岡崎へ移り住む。「墨丸」では、家臣の娘・お石が養家で成長し、琴の修業を志す。三河の城下町で、武家のしきたりの中に生きた女性たちの日々に視点を移せる一冊です。",
+          "settingEvidence": "名古屋文理大学図書情報センターの紹介が「箭竹」「墨丸」を愛知県の岡崎藩にまつわる作品と明記。「箭竹」に豊橋・岡崎への移動が登場し、新潮社の現行文庫に両編が収録される。",
+          "settingSource": "https://www.nagoya-bunri.ac.jp/wp/wp-content/uploads/2022/05/booksletter200804.pdf"
         }
       ]
     }
