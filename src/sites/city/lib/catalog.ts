@@ -1,25 +1,9 @@
 import catalog from "../../../../catalog/city/data/catalog.json" with { type: "json" };
-import type { Book, SiteData, Theme } from "../../../lib/model.ts";
+import type { SiteData, Theme } from "../../../lib/model.ts";
+import { adaptCuratedBook } from "../../../lib/curated-book.ts";
 
 export function cityData(): SiteData {
-  const books: Book[] = catalog.books.map((b) => ({
-    id: b.isbn,
-    isbn: b.isbn,
-    title: b.title,
-    author: b.author,
-    publisher: b.publisher,
-    cover: "/covers/" + b.cover,
-    credit: b.credit,
-    source: b.source,
-    amazon: b.amazon,
-    pages: b.pages,
-    published: b.published,
-    raw: {
-      entry: { title: b.title, author: b.author, publisher: b.publisher },
-      cover: { file: b.cover, image: b.coverSource, evidence: b.rights, sha256: b.sha256 },
-      metadata: { format: b.format, pages: b.pages, source: b.source },
-    },
-  }));
+  const books = catalog.books.map((book) => adaptCuratedBook(book));
   const themes: Theme[] = catalog.cities.map((city) => ({
     id: city.id,
     path: "/cities/" + city.id + "/",
