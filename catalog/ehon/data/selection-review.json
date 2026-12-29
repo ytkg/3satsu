@@ -1770,19 +1770,19 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784904188873"
   },
   "gift-sixth-birthday": {
-    "reviewed": "2026-12-27",
+    "reviewed": "2026-12-30",
     "previous": [
-      "abc",
-      "e351",
-      "e422"
-    ],
-    "selected": [
       "isbn-9784867610077",
       "e351",
       "e422"
     ],
-    "decision": "既存の2冊のテーマへの適合性を見直して残し、あいうえおはようと比較してあいうえおばけのおまつりだを選定。あいうえおの順に妖怪が次々登場する。6歳になった子が好きなおばけの名前を見つけ、文字とことばの響きを声に出して遊べる贈りもの。",
-    "source": "https://www.hanmoto.com/bd/isbn/9784867610077"
+    "selected": [
+      "isbn-9784772100601",
+      "e351",
+      "e422"
+    ],
+    "decision": "なぞなぞと回文を残し、文字順の妖怪に代えて、絵で単語をつなぐしりとりの定番を選ぶ。6歳の誕生日から自分で遊びを広げられる。",
+    "source": "https://www.kogumasha.co.jp/product/222/"
   },
   "gift-winter": {
     "reviewed": "2026-12-27",
@@ -4165,5 +4165,16 @@
     ],
     "decision": "既存の寝る前テーマは眠りへの不安と期待、本テーマは返事の仕方・言葉遊び・その奥の気持ち。童心社2歳～、あすなろ書房4歳〜。絵本の決まり文句を叱る教材にしない。",
     "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494003877"
+  },
+  "read-aloud-as-actors": {
+    "reviewed": "2026-12-30",
+    "previous": [],
+    "selected": [
+      "isbn-9784871104821",
+      "isbn-9784871105309",
+      "isbn-9784871105361"
+    ],
+    "decision": "幼児向けの音のまねとは区別し、年長児が声の調子・掛け声・絵と言葉の関係を使って演じる選書。作家サイトの既確認済み同版・書影を再使用。",
+    "source": "https://ehonkan.co.jp/ehon/482/"
   }
 }
