@@ -3312,5 +3312,99 @@
     ],
     "reason": "ヤングケアラーに関する一般的な説明から、長期介護と日常の学業・労働を両立してきた本人の記録へ替える。地域活動の記録に代わり、福祉の現場で本人の生活を支える具体的工夫を扱う新しい取材記を選び、助けを頼む本人の時間と継続できる支援を考える構成を具体化する。ケアの倫理は維持する。",
     "reviewed": "2026-12-29"
+  },
+  "keep-broken-kitchen-tool": {
+    "before": [
+      "ua-delicious-life",
+      "isbn-9784480440853",
+      "isbn-9784540212314"
+    ],
+    "after": [
+      "isbn-9784867931745",
+      "isbn-9784480440853",
+      "isbn-9784540212314"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784867931745",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784867931745",
+      "https://www.chikumashobo.co.jp/product/9784480440853/",
+      "https://www.hanmoto.com/bd/isbn/9784540212314"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/131651/",
+      "https://www.shinchosha.co.jp/book/602197/"
+    ],
+    "reason": "食の随筆より、古民家を実際に移築再生して営みを続ける朝倉圭一の本の方が、買い直せる物を直して継承する判断を具体的に考えられる。石垣りんの随筆で生活の記憶を、農文協の本で昔の道具固有の働きを読み、修復の実例・個人の感情・機能の3つをそろえる。",
+    "reviewed": "2026-12-30"
+  },
+  "used-owner-marks": {
+    "before": [
+      "ua-craft-object",
+      "isbn-9784867931745",
+      "b-creative-gene"
+    ],
+    "after": [
+      "ua-craft-object",
+      "isbn-9784867931745",
+      "isbn-9784540212314"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480093325/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480093325/",
+      "https://www.hanmoto.com/bd/isbn/9784867931745",
+      "https://www.hanmoto.com/bd/isbn/9784540212314"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/101641/",
+      "https://www.shinchosha.co.jp/book/602197/"
+    ],
+    "reason": "小島秀夫の創作への影響を語る本より、道具に残る使われ方を考える農文協の本を優先。柳宗悦のものを見る思想、古民家再生と工藝店の実践、昔の調理道具を実際に使う学びを組み合わせ、痕跡を単なる傷ではなく使い方と歴史として評価できる。",
+    "reviewed": "2026-12-30"
+  },
+  "058": {
+    "before": [
+      "house",
+      "ua-utensils",
+      "isbn-9784867931745"
+    ],
+    "after": [
+      "house",
+      "ua-utensils",
+      "isbn-9784867931745"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/429903/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/429903/",
+      "https://www.shinchosha.co.jp/book/602197/",
+      "https://www.hanmoto.com/bd/isbn/9784867931745"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784540212314"
+    ],
+    "reason": "昔の道具で郷土ごはんも候補にしたが、価格では測れない修復の理由という問いには、亡き人との縁を守る小説、手になじむ道具を長く使う実用書、古民家再生の実例がそれぞれ異なる角度を提供する現行3冊を維持。",
+    "reviewed": "2026-12-30"
+  },
+  "renewed-use": {
+    "before": [
+      "ua-utensils",
+      "isbn-9784867931745",
+      "isbn-9784910686066"
+    ],
+    "after": [
+      "ua-utensils",
+      "isbn-9784867931745",
+      "isbn-9784910686066"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/602197/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/602197/",
+      "https://www.hanmoto.com/bd/isbn/9784867931745",
+      "https://www.hanmoto.com/bd/isbn/9784910686066"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784540212314"
+    ],
+    "reason": "昔の道具で郷土ごはんも比較したが、道具を変えずに暮らしを変える問いでは、既存の道具との付き合い方の変化、工藝店の思想の変化、食材を干して保存する新しい習慣の3つの具体的な経路を示す現行3冊がより適切。",
+    "reviewed": "2026-12-30"
   }
 }
