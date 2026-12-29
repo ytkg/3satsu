@@ -1391,6 +1391,54 @@
       "pages": 352,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101141037"
+    },
+    {
+      "isbn": "9784101030074",
+      "title": "暗夜行路",
+      "author": "志賀直哉",
+      "publisher": "新潮社",
+      "cover": "9784101030074.jpg",
+      "credit": "志賀直哉『暗夜行路』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103007/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103007/103007_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "791000d07b1e9eec369e23050386bb5daed946525bedae2782c4c6256e0cc953",
+      "published": "1990-03-19",
+      "pages": 640,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101030073"
+    },
+    {
+      "isbn": "9784101123356",
+      "title": "夫婦の一日",
+      "author": "遠藤周作",
+      "publisher": "新潮社",
+      "cover": "9784101123356.jpg",
+      "credit": "遠藤周作『夫婦の一日』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112335/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112335/112335_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6af12621ecb4d74e920140b20aeca4d1665c89ce6080d716d3e975bf8c007b76",
+      "published": "2000-02-29",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101123357"
+    },
+    {
+      "isbn": "9784101109497",
+      "title": "隠花の飾り",
+      "author": "松本清張",
+      "publisher": "新潮社",
+      "cover": "9784101109497.jpg",
+      "credit": "松本清張『隠花の飾り』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/110949/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110949/110949_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "56b0979445874b6194fb0039a000c732d5e08148e0596b44ede199050748c52e",
+      "published": "1982-08-25",
+      "pages": 272,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101109494"
     }
   ],
   "cities": [
@@ -2419,6 +2467,38 @@
           "reason": "収録作「越前竹人形」。竹細工師の喜助と妻の玉枝の物語。越前の竹林を背景とする暮らしや手仕事のなかに、愛情や孤独がどのように表れるのかを読む。",
           "settingEvidence": "新潮社の公式電子版紹介では「越前竹人形」が越前の竹林を背景にした物語と説明。紙版と収録作品名が一致。",
           "settingSource": "https://ebook.shinchosha.co.jp/book/E614861/"
+        }
+      ]
+    },
+    {
+      "id": "tottori",
+      "name": "鳥取県",
+      "prefecture": "鳥取県",
+      "scope": "都道府県",
+      "subregion": "鳥取県全域",
+      "intro": "大山を登る人、砂丘を訪れる夫婦、倉吉や関金を舞台とする恋の物語。鳥取の山と海辺、町を、人の心が揺れる小説からたどります。",
+      "aliases": ["とっとり", "鳥取", "大山", "鳥取砂丘", "倉吉", "関金", "伯耆"],
+      "picks": [
+        {
+          "isbn": "9784101030074",
+          "label": "大山",
+          "reason": "主人公の時任謙作の長い遍歴が大山で大きな転機を迎えます。人間関係に苦しみながら生きてきた人物が、山の自然の中で何と向き合うのか。名所を訪れるだけでは見えてこない大山の深さを感じる一冊です。",
+          "settingEvidence": "文化庁の日本遺産紹介が、長編小説「暗夜行路」後編第4幕後半は大山が舞台と明記。",
+          "settingSource": "https://japan-heritage.bunka.go.jp/ja/lp/butai/"
+        },
+        {
+          "isbn": "9784101123356",
+          "label": "鳥取砂丘",
+          "reason": "砂丘を訪れる夫婦の一日を通して、そばにいる人の苦しみにどう寄り添えるのかを考える短編です。広い砂丘の景色と、小さな二人の関係を重ねて読みたい一冊です。",
+          "settingEvidence": "鳥取県立図書館「鳥取県が舞台となった文学作品」が、表題作の舞台を鳥取砂丘（p.7–31）と記載。",
+          "settingSource": "https://www.library.pref.tottori.jp/information/cat4/5iQsDPU6NDdtBkZsqpgNd082ZfjwBK7prgNOPPoU.html"
+        },
+        {
+          "isbn": "9784101109497",
+          "label": "倉吉・関金",
+          "reason": "収録作「百円硬貨」では、愛する人を求めた主人公の運命が小さなきっかけで変わります。倉吉や関金の地名を手がかりに、人の情念から町を読む一冊です。",
+          "settingEvidence": "鳥取県立図書館「鳥取県が舞台となった文学作品」が、収録作「百円硬貨」の舞台を倉吉、関金（p.115–133）と記載。",
+          "settingSource": "https://www.library.pref.tottori.jp/information/cat4/5iQsDPU6NDdtBkZsqpgNd082ZfjwBK7prgNOPPoU.html"
         }
       ]
     }
