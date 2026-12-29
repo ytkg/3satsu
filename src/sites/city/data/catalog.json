@@ -1855,6 +1855,54 @@
       "pages": 106,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4991361621"
+    },
+    {
+      "isbn": "9784103317562",
+      "title": "晴れの日の木馬たち",
+      "author": "原田マハ",
+      "publisher": "新潮社",
+      "cover": "9784103317562.jpg",
+      "credit": "原田マハ『晴れの日の木馬たち』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/331756/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/331756/331756_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "32496274e904b1119bd511b2ac8bb1bb94e5cf3b88d97810484c7fe095052e40",
+      "published": "2025-12-17",
+      "pages": 384,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4103317566"
+    },
+    {
+      "isbn": "9784860695651",
+      "title": "備前国物語 吉井川情話",
+      "author": "村上輝行",
+      "publisher": "吉備人出版",
+      "cover": "9784860695651.jpg",
+      "credit": "村上輝行『備前国物語 吉井川情話』（吉備人出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784860695651",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784860695651_600.jpg?lastupdated=2019-01-18T14%3A51%3A58%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784860695651",
+      "sha256": "d2dc3ff5dd6350046787c1e587e9a6c1cc5a862d49a4d1e511baf6be6d2ea867",
+      "published": "2018-12-25",
+      "pages": 397,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4860695658"
+    },
+    {
+      "isbn": "9784861828447",
+      "title": "第十五回岡山県 内田百閒文学賞受賞作品集",
+      "author": "江口ちかる・松本利江・馬場友紀",
+      "publisher": "作品社",
+      "cover": "9784861828447.jpg",
+      "credit": "江口ちかる・松本利江・馬場友紀『第十五回岡山県 内田百閒文学賞受賞作品集』（作品社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784861828447",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784861828447_600.jpg?lastupdated=2022-12-22T16%3A12%3A03%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784861828447",
+      "sha256": "30651ff00d7c90dcf65114bd23c5660c74c7c9af672fe24d93daa34df1d34427",
+      "published": "2021-03-31",
+      "pages": 144,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4861828449"
     }
   ],
   "cities": [
@@ -3223,6 +3271,38 @@
           "reason": "海で父が行方不明になった孝太は言葉を閉ざしてしまう。シマの暮らしのなかで、人々の信仰や祭り、海と死者を結ぶ物語に触れるうちに少しずつ生きる力を取り戻す。島の民俗が、人を支える日常の一部であることが伝わります。",
           "settingEvidence": "海風社公式が奄美を舞台に少年の心の再生を描き、奄美大島の伝統的な祭祀が日常に描かれると明記。",
           "settingSource": "https://www.kaifusha.co.jp/bookguidelist/1156/"
+        }
+      ]
+    },
+    {
+      "id": "okayama",
+      "name": "岡山県",
+      "prefecture": "岡山県",
+      "scope": "都道府県",
+      "subregion": "岡山県全域",
+      "intro": "倉敷紡績で小説家になる夢を抱く少女、吉井川の用水工事に挑む江戸時代の若者、備前・三石で貸本屋の女性にひかれる少年。岡山の産業や街並みを、そこで生きた人々の物語からたどる三冊です。",
+      "aliases": ["おかやま", "岡山", "倉敷", "備前", "和気", "吉井川", "三石"],
+      "picks": [
+        {
+          "isbn": "9784103317562",
+          "label": "倉敷・岡山市",
+          "reason": "病に倒れた父を支えるため、倉敷紡績で働くすてらは、経営者の大原孫三郎との出会いを機に芸術と小説にひかれる。明治から大正初期の倉敷と岡山で自分の生き方を模索し、やがて東京へ旅立つ姿を追います。",
+          "settingEvidence": "新潮社公式目次の第一章・第二章がそれぞれ岡山・倉敷と岡山を舞台にし、倉敷紡績の少女が小説を書く志を得る過程を明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/331756/"
+        },
+        {
+          "isbn": "9784860695651",
+          "label": "岡山藩・和気の吉井川",
+          "reason": "新田開発が進む江戸初期の岡山藩で、農民の身から武士へ登用された新三郎が吉井川の治水・用水工事に関わる。田原井堰などの工事を支えた技術と人の暮らしを、歴史物語として描きます。",
+          "settingEvidence": "版元提供の紹介が備前岡山藩を舞台にした江戸初期の物語と明記し、吉井川の田原井堰整備と新三郎らの活躍を説明。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784860695651"
+        },
+        {
+          "isbn": "9784861828447",
+          "label": "備前市三石",
+          "reason": "収録の最優秀賞小説「たまゆら湾」は、少年・明が三石の貸本屋の女性、美耶子に寄せる淡い想いを描く。耐火煉瓦を生産する山あいの町と土地の石にまつわる伝承が、少年の記憶をたどる物語に重なります。",
+          "settingEvidence": "岡山県郷土文化財団の受賞作舞台紹介で、最優秀賞「たまゆら湾」の舞台を備前市三石、主人公明の住む町と明記。作品社提供の書誌で小説「たまゆら湾」の収録と著者3人を確認。",
+          "settingSource": "https://o-bunka.or.jp/wp-content/uploads/2023/09/jyusyo15.pdf"
         }
       ]
     }
