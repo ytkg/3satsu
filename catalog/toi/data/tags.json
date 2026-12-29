@@ -1,0 +1,2858 @@
+{
+  "labels": {
+    "time": "時間の使い方",
+    "memory": "記憶と記録",
+    "habit": "習慣",
+    "letting-go": "手放す",
+    "home": "家と居場所",
+    "food": "食卓と料理",
+    "dialogue": "伝え方",
+    "friendship": "友だちとの距離",
+    "care": "ケア",
+    "family": "家族",
+    "learning": "学び直し",
+    "craft": "ものづくり",
+    "creativity": "創作",
+    "failure": "失敗とやり直し",
+    "decision": "決める・迷う",
+    "work-role": "働き方",
+    "travel": "旅と散歩",
+    "place": "街の記憶",
+    "observe": "観察する",
+    "seasons": "季節",
+    "nature": "生きもの",
+    "reading": "読書",
+    "language": "言葉の意味",
+    "money": "お金との付き合い",
+    "gift": "贈る・受け取る",
+    "tools": "道具と手入れ",
+    "play": "遊び",
+    "rest": "休む",
+    "photo-memory": "写真と記憶",
+    "map-landscape": "地図と地形",
+    "kitchen-improv": "台所の工夫",
+    "solo-time": "ひとりの時間",
+    "transit-wait": "移動と待ち時間",
+    "repair-and-reuse": "直して長く使う",
+    "food-memories": "食べものの記憶",
+    "neighborhood-shops": "小さな店と商店街",
+    "writing-prose": "文章を書く",
+    "borrow-and-return": "借りる・返す",
+    "housework-rhythm": "家事の段取り",
+    "prices-and-value": "値段と価値",
+    "listening": "人の話を聞く",
+    "teaching-and-handover": "教える・引き継ぐ",
+    "family-stories": "家族の話を残す",
+    "growing-plants": "植物を育てる",
+    "mountain-walking": "山を歩く",
+    "rain-and-sky": "雨と空",
+    "museum-looking": "美術館で見る",
+    "rules-and-games": "遊びのルール",
+    "work-in-progress": "つくりかけと試作",
+    "reading-again": "読み返す",
+    "daily-records": "日々を書き残す",
+    "after-dark": "夜の時間",
+    "names-and-naming": "名前と呼び方",
+    "career-choices": "進路と仕事選び",
+    "myths-and-legends": "神話と昔話",
+    "language-study": "外国語を学ぶ"
+  },
+  "questions": {
+    "100": [
+      "dialogue",
+      "decision"
+    ],
+    "101": [
+      "decision"
+    ],
+    "001": [
+      "habit",
+      "decision"
+    ],
+    "002": [
+      "rest",
+      "time"
+    ],
+    "003": [
+      "letting-go"
+    ],
+    "004": [
+      "letting-go",
+      "memory"
+    ],
+    "005": [
+      "food",
+      "habit"
+    ],
+    "006": [
+      "time"
+    ],
+    "007": [
+      "home"
+    ],
+    "008": [
+      "habit"
+    ],
+    "009": [
+      "rest",
+      "time"
+    ],
+    "010": [
+      "food",
+      "dialogue"
+    ],
+    "011": [
+      "letting-go",
+      "tools"
+    ],
+    "first-recipe": [
+      "food",
+      "kitchen-improv",
+      "food-memories"
+    ],
+    "whose-housework-standard": [
+      "home",
+      "care",
+      "housework-rhythm"
+    ],
+    "taste-we-stop": [
+      "food",
+      "memory",
+      "food-memories"
+    ],
+    "emergency-ingredient": [
+      "food",
+      "kitchen-improv",
+      "housework-rhythm"
+    ],
+    "012": [
+      "work-role",
+      "decision",
+      "career-choices"
+    ],
+    "013": [
+      "work-role",
+      "time"
+    ],
+    "014": [
+      "dialogue",
+      "work-role",
+      "listening"
+    ],
+    "015": [
+      "work-role",
+      "decision"
+    ],
+    "016": [
+      "failure",
+      "work-role"
+    ],
+    "017": [
+      "learning",
+      "work-role",
+      "teaching-and-handover"
+    ],
+    "018": [
+      "work-role",
+      "care"
+    ],
+    "019": [
+      "work-role",
+      "tools"
+    ],
+    "020": [
+      "work-role",
+      "home",
+      "solo-time"
+    ],
+    "021": [
+      "work-role",
+      "dialogue"
+    ],
+    "inherited-checklist": [
+      "learning",
+      "work-role",
+      "teaching-and-handover"
+    ],
+    "measure-before-numbers": [
+      "work-role",
+      "observe"
+    ],
+    "022": [
+      "dialogue",
+      "friendship"
+    ],
+    "023": [
+      "friendship"
+    ],
+    "024": [
+      "dialogue",
+      "care",
+      "listening"
+    ],
+    "025": [
+      "dialogue",
+      "friendship"
+    ],
+    "026": [
+      "family",
+      "memory"
+    ],
+    "027": [
+      "friendship",
+      "decision"
+    ],
+    "028": [
+      "friendship",
+      "rest",
+      "solo-time"
+    ],
+    "029": [
+      "dialogue",
+      "friendship"
+    ],
+    "030": [
+      "care",
+      "memory"
+    ],
+    "031": [
+      "friendship",
+      "home"
+    ],
+    "care-is-not-a-debt": [
+      "care",
+      "gift"
+    ],
+    "apology-before-explanation": [
+      "dialogue",
+      "failure"
+    ],
+    "permission-to-keep-memento": [
+      "gift",
+      "memory"
+    ],
+    "032": [
+      "travel",
+      "place"
+    ],
+    "033": [
+      "travel",
+      "observe"
+    ],
+    "034": [
+      "place",
+      "memory",
+      "neighborhood-shops"
+    ],
+    "035": [
+      "home",
+      "place"
+    ],
+    "036": [
+      "travel",
+      "memory"
+    ],
+    "037": [
+      "travel",
+      "letting-go"
+    ],
+    "038": [
+      "travel",
+      "home"
+    ],
+    "039": [
+      "place",
+      "observe"
+    ],
+    "040": [
+      "travel",
+      "observe"
+    ],
+    "041": [
+      "travel",
+      "memory"
+    ],
+    "buried-river": [
+      "place",
+      "observe",
+      "map-landscape"
+    ],
+    "shop-signs": [
+      "place",
+      "memory",
+      "neighborhood-shops"
+    ],
+    "first-hour-of-travel": [
+      "travel",
+      "memory"
+    ],
+    "city-between-shop-and-home": [
+      "home",
+      "place",
+      "neighborhood-shops"
+    ],
+    "042": [
+      "dialogue",
+      "language"
+    ],
+    "043": [
+      "language",
+      "friendship",
+      "names-and-naming"
+    ],
+    "044": [
+      "memory",
+      "habit",
+      "daily-records"
+    ],
+    "045": [
+      "reading",
+      "memory",
+      "reading-again"
+    ],
+    "046": [
+      "reading",
+      "dialogue"
+    ],
+    "047": [
+      "language",
+      "creativity"
+    ],
+    "048": [
+      "language"
+    ],
+    "049": [
+      "language",
+      "creativity",
+      "writing-prose"
+    ],
+    "050": [
+      "reading",
+      "decision"
+    ],
+    "051": [
+      "dialogue",
+      "memory"
+    ],
+    "familiar-words": [
+      "family",
+      "language",
+      "names-and-naming"
+    ],
+    "reading-final-scene-twice": [
+      "reading",
+      "observe",
+      "reading-again"
+    ],
+    "recipe-reader": [
+      "food",
+      "kitchen-improv",
+      "writing-prose"
+    ],
+    "052": [
+      "money",
+      "decision",
+      "prices-and-value"
+    ],
+    "053": [
+      "gift",
+      "money",
+      "prices-and-value"
+    ],
+    "054": [
+      "money",
+      "letting-go"
+    ],
+    "055": [
+      "money",
+      "habit"
+    ],
+    "056": [
+      "money",
+      "place",
+      "prices-and-value"
+    ],
+    "057": [
+      "money",
+      "letting-go"
+    ],
+    "058": [
+      "tools",
+      "money",
+      "repair-and-reuse"
+    ],
+    "059": [
+      "money",
+      "friendship"
+    ],
+    "060": [
+      "money",
+      "observe"
+    ],
+    "061": [
+      "money",
+      "habit"
+    ],
+    "used-owner-marks": [
+      "tools",
+      "memory",
+      "repair-and-reuse"
+    ],
+    "first-earned-money": [
+      "money",
+      "work-role"
+    ],
+    "budget-kept-promise": [
+      "money",
+      "decision"
+    ],
+    "gift-returned-tag": [
+      "gift",
+      "decision"
+    ],
+    "062": [
+      "time",
+      "memory"
+    ],
+    "063": [
+      "memory",
+      "photo-memory"
+    ],
+    "064": [
+      "time",
+      "decision"
+    ],
+    "065": [
+      "time",
+      "memory"
+    ],
+    "066": [
+      "memory"
+    ],
+    "067": [
+      "time",
+      "rest",
+      "solo-time"
+    ],
+    "069": [
+      "failure",
+      "time"
+    ],
+    "070": [
+      "time",
+      "decision"
+    ],
+    "071": [
+      "time",
+      "rest",
+      "transit-wait"
+    ],
+    "remembered-by-someone-else": [
+      "memory",
+      "dialogue"
+    ],
+    "night-shift-clock": [
+      "time",
+      "place",
+      "after-dark"
+    ],
+    "072": [
+      "nature",
+      "observe",
+      "growing-plants"
+    ],
+    "073": [
+      "nature",
+      "letting-go",
+      "growing-plants"
+    ],
+    "074": [
+      "nature",
+      "language",
+      "names-and-naming"
+    ],
+    "075": [
+      "nature",
+      "travel",
+      "mountain-walking"
+    ],
+    "076": [
+      "nature",
+      "observe",
+      "names-and-naming"
+    ],
+    "077": [
+      "seasons",
+      "observe",
+      "rain-and-sky"
+    ],
+    "078": [
+      "nature",
+      "care",
+      "growing-plants"
+    ],
+    "079": [
+      "seasons",
+      "observe"
+    ],
+    "080": [
+      "nature",
+      "observe"
+    ],
+    "081": [
+      "food",
+      "nature"
+    ],
+    "wild-seed-in-pot": [
+      "nature",
+      "decision",
+      "growing-plants"
+    ],
+    "fish-counter-season": [
+      "food",
+      "seasons"
+    ],
+    "dark-sky-and-streetlights": [
+      "nature",
+      "observe",
+      "rain-and-sky"
+    ],
+    "082": [
+      "play"
+    ],
+    "083": [
+      "play",
+      "learning"
+    ],
+    "084": [
+      "creativity",
+      "work-in-progress"
+    ],
+    "085": [
+      "play",
+      "travel",
+      "rules-and-games"
+    ],
+    "086": [
+      "play",
+      "failure"
+    ],
+    "087": [
+      "craft",
+      "tools"
+    ],
+    "088": [
+      "creativity",
+      "dialogue",
+      "work-in-progress"
+    ],
+    "089": [
+      "creativity",
+      "learning",
+      "teaching-and-handover"
+    ],
+    "090": [
+      "creativity",
+      "decision"
+    ],
+    "091": [
+      "craft",
+      "learning",
+      "work-in-progress"
+    ],
+    "rules-explain-once": [
+      "learning",
+      "teaching-and-handover",
+      "rules-and-games"
+    ],
+    "why-keep-flaw": [
+      "craft",
+      "failure"
+    ],
+    "camera-alone-or-with": [
+      "creativity",
+      "observe",
+      "photo-memory"
+    ],
+    "092": [
+      "decision",
+      "failure"
+    ],
+    "093": [
+      "decision"
+    ],
+    "094": [
+      "letting-go",
+      "decision"
+    ],
+    "095": [
+      "memory",
+      "decision"
+    ],
+    "096": [
+      "habit",
+      "decision"
+    ],
+    "097": [
+      "decision"
+    ],
+    "098": [
+      "letting-go"
+    ],
+    "099": [
+      "memory",
+      "decision"
+    ],
+    "renewed-use": [
+      "tools",
+      "habit",
+      "repair-and-reuse"
+    ],
+    "beginner-at-something-else": [
+      "learning",
+      "failure",
+      "career-choices"
+    ],
+    "one-person-portion": [
+      "food",
+      "kitchen-improv",
+      "solo-time"
+    ],
+    "repair-spot-light": [
+      "tools",
+      "observe",
+      "repair-and-reuse"
+    ],
+    "old-label-in-drawer": [
+      "home",
+      "tools",
+      "housework-rhythm"
+    ],
+    "weekday-guest-cup": [
+      "home",
+      "rest"
+    ],
+    "full-price-no-sale": [
+      "money",
+      "time",
+      "prices-and-value"
+    ],
+    "rent-the-fix": [
+      "money",
+      "repair-and-reuse",
+      "borrow-and-return"
+    ],
+    "equal-split-after-order": [
+      "money",
+      "dialogue"
+    ],
+    "hours-on-loan": [
+      "time",
+      "care"
+    ],
+    "minute-between-tasks": [
+      "time",
+      "rest"
+    ],
+    "date-on-backside": [
+      "time",
+      "photo-memory",
+      "daily-records"
+    ],
+    "temporary-house-rule": [
+      "decision",
+      "habit"
+    ],
+    "not-taking-side-yet": [
+      "decision",
+      "dialogue",
+      "listening"
+    ],
+    "sharing-choice-with-future": [
+      "decision",
+      "time"
+    ],
+    "after-i-dont-know": [
+      "work-role",
+      "dialogue",
+      "listening"
+    ],
+    "rules-from-my-last-job": [
+      "work-role",
+      "habit"
+    ],
+    "practice-and-pressure": [
+      "learning",
+      "failure"
+    ],
+    "notice-workflow": [
+      "work-role",
+      "observe"
+    ],
+    "footnotes-that-open-a-door": [
+      "reading",
+      "language"
+    ],
+    "voice-on-the-page": [
+      "language",
+      "dialogue",
+      "writing-prose"
+    ],
+    "outline-as-promise": [
+      "reading",
+      "creativity"
+    ],
+    "same-book-other-storyteller": [
+      "reading",
+      "dialogue",
+      "reading-again"
+    ],
+    "collecting-without-a-project": [
+      "creativity",
+      "craft",
+      "work-in-progress"
+    ],
+    "hidden-detail-that-matters": [
+      "creativity",
+      "observe"
+    ],
+    "what-failed-prototypes-record": [
+      "craft",
+      "failure",
+      "work-in-progress"
+    ],
+    "share-a-solo-game": [
+      "play",
+      "dialogue",
+      "solo-time"
+    ],
+    "first-picture-in-the-museum": [
+      "observe",
+      "creativity",
+      "museum-looking"
+    ],
+    "family-unknown-chapter": [
+      "family",
+      "memory",
+      "family-stories"
+    ],
+    "family-door-keys": [
+      "family",
+      "home"
+    ],
+    "family-favorite-dish": [
+      "family",
+      "food",
+      "food-memories"
+    ],
+    "friendship-good-news-first": [
+      "friendship",
+      "dialogue"
+    ],
+    "friendship-inherited-joke": [
+      "friendship",
+      "language"
+    ],
+    "care-receiving-choice": [
+      "care",
+      "decision"
+    ],
+    "care-rotating-witness": [
+      "care",
+      "observe",
+      "teaching-and-handover"
+    ],
+    "care-money-envelope": [
+      "care",
+      "money",
+      "family"
+    ],
+    "shared-grief-anniversary": [
+      "family",
+      "memory",
+      "care"
+    ],
+    "sleep-boundary-message": [
+      "rest",
+      "habit",
+      "after-dark"
+    ],
+    "rest-no-tally": [
+      "rest",
+      "habit"
+    ],
+    "energy-cancel-plan": [
+      "rest",
+      "decision"
+    ],
+    "town-from-window": [
+      "travel",
+      "place",
+      "transit-wait"
+    ],
+    "shared-trip-different": [
+      "travel",
+      "memory",
+      "dialogue"
+    ],
+    "whose-placename": [
+      "place",
+      "map-landscape",
+      "names-and-naming"
+    ],
+    "move-in-museum": [
+      "play",
+      "learning",
+      "museum-looking"
+    ],
+    "picture-before-caption": [
+      "reading",
+      "learning",
+      "museum-looking"
+    ],
+    "street-after-rain": [
+      "place",
+      "seasons",
+      "rain-and-sky"
+    ],
+    "walk-nature-slowness": [
+      "nature",
+      "observe",
+      "travel"
+    ],
+    "balcony-weather": [
+      "nature",
+      "home",
+      "growing-plants"
+    ],
+    "keeping-insect-distance": [
+      "nature",
+      "observe",
+      "care"
+    ],
+    "mountain-hut-limits": [
+      "nature",
+      "tools",
+      "mountain-walking"
+    ],
+    "taste-name-journey": [
+      "travel",
+      "food",
+      "food-memories"
+    ],
+    "public-vs-photo": [
+      "place",
+      "observe",
+      "photo-memory"
+    ],
+    "save-the-clean-towel": [
+      "home",
+      "habit",
+      "housework-rhythm"
+    ],
+    "wash-for-return": [
+      "home",
+      "care",
+      "housework-rhythm"
+    ],
+    "where-to-eat-alone": [
+      "food",
+      "home"
+    ],
+    "borrow-a-spoon": [
+      "home",
+      "tools",
+      "borrow-and-return"
+    ],
+    "receipt-for-staples": [
+      "money",
+      "food",
+      "prices-and-value"
+    ],
+    "spending-to-keep-place": [
+      "money",
+      "place",
+      "neighborhood-shops"
+    ],
+    "leave-the-last-ten-yen": [
+      "money",
+      "friendship"
+    ],
+    "clock-cut-from-trip": [
+      "time",
+      "travel",
+      "transit-wait"
+    ],
+    "about-last-time": [
+      "memory",
+      "time"
+    ],
+    "what-fits-in-queue": [
+      "time",
+      "observe"
+    ],
+    "walk-away-from-explanation": [
+      "decision",
+      "dialogue"
+    ],
+    "nice-choice-twice": [
+      "decision",
+      "habit"
+    ],
+    "private-trial-first": [
+      "decision",
+      "learning",
+      "solo-time"
+    ],
+    "finished-something-at-work": [
+      "work-role",
+      "decision"
+    ],
+    "extra-pair-of-hands": [
+      "care",
+      "work-role"
+    ],
+    "customer-uses-it-differently": [
+      "observe",
+      "work-role"
+    ],
+    "new-colleague-obvious-questions": [
+      "work-role",
+      "learning"
+    ],
+    "quotation-in-someone-elses-mouth": [
+      "language",
+      "reading"
+    ],
+    "title-that-does-not-explain": [
+      "language",
+      "creativity",
+      "writing-prose"
+    ],
+    "dictionary-entry-example": [
+      "language",
+      "learning"
+    ],
+    "no-favorite-book": [
+      "reading",
+      "memory"
+    ],
+    "deliberately-leave-a-trace": [
+      "craft",
+      "memory",
+      "repair-and-reuse"
+    ],
+    "lose-the-tool-learn-the-motion": [
+      "tools",
+      "learning",
+      "repair-and-reuse"
+    ],
+    "rule-you-choose-not-to-use": [
+      "play",
+      "decision",
+      "rules-and-games"
+    ],
+    "many-versions-of-one-character": [
+      "creativity",
+      "play",
+      "work-in-progress"
+    ],
+    "games-without-a-scorekeeper": [
+      "play",
+      "observe",
+      "rules-and-games"
+    ],
+    "family-photo-absent": [
+      "family",
+      "photo-memory",
+      "family-stories"
+    ],
+    "family-returned-room": [
+      "family",
+      "home"
+    ],
+    "family-every-year": [
+      "family",
+      "habit"
+    ],
+    "friendship-unequal-address": [
+      "friendship",
+      "dialogue"
+    ],
+    "friendship-old-referral": [
+      "friendship",
+      "memory"
+    ],
+    "friendship-return-book": [
+      "friendship",
+      "gift",
+      "borrow-and-return"
+    ],
+    "care-weekday-number": [
+      "care",
+      "dialogue"
+    ],
+    "care-third-party-story": [
+      "care",
+      "dialogue",
+      "listening"
+    ],
+    "care-dropped-off-kit": [
+      "care",
+      "food",
+      "borrow-and-return"
+    ],
+    "family-ordinary-record": [
+      "photo-memory",
+      "family-stories",
+      "daily-records"
+    ],
+    "friendship-host-signup": [
+      "friendship",
+      "habit"
+    ],
+    "care-quiet-sharing": [
+      "care",
+      "home"
+    ],
+    "last-bus-view": [
+      "travel",
+      "time",
+      "transit-wait"
+    ],
+    "address-of-a-bridge": [
+      "place",
+      "observe",
+      "travel"
+    ],
+    "travel-late-arrival": [
+      "travel",
+      "place",
+      "after-dark"
+    ],
+    "quiet-platform": [
+      "travel",
+      "time",
+      "transit-wait"
+    ],
+    "changing-street-front": [
+      "place",
+      "observe",
+      "neighborhood-shops"
+    ],
+    "footprint-on-path": [
+      "nature",
+      "observe",
+      "travel"
+    ],
+    "flowers-in-map-work": [
+      "nature",
+      "map-landscape",
+      "daily-records"
+    ],
+    "cloud-next-town": [
+      "nature",
+      "memory",
+      "rain-and-sky"
+    ],
+    "river-without-bridge": [
+      "place",
+      "travel",
+      "observe"
+    ],
+    "tide-lookout": [
+      "nature",
+      "place",
+      "map-landscape"
+    ],
+    "mountain-halfway-around": [
+      "nature",
+      "decision",
+      "mountain-walking"
+    ],
+    "town-from-souvenir-counter": [
+      "travel",
+      "place",
+      "food"
+    ],
+    "substitute-ingredient": [
+      "food",
+      "creativity",
+      "kitchen-improv"
+    ],
+    "university-map": [
+      "decision",
+      "learning",
+      "career-choices"
+    ],
+    "name-of-legend": [
+      "place",
+      "reading",
+      "names-and-naming"
+    ],
+    "directions-different-route": [
+      "map-landscape",
+      "dialogue"
+    ],
+    "friend-as-emergency-contact": [
+      "care",
+      "friendship",
+      "solo-time"
+    ],
+    "taste-left-in-pan": [
+      "food",
+      "kitchen-improv"
+    ],
+    "recipe-leaves-out": [
+      "kitchen-improv",
+      "learning"
+    ],
+    "goods-not-stocked": [
+      "prices-and-value",
+      "money"
+    ],
+    "why-pay-for-free-place": [
+      "money",
+      "borrow-and-return"
+    ],
+    "when-standard-work-stops": [
+      "work-role",
+      "rest"
+    ],
+    "feedback-right-away": [
+      "failure",
+      "teaching-and-handover"
+    ],
+    "who-notices-the-unseen": [
+      "work-role",
+      "care"
+    ],
+    "first-job-introduction": [
+      "work-role",
+      "dialogue"
+    ],
+    "unlearn-old-success": [
+      "work-role",
+      "learning"
+    ],
+    "when-questions-not-answers": [
+      "language",
+      "listening"
+    ],
+    "ask-in-another-language": [
+      "language-study",
+      "dialogue"
+    ],
+    "accept-or-leave-invitation": [
+      "friendship",
+      "dialogue"
+    ],
+    "bad-day-words": [
+      "listening",
+      "care"
+    ],
+    "friendship-by-quietness": [
+      "friendship",
+      "solo-time"
+    ],
+    "chores-after-moving-in": [
+      "family",
+      "housework-rhythm"
+    ],
+    "how-to-help-across-days": [
+      "care",
+      "family"
+    ],
+    "wait-and-see-travel": [
+      "travel",
+      "transit-wait"
+    ],
+    "shop-vacant-floor": [
+      "place",
+      "neighborhood-shops"
+    ],
+    "heard-of-haunted-place": [
+      "myths-and-legends",
+      "travel"
+    ],
+    "town-story-kept-and-told": [
+      "place",
+      "myths-and-legends"
+    ],
+    "version-of-a-story": [
+      "myths-and-legends",
+      "language"
+    ],
+    "city-through-product": [
+      "place",
+      "travel"
+    ],
+    "noting-one-sign-of-season": [
+      "nature",
+      "seasons"
+    ],
+    "when-pet-chooses-room": [
+      "nature",
+      "home"
+    ],
+    "field-notes-with-nothing": [
+      "nature",
+      "observe"
+    ],
+    "season-without-produce": [
+      "food",
+      "seasons"
+    ],
+    "tell-someone-why-book": [
+      "reading",
+      "dialogue"
+    ],
+    "books-that-travel-homes": [
+      "reading",
+      "home"
+    ],
+    "notes-from-next-reader": [
+      "reading",
+      "reading-again"
+    ],
+    "name-what-you-like": [
+      "dialogue",
+      "language"
+    ],
+    "diary-start-small": [
+      "writing-prose",
+      "daily-records"
+    ],
+    "new-voice-on-reread": [
+      "reading-again",
+      "reading"
+    ],
+    "sounds-before-meanings": [
+      "language",
+      "reading"
+    ],
+    "first-look-without-caption": [
+      "museum-looking",
+      "observe"
+    ],
+    "change-rule-after-game": [
+      "play",
+      "rules-and-games"
+    ],
+    "learn-with-wrong-tool": [
+      "tools",
+      "learning"
+    ],
+    "teach-after-teacher": [
+      "teaching-and-handover",
+      "craft"
+    ],
+    "why-call-it-practice": [
+      "play",
+      "habit"
+    ],
+    "save-unsent-message": [
+      "daily-records",
+      "memory"
+    ],
+    "small-test-big-choice": [
+      "career-choices",
+      "decision"
+    ],
+    "whose-ambition": [
+      "career-choices",
+      "decision"
+    ],
+    "keep-broken-kitchen-tool": [
+      "repair-and-reuse",
+      "tools"
+    ],
+    "old-meal-for-guests": [
+      "food-memories",
+      "food"
+    ],
+    "delivery-once-a-week": [
+      "housework-rhythm",
+      "prices-and-value"
+    ],
+    "mutual-aid-with-small-fee": [
+      "money",
+      "care"
+    ],
+    "practice-not-more-time": [
+      "learning",
+      "habit"
+    ],
+    "real-work-over-small-help": [
+      "work-role",
+      "housework-rhythm"
+    ],
+    "saying-cannot-in-meeting": [
+      "work-role",
+      "dialogue"
+    ],
+    "asking-better-question-at-site": [
+      "listening",
+      "observe"
+    ],
+    "quiet-person-knows-work": [
+      "teaching-and-handover",
+      "learning"
+    ],
+    "feel-small-in-group": [
+      "friendship",
+      "rest"
+    ],
+    "words-after-hurt": [
+      "dialogue",
+      "listening"
+    ],
+    "visiting-parents-for-no-reason": [
+      "family",
+      "home"
+    ],
+    "make-space-before-answer": [
+      "listening",
+      "dialogue"
+    ],
+    "listening-to-a-place": [
+      "travel",
+      "place"
+    ],
+    "one-store-same-seat": [
+      "neighborhood-shops",
+      "home"
+    ],
+    "walk-disputed-tour-map": [
+      "travel",
+      "map-landscape"
+    ],
+    "what-old-boundary-stays": [
+      "place",
+      "map-landscape",
+      "myths-and-legends"
+    ],
+    "strange-beings-whose-story": [
+      "myths-and-legends",
+      "reading"
+    ],
+    "care-wild-being-or-back-off": [
+      "nature",
+      "care"
+    ],
+    "notice-nonhuman-scale": [
+      "nature",
+      "observe"
+    ],
+    "noticing-heat-later": [
+      "seasons",
+      "observe"
+    ],
+    "who-gets-to-name-household": [
+      "home",
+      "housework-rhythm"
+    ],
+    "when-translation-added-footnote": [
+      "reading",
+      "language-study"
+    ],
+    "borrowed-expression-in-texts": [
+      "language",
+      "dialogue"
+    ],
+    "return-reading-a-sentence": [
+      "reading-again",
+      "reading"
+    ],
+    "honest-words-without-story": [
+      "writing-prose",
+      "language"
+    ],
+    "keep-book-after-reading": [
+      "reading",
+      "letting-go"
+    ],
+    "describe-clothes-without-style": [
+      "language",
+      "dialogue"
+    ],
+    "stories-kids-dont-remember": [
+      "reading-again",
+      "memory"
+    ],
+    "why-same-painting-again": [
+      "museum-looking",
+      "reading-again"
+    ],
+    "beginners-playing-where": [
+      "rules-and-games",
+      "learning"
+    ],
+    "choose-first-audience": [
+      "work-in-progress",
+      "creativity"
+    ],
+    "try-hobby-after-work": [
+      "work-role",
+      "career-choices"
+    ],
+    "wrong-turn-with-company": [
+      "travel",
+      "failure"
+    ],
+    "choose-school-on-normal-day": [
+      "career-choices",
+      "learning"
+    ],
+    "research-stop-when-not-sure": [
+      "decision",
+      "learning"
+    ],
+    "seeds-try-again": [
+      "growing-plants",
+      "failure",
+      "observe"
+    ],
+    "map-without-reviews": [
+      "travel",
+      "map-landscape",
+      "decision"
+    ],
+    "library-next-shelf": [
+      "reading",
+      "learning"
+    ],
+    "cafe-between-songs": [
+      "neighborhood-shops",
+      "observe"
+    ],
+    "last-piece-on-the-plate": [
+      "food",
+      "dialogue"
+    ],
+    "shop-in-old-photo": [
+      "photo-memory",
+      "neighborhood-shops",
+      "map-landscape"
+    ],
+    "plain-language-notice": [
+      "language",
+      "dialogue",
+      "writing-prose"
+    ],
+    "time-in-a-burning-candle": [
+      "time",
+      "observe",
+      "solo-time"
+    ],
+    "different-diaries-same-date": [
+      "memory",
+      "daily-records",
+      "observe"
+    ],
+    "wildlife-behind-vegetables": [
+      "food",
+      "nature",
+      "growing-plants"
+    ],
+    "bookshop-handwritten-recommendation": [
+      "reading",
+      "neighborhood-shops",
+      "decision"
+    ],
+    "language-switch-changes-distance": [
+      "language",
+      "language-study",
+      "dialogue"
+    ]
+  },
+  "books": {
+    "a-chopsticks": [
+      "food"
+    ],
+    "a-eat-together": [
+      "food",
+      "memory",
+      "food-memories"
+    ],
+    "a-mukoda-home": [
+      "home",
+      "food",
+      "family-stories"
+    ],
+    "a-soup-road": [
+      "food",
+      "habit",
+      "kitchen-improv"
+    ],
+    "abacus": [
+      "work-role",
+      "money"
+    ],
+    "b-creative-gene": [
+      "creativity",
+      "reading"
+    ],
+    "b-eccentric-art": [
+      "observe",
+      "creativity"
+    ],
+    "b-mathplay": [
+      "play",
+      "learning"
+    ],
+    "b-my-father": [
+      "family",
+      "memory"
+    ],
+    "b-not-angry": [
+      "dialogue",
+      "language"
+    ],
+    "b-novelist": [
+      "creativity",
+      "work-role",
+      "writing-prose"
+    ],
+    "b-old-new-work": [
+      "craft",
+      "work-role"
+    ],
+    "b-translation": [
+      "language"
+    ],
+    "being-read": [
+      "reading",
+      "creativity",
+      "writing-prose"
+    ],
+    "body": [
+      "friendship",
+      "language"
+    ],
+    "c-carers": [
+      "care",
+      "family"
+    ],
+    "c-dialogue": [
+      "dialogue",
+      "listening"
+    ],
+    "c-friendship": [
+      "friendship"
+    ],
+    "c-listen": [
+      "dialogue",
+      "care",
+      "listening"
+    ],
+    "c-own-work": [
+      "work-role",
+      "career-choices"
+    ],
+    "c-relating": [
+      "dialogue",
+      "learning",
+      "teaching-and-handover"
+    ],
+    "c-teach": [
+      "learning",
+      "work-role",
+      "teaching-and-handover"
+    ],
+    "c-unplanned": [
+      "work-role",
+      "decision",
+      "career-choices"
+    ],
+    "c-witch": [
+      "family",
+      "habit"
+    ],
+    "chat": [
+      "dialogue",
+      "care",
+      "listening"
+    ],
+    "consumption": [
+      "money",
+      "prices-and-value"
+    ],
+    "d-araki": [
+      "place",
+      "observe",
+      "photo-memory"
+    ],
+    "d-espresso": [
+      "food"
+    ],
+    "d-fishsushi": [
+      "food",
+      "seasons"
+    ],
+    "d-garden": [
+      "nature",
+      "observe"
+    ],
+    "d-mountains": [
+      "travel",
+      "nature",
+      "mountain-walking"
+    ],
+    "d-salmon": [
+      "nature",
+      "observe"
+    ],
+    "d-swallow": [
+      "travel",
+      "transit-wait"
+    ],
+    "d-travelpower": [
+      "travel"
+    ],
+    "d-weeds": [
+      "nature",
+      "observe"
+    ],
+    "e-forget": [
+      "memory"
+    ],
+    "e-life-map": [
+      "decision"
+    ],
+    "e-map": [
+      "place",
+      "observe",
+      "map-landscape"
+    ],
+    "e-mistakes": [
+      "failure"
+    ],
+    "e-own-time": [
+      "time",
+      "solo-time"
+    ],
+    "e-poplar": [
+      "memory",
+      "family"
+    ],
+    "e-proust": [
+      "memory",
+      "time",
+      "food-memories"
+    ],
+    "e-watermelon": [
+      "seasons",
+      "memory"
+    ],
+    "e-what-time": [
+      "time"
+    ],
+    "errors": [
+      "failure",
+      "learning"
+    ],
+    "excursion": [
+      "travel",
+      "observe",
+      "daily-records"
+    ],
+    "f-cat-lily": [
+      "family",
+      "nature"
+    ],
+    "forest-notes": [
+      "nature",
+      "observe",
+      "daily-records"
+    ],
+    "friend": [
+      "friendship",
+      "solo-time"
+    ],
+    "give": [
+      "gift"
+    ],
+    "house": [
+      "home",
+      "nature"
+    ],
+    "kind-to-self": [
+      "care"
+    ],
+    "meal": [
+      "habit",
+      "seasons"
+    ],
+    "minimal": [
+      "letting-go",
+      "home"
+    ],
+    "museum": [
+      "observe",
+      "museum-looking"
+    ],
+    "never": [
+      "reading"
+    ],
+    "someday": [
+      "creativity",
+      "play"
+    ],
+    "stargazing": [
+      "observe",
+      "seasons"
+    ],
+    "thoughts": [
+      "learning",
+      "creativity"
+    ],
+    "time": [
+      "time"
+    ],
+    "today": [
+      "observe",
+      "daily-records"
+    ],
+    "train": [
+      "place",
+      "memory"
+    ],
+    "travel": [
+      "travel",
+      "transit-wait"
+    ],
+    "under": [
+      "care"
+    ],
+    "writing-reader": [
+      "reading",
+      "language",
+      "writing-prose"
+    ],
+    "ue-liquid": [
+      "money",
+      "letting-go"
+    ],
+    "ue-loss": [
+      "decision",
+      "money",
+      "prices-and-value"
+    ],
+    "ue-reward": [
+      "habit"
+    ],
+    "ub-evening-drink": [
+      "food",
+      "habit"
+    ],
+    "ud-shadow": [
+      "family",
+      "memory"
+    ],
+    "ua-craft-object": [
+      "craft",
+      "tools",
+      "repair-and-reuse"
+    ],
+    "ud-decidable": [
+      "decision"
+    ],
+    "ub-toyota-shopfloor": [
+      "work-role",
+      "craft"
+    ],
+    "ud-kitchen": [
+      "food",
+      "family"
+    ],
+    "ub-charm": [
+      "family",
+      "care"
+    ],
+    "ud-garden": [
+      "friendship",
+      "care"
+    ],
+    "uc-entomologist": [
+      "observe",
+      "nature"
+    ],
+    "uc-rain-people": [
+      "observe",
+      "work-role"
+    ],
+    "ua-mukoda-tokyo": [
+      "place",
+      "memory",
+      "photo-memory"
+    ],
+    "uc-shops": [
+      "place",
+      "work-role",
+      "neighborhood-shops"
+    ],
+    "uc-far-town": [
+      "place",
+      "home"
+    ],
+    "uc-drains": [
+      "map-landscape",
+      "place",
+      "observe"
+    ],
+    "ua-happy-price": [
+      "money",
+      "prices-and-value"
+    ],
+    "ua-do-not-pay": [
+      "money"
+    ],
+    "ua-utensils": [
+      "tools",
+      "food",
+      "repair-and-reuse"
+    ],
+    "ua-wallet": [
+      "money"
+    ],
+    "uc-seasons": [
+      "seasons",
+      "nature"
+    ],
+    "ua-daywalk": [
+      "food"
+    ],
+    "ud-single-child": [
+      "family",
+      "place"
+    ],
+    "ua-money-traps": [
+      "money"
+    ],
+    "ud-less-life": [
+      "letting-go",
+      "time"
+    ],
+    "ud-reflection": [
+      "decision"
+    ],
+    "ua-delicious-life": [
+      "food",
+      "seasons"
+    ],
+    "ub-fashion": [
+      "observe"
+    ],
+    "ub-how-i-write": [
+      "creativity",
+      "language",
+      "writing-prose"
+    ],
+    "uc-mountain-pocket": [
+      "nature",
+      "observe",
+      "mountain-walking"
+    ],
+    "ub-renaissance": [
+      "memory",
+      "reading"
+    ],
+    "ud-letters-family": [
+      "family",
+      "photo-memory",
+      "family-stories"
+    ],
+    "uc-mountainhut": [
+      "home",
+      "seasons",
+      "mountain-walking"
+    ],
+    "ub-unusual-paintings": [
+      "observe",
+      "creativity",
+      "museum-looking"
+    ],
+    "pa-table-night": [
+      "food",
+      "family",
+      "food-memories"
+    ],
+    "pa-housework": [
+      "home",
+      "habit"
+    ],
+    "pa-localtaste": [
+      "food",
+      "place",
+      "food-memories"
+    ],
+    "pc-strange-placenames": [
+      "map-landscape",
+      "place",
+      "language"
+    ],
+    "pc-nameless-sign": [
+      "observe",
+      "place",
+      "neighborhood-shops"
+    ],
+    "pc-comfortable-travel": [
+      "travel"
+    ],
+    "pd-spin": [
+      "decision",
+      "work-role"
+    ],
+    "pd-error": [
+      "failure"
+    ],
+    "pd-bright-night": [
+      "friendship",
+      "after-dark"
+    ],
+    "pd-sleepless": [
+      "rest",
+      "habit",
+      "after-dark"
+    ],
+    "pb50-factory": [
+      "work-role",
+      "observe"
+    ],
+    "pb50-errors-new": [
+      "failure"
+    ],
+    "pb50-many-reading": [
+      "reading"
+    ],
+    "pb50-creative-reread": [
+      "reading"
+    ],
+    "pa-cold-night": [
+      "memory",
+      "family"
+    ],
+    "pa-fool-train": [
+      "travel",
+      "transit-wait"
+    ],
+    "pa-unbuyable": [
+      "food",
+      "kitchen-improv",
+      "food-memories"
+    ],
+    "pc-galaxytrain": [
+      "travel",
+      "creativity",
+      "transit-wait"
+    ],
+    "pd-notice": [
+      "observe",
+      "learning"
+    ],
+    "isbn-9784480440891": [
+      "reading",
+      "letting-go"
+    ],
+    "isbn-9784480685261": [
+      "dialogue",
+      "language",
+      "writing-prose"
+    ],
+    "isbn-9784480512635": [
+      "dialogue",
+      "language",
+      "writing-prose"
+    ],
+    "isbn-9784480684196": [
+      "map-landscape",
+      "place"
+    ],
+    "isbn-9784480440990": [
+      "place",
+      "memory",
+      "neighborhood-shops"
+    ],
+    "isbn-9784480684974": [
+      "observe",
+      "map-landscape"
+    ],
+    "isbn-9784480440488": [
+      "friendship",
+      "home"
+    ],
+    "isbn-9784480684981": [
+      "home",
+      "work-role",
+      "solo-time"
+    ],
+    "isbn-9784480684660": [
+      "play",
+      "learning"
+    ],
+    "isbn-9784480512529": [
+      "craft",
+      "learning",
+      "teaching-and-handover"
+    ],
+    "isbn-9784480513397": [
+      "tools",
+      "observe"
+    ],
+    "isbn-9784480077394": [
+      "home",
+      "care"
+    ],
+    "isbn-9784480077301": [
+      "memory",
+      "reading"
+    ],
+    "isbn-9784480077271": [
+      "language",
+      "learning",
+      "language-study"
+    ],
+    "isbn-9784480441126": [
+      "family",
+      "dialogue"
+    ],
+    "isbn-9784480441065": [
+      "work-role",
+      "failure"
+    ],
+    "isbn-9784480440778": [
+      "dialogue",
+      "work-role",
+      "listening"
+    ],
+    "isbn-9784480440730": [
+      "dialogue",
+      "friendship"
+    ],
+    "isbn-9784480440327": [
+      "care",
+      "friendship"
+    ],
+    "isbn-9784480440419": [
+      "craft",
+      "work-role"
+    ],
+    "isbn-9784480440204": [
+      "decision",
+      "creativity"
+    ],
+    "isbn-9784480440174": [
+      "observe",
+      "memory"
+    ],
+    "isbn-9784480439949": [
+      "dialogue",
+      "work-role"
+    ],
+    "isbn-9784480440051": [
+      "place",
+      "memory",
+      "neighborhood-shops"
+    ],
+    "isbn-9784480685582": [
+      "language",
+      "home"
+    ],
+    "isbn-9784480685599": [
+      "decision",
+      "work-role",
+      "career-choices"
+    ],
+    "isbn-9784480685070": [
+      "money",
+      "care"
+    ],
+    "isbn-9784480685001": [
+      "language",
+      "friendship"
+    ],
+    "isbn-9784480684912": [
+      "learning",
+      "work-role"
+    ],
+    "isbn-9784480684615": [
+      "play",
+      "learning"
+    ],
+    "isbn-9784480684448": [
+      "place",
+      "reading"
+    ],
+    "isbn-9784480441058": [
+      "place",
+      "observe"
+    ],
+    "isbn-9784480440679": [
+      "reading",
+      "observe"
+    ],
+    "isbn-9784480439291": [
+      "reading",
+      "decision"
+    ],
+    "isbn-9784480684271": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480684226": [
+      "nature",
+      "observe"
+    ],
+    "isbn-9784480684141": [
+      "learning",
+      "language",
+      "language-study"
+    ],
+    "isbn-9784480684127": [
+      "work-role",
+      "observe"
+    ],
+    "isbn-9784480513571": [
+      "observe",
+      "learning"
+    ],
+    "isbn-9784480513458": [
+      "language",
+      "memory"
+    ],
+    "isbn-9784480513311": [
+      "language",
+      "learning",
+      "language-study"
+    ],
+    "isbn-9784480512543": [
+      "food",
+      "kitchen-improv"
+    ],
+    "isbn-9784101267715": [
+      "family",
+      "care"
+    ],
+    "isbn-9784101058375": [
+      "friendship",
+      "food"
+    ],
+    "isbn-9784480441140": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480441003": [
+      "travel",
+      "creativity"
+    ],
+    "isbn-9784480440853": [
+      "home",
+      "food"
+    ],
+    "isbn-9784480440389": [
+      "care",
+      "nature"
+    ],
+    "isbn-9784480440303": [
+      "family",
+      "memory",
+      "family-stories"
+    ],
+    "isbn-9784480440136": [
+      "craft",
+      "creativity"
+    ],
+    "isbn-9784480439659": [
+      "dialogue",
+      "rest"
+    ],
+    "isbn-9784480440099": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480684561": [
+      "learning",
+      "decision",
+      "career-choices"
+    ],
+    "isbn-9784480684493": [
+      "learning",
+      "decision",
+      "career-choices"
+    ],
+    "isbn-9784480684387": [
+      "decision",
+      "learning"
+    ],
+    "isbn-9784480684189": [
+      "nature",
+      "seasons"
+    ],
+    "isbn-9784480684158": [
+      "reading",
+      "place",
+      "myths-and-legends"
+    ],
+    "isbn-9784480511942": [
+      "reading",
+      "place",
+      "myths-and-legends"
+    ],
+    "isbn-9784480513779": [
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784480513496": [
+      "language",
+      "decision"
+    ],
+    "isbn-9784480512680": [
+      "language",
+      "reading"
+    ],
+    "isbn-9784480076243": [
+      "travel",
+      "place"
+    ],
+    "isbn-9784480076182": [
+      "money",
+      "friendship"
+    ],
+    "isbn-9784480076083": [
+      "place",
+      "work-role",
+      "neighborhood-shops"
+    ],
+    "isbn-9784480075970": [
+      "work-role",
+      "memory"
+    ],
+    "isbn-9784480075895": [
+      "place",
+      "photo-memory"
+    ],
+    "isbn-9784480075642": [
+      "place",
+      "travel"
+    ],
+    "isbn-9784480075734": [
+      "dialogue",
+      "learning"
+    ],
+    "isbn-9784480075758": [
+      "creativity",
+      "craft"
+    ],
+    "isbn-9784480075628": [
+      "food",
+      "travel"
+    ],
+    "isbn-9784480075598": [
+      "play",
+      "observe"
+    ],
+    "isbn-9784480075543": [
+      "food",
+      "seasons"
+    ],
+    "isbn-9784480075529": [
+      "place",
+      "memory"
+    ],
+    "isbn-9784480075420": [
+      "work-role",
+      "care"
+    ],
+    "isbn-9784865285420": [
+      "reading",
+      "solo-time",
+      "time"
+    ],
+    "isbn-9784910108285": [
+      "reading",
+      "reading-again",
+      "memory"
+    ],
+    "isbn-9784326653935": [
+      "habit",
+      "time",
+      "rest"
+    ],
+    "isbn-9784910512266": [
+      "home",
+      "letting-go",
+      "housework-rhythm"
+    ],
+    "isbn-9784787235022": [
+      "care",
+      "family",
+      "housework-rhythm"
+    ],
+    "isbn-9784910024004": [
+      "dialogue",
+      "listening",
+      "teaching-and-handover"
+    ],
+    "isbn-9784004312703": [
+      "decision",
+      "career-choices",
+      "failure"
+    ],
+    "isbn-9784865592948": [
+      "reading",
+      "place",
+      "neighborhood-shops"
+    ],
+    "isbn-9784762830525": [
+      "career-choices",
+      "work-role",
+      "decision"
+    ],
+    "isbn-9784817041227": [
+      "craft",
+      "creativity",
+      "learning"
+    ],
+    "isbn-9784877232153": [
+      "solo-time",
+      "rest",
+      "time"
+    ],
+    "isbn-9784829962084": [
+      "nature",
+      "observe",
+      "seasons"
+    ],
+    "isbn-9784902695045": [
+      "map-landscape",
+      "place",
+      "travel"
+    ],
+    "isbn-9784907542320": [
+      "museum-looking",
+      "observe",
+      "play"
+    ],
+    "isbn-9784909542250": [
+      "place",
+      "map-landscape",
+      "memory"
+    ],
+    "isbn-9784924523555": [
+      "memory",
+      "family-stories",
+      "letting-go"
+    ],
+    "isbn-9784907349363": [
+      "memory",
+      "family-stories",
+      "daily-records"
+    ],
+    "isbn-9784910947037": [
+      "photo-memory",
+      "family-stories",
+      "daily-records"
+    ],
+    "isbn-9784000245517": [
+      "photo-memory",
+      "memory",
+      "creativity"
+    ],
+    "isbn-9784875025924": [
+      "craft",
+      "teaching-and-handover",
+      "learning"
+    ],
+    "isbn-9784811807157": [
+      "care",
+      "family",
+      "dialogue"
+    ],
+    "isbn-9784762832888": [
+      "dialogue",
+      "friendship",
+      "listening"
+    ],
+    "isbn-9784491053936": [
+      "family",
+      "dialogue",
+      "teaching-and-handover"
+    ],
+    "isbn-9784005010110": [
+      "money",
+      "food",
+      "prices-and-value"
+    ],
+    "isbn-9784866678375": [
+      "decision",
+      "career-choices",
+      "time"
+    ],
+    "isbn-9784594099848": [
+      "food",
+      "solo-time",
+      "travel"
+    ],
+    "isbn-9784907461515": [
+      "reading",
+      "dialogue",
+      "family"
+    ],
+    "isbn-9784534059857": [
+      "dialogue",
+      "language",
+      "writing-prose"
+    ],
+    "isbn-9784910053790": [
+      "money",
+      "prices-and-value",
+      "solo-time"
+    ],
+    "isbn-9784750361857": [
+      "work-role",
+      "time",
+      "dialogue"
+    ],
+    "isbn-9784594095451": [
+      "travel",
+      "solo-time",
+      "decision"
+    ],
+    "isbn-9784911191019": [
+      "decision",
+      "career-choices",
+      "solo-time"
+    ],
+    "isbn-9784622088387": [
+      "care",
+      "family",
+      "listening"
+    ],
+    "isbn-9784750359144": [
+      "learning",
+      "teaching-and-handover",
+      "solo-time"
+    ],
+    "isbn-9784845915699": [
+      "creativity",
+      "failure",
+      "work-in-progress"
+    ],
+    "isbn-9784845923151": [
+      "reading",
+      "creativity",
+      "writing-prose"
+    ],
+    "isbn-9784842918815": [
+      "dialogue",
+      "friendship",
+      "language"
+    ],
+    "isbn-9784911226278": [
+      "money",
+      "food",
+      "prices-and-value"
+    ],
+    "isbn-9784622096955": [
+      "time",
+      "decision",
+      "reading"
+    ],
+    "isbn-9784806715368": [
+      "nature",
+      "growing-plants",
+      "observe"
+    ],
+    "isbn-9784875025573": [
+      "nature",
+      "observe",
+      "growing-plants"
+    ],
+    "isbn-9784991417306": [
+      "memory",
+      "daily-records",
+      "family-stories"
+    ],
+    "isbn-9784781417370": [
+      "daily-records",
+      "seasons",
+      "language"
+    ],
+    "isbn-9784491044040": [
+      "time",
+      "observe",
+      "memory"
+    ],
+    "isbn-9784863114616": [
+      "travel",
+      "place",
+      "observe"
+    ],
+    "isbn-9784863115064": [
+      "travel",
+      "place",
+      "observe"
+    ],
+    "isbn-9784860116125": [
+      "neighborhood-shops",
+      "place",
+      "memory"
+    ],
+    "isbn-9784903063577": [
+      "food",
+      "kitchen-improv",
+      "observe"
+    ],
+    "isbn-9784540251245": [
+      "food",
+      "travel",
+      "care"
+    ],
+    "isbn-9784540201141": [
+      "food",
+      "food-memories",
+      "care"
+    ],
+    "isbn-9784910413198": [
+      "work-role",
+      "learning",
+      "daily-records"
+    ],
+    "isbn-9784908465130": [
+      "neighborhood-shops",
+      "place",
+      "memory"
+    ],
+    "isbn-9784254266467": [
+      "place",
+      "map-landscape",
+      "observe"
+    ],
+    "isbn-9784326299430": [
+      "friendship",
+      "dialogue",
+      "home"
+    ],
+    "isbn-9784909910370": [
+      "craft",
+      "repair-and-reuse",
+      "care"
+    ],
+    "isbn-9784867931745": [
+      "craft",
+      "tools",
+      "neighborhood-shops"
+    ],
+    "isbn-9784844137764": [
+      "growing-plants",
+      "nature",
+      "observe"
+    ],
+    "isbn-9784863111349": [
+      "rain-and-sky",
+      "photo-memory",
+      "observe"
+    ],
+    "isbn-9784491056029": [
+      "friendship",
+      "care",
+      "dialogue"
+    ],
+    "isbn-9784909242105": [
+      "reading",
+      "daily-records",
+      "solo-time"
+    ],
+    "isbn-9784865784381": [
+      "rest",
+      "time",
+      "habit"
+    ],
+    "isbn-9784907300081": [
+      "family",
+      "memory",
+      "care"
+    ],
+    "isbn-9784794974754": [
+      "play",
+      "habit",
+      "rest"
+    ],
+    "isbn-9784787726070": [
+      "place",
+      "memory",
+      "family-stories"
+    ],
+    "isbn-9784750323978": [
+      "language",
+      "dialogue"
+    ],
+    "isbn-9784863113220": [
+      "travel",
+      "solo-time",
+      "transit-wait"
+    ],
+    "isbn-9784910693019": [
+      "dialogue",
+      "listening"
+    ],
+    "isbn-9784901908368": [
+      "dialogue",
+      "friendship"
+    ],
+    "isbn-9784004317951": [
+      "gift",
+      "money",
+      "decision"
+    ],
+    "isbn-9784762826146": [
+      "memory",
+      "observe",
+      "learning"
+    ],
+    "isbn-9784582531770": [
+      "nature",
+      "observe",
+      "travel"
+    ],
+    "isbn-9784781618883": [
+      "habit",
+      "decision",
+      "dialogue"
+    ],
+    "isbn-9784865281385": [
+      "travel",
+      "transit-wait",
+      "after-dark"
+    ],
+    "isbn-9784006023720": [
+      "care",
+      "friendship",
+      "listening"
+    ],
+    "isbn-9784326654147": [
+      "observe",
+      "listening",
+      "work-role"
+    ],
+    "isbn-9784750519319": [
+      "care",
+      "rest",
+      "work-role"
+    ],
+    "isbn-9784911495001": [
+      "care",
+      "work-role",
+      "observe"
+    ],
+    "isbn-9784910108117": [
+      "reading",
+      "reading-again",
+      "memory"
+    ],
+    "isbn-9784560091531": [
+      "travel",
+      "place",
+      "names-and-naming"
+    ],
+    "isbn-9784865280418": [
+      "language",
+      "writing-prose",
+      "language-study"
+    ],
+    "isbn-9784845918010": [
+      "play",
+      "rules-and-games",
+      "creativity"
+    ],
+    "isbn-9784762833168": [
+      "learning",
+      "failure",
+      "teaching-and-handover"
+    ],
+    "isbn-9784004315964": [
+      "learning",
+      "career-choices",
+      "decision"
+    ],
+    "isbn-9784622098805": [
+      "reading",
+      "reading-again",
+      "language"
+    ],
+    "isbn-9784861871139": [
+      "family",
+      "care",
+      "work-role"
+    ],
+    "isbn-9784806716297": [
+      "food",
+      "nature",
+      "observe"
+    ],
+    "isbn-9784875025795": [
+      "reading",
+      "place",
+      "myths-and-legends"
+    ],
+    "isbn-9784501636500": [
+      "creativity",
+      "craft",
+      "teaching-and-handover"
+    ],
+    "isbn-9784806716730": [
+      "nature",
+      "care",
+      "observe"
+    ],
+    "isbn-9784801308176": [
+      "place",
+      "myths-and-legends",
+      "map-landscape"
+    ],
+    "isbn-9784774407715": [
+      "language",
+      "reading",
+      "creativity"
+    ],
+    "isbn-9784844137948": [
+      "tools",
+      "observe",
+      "craft"
+    ],
+    "isbn-9784788516182": [
+      "decision",
+      "observe",
+      "work-role"
+    ],
+    "isbn-9784845920334": [
+      "reading",
+      "creativity",
+      "writing-prose"
+    ],
+    "isbn-9784766002386": [
+      "seasons",
+      "food",
+      "kitchen-improv"
+    ],
+    "isbn-9784594102876": [
+      "food",
+      "kitchen-improv",
+      "teaching-and-handover"
+    ],
+    "isbn-9784910686066": [
+      "food",
+      "kitchen-improv",
+      "housework-rhythm"
+    ],
+    "isbn-9784005010196": [
+      "observe",
+      "creativity",
+      "museum-looking"
+    ],
+    "isbn-9784540212314": [
+      "tools",
+      "kitchen-improv",
+      "repair-and-reuse"
+    ],
+    "isbn-9784534058553": [
+      "work-role",
+      "dialogue",
+      "teaching-and-handover"
+    ],
+    "isbn-9784911326008": [
+      "travel",
+      "place",
+      "transit-wait"
+    ],
+    "isbn-9784910899145": [
+      "prices-and-value",
+      "work-role",
+      "food"
+    ],
+    "isbn-9784761930332": [
+      "learning",
+      "teaching-and-handover",
+      "work-role"
+    ],
+    "isbn-9784877233396": [
+      "care",
+      "nature",
+      "friendship"
+    ],
+    "isbn-9784861827877": [
+      "reading",
+      "memory"
+    ],
+    "isbn-9784762833144": [
+      "learning",
+      "teaching-and-handover",
+      "failure"
+    ],
+    "isbn-9784909394941": [
+      "food",
+      "kitchen-improv"
+    ],
+    "isbn-9784845921454": [
+      "play"
+    ],
+    "isbn-9784005010158": [
+      "observe",
+      "creativity",
+      "museum-looking"
+    ],
+    "isbn-9784101056418": [
+      "travel",
+      "memory"
+    ],
+    "isbn-9784251045003": [
+      "food",
+      "home",
+      "work-role"
+    ],
+    "isbn-9784560072479": [
+      "writing-prose",
+      "daily-records",
+      "observe"
+    ],
+    "isbn-9784101175041": [
+      "reading",
+      "reading-again",
+      "language"
+    ],
+    "isbn-9784788516113": [
+      "language",
+      "family",
+      "language-study"
+    ],
+    "isbn-9784910954004": [
+      "home",
+      "tools",
+      "housework-rhythm"
+    ],
+    "isbn-9784000245395": [
+      "dialogue",
+      "listening"
+    ],
+    "isbn-9784759221770": [
+      "dialogue",
+      "listening",
+      "teaching-and-handover"
+    ],
+    "isbn-9784762801679": [
+      "friendship",
+      "dialogue"
+    ],
+    "isbn-9784480441096": [
+      "decision",
+      "dialogue",
+      "learning"
+    ],
+    "isbn-9784864124508": [
+      "care",
+      "family",
+      "time"
+    ]
+  }
+}

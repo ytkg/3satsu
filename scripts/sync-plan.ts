@@ -20,15 +20,3 @@ export function deploymentTargets(flag: string | undefined): ProductionSite[] {
   assert.equal(new Set(requested).size, requested.length, "Duplicate target");
   return [...new Set([...requested, "dashboard"])] as ProductionSite[];
 }
-
-export function sourceRevision(
-  site: ProductionSite,
-  revisions: Record<string, string>,
-  code: string,
-) {
-  return site === "author" || site === "city" || site === "job"
-    ? code
-    : site === "apex" || site === "dashboard"
-      ? catalogSites.map((catalog) => revisions[catalog]).join(":")
-      : revisions[site];
-}

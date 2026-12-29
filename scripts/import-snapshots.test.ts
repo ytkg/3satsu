@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync, readFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
+import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import { isbn13, importSnapshots, assertSnapshotMatchesSources } from "./import-snapshots.ts";
 import { legacyLocalRedirect } from "./legacy-metadata.ts";
@@ -315,33 +316,32 @@ test("site build preflight preserves all six catalog sites, legacy routes, affil
         });
         for (const name of ["ogp.png", "river-walk.png", "magnifier.png", "street-house.png"])
           write(site, "assets/" + name, "synthetic asset");
-        write(
-          site,
-          "books/old/index.html",
-          '<head><meta name="robots" content="noindex"><link rel="canonical" href="https://toi.3satsu.com/books/a/"><meta http-equiv="refresh" content="0;url=/books/a/"></head>',
-        );
-        write(
-          site,
-          "questions/draft/index.html",
-          '<head><meta name="robots" content="noindex"></head>この問いの選書を見直し中です。',
-        );
       }
-      for (const [path, links] of paths) {
-        write(
-          site,
-          path.slice(1) + (path.endsWith("/") ? "index.html" : ""),
-          '<head><title>旧タイトル</title><meta name="description" content="旧説明"></head>' +
-            links.map((url) => '<a href="' + url + '">購入</a>').join(""),
-        );
-      }
-      write(
-        site,
-        "sitemap.xml",
-        "<urlset>" +
-          [...paths.keys()]
-            .map((path) => "<url><loc>https://" + siteInfo[site].host + path + "</loc></url>")
-            .join("") +
-          "</urlset>",
+      const metadata = {
+        title: "旧タイトル",
+        description: "旧説明",
+        ogTitle: "旧タイトル",
+        ogDescription: "旧説明",
+      };
+      const schema = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: siteInfo[site].name,
+        url: "https://" + siteInfo[site].host + "/",
+      };
+      const fingerprint = createHash("sha256").update(JSON.stringify(schema)).digest("hex");
+      writeFileSync(
+        join(f.roots[site], "legacy-routes.json"),
+        JSON.stringify({
+          paths: [...paths.keys()].filter((path) => path !== "/books/"),
+          pages: {
+            "/": { fingerprint, metadata, schema: [schema], amazon: [] },
+            // A changed fingerprint must not freeze the old metadata of a new selection.
+            "/books/a/": { fingerprint: "outdated", metadata, schema: [], amazon: [] },
+          },
+          redirects: site === "toi" ? { "/books/old/": "/books/a/" } : {},
+          retired: site === "toi" ? ["/questions/draft/"] : [],
+        }),
       );
       const git = (...args: string[]) =>
         execFileSync("git", ["-C", f.roots[site], ...args], { stdio: "pipe" });
@@ -428,7 +428,10 @@ test("site build preflight preserves all six catalog sites, legacy routes, affil
     assert.match(file("apex/index.html"), /https:\/\/job\.3satsu\.com\//);
     assert.match(file("toi/index.html"), /https:\/\/job\.3satsu\.com\//);
     assert.match(file("dashboard/index.html"), /dashboard-site-job/);
-    assert.match(file("toi/questions/q/index.html"), /旧タイトル/);
+    assert.match(file("toi/index.html"), /旧タイトル/);
+    assert.doesNotMatch(file("toi/books/a/index.html"), /旧タイトル/);
+    assert.match(file("toi/books/a/index.html"), /サンプルa/);
+    assert.match(file("toi/sitemap.xml"), /https:\/\/toi\.3satsu\.com\/books\//);
     assert.match(file("toi/books/old/index.html"), /0;url=\/books\/a\//);
     assert.match(file("toi/questions/draft/index.html"), /noindex,nofollow/);
     assert.doesNotMatch(file("toi/sitemap.xml"), /draft|books\/old/);

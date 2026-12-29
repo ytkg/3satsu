@@ -1,0 +1,298 @@
+{
+  "ブロンズ新社": {
+    "url": "https://www.bronze.co.jp/copyright/",
+    "scope": "ホームページで作品紹介する際、無加工の表紙画像と書名・全著者名・出版社名を明記すれば許諾不要。公式HPの表紙画像を流用可。現状は非広告の書籍紹介。掲載物の送付については別途確認。"
+  },
+  "こぐま社": {
+    "url": "https://www.kogumasha.co.jp/copyright",
+    "scope": "個人がSNS等で書籍を紹介する目的で、表紙画像のみを掲載する場合、書名・著者名・出版社名を明記すれば事前連絡不要。現状は非広告の個人サイト。"
+  },
+  "童心社": {
+    "url": "https://www.doshinsha.co.jp/copyright/",
+    "scope": "ホームページ等で作品紹介する際、無加工の表紙画像と著者名・画家名・出版社名を明記すれば連絡不要。公式HPの表紙写真をコピー可。"
+  },
+  "絵本館": {
+    "url": "https://ehonkan.co.jp/company/copyright/",
+    "scope": "ホームページへの掲載は、表紙画像のみ、トリミング・加工なし、タイトル・著者名・出版社名明記で申請不要。"
+  },
+  "偕成社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "あすなろ書房": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "あかね書房": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "えほんの杜": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "イマジネイション・プラス": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ひだまり舎": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ニジノ絵本屋": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "岩波書店": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ブルーシープ": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "信陽堂": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "子どもの未来社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ロクリン社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ライツ社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "洋洋社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "集文社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "西村書店": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "つくじか出版": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "アルファポリス": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "浪速社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "東洋館出版社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。 第三者・出版社・関係者に迷惑や不快感を抱かせる行為またはそのおそれのある行為は禁止。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "作品社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "おむすび舎": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "めくるむ": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "農山漁村文化協会": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "鳥影社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "游藝舎": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "生活の医療社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ミシマ社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "花乱社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ハレル舎": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "逆旅出版": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ナナロク社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "托口出版": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "303BOOKS": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "冨山房インターナショナル": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "さいはて社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "能美舎": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ハッピーオウル社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "亜紀書房": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "Ｒｉｇｈｔ，　ｔｈｅｒｅ　ｉｓ　ｎｏｔｈｉｎｇ．": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "仮説社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "大空出版": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "吉備人出版": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ナイデル": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "石風社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ミアキス": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "エディション・エフ": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "解放出版社": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "トンカチ": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "工学図書": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "小さい書房": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "green seed books": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "カノア": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "現代企画室": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "キーステージ２１": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "サニーサイドブックス": {
+    "url": "https://www.hanmoto.com/use_bibliographic_information",
+    "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
+    "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  }
+}
