@@ -4703,6 +4703,126 @@
           "reason": "広島で被爆した人々が日々の暮らしを続けようとする姿を、静かな語り口で描く。戦争が人の生活に残すものを考える長編。"
         }
       ]
+    },
+    {
+      "id": "ariyoshi-sawako",
+      "name": "有吉佐和子",
+      "reading": "ありよしさわこ",
+      "category": "小説",
+      "intro": "家や社会のなかで生きる人々を、時代の変化とともに描いた作家。歴史に名を残した医師を取り巻く女性たち、三世代の女性、老いを迎えた家族の物語から、彼女の社会へのまなざしに触れる。",
+      "picks": [
+        {
+          "isbn": "9784101132068",
+          "label": "歴史の陰の女性たち",
+          "reason": "医師華岡青洲が麻酔研究に取り組む江戸時代、妻と母はそれぞれの思いを抱えて生きる。医療の歴史の裏側から家族や女性の立場を見つめた小説。"
+        },
+        {
+          "isbn": "9784101132013",
+          "label": "三代の女性と時代",
+          "reason": "和歌山の旧家で暮らす祖母、母、娘の年月を明治から昭和にわたって描く。時代が変わるにつれ、女性の生き方がどう変化するかをたどる。"
+        },
+        {
+          "isbn": "9784101132181",
+          "label": "老いを迎える家族",
+          "reason": "老いと認知症に直面する家族の暮らしから、高齢者福祉や介護のあり方を問いかける。社会の問題を小説として描く有吉の力が伝わる。"
+        }
+      ]
+    },
+    {
+      "id": "konosu-yukiko",
+      "name": "鴻巣友季子",
+      "reading": "こうのすゆきこ",
+      "category": "評論・エッセイ",
+      "intro": "海外文学の翻訳と書評を手がけてきた鴻巣友季子。子どもたちへの翻訳授業、さまざまな小説を読み解く評論、作家との訳し比べという三つの形で、言葉を選ぶ楽しさを知る。",
+      "picks": [
+        {
+          "isbn": "9784480437143",
+          "label": "翻訳の入り口",
+          "reason": "母校の小学校で、子どもたちと名作絵本の翻訳に挑戦する。原文を読むことと、相手に届ける日本語を考えることのつながりが見えてくる。"
+        },
+        {
+          "isbn": "9784861824432",
+          "label": "翻訳家の書評を読む",
+          "reason": "さまざまな時代・地域の文学を翻訳家の視点で読む評論集。作品を味わうときに言葉や文体のどんな点に目を向けるかを知る。"
+        },
+        {
+          "isbn": "9784865281002",
+          "label": "名作を訳し比べる",
+          "reason": "作家片岡義男との共著。海外の名作に二人が異なる日本語を与え、訳文や解釈を語り合う。選択した一語が読み手に与える違いを楽しみたい。"
+        }
+      ]
+    },
+    {
+      "id": "ishiguro-kei",
+      "name": "石黒圭",
+      "reading": "いしぐろけい",
+      "category": "教養・評論",
+      "intro": "日本語の文章論を研究し、書き手が考えを届ける方法を伝えてきた石黒圭。日常の文章、校正や表記の実践、大学などでの論文の書き方という三つの入り口で文章表現を学ぶ。",
+      "picks": [
+        {
+          "isbn": "9784480685261",
+          "label": "読み手と認識を合わせる",
+          "reason": "読み手が知っていることを想定し、構成や視点、根拠を整えて文章にする。ブログや仕事の文章にも生かせる考え方を知る。"
+        },
+        {
+          "isbn": "9784625704123",
+          "label": "一文を具体的に練習する",
+          "reason": "読点や語順、かなと漢字など、ふだん無意識に決めている表現を練習問題で考える。一文を読みやすくする判断の根拠を学べる。"
+        },
+        {
+          "isbn": "9784534060808",
+          "label": "研究を文章にまとめる",
+          "reason": "論文で扱う問いを立て、先行研究を調べ、根拠を示して結論を書く。生成AIの扱いも含めた学術的な文章の組み立てを学ぶ。"
+        }
+      ]
+    },
+    {
+      "id": "nakamura-yoshifumi",
+      "name": "中村好文",
+      "reading": "なかむらよしふみ",
+      "category": "暮らし・エッセイ",
+      "intro": "設計の仕事から住み手の日常を見つめる建築家。自身の設計経験を綴った随筆、心地よさを生む住宅の条件、依頼主とのやりとりを収めた本で、暮らしと建築のつながりを知る。",
+      "picks": [
+        {
+          "isbn": "9784480437051",
+          "label": "建築家の仕事と普段の生活",
+          "reason": "中村が手がけてきた家や、小屋、製図道具、家具などを題材にした文章を集める。日々の暮らしに寄り添う設計の考え方を読む。"
+        },
+        {
+          "isbn": "9784104350032",
+          "label": "心地よい住まいの条件",
+          "reason": "台所や手すり、家具などの身近な場所や物を、写真とイラストを交えて紹介する。家の見た目の先にある生活の心地よさに目を向ける。"
+        },
+        {
+          "isbn": "9784480878632",
+          "label": "依頼主とつくる建築",
+          "reason": "北海道のパン職人と建築家が交わした手紙から、希望を形にするまでをたどる。設計者と依頼主の協力で建物が生まれる過程を知る。"
+        }
+      ]
+    },
+    {
+      "id": "yamamoto-fumio",
+      "name": "山本文緒",
+      "reading": "やまもとふみお",
+      "category": "小説・随筆",
+      "intro": "何気ない日常の中にある葛藤や、人との関係に揺れる心を描いてきた山本文緒。三つの物語を収める短編集、仕事と恋愛をめぐる長編、最期まで書き続けた日記から作品を知る。",
+      "picks": [
+        {
+          "isbn": "9784101360614",
+          "label": "人との絆を描く三編",
+          "reason": "祖父を守ろうとする中学生、久しぶりに故郷へ帰る男、中年の姉弟の暮らし。事情の異なる人々の絆を短い物語で味わう。"
+        },
+        {
+          "isbn": "9784101360638",
+          "label": "仕事・恋愛・家族のあいだ",
+          "reason": "母の看病のため実家へ戻った都は仕事と恋愛の悩みに直面する。何を大切にして生きるかを、ひとりの女性の日常から考える長編。"
+        },
+        {
+          "isbn": "9784101360645",
+          "label": "作家自身の言葉",
+          "reason": "病の診断を受けた作家が、夫との暮らしや書くことへの思いを日記に残した。小説とは異なる形で、日常と人生を見つめる文章に触れる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -14113,6 +14233,246 @@
       "pages": 416,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101034060"
+    },
+    {
+      "isbn": "9784101132068",
+      "title": "華岡青洲の妻",
+      "author": "有吉佐和子",
+      "publisher": "新潮社",
+      "cover": "9784101132068.jpg",
+      "credit": "有吉佐和子『華岡青洲の妻』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113206/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113206/113206_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8a47dcae0683029d3561f5ebd6e477c05683212f9e22a8475d5ad4e9a1e6ff8e",
+      "published": "1970-02-03",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101132062"
+    },
+    {
+      "isbn": "9784101132013",
+      "title": "紀ノ川",
+      "author": "有吉佐和子",
+      "publisher": "新潮社",
+      "cover": "9784101132013.jpg",
+      "credit": "有吉佐和子『紀ノ川』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113201/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113201/113201_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1f32f5aeb8807c6de89156babba14df9ce071a8dd1417ff8de458775b57381d3",
+      "published": "1964-07-02",
+      "pages": 368,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101132011"
+    },
+    {
+      "isbn": "9784101132181",
+      "title": "恍惚の人",
+      "author": "有吉佐和子",
+      "publisher": "新潮社",
+      "cover": "9784101132181.jpg",
+      "credit": "有吉佐和子『恍惚の人』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113218/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113218/113218_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "9df701f412782e8c6a83d36df14506d487c362df567a48de837a5e664f4acc05",
+      "published": "1982-05-27",
+      "pages": 448,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101132186"
+    },
+    {
+      "isbn": "9784480437143",
+      "title": "翻訳教室",
+      "author": "鴻巣友季子",
+      "publisher": "筑摩書房",
+      "cover": "9784480437143.jpg",
+      "credit": "鴻巣友季子『翻訳教室』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437143/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437143.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6e238edb188d993169a55d963e757c623a8496eda8cbe761c496423ff0c27ed5",
+      "published": "2021-02-10",
+      "pages": 224,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437142"
+    },
+    {
+      "isbn": "9784861824432",
+      "title": "本の森 翻訳の泉",
+      "author": "鴻巣友季子",
+      "publisher": "作品社",
+      "cover": "9784861824432.jpg",
+      "credit": "鴻巣友季子『本の森 翻訳の泉』（作品社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784861824432",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784861824432_600.jpg?lastupdated=2022-12-20T17%3A45%3A11%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "9abcea4c7144abd8aba0d9c7942c583ea0e141d13b49e65bb67ef10c84fcefb1",
+      "published": "2013-08-01",
+      "pages": 381,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4861824435"
+    },
+    {
+      "isbn": "9784865281002",
+      "title": "翻訳問答",
+      "author": "片岡義男・鴻巣友季子 著",
+      "publisher": "左右社",
+      "cover": "9784865281002.jpg",
+      "credit": "片岡義男・鴻巣友季子 著『翻訳問答』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865281002",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784865281002_600.jpg?lastupdated=2014-07-14T10%3A54%3A32%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "1d2db6c76a84fa15908636764f8d40ac828a95b44f9b4cb09e3ec5301d447062",
+      "published": "2014-07-15",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865281002"
+    },
+    {
+      "isbn": "9784480685261",
+      "title": "読み手に届く 文章技術",
+      "author": "石黒圭",
+      "publisher": "筑摩書房",
+      "cover": "9784480685261.jpg",
+      "credit": "石黒圭『読み手に届く 文章技術』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685261/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685261.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "2431dfe43b4e0a58133719b84f9c329e592b5215924b4c1d7996c96075a91f4a",
+      "published": "2025-06-09",
+      "pages": 272,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/448068526X"
+    },
+    {
+      "isbn": "9784625704123",
+      "title": "よくわかる文章表現の技術 Ⅰ 表現・表記編［新版］",
+      "author": "石黒圭",
+      "publisher": "明治書院",
+      "cover": "9784625704123.jpg",
+      "credit": "石黒圭『よくわかる文章表現の技術 Ⅰ 表現・表記編［新版］』（明治書院刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784625704123",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784625704123_600.jpg?lastupdated=2021-02-18T10%3A51%3A15%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "7322e36bbe2334c81a781f135e028cf5f75e07e0824e3d99193c3c1e8c9d96d2",
+      "published": "2021-02-17",
+      "pages": 268,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/462570412X"
+    },
+    {
+      "isbn": "9784534060808",
+      "title": "【新版】論文・レポートの基本",
+      "author": "石黒圭",
+      "publisher": "日本実業出版社",
+      "cover": "9784534060808.jpg",
+      "credit": "石黒圭『【新版】論文・レポートの基本』（日本実業出版社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784534060808",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784534060808_600.jpg?lastupdated=2024-02-05T16%3A07%3A21%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "95d71eeef2d2c2234663106f46874d5e917346f25e092cbea9ef2b889459faf9",
+      "published": "2024-02-16",
+      "pages": 264,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4534060807"
+    },
+    {
+      "isbn": "9784480437051",
+      "title": "普段着の住宅術",
+      "author": "中村好文",
+      "publisher": "筑摩書房",
+      "cover": "9784480437051.jpg",
+      "credit": "中村好文『普段着の住宅術』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437051/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437051.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "c841decb9bb6f40145fa2f10be9163cef17e25bddac98c40c063d9aaf0151020",
+      "published": "2020-12-10",
+      "pages": 304,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437053"
+    },
+    {
+      "isbn": "9784104350032",
+      "title": "住宅読本",
+      "author": "中村好文",
+      "publisher": "新潮社",
+      "cover": "9784104350032.jpg",
+      "credit": "中村好文『住宅読本』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/435003/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/435003/435003_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "42eba83728786fee6219c2413d97528af740e1eb0ee9f6c715a843dff4a5fbae",
+      "published": "2004-06-20",
+      "pages": 128,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4104350036"
+    },
+    {
+      "isbn": "9784480878632",
+      "title": "パン屋の手紙",
+      "author": "中村好文・神幸紀 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480878632.jpg",
+      "credit": "中村好文・神幸紀 著『パン屋の手紙』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480878632/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480878632.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "b9069da1e825a3cd9831c0ef90d83d70474c86a730ec769fc8fee14020aeced9",
+      "published": "2013-03-25",
+      "pages": 160,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480878637"
+    },
+    {
+      "isbn": "9784101360614",
+      "title": "アカペラ",
+      "author": "山本文緒",
+      "publisher": "新潮社",
+      "cover": "9784101360614.jpg",
+      "credit": "山本文緒『アカペラ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/136061/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136061/136061_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e91181b60949c96a49d33960c88b8718a92b59373becd500e1a9478a2933b695",
+      "published": "2011-07-28",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101360618"
+    },
+    {
+      "isbn": "9784101360638",
+      "title": "自転しながら公転する",
+      "author": "山本文緒",
+      "publisher": "新潮社",
+      "cover": "9784101360638.jpg",
+      "credit": "山本文緒『自転しながら公転する』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/136063/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136063/136063_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a766579f13afeb682a5601ecb39026f2ae6d10098bfebe835e60311a681ad46a",
+      "published": "2022-10-28",
+      "pages": 672,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101360634"
+    },
+    {
+      "isbn": "9784101360645",
+      "title": "無人島のふたり―120日以上生きなくちゃ日記―",
+      "author": "山本文緒 著／角田光代 解説",
+      "publisher": "新潮社",
+      "cover": "9784101360645.jpg",
+      "credit": "山本文緒 著／角田光代 解説『無人島のふたり―120日以上生きなくちゃ日記―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/136064/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136064/136064_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "3646015c89f4bba41538788b1edc2eba33765dab9c4dd2a912f031720e62248a",
+      "published": "2024-09-30",
+      "pages": 192,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101360642"
     }
   ]
 }
