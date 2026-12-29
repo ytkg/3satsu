@@ -4439,6 +4439,78 @@
           "reason": "ブッダとデーヴァダッタらの対話を描きながら、自我や世界の成り立ちを探る。歴史的人物の人生を追う作品に比べ、思想そのものを物語化する試みに触れられる。"
         }
       ]
+    },
+    {
+      "id": "mishima-yukio",
+      "name": "三島由紀夫",
+      "reading": "みしまゆきお",
+      "category": "小説・評論",
+      "intro": "戦後日本の文学を代表する小説家の一人。人が生きる意味を問い直す奇想の小説、手紙のやり取りを利用した人間喜劇、美術や美をめぐる評論という三つのかたちから、作品の幅に触れる。",
+      "picks": [
+        {
+          "isbn": "9784480033727",
+          "label": "奇想の物語から",
+          "reason": "生きる意欲を失った男が自分の命を売る広告を出すと、不可解な依頼が次々と舞い込む。目まぐるしい事件が、人が生きる意味をどう問い直すのかに注目したい。"
+        },
+        {
+          "isbn": "9784480025777",
+          "label": "手紙に隠れた人間関係",
+          "reason": "五人の人物が、恋愛やお金、嫉妬を手紙でやり取りする。誰が誰に何を伝えるかで関係が変わる構成から、三島の軽妙な人間描写に触れる。"
+        },
+        {
+          "isbn": "9784480035318",
+          "label": "美と芸術をめぐる評論",
+          "reason": "絵画や彫刻、廃墟、庭園などをめぐる文章を集めた評論集。小説とは別の角度から、三島が美しさをどのように見つめたのかを考える手がかりになる。"
+        }
+      ]
+    },
+    {
+      "id": "tawara-machi",
+      "name": "俵万智",
+      "reading": "たわらまち",
+      "category": "短歌・随筆",
+      "intro": "日々の言葉を短歌に取り込み、読者と短歌との距離を縮めてきた歌人。作歌の実践的な指南、宮崎で過ごした日々の随筆、古典和歌を現代の感覚で読む本から、その言葉の仕事を知る。",
+      "picks": [
+        {
+          "isbn": "9784106105111",
+          "label": "作歌の手ほどき",
+          "reason": "投稿された短歌を添削しながら、比喩の使い方や助詞、言葉の順序を選ぶ理由を伝える。自分の気持ちを短歌にする過程を具体的に学べる。"
+        },
+        {
+          "isbn": "9784907349257",
+          "label": "宮崎の暮らしから",
+          "reason": "宮崎で暮らした六年半の連載を収めた随筆集。地域の風物や出会った人々に歌人が何を見出すのか、生活と短歌の結びつきを感じられる。"
+        },
+        {
+          "isbn": "9784480030795",
+          "label": "古典の恋を読む",
+          "reason": "平安時代の恋愛を描く伊勢物語を、現代の恋や自身の経験と重ねながら読み解く。短歌が古典と現在を結びつける楽しさを伝える一冊。"
+        }
+      ]
+    },
+    {
+      "id": "homura-hiroshi",
+      "name": "穂村弘",
+      "reading": "ほむらひろし",
+      "category": "短歌・随筆",
+      "intro": "日常に潜む言葉の不思議さを短歌や随筆で見つめてきた歌人。二人の歌人による短歌鑑賞、偶然出会った言葉をめぐる随筆、病気と生きることを語った本を通して、その視点をたどる。",
+      "picks": [
+        {
+          "isbn": "9784480689160",
+          "label": "歌人の鑑賞眼",
+          "reason": "恋や食べ物、動物、家族など、さまざまな主題の短歌を東直子と読み解く。二人の着眼点から、短い言葉が読み手の想像をどう広げるかを学ぶ。"
+        },
+        {
+          "isbn": "9784480815712",
+          "label": "日常で詩を見つける",
+          "reason": "街角の会話や看板、身近な人の言葉に引っかかった瞬間を綴る随筆集。意図せず生まれた言葉に詩情を感じる穂村の感覚を、日常の中で追体験する。"
+        },
+        {
+          "isbn": "9784897754925",
+          "label": "弱さと生を考える",
+          "reason": "緑内障を抱えながら生きる経験を、医師や友人との対話、瞳にまつわる短歌の解説とともに語る。表現の背景にある弱さや生きることへの思いを知る。"
+        }
+      ]
     }
   ],
   "books": [
@@ -13321,6 +13393,150 @@
       "pages": 644,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4867930512"
+    },
+    {
+      "isbn": "9784480033727",
+      "title": "命売ります",
+      "author": "三島由紀夫 著／種村季弘 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480033727.jpg",
+      "credit": "三島由紀夫 著／種村季弘 解説『命売ります』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480033727/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480033727.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "e0b4d7f236fd51372597637c9dfcacff0b2257a88219edeee3510b8539201e81",
+      "published": "1998-02-24",
+      "pages": 272,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480033726"
+    },
+    {
+      "isbn": "9784480025777",
+      "title": "三島由紀夫レター教室",
+      "author": "三島由紀夫 著／山本容子 挿画／群ようこ 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480025777.jpg",
+      "credit": "三島由紀夫 著／山本容子 挿画／群ようこ 解説『三島由紀夫レター教室』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480025777/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480025777.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "c35f1bdaaec30431ddde32276e4989404667ef872a3be5d39b3a77230e93ee9c",
+      "published": "1991-12-04",
+      "pages": 240,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480025774"
+    },
+    {
+      "isbn": "9784480035318",
+      "title": "三島由紀夫の美学講座",
+      "author": "三島由紀夫 著／谷川渥 編",
+      "publisher": "筑摩書房",
+      "cover": "9784480035318.jpg",
+      "credit": "三島由紀夫 著／谷川渥 編『三島由紀夫の美学講座』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480035318/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/large/9784480035318.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "5cdc0ccad5065cb4aac30cd9b5202bbc1fcd04533b7b41a917032705ffa65a58",
+      "published": "2000-01-06",
+      "pages": 224,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480035311"
+    },
+    {
+      "isbn": "9784106105111",
+      "title": "短歌のレシピ",
+      "author": "俵万智",
+      "publisher": "新潮社",
+      "cover": "9784106105111.jpg",
+      "credit": "俵万智『短歌のレシピ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/610511/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/610511/610511_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a11f1c18f0342e462af4e1e7ca016409ff28b578370f2bbfadaaaf07a57bd9df",
+      "published": "2013-03-15",
+      "pages": 192,
+      "format": "新潮新書",
+      "amazon": "https://www.amazon.co.jp/dp/410610511X"
+    },
+    {
+      "isbn": "9784907349257",
+      "title": "青の国、うたの国",
+      "author": "俵万智",
+      "publisher": "ハモニカブックス",
+      "cover": "9784907349257.jpg",
+      "credit": "俵万智『青の国、うたの国』（ハモニカブックス刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784907349257",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784907349257_600.jpg?lastupdated=2025-12-22T23%3A37%3A40%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "3e0bfd51da9831624a6c7dbaa805835d47bc24ca4efd90a8ffa328b6cacb0eca",
+      "published": "2023-04-19",
+      "pages": 258,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4907349254"
+    },
+    {
+      "isbn": "9784480030795",
+      "title": "恋する伊勢物語",
+      "author": "俵万智",
+      "publisher": "筑摩書房",
+      "cover": "9784480030795.jpg",
+      "credit": "俵万智『恋する伊勢物語』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480030795/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480030795.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "e024d5547244bdcba87e2fbba2deefcd6834b30a832b7c10fd9cd275c96618e0",
+      "published": "1995-09-21",
+      "pages": 272,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480030794"
+    },
+    {
+      "isbn": "9784480689160",
+      "title": "しびれる短歌",
+      "author": "東直子・穂村弘 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480689160.jpg",
+      "credit": "東直子・穂村弘 著『しびれる短歌』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689160/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689160.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "948e2f249024afa235fc6483792fc8bc8794524485aa6265b1a7f1b8324ee683",
+      "published": "2019-01-07",
+      "pages": 224,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480689168"
+    },
+    {
+      "isbn": "9784480815712",
+      "title": "彗星交叉点",
+      "author": "穂村弘",
+      "publisher": "筑摩書房",
+      "cover": "9784480815712.jpg",
+      "credit": "穂村弘『彗星交叉点』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480815712/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480815712.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "c0a799665f0590ddc1a8c9ff918df03f4190fcc8c538ec4ccee8a475e7ebd187",
+      "published": "2023-03-01",
+      "pages": 208,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480815716"
+    },
+    {
+      "isbn": "9784897754925",
+      "title": "満月が欠けている",
+      "author": "穂村弘",
+      "publisher": "ライフサイエンス出版",
+      "cover": "9784897754925.jpg",
+      "credit": "穂村弘『満月が欠けている』（ライフサイエンス出版刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784897754925",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784897754925_600.jpg?lastupdated=2025-08-28T16%3A04%3A45%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "52d50cf89ea64d05ff75c148e3216ce38c6b29da688a81fa62f852eb3fd24c6b",
+      "published": "2025-07-11",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4897754925"
     }
   ]
 }
