@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "vitest";
-import catalog from "../data/catalog.json" with { type: "json" };
+import catalog from "../../../../catalog/job/data/catalog.json" with { type: "json" };
 import { jobData } from "./catalog.ts";
 import { searchText } from "../../../lib/model.ts";
 import { matchesSearch } from "../../../lib/search.ts";
@@ -34,7 +34,7 @@ test("occupations contain distinct verified books, label fiction and nonfiction,
       expect(book.raw.cover.image).toMatch(/^https:/);
       expect(
         createHash("sha256")
-          .update(readFileSync("src/sites/job/assets" + book.cover))
+          .update(readFileSync("catalog/job/assets" + book.cover))
           .digest("hex"),
       ).toBe(book.raw.cover.sha256);
       expect(book.amazon).toMatch(/^https:\/\/www\.amazon\.co\.jp\/dp\/[0-9X]{10}$/);

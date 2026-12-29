@@ -1,4 +1,4 @@
-import catalog from "../data/catalog.json" with { type: "json" };
+import catalog from "../../../../catalog/job/data/catalog.json" with { type: "json" };
 import type { Book, SiteData, Theme } from "../../../lib/model.ts";
 
 export function jobData(): SiteData {

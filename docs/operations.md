@@ -19,7 +19,7 @@ npm run preview:job
 
 ## 本番同期
 
-現行の本番は `3satsu.com` と `www.3satsu.com` が `3satsu-apex`、各サブドメインが `3satsu-toi`、`3satsu-ehon`、`3satsu-nayami`。作家サイト `author.3satsu.com` は `3satsu-author` Workerから配信する。街サイト `city.3satsu.com` は `3satsu-city` Worker、仕事サイト `job.3satsu.com` は `3satsu-job` Worker。公開選書ダッシュボードは `dashboard.3satsu.com` の `3satsu-dashboard` Worker。
+現行の本番は `3satsu.com` と `www.3satsu.com` が `3satsu-apex`、各サブドメインが `3satsu-toi`、`3satsu-ehon`、`3satsu-nayami`。作家サイト `author.3satsu.com` は既存の `3satsu-stage-author` Workerから配信する。街サイト `city.3satsu.com` は `3satsu-city` Worker、仕事サイト `job.3satsu.com` は `3satsu-job` Worker。公開選書ダッシュボードは `dashboard.3satsu.com` の `3satsu-dashboard` Worker。
 
 ```sh
 # 最新の公開mainをチェックアウトして生成・検証のみ

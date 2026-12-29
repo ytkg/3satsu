@@ -264,7 +264,7 @@ test("site build preflight preserves all six catalog sites, legacy routes, affil
     const snapshot = loadCatalogSnapshot(f.roots);
     const sites = ["toi", "ehon", "nayami"] as const;
     const write = (site: SiteId, name: string, body: string) => {
-      const file = join(f.roots[site], site === "toi" ? "" : "docs", name);
+      const file = join(f.roots[site], name);
       mkdirSync(dirname(file), { recursive: true });
       writeFileSync(file, body);
     };
@@ -287,8 +287,8 @@ test("site build preflight preserves all six catalog sites, legacy routes, affil
       for (const b of data.books) {
         paths.set("/books/" + b.id + "/", b.amazon ? [b.amazon] : []);
         const cover = String(b.raw.cover.file ?? b.raw.entry.cover);
-        const prefix = site === "toi" ? "covers/" : site === "ehon" ? "assets/" : "assets/covers/";
-        write(site, prefix + cover, "synthetic cover");
+        const filename = site === "ehon" ? cover.replace(/^covers\//, "") : cover;
+        write(site, "assets/covers/" + filename, "synthetic cover");
       }
       if (site === "toi") {
         const registered = new Set<string>();

@@ -16,6 +16,7 @@
     "build:production": "vite build && node --import tsx scripts/build-sites.tsx --production",
     "sync:production": "node --import tsx scripts/sync-production.ts",
     "preview:apex": "vite preview --outDir dist/staging/apex",
+    "preview:author": "vite preview --outDir dist/staging/author",
     "preview:city": "vite preview --outDir dist/staging/city",
     "preview:dashboard": "vite preview --outDir dist/staging/dashboard",
     "test:coverage": "vitest run --coverage",

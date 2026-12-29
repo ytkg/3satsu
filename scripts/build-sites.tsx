@@ -213,19 +213,15 @@ export function buildSites(
   }
   function copyCovers(site: SiteId, data: SiteData) {
     const root = resolve(roots[site]);
-    const coverRoot =
-      site === "toi"
-        ? join(root, "covers")
-        : site === "ehon"
-          ? join(root, "docs/assets")
-          : join(root, "docs/assets/covers");
+    const coverRoot = join(root, "assets/covers");
     const dest = join(outRoot, site, "covers");
     mkdirSync(dest, { recursive: true });
     for (const b of data.books) {
       if (b.cover.startsWith("https://")) continue;
       const value = b.raw.cover.file ?? b.raw.entry.cover;
-      assert.equal(typeof value, "string", "Missing cover file " + b.id);
-      const from = resolve(coverRoot, value as string);
+      assert.ok(typeof value === "string", "Missing cover file " + b.id);
+      const filename = site === "ehon" ? value.replace(/^covers\//, "") : value;
+      const from = resolve(coverRoot, filename);
       assert.ok(from.startsWith(coverRoot + sep), "Cover leaves asset root");
       const bytes = readFileSync(from);
       if (b.raw.cover.sha256)
@@ -235,14 +231,12 @@ export function buildSites(
           "Unverified cover " + b.id,
         );
       copyFileSync(from, join(outRoot, site, b.cover.slice(1)));
-      const legacyRoot = site === "toi" ? root : join(root, "docs");
-      const legacyPaths =
-        site === "toi"
-          ? ["covers/" + value, "covers/editorial/" + value, "covers/thumbs/" + value]
-          : [site === "ehon" ? "assets/" + value : "assets/covers/" + value];
-      for (const path of legacyPaths) {
-        const legacy = resolve(legacyRoot, path);
-        assert.ok(legacy.startsWith(legacyRoot + sep), "Cover alias leaves public root");
+      const aliases =
+        site === "toi" ? [filename, "editorial/" + filename, "thumbs/" + filename] : [filename];
+      for (const alias of aliases) {
+        const path = (site === "toi" ? "covers/" : "assets/covers/") + alias;
+        const legacy = resolve(coverRoot, alias);
+        assert.ok(legacy.startsWith(coverRoot + sep), "Cover alias leaves asset root");
         if (!existsSync(legacy)) continue;
         const target = join(outRoot, site, path);
         const original = readFileSync(legacy);
@@ -508,7 +502,7 @@ export function buildSites(
     baseAssets(site);
     mkdirSync(join(outRoot, site, "covers"), { recursive: true });
     for (const b of data.books) {
-      const path = join("src/sites", site, "assets/covers", String(b.raw.cover.file));
+      const path = join("catalog", site, "assets/covers", String(b.raw.cover.file));
       const bytes = readFileSync(path);
       assert.equal(createHash("sha256").update(bytes).digest("hex"), b.raw.cover.sha256);
       copyFileSync(path, join(outRoot, site, b.cover.slice(1)));
@@ -605,9 +599,9 @@ export function buildSites(
     toi: updateDate(roots.toi, "data"),
     ehon: updateDate(roots.ehon, "data"),
     nayami: updateDate(roots.nayami, "data"),
-    author: updateDate(".", "src/sites/author/data/catalog.json"),
-    city: updateDate(".", "src/sites/city/data/catalog.json"),
-    job: updateDate(".", "src/sites/job/data/catalog.json"),
+    author: updateDate(".", "catalog/author/data/catalog.json"),
+    city: updateDate(".", "catalog/city/data/catalog.json"),
+    job: updateDate(".", "catalog/job/data/catalog.json"),
   });
   writePage("dashboard", "/", "選書ダッシュボード", <DashboardHome dashboard={dashboard} />, {
     "@context": "https://schema.org",

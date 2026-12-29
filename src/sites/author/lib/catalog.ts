@@ -1,4 +1,4 @@
-import catalog from "../data/catalog.json" with { type: "json" };
+import catalog from "../../../../catalog/author/data/catalog.json" with { type: "json" };
 import { amazonForIsbn, type Book, type SiteData, type Theme } from "../../../lib/model.ts";
 
 export function authorData(affiliate = false): SiteData {
