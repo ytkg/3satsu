@@ -1583,6 +1583,102 @@
       "pages": 272,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4103814063"
+    },
+    {
+      "isbn": "9784480438041",
+      "title": "女と刀",
+      "author": "中村きい子",
+      "publisher": "筑摩書房",
+      "cover": "9784480438041.jpg",
+      "credit": "中村きい子『女と刀』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480438041/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438041.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "7eaf13ce1b839e7e2465021fb52f82b37c73215f39dc263090530377ec562aeb",
+      "published": "2022-03-10",
+      "pages": 416,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480438041"
+    },
+    {
+      "isbn": "9784883442881",
+      "title": "南風",
+      "author": "宮内勝典",
+      "publisher": "石風社",
+      "cover": "9784883442881.jpg",
+      "credit": "宮内勝典『南風』（石風社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784883442881",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784883442881_600.jpg?lastupdated=2019-10-29T10%3A29%3A36%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784883442881",
+      "sha256": "f3cbc7d1531ea7fde55dd97bd0a6bd80a406c508232a925b05d849d49559dc14",
+      "published": "2019-08-26",
+      "pages": 188,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4883442888"
+    },
+    {
+      "isbn": "9784876160679",
+      "title": "アマミゾの彼方から",
+      "author": "鳥居真知子",
+      "publisher": "海風社",
+      "cover": "9784876160679.jpg",
+      "credit": "鳥居真知子『アマミゾの彼方から』（海風社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784876160679",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784876160679_600.jpg?lastupdated=2023-05-18T10%3A10%3A57%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784876160679",
+      "sha256": "ea031061ad1fdf412e84bb9871c5585d48ed0c25ad64c16cecc7bf6a939ef443",
+      "published": "2023-05-25",
+      "pages": 140,
+      "format": "南島叢書",
+      "amazon": "https://www.amazon.co.jp/dp/4876160678"
+    },
+    {
+      "isbn": "9784101063140",
+      "title": "楼蘭",
+      "author": "井上靖",
+      "publisher": "新潮社",
+      "cover": "9784101063140.jpg",
+      "credit": "井上靖『楼蘭』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106314/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106314/106314_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "e920d3f51d7c87112910011e00ebcd73b4f7a3ce4a0144b5ad5a84bee0de5258",
+      "published": "1968-01-29",
+      "pages": 384,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101063141"
+    },
+    {
+      "isbn": "9784101223308",
+      "title": "裂けた明日",
+      "author": "佐々木譲",
+      "publisher": "新潮社",
+      "cover": "9784101223308.jpg",
+      "credit": "佐々木譲『裂けた明日』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/122330/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/122330/122330_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d35db38848c14f8b96c5ad6956753b2c98cef0039b081f097593beb398c4ace1",
+      "published": "2026-05-28",
+      "pages": 512,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101223300"
+    },
+    {
+      "isbn": "9784338287104",
+      "title": "フラダン",
+      "author": "古内一絵 作・今中信一 装画",
+      "publisher": "小峰書店",
+      "cover": "9784338287104.jpg",
+      "credit": "古内一絵 作・今中信一 装画『フラダン』（小峰書店刊）",
+      "source": "https://www.komineshoten.co.jp/search/info.php?isbn=9784338287104",
+      "coverSource": "https://www.komineshoten.co.jp/data/book_imgs/9784338287104.jpg",
+      "rights": "https://www.komineshoten.co.jp/copyright/",
+      "sha256": "c8010b13a1552ce63e7ae8b13124a77c8a28c3fb9a8892bd544794aa7fa7a0ec",
+      "published": "2016-09-28",
+      "pages": 290,
+      "format": "サニーサイドブックス",
+      "amazon": "https://www.amazon.co.jp/dp/4338287101"
     }
   ],
   "cities": [
@@ -2739,6 +2835,80 @@
           "reason": "収録作「飛島」「月山道」では、東北を旅する私小説作家が風景と人々の記憶をめぐる。海に浮かぶ島と山の道を一冊で行き来しながら、土地を訪れることとその歴史を知ることのつながりを考えたい。",
           "settingEvidence": "新潮社公式紹介が東北を再発見する旅を描いた紀行小説集とし、目次に「飛島」「月山道」を明記。飛島は酒田市公式情報でも山形県内の離島。",
           "settingSource": "https://www.shinchosha.co.jp/book/381406/"
+        }
+      ]
+    },
+    {
+      "id": "kagoshima",
+      "name": "鹿児島県",
+      "prefecture": "鹿児島県",
+      "scope": "都道府県",
+      "subregion": "鹿児島県全域",
+      "intro": "霧島の里で生きた女性、山川の港で少年期を過ごした青年、奄美の島で心の傷を癒やす少年。薩摩半島の港や里山と南の島の暮らしを結ぶ三つの小説です。",
+      "aliases": ["かごしま", "鹿児島", "薩摩", "霧島", "指宿", "山川", "奄美大島"],
+      "picks": [
+        {
+          "isbn": "9784480438041",
+          "label": "霧島山麓の村",
+          "reason": "明治期に薩摩士族の家に生まれたキヲは、家を守ることと自分の人生を選ぶことの間で苦しむ。霧島の風土に根ざした暮らしと、時代のなかで女性が求めた自立を追います。",
+          "settingEvidence": "鹿児島県教育委員会の文学作品案内が、霧島連山に囲まれた黒葛原の里を小説の舞台として紹介。",
+          "settingSource": "https://www.pref.kagoshima.jp/ba08/pr/gaiyou/rekishi/bunka/bungaku.html"
+        },
+        {
+          "isbn": "9784883442881",
+          "label": "指宿・山川の港",
+          "reason": "帰郷した青年が懐かしい港を歩くうちに、かつての少年期と今の暮らしが交錯する。変わっていく山川の町の風景に、ふるさとでありながら自分の居場所を探す人の心が映ります。",
+          "settingEvidence": "鹿児島県公式の作品解説が山川の港町を舞台とし、昭和30年代の町を少年期の回想で描くと明記。",
+          "settingSource": "https://www.pref.kagoshima.jp/ab10/nannpuu.html"
+        },
+        {
+          "isbn": "9784876160679",
+          "label": "奄美大島",
+          "reason": "心を閉ざし言葉を失った少年が、島の暮らしと人々との出会いのなかで少しずつ変わっていく。伝統の祭りや神への信仰が身近な生活に息づく奄美を、再生の物語として読めます。",
+          "settingEvidence": "版元提供の紹介が奄美大島の伝統的な祭りや信仰を軸にした少年の再生の物語と明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784876160679"
+        }
+      ]
+    },
+    {
+      "id": "fukushima",
+      "name": "福島県",
+      "prefecture": "福島県",
+      "scope": "都道府県",
+      "subregion": "福島県全域",
+      "intro": "磐梯山の噴火を描く短編、もしもの日本を描いた二本松からの旅、いわきの高校生たちのフラダンス。会津・中通り・浜通りの異なる風景に向き合う三冊です。",
+      "aliases": [
+        "ふくしま",
+        "福島",
+        "会津",
+        "磐梯山",
+        "二本松",
+        "中通り",
+        "浜通り",
+        "いわき",
+        "フラガール"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101063140",
+          "label": "会津・磐梯山",
+          "reason": "収録作「小磐梯」は、明治期に起きた磐梯山の噴火を題材とした短編。静かな湖や山並みに、そこに暮らす人々が経験した土地の変貌と自然の力を重ねて読めます。",
+          "settingEvidence": "福島県立図書館の会津地方にゆかりのある文学リストが「小磐梯」を磐梯山噴火を題材とする作品として掲載。新潮社の紙版『楼蘭』目次にも収録。",
+          "settingSource": "https://www.library.fcs.ed.jp/assets/pdf/guidepost-fukushima-literature-rev.pdf"
+        },
+        {
+          "isbn": "9784101223308",
+          "label": "二本松・中通り",
+          "reason": "近未来の架空の内戦を背景に、二本松で暮らす沖本は行き場を失った母娘を助けることに。住み慣れた土地が変わっていくとき、人はどのように暮らしを守るのか。福島の地理が物語の緊迫感を生みます。",
+          "settingEvidence": "新潮社公式の書評が、福島県二本松市で始まる母娘の逃避と、福島県内の移動を小説の主要部分として明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/122330/"
+        },
+        {
+          "isbn": "9784338287104",
+          "label": "いわき・浜通り",
+          "reason": "震災から五年後の福島で、フラダンス愛好会に集まった男子高校生たちが大会を目指す。練習や仲間とのやりとりを通して、震災の記憶を抱えながら新しい日々を築く地域の若者たちに出会えます。",
+          "settingEvidence": "福島県立図書館の文学リストがいわき市で開催されるフラガールズ甲子園に挑む男子高校生たちを描く小説と紹介。小峰書店公式も震災5年後の福島を舞台と明記。",
+          "settingSource": "https://www.library.fcs.ed.jp/assets/pdf/guidepost-fukushima-literature-rev.pdf"
         }
       ]
     }
