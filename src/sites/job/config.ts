@@ -1,7 +1,6 @@
 import type { SiteConfig } from "../types.ts";
 
 export const config: SiteConfig = {
-  enabled: true,
   affiliate: false,
   name: "その仕事を、3冊で。",
   host: "job.3satsu.com",

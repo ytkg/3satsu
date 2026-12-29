@@ -1,7 +1,7 @@
 import type { SiteConfig } from "../types.ts";
 
 export const config: SiteConfig = {
-  enabled: true,
+  affiliate: true,
   name: "その子に、3冊。",
   host: "ehon.3satsu.com",
   label: "えほんの選書室",

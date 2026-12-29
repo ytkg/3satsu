@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
-import { catalogSites, standaloneSiteKeys } from "../src/sites/config.ts";
+import { importedSiteKeys, standaloneSiteKeys } from "../src/sites/config.ts";
 
 export const productionSites = [
-  ...catalogSites,
+  ...importedSiteKeys,
   ...standaloneSiteKeys,
   "apex",
   "dashboard",

@@ -1,6 +1,6 @@
 import type { LegacyMetadata } from "../src/lib/metadata.ts";
 
-// The three source repositories emit generated HTML with quoted attributes.
+// Static HTML uses quoted attributes.
 function decode(s: string) {
   return s.replace(/&(?:amp|lt|gt|quot|apos|#\d+|#x[\da-fA-F]+);/g, (entity) => {
     const key = entity.slice(1, -1);
@@ -11,7 +11,7 @@ function decode(s: string) {
     return { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" }[key] ?? entity;
   });
 }
-export function legacyMetadata(html: string): LegacyMetadata {
+export function readPageMetadata(html: string): LegacyMetadata {
   const head = html.split(/<\/head>/i, 1)[0];
   const meta: Record<string, string> = {};
   for (const match of head.matchAll(/<meta\s+([^>]+)>/gi)) {
@@ -33,20 +33,13 @@ export function legacyMetadata(html: string): LegacyMetadata {
   };
 }
 
-// Carry the already published structured data across the move, including nested graphs.
-export function legacyStructuredData(html: string, from?: string, to?: string): unknown[] {
+// Read rendered JSON-LD without altering its values.
+export function readStructuredData(html: string): unknown[] {
   return [
     ...html.matchAll(
       /<script\b[^>]*\btype=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi,
     ),
-  ].map(
-    (match) =>
-      JSON.parse(match[1], (_key, value: unknown) =>
-        from && to && typeof value === "string" && (value === from || value.startsWith(from + "/"))
-          ? to + value.slice(from.length)
-          : value,
-      ) as unknown,
-  );
+  ].map((match) => JSON.parse(match[1]) as unknown);
 }
 
 // Compare outgoing destinations, not the number or placement of identical buttons.
@@ -66,22 +59,8 @@ export function visibleSelectionCards(html: string) {
   ].map((match) => decode(match[1].replace(/<[^>]*>/g, "")));
 }
 
-// Only accept generated same-origin, directory-index aliases with a matching canonical.
-export function legacyLocalRedirect(html: string, path: string, origin: string) {
-  const head = html.split(/<\/head>/i, 1)[0];
-  if (!head.includes('name="robots" content="noindex"')) return undefined;
-  const refresh = head.match(/<meta http-equiv="refresh" content="0;url=([^"]+)">/i)?.[1];
-  const canonical = head.match(/<link rel="canonical" href="([^"]+)">/i)?.[1];
-  if (!refresh || !canonical) return undefined;
-  const destination = new URL(decode(refresh), origin + path);
-  if (
-    destination.origin !== origin ||
-    destination.href !== decode(canonical) ||
-    destination.pathname === path ||
-    !/^\/(?:[a-z0-9-]+\/)+$/.test(destination.pathname) ||
-    destination.search ||
-    destination.hash
-  )
-    return undefined;
-  return destination.pathname;
+// The stored alias manifest only allows local directory-index routes.
+export function isLocalRedirect(path: string, destination: string) {
+  const route = /^\/(?:[a-z0-9-]+\/)+$/;
+  return path !== destination && route.test(path) && route.test(destination);
 }

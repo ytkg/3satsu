@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "vitest";
-import catalog from "../data/catalog.json" with { type: "json" };
+import catalog from "../../../../catalog/city/data/catalog.json" with { type: "json" };
 import { cityData } from "./catalog.ts";
 import { searchText } from "../../../lib/model.ts";
 import { matchesSearch } from "../../../lib/search.ts";
@@ -31,7 +31,7 @@ test("each prefecture, municipality or region has three distinct paper fiction e
       expect(b.raw.cover.image).toMatch(/^https:/);
       expect(
         createHash("sha256")
-          .update(readFileSync("src/sites/city/assets" + b.cover))
+          .update(readFileSync("catalog/city/assets" + b.cover))
           .digest("hex"),
       ).toBe(b.raw.cover.sha256);
       expect(b.amazon).toMatch(/^https:\/\/www\.amazon\.co\.jp\/dp\/[0-9X]{10}$/);

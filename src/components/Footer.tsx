@@ -36,7 +36,7 @@ export function Footer({ site }: { site: SiteKey }) {
               </a>
             ))}
         </nav>
-        {config.aboutPath && (config.affiliate ?? config.enabled) && (
+        {config.aboutPath && config.affiliate && (
           <p className="md:col-span-2 text-xs border-t border-line pt-4 leading-relaxed opacity-80">
             Amazonのアソシエイトとして、「{config.name}」は適格販売により収入を得ています。
             {config.disclaimer && " " + config.disclaimer}

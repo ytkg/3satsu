@@ -5,8 +5,11 @@
 - 問い: `catalog/toi/data/`
 - 絵本: `catalog/ehon/data/`
 - 悩み: `catalog/nayami/data/`
+- 作家: `catalog/author/data/`
+- 街: `catalog/city/data/`
+- 仕事: `catalog/job/data/`
 
-選書・書誌・書影許諾はこのリポジトリで管理する。書影は [移行データの構成](../catalog/README.md) に従い、原本と必要な公開互換用画像を保持する。取り込みは `scripts/import-snapshots.ts`、共通データ型は `src/lib/snapshot.ts`。共通書誌マスターはビルド時に生成し、サイトごとの書誌表記と権利情報を保持する。
+選書・書誌・書影許諾はこのリポジトリで管理する。書影は [移行データの構成](../catalog/README.md) に従い、原本と必要な公開互換用画像を保持する。取り込みは `scripts/catalog-snapshot.ts`、共通データ型は `src/lib/snapshot.ts`。共通書誌マスターはビルド時に生成し、サイトごとの書誌表記と権利情報を保持する。
 
 ## 公開条件
 
@@ -17,7 +20,7 @@
 ## 作家別サイト
 
 作家ごとに異なる3冊を選び、入門・主要な作品・別の一面を知る読書の入口を作る。
-`src/sites/author/data/catalog.json` をISBN単位の書誌と作家別選書に分けて管理する。書影は同サイトの `assets/covers/` に原本を置き、出典、利用条件、SHA-256を記録する。
+`catalog/author/data/catalog.json` をISBN単位の書誌と作家別選書に分けて管理する。書影は同サイトの `assets/covers/` に原本を置き、出典、利用条件、SHA-256を記録する。
 対象書籍は書影掲載条件と紙の版の販売状況を確認する。出版社の公開情報をもとに独自の選書理由を書く。
 `author.3satsu.com` は本番公開先。個別の書影利用可否と紙版購入可否を確認し、紹介タグは本番生成時に付与する。書影利用可否不明の書籍は採用しない。入口と各サイトのフッターからアクセスできる。
 
@@ -27,4 +30,4 @@
 
 ## 街の選書
 
-[街の選書方針](city.md)を参照。街は統合リポジトリ内の `src/sites/city/data/catalog.json` で管理し、原書影は同サイトの `assets/covers/` に保存。舞台の証拠を選書ごとに記録する。Amazon紹介タグは対象ドメインの登録が確認されるまで付けない。
+[街の選書方針](city.md)を参照。街は統合リポジトリ内の `catalog/city/data/catalog.json` で管理し、原書影は同サイトの `assets/covers/` に保存。舞台の証拠を選書ごとに記録する。Amazon紹介タグは対象ドメインの登録が確認されるまで付けない。

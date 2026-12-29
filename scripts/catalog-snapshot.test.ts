@@ -5,12 +5,12 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { isbn13, importSnapshots, assertSnapshotMatchesSources } from "./import-snapshots.ts";
-import { legacyLocalRedirect } from "./legacy-metadata.ts";
+import { isbn13, loadCatalogSnapshot, assertCatalogUnchanged } from "./catalog-snapshot.ts";
+import { isLocalRedirect } from "./html-audit.ts";
 import { adaptSite, searchText } from "../src/lib/model.ts";
 import { renderToStaticMarkup } from "react-dom/server";
 import { registerRoutes } from "../src/sites/toi/lib/routes.tsx";
-import { buildSites } from "./build-staging.tsx";
+import { buildSites } from "./build-sites.tsx";
 import { siteInfo } from "../src/sites/config.ts";
 import { cityData } from "../src/sites/city/lib/catalog.ts";
 import { jobData } from "../src/sites/job/lib/catalog.ts";
@@ -124,7 +124,7 @@ function fixture() {
 test("deduplicates ISBNs and keeps source rights, site paths, reasons and drafts", () => {
   const f = fixture();
   try {
-    const result = importSnapshots(f.roots);
+    const result = loadCatalogSnapshot(f.roots);
     assert.equal(Object.keys(result.books).length, 3);
     const book = result.books["9784005010110"];
     assert.equal(Object.keys(book.sources).length, 3);
@@ -148,11 +148,11 @@ test("rejects duplicate editions and unresolved publication goals", () => {
   try {
     f.files.toi.selections.questions.q[1].book = "a";
     f.writeFiles();
-    assert.throws(() => importSnapshots(f.roots), /Duplicate edition/);
+    assert.throws(() => loadCatalogSnapshot(f.roots), /Duplicate edition/);
     f.files.toi.selections.questions.q[1].book = "b";
     f.files.nayami.publication[0].goals = ["understand"];
     f.writeFiles();
-    assert.throws(() => importSnapshots(f.roots), /Publication manifest mismatch/);
+    assert.throws(() => loadCatalogSnapshot(f.roots), /Publication manifest mismatch/);
   } finally {
     f.cleanup();
   }
@@ -161,41 +161,28 @@ test("rejects duplicate editions and unresolved publication goals", () => {
 test("rejects a snapshot that no longer matches the source revisions", () => {
   const f = fixture();
   try {
-    const original = importSnapshots(f.roots);
-    assert.doesNotThrow(() => assertSnapshotMatchesSources(original, f.roots));
+    const original = loadCatalogSnapshot(f.roots);
+    assert.doesNotThrow(() => assertCatalogUnchanged(original, f.roots));
     f.files.toi.selections.questions.q[0].reason = "選び直した理由";
     f.writeFiles();
-    assert.throws(() => assertSnapshotMatchesSources(original, f.roots), /Snapshot is stale/);
+    assert.throws(() => assertCatalogUnchanged(original, f.roots), /Snapshot is stale/);
   } finally {
     f.cleanup();
   }
 });
 
-test("only matching local non-indexable legacy aliases are migrated", () => {
-  const path = "/authors/old/";
-  const origin = "https://3satsu.com";
-  const html =
-    '<head><meta name="robots" content="noindex"><link rel="canonical" href="https://3satsu.com/books/isbn-123/"><meta http-equiv="refresh" content="0;url=../../books/isbn-123/"></head>';
-  assert.equal(legacyLocalRedirect(html, path, origin), "/books/isbn-123/");
-  assert.equal(
-    legacyLocalRedirect(html.replaceAll(origin, "https://outside.invalid"), path, origin),
-    undefined,
-  );
-  assert.equal(legacyLocalRedirect(html.replace("noindex", "index"), path, origin), undefined);
-  assert.equal(
-    legacyLocalRedirect(
-      html.replace("0;url=../../books/isbn-123/", "0;url=../../authors/old/"),
-      path,
-      origin,
-    ),
-    undefined,
-  );
+test("legacy route records only allow distinct local directory-index paths", () => {
+  assert.ok(isLocalRedirect("/authors/old/", "/books/isbn-123/"));
+  assert.ok(!isLocalRedirect("/authors/old/", "https://outside.invalid/books/isbn-123/"));
+  assert.ok(!isLocalRedirect("/authors/old/", "/authors/old/"));
+  assert.ok(!isLocalRedirect("/authors/old/", "/books/../hidden/"));
+  assert.ok(!isLocalRedirect("/authors/old/", "/books/isbn-123/?x=1"));
 });
 
 test("site adapters preserve the published catalog, site-specific display and search fields", () => {
   const f = fixture();
   try {
-    const snapshot = importSnapshots(f.roots);
+    const snapshot = loadCatalogSnapshot(f.roots);
     const toi = adaptSite(snapshot, "toi");
     const ehon = adaptSite(snapshot, "ehon");
     const nayami = adaptSite(snapshot, "nayami");
@@ -224,7 +211,7 @@ test("site adapters preserve the published catalog, site-specific display and se
 test("Toi archive registers pagination, author and tag routes without exposing unused tags", () => {
   const f = fixture();
   try {
-    const snapshot = importSnapshots(f.roots);
+    const snapshot = loadCatalogSnapshot(f.roots);
     const data = adaptSite(snapshot, "toi");
     // A writer with multiple works needs title-level reverse links on the author page.
     data.books[1].author = data.books[0].author;
@@ -274,10 +261,10 @@ test("Toi archive registers pagination, author and tag routes without exposing u
 test("site build preflight preserves all six catalog sites, legacy routes, affiliates and indexing", () => {
   const f = fixture();
   try {
-    const snapshot = importSnapshots(f.roots);
+    const snapshot = loadCatalogSnapshot(f.roots);
     const sites = ["toi", "ehon", "nayami"] as const;
     const write = (site: SiteId, name: string, body: string) => {
-      const file = join(f.roots[site], site === "toi" ? "" : "docs", name);
+      const file = join(f.roots[site], name);
       mkdirSync(dirname(file), { recursive: true });
       writeFileSync(file, body);
     };
@@ -300,8 +287,8 @@ test("site build preflight preserves all six catalog sites, legacy routes, affil
       for (const b of data.books) {
         paths.set("/books/" + b.id + "/", b.amazon ? [b.amazon] : []);
         const cover = String(b.raw.cover.file ?? b.raw.entry.cover);
-        const prefix = site === "toi" ? "covers/" : site === "ehon" ? "assets/" : "assets/covers/";
-        write(site, prefix + cover, "synthetic cover");
+        const filename = site === "ehon" ? cover.replace(/^covers\//, "") : cover;
+        write(site, "assets/covers/" + filename, "synthetic cover");
       }
       if (site === "toi") {
         const registered = new Set<string>();

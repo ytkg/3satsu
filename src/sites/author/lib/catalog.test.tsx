@@ -28,7 +28,7 @@ test("each writer has three different books from that writer, exact verified cov
       expect(b.raw.cover.image).toMatch(/^https:/);
       expect(
         createHash("sha256")
-          .update(readFileSync("src/sites/author/assets" + b.cover))
+          .update(readFileSync("catalog/author/assets" + b.cover))
           .digest("hex"),
       ).toBe(b.raw.cover.sha256);
       expect(b.amazon).toMatch(/^https:\/\/www\.amazon\.co\.jp\/dp\/[0-9X]{10}$/);
