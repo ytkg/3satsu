@@ -1295,6 +1295,102 @@
       "pages": 496,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101043515"
+    },
+    {
+      "isbn": "9784101048017",
+      "title": "野菊の墓",
+      "author": "伊藤左千夫",
+      "publisher": "新潮社",
+      "cover": "9784101048017.jpg",
+      "credit": "伊藤左千夫『野菊の墓』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/104801/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/104801/104801_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "b769f0e7d63f79fb9c716e58db7113033b23fab63d36778b055156270b42b27b",
+      "published": "1955-10-27",
+      "pages": 160,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101048010"
+    },
+    {
+      "isbn": "9784101134840",
+      "title": "青べか物語",
+      "author": "山本周五郎",
+      "publisher": "新潮社",
+      "cover": "9784101134840.jpg",
+      "credit": "山本周五郎『青べか物語』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113484/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113484/113484_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4b9fead356bf85f8d42044af2c06aa144ed7f41c55117e31b862b8cd63a729e5",
+      "published": "2018-12-22",
+      "pages": 400,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101134847"
+    },
+    {
+      "isbn": "9784101353616",
+      "title": "陽だまりの彼女",
+      "author": "越谷オサム",
+      "publisher": "新潮社",
+      "cover": "9784101353616.jpg",
+      "credit": "越谷オサム『陽だまりの彼女』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/135361/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/135361/135361_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "765dcdf1f2a20736269f0c3f9abd953e0af4ec79556989ed3d40d1bd7d91b25a",
+      "published": "2011-05-30",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101353611"
+    },
+    {
+      "isbn": "9784480425270",
+      "title": "ちくま日本文学０２７　菊池寛",
+      "author": "菊池寛 著・井上ひさし 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480425270.jpg",
+      "credit": "菊池寛 著・井上ひさし 解説『ちくま日本文学０２７　菊池寛』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480425270/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480425270.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "a5a5beb1ab5cec6a357fba7027ba2796e137f911eb7a1fffb0f64d96bfc52a3d",
+      "published": "2008-11-10",
+      "pages": 480,
+      "format": "ちくま日本文学",
+      "amazon": "https://www.amazon.co.jp/dp/4480425276"
+    },
+    {
+      "isbn": "9784101005065",
+      "title": "吉野葛・盲目物語",
+      "author": "谷崎潤一郎",
+      "publisher": "新潮社",
+      "cover": "9784101005065.jpg",
+      "credit": "谷崎潤一郎『吉野葛・盲目物語』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100506/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100506/100506_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0901830d18dfa50f9e2e727cb23357934cf57b5128fa57213754263ea7ee6b4a",
+      "published": "1951-08-14",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101005060"
+    },
+    {
+      "isbn": "9784101141039",
+      "title": "雁の寺・越前竹人形",
+      "author": "水上勉",
+      "publisher": "新潮社",
+      "cover": "9784101141039.jpg",
+      "credit": "水上勉『雁の寺・越前竹人形』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/114103/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/114103/114103_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "3e5f79d7a76391f5a7bef8f70f5dc69759a541103f447b2fa24f4ff11d2a4954",
+      "published": "1969-03-24",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101141037"
     }
   ],
   "cities": [
@@ -2259,6 +2355,70 @@
           "reason": "父の実家の醤油蔵で暮らすことになった少女が、一族の秘密や家業を受け継ぐ難しさと向き合う。暮らしの味や家族の歴史がつながる土地の姿を読む。",
           "settingEvidence": "新潮社の紙版作品紹介が、少女銀花が父の実家である奈良の由緒ある醤油蔵で暮らすと明記。",
           "settingSource": "https://www.shinchosha.co.jp/book/104351/"
+        }
+      ]
+    },
+    {
+      "id": "chiba",
+      "name": "千葉県",
+      "prefecture": "千葉県",
+      "scope": "都道府県",
+      "subregion": "千葉県全域",
+      "intro": "江戸川沿いの田園、昭和初期の漁師町、現代の住宅地。時代とともに姿を変えてきた千葉の街に生きる人々を、三つの異なる物語を通して訪ねる。",
+      "aliases": ["ちば", "千葉", "松戸", "矢切", "浦安", "鎌ヶ谷", "鎌ケ谷", "江戸川"],
+      "picks": [
+        {
+          "isbn": "9784101048017",
+          "label": "松戸・矢切",
+          "reason": "幼い頃から心を通わせた政夫と民子の恋を描く表題作。矢切の渡しの先にある田園風景と、二人の想いが周囲のしきたりに阻まれる切なさが重なる。",
+          "settingEvidence": "成田市立図書館が『野菊の墓』の舞台を松戸と明記し、矢切の渡しを東に渡った場所に政夫の家があると紹介。",
+          "settingSource": "https://www.library.city.narita.lg.jp/display/2017/2017_11-12_a.html"
+        },
+        {
+          "isbn": "9784101134840",
+          "label": "浦安",
+          "reason": "小さな舟をきっかけに漁師町の住人となった語り手が、町の人々の愉快さやしたたかさを見つめる。今とは違う海辺の暮らしを、昭和初期の浦安をモデルにした町から想像できる。",
+          "settingEvidence": "成田市立図書館が作中の漁師町は昭和初期の浦安をモデルにしていると説明。",
+          "settingSource": "https://www.library.city.narita.lg.jp/display/2017/2017_11-12_a.html"
+        },
+        {
+          "isbn": "9784101353616",
+          "label": "鎌ヶ谷",
+          "reason": "中学時代の同級生と十年ぶりに再会した浩介と真緒。物語の鍵となる思い出を、二人が通った学校や家の近所の公園など、鎌ヶ谷の日常的な風景と重ねて読みたい。",
+          "settingEvidence": "成田市立図書館が二人の通った中学校は鎌ヶ谷市内にあり、自宅近くの公園が物語の重要な場所と紹介。",
+          "settingSource": "https://www.library.city.narita.lg.jp/display/2017/2017_11-12_a.html"
+        }
+      ]
+    },
+    {
+      "id": "fukui",
+      "name": "福井県",
+      "prefecture": "福井県",
+      "scope": "都道府県",
+      "subregion": "福井県全域",
+      "intro": "城下で起きた権力と心のすれ違い、歴史の波を生きた女性たち、越前の竹細工師の暮らし。福井に刻まれた人の生き方を、三つの小説から読み解く。",
+      "aliases": ["ふくい", "福井", "越前", "武生", "北ノ庄", "福井藩", "竹細工"],
+      "picks": [
+        {
+          "isbn": "9784480425270",
+          "label": "福井藩",
+          "reason": "収録作「忠直卿行状記」。福井藩主松平忠直は、高い地位にありながら孤独と疑念を深める。城下の秩序を支える立場にいた一人の人間の心を、短い歴史小説から考える。",
+          "settingEvidence": "福井県ふるさと文学館が「忠直卿行状記」を福井藩主松平忠直の生涯を描く短編歴史小説と紹介。筑摩書房の公式目次で収録を確認。",
+          "settingSource": "https://www.library-archives.pref.fukui.lg.jp/bungaku/category/fukuibungaku/710.html"
+        },
+        {
+          "isbn": "9784101005065",
+          "label": "北ノ庄",
+          "reason": "収録作「盲目物語」。盲目の法師の語りから、お市の方と娘たちの生きた時代に触れる。物語の重要な一場面である北ノ庄での結末を通じて、福井の城下の歴史に目を向ける。",
+          "settingEvidence": "福井県ふるさと文学館が「盲目物語」にお市の方と柴田勝家の北ノ庄での最期が描かれていると紹介。出版社公式紙版の収録作と一致。",
+          "settingSource": "https://www.library-archives.pref.fukui.lg.jp/bungaku/category/fukuibungaku/710.html"
+        },
+        {
+          "isbn": "9784101141039",
+          "label": "越前・武生",
+          "reason": "収録作「越前竹人形」。竹細工師の喜助と妻の玉枝の物語。越前の竹林を背景とする暮らしや手仕事のなかに、愛情や孤独がどのように表れるのかを読む。",
+          "settingEvidence": "新潮社の公式電子版紹介では「越前竹人形」が越前の竹林を背景にした物語と説明。紙版と収録作品名が一致。",
+          "settingSource": "https://ebook.shinchosha.co.jp/book/E614861/"
         }
       ]
     }
