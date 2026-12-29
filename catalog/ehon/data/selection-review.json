@@ -1,0 +1,4169 @@
+{
+  "sounds": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "daruma",
+      "momon",
+      "saru"
+    ],
+    "selected": [
+      "daruma",
+      "momon",
+      "isbn-9784031024402"
+    ],
+    "decision": "だるまさんのリズムと太鼓のような声の響きを残し、身近な物の擬音を新たに加える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "together": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "tomo",
+      "neko",
+      "oshiire"
+    ],
+    "selected": [
+      "tomo",
+      "isbn-9784251099839",
+      "oshiire"
+    ],
+    "decision": "友だちとの会話・協力する冒険・それぞれの得意なことをつなぐ動物の物語にする。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099839"
+  },
+  "new-friends": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "buranko",
+      "newfriend",
+      "tomo"
+    ],
+    "selected": [
+      "buranko",
+      "newfriend",
+      "isbn-9784751532225"
+    ],
+    "decision": "共通の遊び、相手を少しずつ知る物語と、手話による別のコミュニケーションを選ぶ。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751532225"
+  },
+  "bath-time": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "bath",
+      "panda",
+      "k-water"
+    ],
+    "selected": [
+      "bath",
+      "panda",
+      "isbn-9784751530962"
+    ],
+    "decision": "お風呂という場所、ユーモアのある銭湯、実際の入浴手順の3視点で、より直接的にテーマに合わせる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751530962"
+  },
+  "help-cooking": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "hotcake",
+      "riceball",
+      "castella"
+    ],
+    "selected": [
+      "hotcake",
+      "riceball",
+      "isbn-9784032062106"
+    ],
+    "decision": "実際に混ぜて焼く・握る2冊と、味を工夫して人に届ける物語を組み合わせる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032062106"
+  },
+  "dinosaurs": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "k-dino-valley",
+      "neko-mud",
+      "dino-scroll"
+    ],
+    "selected": [
+      "k-dino-valley",
+      "isbn-9784032213508",
+      "dino-scroll"
+    ],
+    "decision": "親子の物語・恐竜時代の絵巻・草食恐竜の日常という異なる視点にする。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032213508"
+  },
+  "baby-board-books": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "board-day",
+      "board-car",
+      "board-animal"
+    ],
+    "selected": [
+      "isbn-9784032371109",
+      "board-car",
+      "board-animal"
+    ],
+    "decision": "乗り物と動物の身近な図鑑を残し、しかけのある物語でめくる楽しさを広げる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032371109"
+  },
+  "gift-second-birthday": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "rabbit-jump",
+      "e068",
+      "e160"
+    ],
+    "selected": [
+      "rabbit-jump",
+      "e068",
+      "isbn-9784251100009"
+    ],
+    "decision": "跳ねる楽しさと走る掛け声に、言葉が生まれる楽しさを加え、声を出す異なる遊びを揃える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251100009"
+  },
+  "gift-school-entry": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "newfriend",
+      "d015542",
+      "e161"
+    ],
+    "selected": [
+      "newfriend",
+      "d015542",
+      "isbn-9784251099594"
+    ],
+    "decision": "新しい教室の友情とちがいの物語を残し、本人が聞かれたいことを尊重する具体的な学校の場面を加える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099594"
+  },
+  "baby-colour-shapes": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "triangle",
+      "makkakka",
+      "round"
+    ],
+    "selected": [
+      "triangle",
+      "isbn-9784904188866",
+      "round"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、まっかっかと比較して新たな1冊を選定。赤・青・黄色の絵の具が姿を変えたり混ざったり。色と形の変化を見つめる赤ちゃんと、次のページを楽しめる丈夫なボードブック。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188866"
+  },
+  "baby-peek-reveal": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "inai",
+      "momon-hide",
+      "egg-pocket"
+    ],
+    "selected": [
+      "inai",
+      "momon-hide",
+      "isbn-9784904188873"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、おでかけ版 たまごのえほん２と比較して新たな1冊を選定。色のついた絵の具が動物に変身。ページをめくるたびに現れる形を見て、何かな？と一緒に待つ楽しさがある。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188873"
+  },
+  "baby-smiley-faces": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "good-face",
+      "momon-puff",
+      "face"
+    ],
+    "selected": [
+      "good-face",
+      "isbn-9784904188880",
+      "face"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ももんちゃん あっぷっぷっと比較して新たな1冊を選定。絵の具たちが笑ったり泣いたり眠ったり。描かれた顔に合わせて大人も表情を変えると、赤ちゃんと顔を見合わせて遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "setsubun": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d014620",
+      "e161",
+      "yokai"
+    ],
+    "selected": [
+      "d014620",
+      "e161",
+      "isbn-9784904188149"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ねこまたさんと ぬりかべさんと比較して新たな1冊を選定。おいしいおにぎりの作り方を人間に教えたい鬼たち。豆まきで怖い鬼を想像する子にも、ユーモラスで親しみやすい鬼の姿を見せられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188149"
+  },
+  "gift-fourth-birthday": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "button-land",
+      "nugenai",
+      "e133"
+    ],
+    "selected": [
+      "button-land",
+      "nugenai",
+      "isbn-9784909809636"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ムッシュ・ムニエルをごしょうかいしますと比較して新たな1冊を選定。おならの音がトランペットや車、ヘリコプターの音に重なる発想が愉快。いろんな音をまねしながら、4歳の子と想像をふくらませられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809636"
+  },
+  "gift-fifth-birthday": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b94919",
+      "b97163",
+      "d023547"
+    ],
+    "selected": [
+      "b94919",
+      "isbn-9784909809704",
+      "d023547"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ぼくはいったい どこにいるんだと比較して新たな1冊を選定。本を集めるのが好きなのに、友だちの質問に答える本が見つからないホンガスキーさん。知りたいことをどう探すか、親子で考えるきっかけに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809704"
+  },
+  "scary-but-kind": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "neko-mud",
+      "e059",
+      "oshiire"
+    ],
+    "selected": [
+      "isbn-9784909809759",
+      "e059",
+      "oshiire"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、11ぴきのねこ どろんこと比較して新たな1冊を選定。狩りをするよう猫に迫るライオンの王様。でも危機を救ってくれたのはその猫だった。強そうに見える相手の意外な一面を楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809759"
+  },
+  "lonely": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "whale",
+      "goldfish",
+      "life-rabbit"
+    ],
+    "selected": [
+      "whale",
+      "isbn-9784909749079",
+      "life-rabbit"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、きんぎょのトトとそらのくもと比較して新たな1冊を選定。森で出会ったうさぎとハリネズミの日々を描く。少し寂しい日には、誰かと過ごすささやかな時間のあたたかさを感じられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749079"
+  },
+  "bus-trip": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "penguin-bus",
+      "bus",
+      "k-driver"
+    ],
+    "selected": [
+      "penguin-bus",
+      "isbn-9784909749130",
+      "k-driver"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、バスなのねと比較して新たな1冊を選定。たぬきがバスに化けて森の動物たちが乗り込むお話。バスで出かける前に、どんなお客さんが乗ってくるか想像できる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749130"
+  },
+  "summer-festival": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b94902",
+      "spring-sound",
+      "d001774"
+    ],
+    "selected": [
+      "b94902",
+      "isbn-9784909749062",
+      "d001774"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、はるのおとがきこえるよと比較して新たな1冊を選定。夏祭りで弟たちと金魚すくいを楽しむひととき。夜の明かりや屋台を思い浮かべ、実際のお祭りの思い出にも重ねられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749062"
+  },
+  "seeds-and-plants": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "seeds",
+      "winterbuds",
+      "garden"
+    ],
+    "selected": [
+      "seeds",
+      "isbn-9784908683299",
+      "garden"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ふゆめのやくそくと比較して新たな1冊を選定。畑や田んぼをめぐり、種から食べものが育つ過程に出会う。種をまいたあとの変化と、毎日の朝ごはんを結びつけられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683299"
+  },
+  "baby-fruit-fingers": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d003778",
+      "apple-roll",
+      "fruit"
+    ],
+    "selected": [
+      "d003778",
+      "apple-roll",
+      "isbn-9784908683008"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、フルーツにんにんと比較して新たな1冊を選定。色鮮やかな果物と楽しい音のことばを、指さしながら味わう絵本。果物の名前を呼んで、食べるまねも楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683008"
+  },
+  "gift-dino-lover": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "e358",
+      "neko-mud",
+      "dino-scroll"
+    ],
+    "selected": [
+      "e358",
+      "isbn-9784001127157",
+      "dino-scroll"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、11ぴきのねこ どろんこと比較して新たな1冊を選定。型を使って描かれた恐竜を身近な動物や乗り物と比べる。恐竜が好きな子の「どのくらい大きいの？」という好奇心に応えられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784001127157"
+  },
+  "quiet-loud": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "noisy-elephant",
+      "drum",
+      "saru"
+    ],
+    "selected": [
+      "noisy-elephant",
+      "isbn-9784001127089",
+      "saru"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、たいこどんどんと比較して新たな1冊を選定。にぎやかな音が苦手なキツネが静かな場所を探す。大きな声で楽しむ絵本と合わせ、静かな音や小さな声の心地よさにも気づける。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784001127089"
+  },
+  "drawing-day": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "crayons-new",
+      "crayon-classic",
+      "wanpiece"
+    ],
+    "selected": [
+      "isbn-9784908356865",
+      "crayon-classic",
+      "wanpiece"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、くろくんたちのすてきなおえかきと比較して新たな1冊を選定。少年がゴッホの絵と出会い、自分の未来を考える。巻末の作品も眺めながら、色や描き方をまねして遊ぶきっかけに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908356865"
+  },
+  "gift-spring": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "spring-sound",
+      "spring-dress",
+      "d001965"
+    ],
+    "selected": [
+      "spring-sound",
+      "isbn-9784910387178",
+      "d001965"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、はるのワンピースをつくりにと比較して新たな1冊を選定。花が咲いて鳥が鳴いても、まだ眠っている赤ちゃん。春の訪れを感じながら、3月生まれの子への贈りものにも。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910387178"
+  },
+  "gift-baby-christmas": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "dream-smile",
+      "momon-suri",
+      "d007851"
+    ],
+    "selected": [
+      "dream-smile",
+      "momon-suri",
+      "isbn-9784910387260"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、まくらちゃんです。と比較して新たな1冊を選定。忙しい師走にゆったりと現れる赤ちゃん。窓の外にはサンタさん。クリスマスの夜、絵とことばの響きを親子で楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910387260"
+  },
+  "everyone-unique": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d007998",
+      "d015559",
+      "fake"
+    ],
+    "selected": [
+      "d007998",
+      "d015559",
+      "isbn-9784864121163"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ぼくのニセモノをつくるにはと比較して新たな1冊を選定。赤いラベルなのに青くしか描けないレッド。友だちから海を描いてと頼まれ、自分の色を生かす喜びを見つける。得意なことが人と違ってもいいと伝わる物語。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864121163"
+  },
+  "winter": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "snow",
+      "winter-coat",
+      "winterbuds"
+    ],
+    "selected": [
+      "snow",
+      "winter-coat",
+      "isbn-9784864120975"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ふゆめのやくそくと比較して新たな1冊を選定。凍った雪の上を歩く子どもたちがキツネと出会う宮沢賢治の物語。木版画の雪景色を眺めながら、寒い季節ならではの冒険を親子で読みたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864120975"
+  },
+  "gift-half-birthday": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "good-face",
+      "d007707",
+      "momon-flap"
+    ],
+    "selected": [
+      "good-face",
+      "isbn-9784907542924",
+      "momon-flap"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、まるまる だーれ？と比較して新たな1冊を選定。三角形のページの向こうから動物の鳴き声が聞こえてくるしかけ絵本。めくって顔が現れる喜びを、大人も声をまねしながら分かち合える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "take-time": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b95589",
+      "e177",
+      "rabbit-sleep"
+    ],
+    "selected": [
+      "b95589",
+      "e177",
+      "isbn-9784867610466"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ねむねむ こうさぎと比較して新たな1冊を選定。朝から眠るまでの何気ない心地よさを、色鮮やかな絵で描く。忙しい日でも好きな感触や楽しい時間を親子で見つけるきっかけに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867610466"
+  },
+  "abc-start": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "abc",
+      "triangle",
+      "remove-ko"
+    ],
+    "selected": [
+      "abc",
+      "isbn-9784867610077",
+      "remove-ko"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、さよなら さんかくと比較して新たな1冊を選定。さまざまな妖怪があいうえおのリズムで登場。文字の順番を声に出しながら、次のおばけを探して楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867610077"
+  },
+  "gift-moving": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b95817",
+      "newfriend",
+      "firstmeet"
+    ],
+    "selected": [
+      "b95817",
+      "newfriend",
+      "isbn-9784907542443"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、はじめましてと比較して新たな1冊を選定。いつも一緒だった友だちが引っ越し、チャーリーは二人で眺めていたカナリアを買おうとする。離れてしまう寂しさと、大切な友だちを思う気持ちに寄り添う。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542443"
+  },
+  "slow-walk": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d014576",
+      "dog-walk",
+      "e182"
+    ],
+    "selected": [
+      "d014576",
+      "isbn-9784909044389",
+      "e182"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、いぬがいたと比較して新たな1冊を選定。二本の指を足に見立て、絵のなかの道を歩いて冒険する参加型絵本。外に出られない日も、自分の速さで景色を見つけられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044389"
+  },
+  "older-birthday": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d007141",
+      "birthday-bear",
+      "e059"
+    ],
+    "selected": [
+      "d007141",
+      "birthday-bear",
+      "isbn-9784909044402"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、おばけバースデイと比較して新たな1冊を選定。動物たちの誕生日ケーキに向かって、ろうそくを吹き消すまねを楽しめる。3歳のお祝いに、子どもと一緒に願いごとを考えてみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044402"
+  },
+  "museum": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "cat-museum",
+      "crayons-new",
+      "makkakka"
+    ],
+    "selected": [
+      "cat-museum",
+      "crayons-new",
+      "isbn-9784907542320"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、まっかっかと比較して新たな1冊を選定。世界の名画の細部に描かれたものを見つける遊びができる。美術館でも、絵に何が描かれているか親子でじっくり観察したくなる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542320"
+  },
+  "imagination": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "ringo",
+      "nugenai",
+      "wanpiece"
+    ],
+    "selected": [
+      "ringo",
+      "isbn-9784907542559",
+      "wanpiece"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、もう ぬげないと比較して新たな1冊を選定。おなじみの赤ずきんの物語で、おばあさんをのみ込んだ後のオオカミに注目する。知っている話でも、登場人物の別の視点から見ると新しい物語が生まれる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542559"
+  },
+  "cats": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "neko",
+      "blackcat",
+      "grandma-cat"
+    ],
+    "selected": [
+      "neko",
+      "blackcat",
+      "isbn-9784785103439"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、おばあにゃんと比較して新たな1冊を選定。毎日イギリスの通勤路で出会う、塀の上のねこ。ある日、ねこの代わりに貼り紙がありました。ねこをよく見ることから始まる、小さな発見の物語。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784785103439"
+  },
+  "size": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "compare",
+      "mine",
+      "alike"
+    ],
+    "selected": [
+      "isbn-9784751528341",
+      "mine",
+      "alike"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ねずみさんのくらべっこと比較して新たな1冊を選定。小さなねこがトラやライオンと出会い、お互いをよく見比べる。体の大きさは違っても似ているところがあると気づく、動物好きの子にも楽しい絵本。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751528341"
+  },
+  "cat-movements": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "e484",
+      "blackcat",
+      "e426"
+    ],
+    "selected": [
+      "e484",
+      "isbn-9784867060483",
+      "e426"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ぼくのくろねこと比較して新たな1冊を選定。カラフルな22匹のねこが踊ったり、歩いたり、夢を見たり。絵に合わせて体を動かし、ねこになったつもりで遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867060483"
+  },
+  "water": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "k-water",
+      "potato",
+      "ship"
+    ],
+    "selected": [
+      "k-water",
+      "isbn-9784785103354",
+      "ship"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、おいもちゃんと比較して新たな1冊を選定。短い言葉のリズムに合わせ、主人公がどこまでも泳いでいく様子を楽しむ。水遊びの気分を絵の中で味わい、実際に泳ぐときは大人と安全に楽しもう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784785103354"
+  },
+  "baby-first-voice": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "baby-song",
+      "murmurs",
+      "inai"
+    ],
+    "selected": [
+      "baby-song",
+      "murmurs",
+      "isbn-9784911143032"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、いないいないばあと比較して新たな1冊を選定。小学生の作者が描いた鮮やかな色の絵と言葉の響き。赤ちゃんが意味をまだ理解していなくても、短く声に出しながら表情を見合わせて楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911143032"
+  },
+  "bedtime": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "nenne",
+      "futon",
+      "kuttsuita"
+    ],
+    "selected": [
+      "nenne",
+      "futon",
+      "isbn-9784751533178"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、くっついたと比較して新たな1冊を選定。ベッドでママを待つ男の子は、早く来てほしい気持ちと、来たらまた離れてしまう寂しさを抱く。2〜3歳ごろの寝る前、親子で一緒に過ごすひとときを大切にしたくなる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751533178"
+  },
+  "new-place": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "oshiire",
+      "neko",
+      "gatagoto"
+    ],
+    "selected": [
+      "oshiire",
+      "neko",
+      "isbn-9784434274541"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、がたごと がたごとと比較して新たな1冊を選定。夜空のまくら型の宇宙船から、バクの救助隊が悪い夢を見ている子のもとへ出動する。怖い夢も仲間と力を合わせて乗り越える、頼もしい冒険の絵本。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784434274541"
+  },
+  "work-sports": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b96708",
+      "b94896",
+      "jackie-sports"
+    ],
+    "selected": [
+      "b96708",
+      "b94896",
+      "isbn-9784888545884"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ジャッキーのうんどうかいと比較して新たな1冊を選定。ウクライナから日本へ来た安青錦が、夢を追い力士になるまでを描く実話の絵本。練習すること、人に支えられることなど、選手の歩みを大人と一緒に知る一冊。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784888545884"
+  },
+  "book-gift-preschool": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "daycare",
+      "bear-school",
+      "firstmeet"
+    ],
+    "selected": [
+      "daycare",
+      "bear-school",
+      "isbn-9784491046945"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、はじめましてと比較して新たな1冊を選定。小学校で初めて隣の席になった二人。休み時間に一人が泣いているのを見て、もう一人が思わず声をかける。入学を控えた子と、友だちになるきっかけを話せる絵本。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784491046945"
+  },
+  "graduation-dreams": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b95381",
+      "b96470",
+      "newfriend"
+    ],
+    "selected": [
+      "b95381",
+      "b96470",
+      "isbn-9784751531266"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ぼくの あたらしい ともだちと比較して新たな1冊を選定。一人でいる寂しさや、あきらめそうになる気持ちにも触れながら、未来に夢を持つ大切さを描く。卒園して新しい生活を迎える子と、どんなことを楽しみにしているか話したくなる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751531266"
+  },
+  "gift-budget-3000": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b96289",
+      "cat-museum",
+      "d014255"
+    ],
+    "selected": [
+      "b96289",
+      "cat-museum",
+      "isbn-9784861829895"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、いきもの　かくれんぼと比較して新たな1冊を選定。現代美術家の大小島真木が描く、森を題材にした大判の絵本。細やかな色や模様を親子で見つめ、それぞれ気になったものを話す時間を贈りたい。税込定価は3,000円以内。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784861829895"
+  },
+  "picky-eating": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "oscar",
+      "carrots",
+      "vegetable"
+    ],
+    "selected": [
+      "oscar",
+      "carrots",
+      "isbn-9784990951627"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、やさい だいすきと比較して新たな1冊を選定。女の子の成長を、家族の田んぼや友だちとの食事などさまざまな食べる場面から描く。苦手な味を食べることだけに注目せず、誰とどんな気持ちで食べるかを話すために。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784990951627"
+  },
+  "taking-care": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "potato",
+      "k-hurt",
+      "doctor"
+    ],
+    "selected": [
+      "potato",
+      "k-hurt",
+      "isbn-9784910543192"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、さるのせんせいと へびのかんごしさんと比較して新たな1冊を選定。一晩中せきが止まらなかったさるの子を、お医者さんが看病する。具合が悪いときも、周りの大人がそっと見守ってくれることを感じられる物語。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910543192"
+  },
+  "museum-science": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b96463",
+      "e358",
+      "cat-museum"
+    ],
+    "selected": [
+      "b96463",
+      "e358",
+      "isbn-9784540231605"
+    ],
+    "decision": "従来の2冊はテーマへの適合性を確認して残し、ねこさんかぞくの ミュージアムと比較して新たな1冊を選定。地球の内部の動きや火山の力など、山ができたり崩れたりする仕組みを絵で説明する。博物館で石や地形に興味を持った4〜6歳の子と、図を見ながら大人も一緒に考えてみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784540231605"
+  },
+  "quiet-moments": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d001507",
+      "futon",
+      "rabbit-sleep"
+    ],
+    "selected": [
+      "d001507",
+      "futon",
+      "isbn-9784001112443"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ねむねむ こうさぎと比較しておやすみ おやすみを選定。魚や馬、鳥など、それぞれの眠り方を静かな詩と絵で紹介する。小さな声で読んで、赤ちゃんと一緒に動物の寝顔を見つめる時間に。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784001112443"
+  },
+  "new-year": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d007783",
+      "d002467",
+      "riceball"
+    ],
+    "selected": [
+      "d007783",
+      "d002467",
+      "isbn-9784910387154"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おにぎりをつくると比較して1月のあかちゃんを選定。新年のあいさつが続くなか、赤ちゃんが初日の出のように現れる。お正月に生まれた子の記念はもちろん、年のはじめの「おめでとう」を家族で声に出して楽しみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910387154"
+  },
+  "welcome-baby": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d007516",
+      "b95909",
+      "e361"
+    ],
+    "selected": [
+      "d007516",
+      "isbn-9784910387239",
+      "e361"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、あかちゃんがわらうからと比較して9月のあかちゃんを選定。天文学者が望遠鏡で微笑む星を見つけるところから、いのちの誕生を描く。9月生まれの赤ちゃんなら、誕生を祝う思い出の一冊として贈っても。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910387239"
+  },
+  "choices": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "fake",
+      "b94919",
+      "d023547"
+    ],
+    "selected": [
+      "fake",
+      "b94919",
+      "isbn-9784909749154"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、もしも　わたしがと比較してわたしのかみひこうきを選定。紙ひこうきの競争に勝ちたい女の子が、兄の大切な紙を使ってしまう。欲しいものが手に入ったあと、どう行動するか。主人公の気持ちを想像しながら、自分ならどうするか話してみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749154"
+  },
+  "baby-smile": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "baby",
+      "daruma",
+      "sunlaugh"
+    ],
+    "selected": [
+      "baby",
+      "daruma",
+      "isbn-9784904188880"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おひさまあははと比較してボードブック にこにこばあを選定。絵の具たちがにっこりしたり眠ったり、いろいろな顔を見せる。色鮮やかな表情を眺めながら、大人も顔を変えて赤ちゃんの反応を楽しもう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "vehicles": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "norimono",
+      "bus",
+      "gatagoto"
+    ],
+    "selected": [
+      "norimono",
+      "isbn-9784909749130",
+      "gatagoto"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、バスなのねと比較してばけばけバスを選定。たぬきがバスに化けて、森の動物を次々と乗せる。どんな乗客が次に来るか、車体や行き先に注目しながらバスごっこに発展させられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749130"
+  },
+  "rice-meal": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "riceball",
+      "misosoup",
+      "inari"
+    ],
+    "selected": [
+      "riceball",
+      "misosoup",
+      "isbn-9784904188149"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おいなりちゃんと比較してオニじゃないよおにぎりだよを選定。おいしいおにぎりを作る鬼たちが、その方法を人間に伝えようとする。米を握る楽しさを感じたら、親子で好きな形のおにぎりを作ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188149"
+  },
+  "kind-letter": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d015498",
+      "grass-mail",
+      "b90904"
+    ],
+    "selected": [
+      "d015498",
+      "grass-mail",
+      "isbn-9784251099839"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、フェリックスの手紙 小さなウサギの世界旅行と比較しておこじょへのてがみを選定。おこじょに届くよう、すずめやからすなどの動物が手紙を次の動物へ渡していく。手紙が相手のもとへ届くまで、どんな人が関わるか想像できる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099839"
+  },
+  "vegetables": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "veggie-grow",
+      "jackie-tomato",
+      "vegetable"
+    ],
+    "selected": [
+      "veggie-grow",
+      "jackie-tomato",
+      "isbn-9784908683299"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、やさい だいすきと比較しておいしいまほうのたび あさごはんのたねを選定。畑や田んぼを旅しながら、種が育ち食べものになる過程をたどる。いつもの野菜やお米がどこから来るか、大人と一緒に絵を眺めて話したい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683299"
+  },
+  "gift-art-lover": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "crayons-new",
+      "crayon-classic",
+      "b93806"
+    ],
+    "selected": [
+      "crayons-new",
+      "isbn-9784908356865",
+      "b93806"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、くれよんのくろくんと比較してゴッホさんを選定。少年がゴッホの絵と出会う物語。年長の子には実際の作品も一緒に眺め、気になった色や線を自分でも描いてみるきっかけに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908356865"
+  },
+  "getting-dressed": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "wanpiece",
+      "nugenai",
+      "pants"
+    ],
+    "selected": [
+      "isbn-9784909809322",
+      "nugenai",
+      "pants"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、わたしのワンピースと比較してパパも ママも ボクが しんぱいを選定。着替えや歯みがきができるようになったのに、まだ心配される男の子。おばあちゃんも大人のパパを心配していると知り、自分でやりたい気持ちと家族の気持ちを一緒に考えられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809322"
+  },
+  "rainy": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "nugenai",
+      "konete",
+      "flipfrog"
+    ],
+    "selected": [
+      "nugenai",
+      "konete",
+      "isbn-9784864122252"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ひっくりかえると比較してほん bookを選定。本を開くと想像の世界が広がることを、紙の本の魅力とともに描く絵本。外に出られない雨の日も、気に入った絵を眺めて、どんな場所へ行けるか話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864122252"
+  },
+  "baby-sounds-around": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "murmurs",
+      "dream-smile",
+      "oshaberi"
+    ],
+    "selected": [
+      "murmurs",
+      "dream-smile",
+      "isbn-9784031024402"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、コロボックルのことばえほん おとがいっぱいと比較してじゃあじゃあびりびりを選定。水や犬、車など身近なものと音が鮮やかな絵にまとまっている。赤ちゃんがじっと見ていた絵の音を、大人の声で何度もまねしてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "breakfast": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "hotcake",
+      "spoon",
+      "cup"
+    ],
+    "selected": [
+      "isbn-9784908683008",
+      "spoon",
+      "cup"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、しろくまちゃんのほっとけーきと比較してフルーツポンチ はらぺこ印1を選定。色鮮やかな果物が次々と登場する。絵を指さし、食べるまねをしたあとに、朝ごはんに出てきた果物の名前を呼んでみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683008"
+  },
+  "gift-summer": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b94902",
+      "cicada",
+      "d001774"
+    ],
+    "selected": [
+      "isbn-9784909749062",
+      "cicada",
+      "d001774"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、みつばちみつひめ どどんとなつまつりの巻と比較してきんぎょを選定。弟たちと夏祭りで金魚をすくうひとときが描かれる。屋台の明かりや夏の夜の記憶を、誕生日の贈りものと一緒に楽しんで。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749062"
+  },
+  "listening": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "candy",
+      "buranko",
+      "newfriend"
+    ],
+    "selected": [
+      "candy",
+      "buranko",
+      "isbn-9784751532225"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ぼくの あたらしい ともだちと比較してともだちを選定。紙ひこうきをきっかけに出会った二人は、手話で気持ちを伝え合う。ことばをうまく話せない相手にも、表情や手の動きなどいろいろな伝え方があると気づける。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751532225"
+  },
+  "baby-touch-page": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "momon-pat",
+      "d007707",
+      "konete"
+    ],
+    "selected": [
+      "momon-pat",
+      "d007707",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こねて のばしてと比較していないいない だーれだ？を選定。三角形のページから動物の顔が少しずつ現れるしかけ絵本。赤ちゃんが伸ばした手に合わせてゆっくりめくり、次の顔を待ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "tiny-post": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "grass-mail",
+      "animal-match",
+      "clover"
+    ],
+    "selected": [
+      "grass-mail",
+      "isbn-9784251099839",
+      "clover"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、あれあれ？ そっくり！と比較しておこじょへのてがみを選定。おこじょへの手紙を、すずめやからすなどの動物たちが次々と届ける。草むらで出会う小さな生き物の世界に、自分たちにも手紙を届ける仕事があったらと想像できる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099839"
+  },
+  "kitchen": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "hotcake",
+      "udon",
+      "chikuwa"
+    ],
+    "selected": [
+      "hotcake",
+      "udon",
+      "isbn-9784904188149"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ちくわのわーさんと比較してオニじゃないよおにぎりだよを選定。鬼たちが人間においしいおにぎりの作り方を教えようとする。台所でいっしょにおにぎりを握り、物語といつもの食事を結びつけよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188149"
+  },
+  "cafe-play": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b94384",
+      "hotcake",
+      "cup"
+    ],
+    "selected": [
+      "b94384",
+      "isbn-9784001108972",
+      "cup"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、しろくまちゃんのほっとけーきと比較しておさるのジョージ パンケーキをつくるを選定。お祭りでパンケーキを焼く人を見て、ジョージも作ってみたくなる。お茶会ごっこでも、焼く役とお客さんの役になって遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784001108972"
+  },
+  "loss": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "after",
+      "life-rabbit",
+      "grandma-cat"
+    ],
+    "selected": [
+      "after",
+      "life-rabbit",
+      "isbn-9784751522783"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おばあにゃんと比較しておじいちゃんがおばけになったわけを選定。亡くなったおじいちゃんが孫のエリックの前に現れ、忘れものを一緒に探す。別れの寂しさだけでなく、楽しかった思い出を話すきっかけになる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751522783"
+  },
+  "windy-weather": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "e145",
+      "d015603",
+      "snow"
+    ],
+    "selected": [
+      "e145",
+      "d015603",
+      "isbn-9784867821374"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ゆきがふると比較してカエルの あまやどりを選定。カエルが雨宿りに誘ってくれて、雨の先に虹を見つける。雨音をまねしたり、晴れたあとの空の色を想像したりして読める短い絵本。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867821374"
+  },
+  "big-adventure": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b96883",
+      "amelia",
+      "b96586"
+    ],
+    "selected": [
+      "b96883",
+      "isbn-9784911362785",
+      "b96586"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、アメリア 空飛ぶ野ネズミの世界一周と比較してりんごを食べたドラゴンを選定。小さな赤い鳥を助けたことをきっかけに、主人公は不思議なドラゴンの森へ。大きな冒険を描く長めの科学ファンタジー2冊と、身近な友だちから始まる短い幻想の旅を楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911362785"
+  },
+  "first-gift": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "inai",
+      "daruma",
+      "kuttsuita"
+    ],
+    "selected": [
+      "inai",
+      "isbn-9784031024402",
+      "kuttsuita"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、だるまさんがと比較してじゃあじゃあびりびりを選定。水や犬や車の音を、鮮やかな色の絵と短い言葉で楽しめる。大人が赤ちゃんの反応を待ちながら、音をまねして読める定番。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "color-food": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "makkakka",
+      "fruit",
+      "ringo"
+    ],
+    "selected": [
+      "makkakka",
+      "isbn-9784908683008",
+      "ringo"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、フルーツにんにんと比較してフルーツポンチ はらぺこ印1を選定。色鮮やかな果物が次々と出てくる。いちごなど赤い果物を探し、見つけた青や黄色の食べものも名前を呼んでみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683008"
+  },
+  "shape": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "round",
+      "triangle",
+      "pileup"
+    ],
+    "selected": [
+      "round",
+      "triangle",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、のせのせ せーの！と比較していないいない だーれだ？を選定。三角形のページをめくると動物の顔が少しずつ現れる。ページの形を指でなぞり、顔の輪郭との違いも楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "fight": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "sorry",
+      "treasure",
+      "angry"
+    ],
+    "selected": [
+      "sorry",
+      "treasure",
+      "isbn-9784251099594"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ころべばいいのにと比較してじぶんのきもち みんなのきもちを選定。転校生に向けた質問から、クラスの一人ひとりが自分の気持ちを伝え始める。友だちと違う思いを持っていても、相手の話を聞くきっかけになる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099594"
+  },
+  "dance-music": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "drum",
+      "play-sounds",
+      "oshaberi"
+    ],
+    "selected": [
+      "drum",
+      "play-sounds",
+      "isbn-9784990917692"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、コロボックルのことばえほん おとがいっぱいと比較してちいさなてのおおきなうたを選定。補聴器を着けたふみちゃんが友だちと手話で歌を表現する。太鼓や音の絵本と一緒に、耳だけでなく目や手でも歌を楽しめることを知る。4〜6歳ごろの読み聞かせに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784990917692"
+  },
+  "baby-splash-time": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "bath-splash",
+      "momon-bath",
+      "board-day"
+    ],
+    "selected": [
+      "bath-splash",
+      "momon-bath",
+      "isbn-9784751530962"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、たのしい いちにちと比較しておふろにちゃっぽーん！を選定。くーたんが服を脱いでお風呂に入る。入浴前に服を脱ぐ姿を見せ、湯船に入る場面を楽しみにできる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751530962"
+  },
+  "baby-car-watching": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "board-car",
+      "d008360",
+      "ride-on"
+    ],
+    "selected": [
+      "board-car",
+      "isbn-9784031024402",
+      "ride-on"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、りくののりものえほんと比較してじゃあじゃあびりびりを選定。身近な車や水、犬の音が鮮やかな色と短い言葉で描かれている。散歩で聞いた車の音を、大人がまねして聞かせてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "baby-animal-voices": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "who-are-you",
+      "board-animal",
+      "d008414"
+    ],
+    "selected": [
+      "who-are-you",
+      "board-animal",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おはようのえほんと比較していないいない だーれだ？を選定。三角形のページをめくって動物の顔を少しずつ見つける。顔が現れる前に鳴き声をまねして、赤ちゃんが絵に気づくのを待ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "baby-trace-colors": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "curl-lines",
+      "murmurs",
+      "round"
+    ],
+    "selected": [
+      "curl-lines",
+      "isbn-9784904188866",
+      "round"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、むにゃむにゃ きゃっきゃっと比較してボードブック いろいろばあを選定。絵の具が混ざって色や形が変わる。短い言葉を添えながら、赤ちゃんが指を伸ばした形の輪郭を一緒になぞって楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188866"
+  },
+  "jealous": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "fake",
+      "compare",
+      "ketchup"
+    ],
+    "selected": [
+      "fake",
+      "compare",
+      "isbn-9784864121163"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ケチャップマンと比較してレッド あかくてあおいクレヨンのはなしを選定。赤いラベルなのに青い色しか描けないクレヨンのレッドが、友だちの言葉をきっかけに自分の色を生かせるようになる。他の子をうらやましく思ったとき、自分の得意なことにも目を向けられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864121163"
+  },
+  "gentle-yokai": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "yokai",
+      "e059",
+      "momon-roll"
+    ],
+    "selected": [
+      "yokai",
+      "e059",
+      "isbn-9784867610077"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ももんちゃん ころんと比較してあいうえおばけのおまつりだを選定。あいうえおのリズムでさまざまな妖怪に出会う。次にどんなおばけが出てくるか声に出しながら楽しみ、怖いだけではない姿を見つけられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867610077"
+  },
+  "baby-phone-play": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "telephone",
+      "d008414",
+      "baby"
+    ],
+    "selected": [
+      "telephone",
+      "isbn-9784911143032",
+      "baby"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おはようのえほんと比較してあーぱぁーを選定。鮮やかな絵と短い音の響きで、大人が声を出すと赤ちゃんも声で応えてくれるかもしれない。電話を持つまねをしながら、言葉になる前の声のやりとりを楽しもう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911143032"
+  },
+  "look-different": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "e142",
+      "b95992",
+      "ringo"
+    ],
+    "selected": [
+      "e142",
+      "b95992",
+      "isbn-9784911226261"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、りんごかもしれないと比較してゆっくりポックを選定。マイペースなポックはのんびりしていても、危険が迫ると力が湧いてくる。みんなと同じ速さでなくても、自分らしい力があると感じられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226261"
+  },
+  "peace-kindness": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b96579",
+      "b95879",
+      "share"
+    ],
+    "selected": [
+      "b96579",
+      "b95879",
+      "isbn-9784911429310"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、はんぶんこと比較してピアノでグーグー みんなたくさん眠れてるかな？を選定。羽の生えた赤ちゃんがピアノを弾くと、恐竜たちも眠り込んでしまう。争いのない世界を願う物語を通じて、誰もが安心して眠れることの大切さを話し合える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911429310"
+  },
+  "hide-and-seek": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "momon-hide",
+      "rabbit-jump",
+      "animal-match"
+    ],
+    "selected": [
+      "momon-hide",
+      "isbn-9784907542924",
+      "animal-match"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こうさぎ ぽーんと比較していないいない だーれだ？を選定。三角形のページをめくると動物の顔が少しずつ見えてくる。顔がすべて現れる前に、どんな動物か一緒に当てっこして遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "morning": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "k-begin",
+      "oshaberi",
+      "sunlaugh"
+    ],
+    "selected": [
+      "k-begin",
+      "isbn-9784904188880",
+      "sunlaugh"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、コロボックルのことばえほん おとがいっぱいと比較してボードブック にこにこばあを選定。絵の具たちが笑ったり泣いたり眠ったり。朝のあいさつと一緒に大人も絵の表情をまねして、赤ちゃんと顔を見合わせて楽しく起きよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "baby-call-answer": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d008414",
+      "momon-tickle",
+      "who-are-you"
+    ],
+    "selected": [
+      "d008414",
+      "isbn-9784911143032",
+      "who-are-you"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こちょこちょ ももんちゃんと比較してあーぱぁーを選定。色鮮やかな絵と短い音の響きを、大人が声にして赤ちゃんに届ける。赤ちゃんが声を出したらその音を返し、呼びかけとお返事を楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911143032"
+  },
+  "baby-point-at-home": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "home-friends",
+      "cup",
+      "board-day"
+    ],
+    "selected": [
+      "home-friends",
+      "cup",
+      "isbn-9784031024402"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、たのしい いちにちと比較してじゃあじゃあびりびりを選定。水や犬など身近なものの絵と音を楽しめる。赤ちゃんが絵に指を伸ばしたら、その音をまねして、実際の暮らしでも同じ音を探してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "pond-fish": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d015320",
+      "d015313",
+      "goldfish"
+    ],
+    "selected": [
+      "d015320",
+      "d015313",
+      "isbn-9784909749062"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、きんぎょのトトとそらのくもと比較してきんぎょを選定。夜の夏祭りで弟たちと金魚すくいを楽しむ。メダカやどじょうの絵本と合わせて、魚の色や形を観察したり、実際に見た魚を思い出したりできる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749062"
+  },
+  "sibling-annoyance": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d016266",
+      "b97316",
+      "b96395"
+    ],
+    "selected": [
+      "d016266",
+      "isbn-9784251099594",
+      "b96395"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ゆめのごちそうと比較してじぶんのきもち みんなのきもちを選定。転校生への質問をきっかけに、クラスの子どもたちがそれぞれの思いを語る。きょうだいと気持ちが違うときにも、お互いにどんな思いがあるか話す入り口になる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099594"
+  },
+  "dog": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "dog-walk",
+      "friends",
+      "share"
+    ],
+    "selected": [
+      "dog-walk",
+      "friends",
+      "isbn-9784911386088"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、はんぶんこと比較してあるきどりやのチワワを選定。大好きなおばあちゃんと別れたチワワが、新しい家族との暮らしを始める。犬にも寂しさや好みがあることを知り、相手の気持ちを想像して接するきっかけになる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911386088"
+  },
+  "find": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "heart",
+      "nezumi",
+      "panda"
+    ],
+    "selected": [
+      "isbn-9784907542924",
+      "nezumi",
+      "panda"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、どこどこハートと比較していないいない だーれだ？を選定。三角形のページをめくるたびに動物の顔の一部が現れる。まだ見えていない部分を想像し、何の動物か当てっこしながら読める。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "baby-dog-lovers": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "friends",
+      "who-are-you",
+      "b96074"
+    ],
+    "selected": [
+      "isbn-9784031024402",
+      "who-are-you",
+      "b96074"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ともだちと比較してじゃあじゃあびりびりを選定。犬や車など身近なものを鮮やかな絵と音のことばで描く。散歩で会った犬を思い出して、ワンワンと声をかけてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "preschool": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "daycare",
+      "bear-school",
+      "newfriend"
+    ],
+    "selected": [
+      "daycare",
+      "bear-school",
+      "isbn-9784751532225"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ぼくの あたらしい ともだちと比較してともだちを選定。紙ひこうきをきっかけに出会った二人が手話で交流する。4〜6歳ごろの子と、新しい友だちにはどんな声をかけたり手を振ったりできるか話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751532225"
+  },
+  "cry-and-comfort": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "crying",
+      "face",
+      "rabbit-sleep"
+    ],
+    "selected": [
+      "crying",
+      "isbn-9784904188880",
+      "rabbit-sleep"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、かおかお どんなかおと比較してボードブック にこにこばあを選定。絵の具たちが笑ったり泣いたり眠ったりする絵本。泣き顔のページをゆっくり見つめ、落ち着いてきたら大人もにっこりした顔を見せてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "silhouette": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "ringo",
+      "flipfrog",
+      "ship"
+    ],
+    "selected": [
+      "ringo",
+      "flipfrog",
+      "isbn-9784904188873"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ふねなのねと比較してボードブック もっといろいろばあを選定。絵の具がさまざまな動物に変身する。次のページをめくる前に、目の前の形が何に見えるか親子で想像してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188873"
+  },
+  "ninja-yokai": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "ninja",
+      "fruit",
+      "yokai-town"
+    ],
+    "selected": [
+      "ninja",
+      "fruit",
+      "isbn-9784867610077"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、妖怪横丁捕物帖と比較してあいうえおばけのおまつりだを選定。あいうえおのリズムに乗って妖怪たちが次々と登場する。忍者の物語と合わせて、不思議な生き物やその名前を声に出して楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867610077"
+  },
+  "take-breath": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "d007523",
+      "b96937",
+      "momon-puff"
+    ],
+    "selected": [
+      "d007523",
+      "b96937",
+      "isbn-9784909044402"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ももんちゃん あっぷっぷっと比較しておたんじょうび ふーを選定。動物たちの誕生日ケーキのろうそくを吹き消すまねをする絵本。大人と一緒に無理のない範囲でふーっと息をはく遊びができる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044402"
+  },
+  "map-world": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b97163",
+      "b95817",
+      "b90904"
+    ],
+    "selected": [
+      "b97163",
+      "isbn-9784991262050",
+      "b90904"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、わたしのいえと比較してミオのコンパスを選定。小さなオオカミのミオがひとりで峠へ向かう物語。見返しの地図を指でたどりながら、山や森をどんな順番で通ったか話し、自分の冒険の地図も描いてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784991262050"
+  },
+  "spring": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "spring-sound",
+      "spring-dress",
+      "butterfly"
+    ],
+    "selected": [
+      "spring-sound",
+      "isbn-9784910387178",
+      "butterfly"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、はるのワンピースをつくりにと比較して3月のあかちゃんを選定。花が咲き鳥が呼んでも眠っている赤ちゃんの絵本。春の散歩で聞こえた鳥の声や、あたたかな日差しを思い出しながら読める。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910387178"
+  },
+  "playful-repetition": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "b95695",
+      "e093",
+      "momon-suri"
+    ],
+    "selected": [
+      "b95695",
+      "e093",
+      "isbn-9784251100009"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、すりすり ももんちゃんと比較してあめめを選定。子どもが目にした景色に向かって音を発していく絵本。気に入った音を大人が繰り返し、赤ちゃんが返してくれるのを待ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251100009"
+  },
+  "baby-comfort-friend": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "momon-cry",
+      "momon-pat",
+      "momon-knock"
+    ],
+    "selected": [
+      "momon-cry",
+      "isbn-9784904188880",
+      "momon-knock"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、なでなで ももんちゃんと比較してボードブック にこにこばあを選定。絵の具が泣いたり笑ったり眠ったりするボードブック。泣いた顔を一緒に眺めながら、静かに寄り添う時間にも使える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "animal-faces": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "animals-oh",
+      "face",
+      "noisy-elephant"
+    ],
+    "selected": [
+      "animals-oh",
+      "face",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、うるさいぞう！と比較していないいない だーれだ？を選定。ページをめくるたびに動物の顔が少しずつ見えてくる。どんな動物か当ててから、その顔や鳴き声を一緒にまねしてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "greetings": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "firstmeet",
+      "hello",
+      "friends"
+    ],
+    "selected": [
+      "firstmeet",
+      "hello",
+      "isbn-9784751532225"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ともだちと比較してともだちを選定。紙ひこうきで出会った二人が手話で会話する。4〜6歳では、声をかけることだけでなく手を振るなどのあいさつにも目を向けられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751532225"
+  },
+  "first-race": {
+    "reviewed": "2026-12-26",
+    "previous": [
+      "e068",
+      "e160",
+      "jackie-sports"
+    ],
+    "selected": [
+      "e068",
+      "e160",
+      "isbn-9784911226261"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ジャッキーのうんどうかいと比較してゆっくりポックを選定。のんびりしたポックにも危険が迫ると力がわいてくる。走って遊ぶうちに速さを比べたくなっても、一人ひとりのペースがあることを感じられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226261"
+  },
+  "separation": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d016280",
+      "b96890",
+      "d015542"
+    ],
+    "selected": [
+      "d016280",
+      "b96890",
+      "isbn-9784867320112"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、くろくんとちいさいしろくんと比較してぞうのマメパオを選定。たまごを買いに出かけたジュンちゃんが、迷子らしい小さな象に出会う。家族を探してあげる物語を少しずつ読みながら、もしはぐれたらどんな気持ちになるか一緒に話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867320112"
+  },
+  "remember-pets": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b95756",
+      "life-rabbit",
+      "b97422"
+    ],
+    "selected": [
+      "b95756",
+      "isbn-9784911386088",
+      "b97422"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ビロードのうさぎと比較してあるきどりやのチワワを選定。大好きなおばあちゃんを失ったチワワが新しい家族のもとで暮らすお話。動物が抱く寂しさと、思い出を残しながら新しい生活に進む姿を親子で感じられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911386088"
+  },
+  "quiz": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "riddles",
+      "heart",
+      "animal-match"
+    ],
+    "selected": [
+      "riddles",
+      "heart",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、あれあれ？ そっくり！と比較していないいない だーれだ？を選定。三角形のページから動物の顔が少しずつ現れる。まだ見えていないところを想像しながら、次の顔を声に出して当ててみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "birthday": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "jackie-birthday",
+      "birthday-mako",
+      "birthday-cake"
+    ],
+    "selected": [
+      "jackie-birthday",
+      "birthday-mako",
+      "isbn-9784909044402"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おたんじょうびケーキと比較しておたんじょうび ふーを選定。動物たちのケーキに向かってふーっと息を吹きかける絵本。誕生会の前に親子でろうそくを吹き消すまねをして楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044402"
+  },
+  "gift-budget-1000": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "k-ball",
+      "sunlaugh",
+      "little-spoon"
+    ],
+    "selected": [
+      "isbn-9784032371109",
+      "sunlaugh",
+      "little-spoon"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こぐまちゃんとぼーると比較してボードブック はらぺこあおむしを選定。果物にあいた穴を指先で探して遊べる厚紙の絵本。赤ちゃんと一緒にめくる時間を贈れる税込定価990円の一冊。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032371109"
+  },
+  "gift-budget-1500": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "k-ball",
+      "d015320",
+      "e091"
+    ],
+    "selected": [
+      "isbn-9784751530962",
+      "d015320",
+      "e091"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こぐまちゃんとぼーると比較しておふろにちゃっぽーん！を選定。くーたんが服を脱いでお風呂に入る姿をたどる。毎日の入浴が楽しみになる税込定価990円の絵本を手土産に選べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751530962"
+  },
+  "zoo": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "k-zoo",
+      "animal-zoo",
+      "todoland"
+    ],
+    "selected": [
+      "k-zoo",
+      "isbn-9784033486109",
+      "todoland"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、パタパタどうぶつえんと比較してエリック・カールの えいごがいっぱい どうぶつ あつまれ！を選定。約180種類の動物や虫の絵に日本語と英語の名前がついた絵本。3歳ごろから動物園で会った生き物を指さし、見つけた名前を親子で声に出して楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784033486109"
+  },
+  "sleepover-night": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "sleepover",
+      "penguin-train",
+      "k-sleep"
+    ],
+    "selected": [
+      "sleepover",
+      "penguin-train",
+      "isbn-9784751533178"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こぐまちゃん おやすみと比較しておやすみなさいのまえにを選定。ベッドでママを待つ男の子の揺れる気持ちを描く。お泊まりの日も、寝る前に家族を思い出して寂しい気持ちを話せる一冊。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751533178"
+  },
+  "japanese-breakfast": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d001859",
+      "d001842",
+      "misosoup"
+    ],
+    "selected": [
+      "d001859",
+      "d001842",
+      "isbn-9784908683299"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、みそしるをつくると比較しておいしいまほうのたび あさごはんのたねを選定。畑や田んぼをめぐり、種から食べものが育つ姿をたどる。豆腐や納豆と並ぶいつもの朝ごはんが、どこから届くのか絵を眺めながら話そう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683299"
+  },
+  "fold-paper": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b97347",
+      "konete",
+      "b97583"
+    ],
+    "selected": [
+      "b97347",
+      "isbn-9784904188873",
+      "b97583"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こねて のばしてと比較してボードブック もっといろいろばあを選定。色のついた絵の具がさまざまな動物に変身する。次のページを開く前に形を想像し、紙を折りながら何に見えるか親子で遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188873"
+  },
+  "gift-sixth-birthday": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "abc",
+      "e351",
+      "e422"
+    ],
+    "selected": [
+      "isbn-9784867610077",
+      "e351",
+      "e422"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、あいうえおはようと比較してあいうえおばけのおまつりだを選定。あいうえおの順に妖怪が次々登場する。6歳になった子が好きなおばけの名前を見つけ、文字とことばの響きを声に出して遊べる贈りもの。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867610077"
+  },
+  "gift-winter": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "winter-coat",
+      "d002689",
+      "winterbuds"
+    ],
+    "selected": [
+      "winter-coat",
+      "isbn-9784864120975",
+      "winterbuds"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ゆきのよあけと比較して版画絵本 宮沢賢治 雪渡りを選定。凍った雪の上を歩く子どもたちとキツネの物語。木版画の白い雪景色をゆっくり眺める、冬生まれの子への一冊。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864120975"
+  },
+  "gift-grandparents-baby": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "momon-tickle",
+      "holdme",
+      "b96074"
+    ],
+    "selected": [
+      "momon-tickle",
+      "holdme",
+      "isbn-9784904188880"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、めとめが あったらと比較してボードブック にこにこばあを選定。絵の具たちが笑ったり泣いたり眠ったりするボードブック。帰省先でも祖父母と赤ちゃんが顔を見合わせて、表情のまねを楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "jobs": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "jobs",
+      "doctor",
+      "jackie-bread"
+    ],
+    "selected": [
+      "jobs",
+      "doctor",
+      "isbn-9784032325607"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ジャッキーのパンやさんと比較してワタナベさんを選定。なべひとつで料理をつくる名人が、思いがけずナポリタンの注文を受けるお話。お客さんの注文にどう応えるか、料理の仕事ならではの工夫とおもしろさを味わえる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032325607"
+  },
+  "grocery": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "k-bread",
+      "shopping",
+      "vegetable"
+    ],
+    "selected": [
+      "isbn-9784032062106",
+      "shopping",
+      "vegetable"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、しろくまちゃん ぱんかいにと比較してからすのおかしやさんを選定。からすたちが店を開き、いろいろなお菓子を考えて売る物語。買い物に行く前に、どんなお菓子なら選びたいか、店の人が何を準備しているかを話せる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032062106"
+  },
+  "splash-sounds": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d003440",
+      "k-water",
+      "bath-splash"
+    ],
+    "selected": [
+      "d003440",
+      "isbn-9784031024402",
+      "bath-splash"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、こぐまちゃんのみずあそびと比較してじゃあじゃあびりびりを選定。身近な物の音をはっきりした色とことばで表す赤ちゃん絵本。水の音を聞いたら絵本の音をまねして、声と実際の音の響きを比べて遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "family-faces": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b93295",
+      "b96074",
+      "kuttsuita"
+    ],
+    "selected": [
+      "b93295",
+      "isbn-9784904188880",
+      "kuttsuita"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、めとめが あったらと比較してボードブック にこにこばあを選定。色のついた絵の具たちが笑ったり泣いたり眠ったりするボードブック。家族と顔を見合わせて同じ表情をつくり、絵と自分の顔を見比べる遊びに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188880"
+  },
+  "baby-tickle-play": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "momon-tickle",
+      "momon-suri",
+      "baby-song"
+    ],
+    "selected": [
+      "momon-tickle",
+      "momon-suri",
+      "isbn-9784911143032"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、あかちゃんのうたと比較してあーぱぁーを選定。鮮やかな絵と声に出したくなる響きが続く絵本。触れ合い遊びの合間に赤ちゃんが出した声に応え、大人も一緒に声を出して楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911143032"
+  },
+  "baby-gift": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "baby",
+      "pitatto",
+      "inai"
+    ],
+    "selected": [
+      "baby",
+      "pitatto",
+      "isbn-9784907542924"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、いないいないばあと比較していないいない だーれだ？を選定。かくれている動物を絵の一部から想像してページをめくる絵本。まだ言葉が出ない赤ちゃんとも、大人が顔を隠したり見せたりする遊びを楽しめる贈りもの。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "daruma-series": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "daruma",
+      "daruma-no",
+      "daruma-to"
+    ],
+    "selected": [
+      "daruma",
+      "daruma-no",
+      "daruma-to"
+    ],
+    "decision": "他出版社の声・動き遊び絵本や新しいボードブックも検討したが、だるまさんシリーズの「が・の・と」で動き、からだ、友だちとの遊びを比べるテーマには、この独立3作品が最適。3冊とも正確な紙版ISBN・新品購入ボタンを再確認し公式書影の利用根拠とハッシュを保持。",
+    "source": "https://www.bronze.co.jp/copyright/"
+  },
+  "cat-series": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "neko-bird",
+      "neko-pig",
+      "neko-stranger"
+    ],
+    "selected": [
+      "neko-bird",
+      "neko-pig",
+      "neko-stranger"
+    ],
+    "decision": "同シリーズのどろんこ、ふくろのなかも候補にしたが、コロッケ屋、旅先の家、水玉模様のふしぎなねこと異なる場面がそろうこの3作品を維持。他出版社のねこ絵本ではシリーズの続きというテーマに合わない。3冊とも正確な紙版ISBN・新品購入ボタンを再確認し公式書影の利用根拠とハッシュを保持。",
+    "source": "https://www.kogumasha.co.jp/copyright"
+  },
+  "working-vehicles": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "mole",
+      "norimono",
+      "bus"
+    ],
+    "selected": [
+      "mole",
+      "bulldozer",
+      "bus"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、のりもの いっぱいと比較してぼくはブルドーザー！を選定。砂場で遊ぶ男の子が、ブルドーザーやショベルカーなどになりきって城を作る。車の姿を眺めるだけでなく、働く車の動きを自分の体でまねして楽しめる。",
+    "source": "https://www.kogumasha.co.jp/copyright"
+  },
+  "gift-train-lover": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d015382",
+      "d025442",
+      "penguin-train"
+    ],
+    "selected": [
+      "d015382",
+      "d025442",
+      "gatagoto"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、ペンギンきょうだい れっしゃのたびと比較してがたごと がたごとを選定。電車が進むにつれて乗客や景色が思いがけない姿へ変わっていくお話。走る音をまねしながら、駅に着くごとに絵の変化を見つけられる。",
+    "source": "https://www.doshinsha.co.jp/copyright/"
+  },
+  "baby-want-a-hug": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "please-hug",
+      "momon-back",
+      "kuttsuita"
+    ],
+    "selected": [
+      "please-hug",
+      "momon-back",
+      "holdme"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、くっついたと比較してねぇだっこを選定。野菜や果物が抱っこをせがみ、抱っこしてもらって笑顔になる写真絵本。繰り返される短い言葉を声に出して、赤ちゃんを抱きながらゆったり読める。",
+    "source": "https://www.bronze.co.jp/copyright/"
+  },
+  "baby-birthday-one": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "birthday-bear",
+      "board-day",
+      "pitatto"
+    ],
+    "selected": [
+      "isbn-9784909044402",
+      "board-day",
+      "pitatto"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、たんじょうび おめでとうと比較しておたんじょうび ふーを選定。いろんな動物の誕生日ケーキが登場する絵本。ろうそくの火を吹き消すまねをしながら、お祝いの日だけでなく、その後も遊びとして繰り返し楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044402"
+  },
+  "waiting": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "wait",
+      "birthday-cake",
+      "castella"
+    ],
+    "selected": [
+      "wait",
+      "isbn-9784911226261",
+      "castella"
+    ],
+    "decision": "既存の2冊のテーマへの適合性を見直して残し、おたんじょうびケーキと比較してゆっくりポックを選定。のんびり屋のポックが、ここぞというときに思いがけない力を発揮するお話。すぐに進まないことにも意味があると感じられ、急ぎたい気持ちと違うペースを一緒に考えられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911226261"
+  },
+  "touch": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "kuttsuita",
+      "konete",
+      "momon"
+    ],
+    "selected": [
+      "pitatto",
+      "konete",
+      "momon"
+    ],
+    "decision": "既存の2冊の適合性を見直して残し、くっついたと比較してあかちゃんが ぴたっを選定。歩き始めた赤ちゃんたちが大好きな人にぴたりとくっつく。ページをめくるたびに子どもと体を寄せ合い、短い言葉と動きをまねして遊べる。",
+    "source": "https://www.bronze.co.jp/copyright/"
+  },
+  "bread-time": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "k-bread",
+      "longbread",
+      "jackie-bread"
+    ],
+    "selected": [
+      "k-bread",
+      "longbread",
+      "d015528"
+    ],
+    "decision": "既存の2冊の適合性を見直して残し、ジャッキーのパンやさんと比較してかぶきやパンを選定。まだお客さんのいないパン屋で、パンたちが動き始めるお話。買い物の絵本やパンを運ぶお話と違い、お店が開く前の想像を楽しめる。",
+    "source": "https://www.doshinsha.co.jp/copyright/"
+  },
+  "rail-station": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d015382",
+      "d022601",
+      "penguin-train"
+    ],
+    "selected": [
+      "d015382",
+      "d022601",
+      "gatagoto"
+    ],
+    "decision": "既存の2冊の適合性を見直して残し、ペンギンきょうだい れっしゃのたびと比較してがたごと がたごとを選定。電車に乗り込んだ人たちが、到着する駅ごとに思いがけない姿に変わる。列車の音をまねしたり、次に降りてくる乗客を予想したりして待つ時間を楽しめる。",
+    "source": "https://www.doshinsha.co.jp/copyright/"
+  },
+  "gift-new-year": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d007783",
+      "d002467",
+      "d002450"
+    ],
+    "selected": [
+      "d007783",
+      "d002467",
+      "isbn-9784751529126"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、おむすびころりんと比較していっすんぼうしを選定。小さな一寸法師が勇気と知恵で活躍する昔話。5〜6歳ごろ、元気な主人公の動きに注目しながら、新しい年にどんなことをしてみたいか話せる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751529126"
+  },
+  "toothbrushing": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "toothbrush",
+      "k-sleep",
+      "oshaberi"
+    ],
+    "selected": [
+      "toothbrush",
+      "k-sleep",
+      "isbn-9784910850054"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、コロボックルのことばえほん おとがいっぱいと比較してたべたらなにする？ いっしょにはみがきを選定。はみがきうさぎを通じ、食事のあとは歯をみがくという流れに親しむ。3歳ごろから、親子で声に出しながら短い生活習慣を覚えるきっかけに。巻末には保護者への声かけのヒントも。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910850054"
+  },
+  "fluffy-shapes": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d007707",
+      "b97507",
+      "round"
+    ],
+    "selected": [
+      "d007707",
+      "b97507",
+      "isbn-9784904188873"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、まるい まあるいと比較してボードブック もっといろいろばあを選定。カラフルな絵の具がクマやブタなどの動物に変身する。丈夫なボードブックをめくりながら、色と丸みのある形を指さし、動物の名前を声に出して楽しもう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188873"
+  },
+  "first-fish": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b95077",
+      "d008391",
+      "goldfish"
+    ],
+    "selected": [
+      "b95077",
+      "isbn-9784909749062",
+      "goldfish"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、うみののりものえほんと比較してきんぎょを選定。夏祭りの金魚すくいを描いた版画絵本。赤い金魚が印象に残る絵を、物語を追うのがまだ難しい時期には親子で眺めて、水の中の魚を指さして楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749062"
+  },
+  "picnic-first": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b93318",
+      "d003778",
+      "d014293"
+    ],
+    "selected": [
+      "b93318",
+      "d003778",
+      "isbn-9784908683008"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、いただきますと比較してフルーツポンチ はらぺこ印1を選定。鮮やかなくだものの絵から、ピクニックに持っていきたい果物を探そう。まだ話せない赤ちゃんも、指さしや食べるまねで親子のやりとりを楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683008"
+  },
+  "animal-camouflage": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d014255",
+      "d014262",
+      "animal-match"
+    ],
+    "selected": [
+      "d014255",
+      "d014262",
+      "isbn-9784909926227"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、あれあれ？ そっくり！と比較してビューティフルシャドーのかくれんぼを選定。姿を自在に変えるビューティフルシャドーを草むらや池で探す絵本。本物の虫や植物に似た姿を見つけながら、何に変身しているか親子で当てっこする遊びへ。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926227"
+  },
+  "riddle-words": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "e351",
+      "riddles",
+      "e312"
+    ],
+    "selected": [
+      "e351",
+      "isbn-9784909926166",
+      "e312"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、なぞなぞはじまるよ 3と比較してなぞなぞショッピングモールでおかいものを選定。ショッピングモールを訪れた宇宙人と一緒に、絵を手がかりに66問のなぞなぞを考える。問題を出す役と答える役を交代し、思いついた答えを声に出して楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926166"
+  },
+  "family-newborn": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d022632",
+      "b97064",
+      "jackie-sister"
+    ],
+    "selected": [
+      "d022632",
+      "b97064",
+      "isbn-9784909926371"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、ジャッキーのいもうとと比較してえっびっ このこ だいっきらいを選定。新しいきょうだいを素直に好きになれないエビの気持ちを描く。赤ちゃんを迎える子が抱くかもしれない寂しさや嫉妬を否定せず、親子で気持ちを話すきっかけに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926371"
+  },
+  "moon-space": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b96289",
+      "b96067",
+      "lindbergh"
+    ],
+    "selected": [
+      "b96289",
+      "b96067",
+      "isbn-9784032222302"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、リンドバーグ 空飛ぶネズミの大冒険と比較してたんけんハンドル うちゅうせんを選定。宇宙船の形をした仕掛け絵本をハンドルのように持ち、操縦席から宇宙を旅する遊びができる。4歳ごろには、月や星をめぐる自分だけの冒険を想像してみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032222302"
+  },
+  "gift-autumn": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "autumn-sweater",
+      "d025572",
+      "leaf-market"
+    ],
+    "selected": [
+      "autumn-sweater",
+      "d025572",
+      "isbn-9784033300603"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、おちばいちばと比較してもりのかくれんぼうを選定。黄色や茶色に染まった森に入り込んだ女の子が動物たちとかくれんぼする。落ち葉の色を眺めながら隠れた動物を探せる、秋生まれの子に贈りたい一冊。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784033300603"
+  },
+  "sushi": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "sushi",
+      "inari",
+      "riceball"
+    ],
+    "selected": [
+      "sushi",
+      "inari",
+      "isbn-9784909926159"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、おにぎりをつくると比較しておさんぽスシトレインを選定。おすしの仲間が列車のように並んで出かける話。いろいろなすしネタを巻末の小さな図鑑でも確かめながら、おすし屋さんで何を食べたいか話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926159"
+  },
+  "sea-depth": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b96586",
+      "d012435",
+      "b95077"
+    ],
+    "selected": [
+      "b96586",
+      "d012435",
+      "isbn-9784909926258"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、魚がすいすいと比較してぷかぷかメンダコを選定。海を旅するメンダコとともに、浅い海に暮らす生き物からラブカやダイオウイカのような深海の生き物まで出会う。海の深さによって出会う生き物が変わる面白さを感じられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926258"
+  },
+  "food-chain": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d014286",
+      "beetle",
+      "d002689"
+    ],
+    "selected": [
+      "d014286",
+      "isbn-9784034370803",
+      "d002689"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、カブトくんと比較してがろあむしを選定。地下に生まれたガロアムシが小さな生き物を食べ、ときにほかの生き物に襲われながら成長する。普段は目にできない虫の一生を細密な絵で追い、何を食べて生きるのか、命がどこでつながるのかを親子で考えられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784034370803"
+  },
+  "autumn": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "leaf-market",
+      "autumn-sweater",
+      "sweetpotato"
+    ],
+    "selected": [
+      "leaf-market",
+      "autumn-sweater",
+      "isbn-9784866000121"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、おいものもーさんと比較してパシュラル先生の四季を選定。白いひげのパシュラル先生が季節をめぐる絵本。秋の林でかくれんぼする場面を、春や夏、冬の絵と見比べると、木々や空気の変化が感じられる。落ち葉を拾いに行く前に、絵をゆっくり眺めてみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784866000121"
+  },
+  "mirroring": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b96074",
+      "b97019",
+      "momon-puff"
+    ],
+    "selected": [
+      "isbn-9784911143032",
+      "b97019",
+      "momon-puff"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、めとめが あったらと比較してあーぱぁーを選定。色鮮やかな絵と、思わず声に出したくなる言葉が並ぶ。大人が声や口の動きを見せ、赤ちゃんの声やしぐさに応えてみよう。顔や声を使って親子でまねっこする楽しさが広がる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911143032"
+  },
+  "after-rain": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d001460",
+      "d007875",
+      "d003440"
+    ],
+    "selected": [
+      "d001460",
+      "isbn-9784867821374",
+      "d003440"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、かさちゃんです。と比較してカエルの あまやどりを選定。カエルと一緒に雨宿りをして、やがて虹の色に出会う短い絵本。赤ちゃんには絵の雨粒や色を眺めてもらい、雨が上がったら濡れた地面や空を一緒に見てみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867821374"
+  },
+  "little-sibling": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "ant-sister",
+      "jackie-sister",
+      "pitatto"
+    ],
+    "selected": [
+      "ant-sister",
+      "jackie-sister",
+      "isbn-9784909926371"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、あかちゃんが ぴたっと比較してえっびっ このこ だいっきらいを選定。新しいきょうだいに対してすんなり好意を持てないエビを描く絵本。赤ちゃんが来るのを楽しみにしながらも、さびしくなることがあると知って、親子で気持ちを話すきっかけに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926371"
+  },
+  "clothes-shape": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "socks",
+      "button-land",
+      "spring-dress"
+    ],
+    "selected": [
+      "socks",
+      "button-land",
+      "isbn-9784909749246"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、はるのワンピースをつくりにと比較してナマケモノテーラーを選定。散歩を終えたナマケモノが、自宅の仕立て屋で仕事を始める一日。銅版画のはさみやボタン、ミシンに目を向け、服をつくるための道具や小物を親子で探したい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749246"
+  },
+  "try-again": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b96715",
+      "d003754",
+      "jackie-sports"
+    ],
+    "selected": [
+      "b96715",
+      "d003754",
+      "isbn-9784909749222"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、ジャッキーのうんどうかいと比較してのぼるを選定。「のぼる」という言葉を繰り返す絵本。進むだけでなく、迷うこと、逃げたり立ち止まったりすることも描く。うまくいかない日は、どんなふうにもう一度やってみたいか子どもと話せる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749222"
+  },
+  "grandpa-grandma": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b95244",
+      "d015429",
+      "grandma-cat"
+    ],
+    "selected": [
+      "b95244",
+      "isbn-9784990956653",
+      "grandma-cat"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、ノボルくんとフラミンゴのつえと比較してじいちゃんじてんしゃ しゅっぱつしんこうを選定。幼い孫たちの子育てを助けた祖父との交流を、一本のいちょうの木の成長と四季の移ろいに重ねて描く。長めのお話を親子で少しずつ読み、おじいちゃんおばあちゃんとの思い出を話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784990956653"
+  },
+  "insects": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "beetle",
+      "mantis",
+      "queen-ant"
+    ],
+    "selected": [
+      "isbn-9784034370803",
+      "mantis",
+      "queen-ant"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、カブトくんと比較してがろあむしを選定。土の中で暮らすガロアムシの一生を描いた細密な絵本。身近なカマキリやアリと比べながら、ふだん姿の見えない虫は何を食べ、どんなところに暮らしているのかを想像できる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784034370803"
+  },
+  "gift-insect-lover": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "beetle",
+      "mantis",
+      "d014262"
+    ],
+    "selected": [
+      "beetle",
+      "isbn-9784909749222",
+      "d014262"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、カマキリくんと比較してのぼるを選定。テントウムシが描かれた、のぼる動きを軸にした絵本。虫がどう進んでいくのかを絵と言葉から楽しめる。虫の知識を得る本だけでなく、小さな虫の動きに気持ちを重ねる一冊も贈りたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749222"
+  },
+  "new-sibling-feelings": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "e157",
+      "b96395",
+      "b97316"
+    ],
+    "selected": [
+      "e157",
+      "isbn-9784909926371",
+      "b97316"
+    ],
+    "decision": "既存の2冊の適合性を確認して残し、２ひきのねこと比較してえっびっ このこ だいっきらいを選定。新しいきょうだいに素直に好意を持てないエビの気持ちを描く。お兄さんお姉さんになる喜びと、寂しさや嫉妬が同時にあることを、短い言葉で親子で受け止めるきっかけになる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926371"
+  },
+  "keep-memories": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "b95909",
+      "b97019",
+      "b96616"
+    ],
+    "selected": [
+      "b95909",
+      "b97019",
+      "isbn-9784909749192"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、まいにちたのしいと比較しておおきなてを選定。幼い息子を抱く父の手と、年を重ねた父の手を取る息子。ほとんど言葉を使わずに二つの時間が重なる絵本なので、赤ちゃんとの日々を思い返す大人への贈りものにも。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749192"
+  },
+  "ship-trip": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "penguin-ship",
+      "ship",
+      "whale"
+    ],
+    "selected": [
+      "penguin-ship",
+      "ship",
+      "isbn-9784032222104"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、あのひのクジラと比較してたんけんハンドル せんすいかんを選定。潜水艦の形をした厚紙絵本。ページのハンドルやボタンで運転する気分を味わい、水上を行く船の絵本とは違う海の景色を楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032222104"
+  },
+  "lost-toy": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "e064",
+      "b95732",
+      "d015498"
+    ],
+    "selected": [
+      "e064",
+      "b95732",
+      "isbn-9784909926333"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ジョンくんのてがみと比較してナガスギルイヌのながすぎるたびを選定。自慢のしっぽを見失った犬が、仲間といろいろな国へ探しに行く。大事なものがなくなる不安と、仲間と探している途中の発見を楽しみたい。3歳ごろからの読み聞かせに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926333"
+  },
+  "old-tales": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d002474",
+      "e066",
+      "d002450"
+    ],
+    "selected": [
+      "d002474",
+      "isbn-9784751529126",
+      "d002450"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、だれでも知っているあの有名な ももたろうと比較していっすんぼうしを選定。勇敢な一寸法師を、はたこうしろうの絵で楽しむ。桃太郎やおむすびころりんと比べて、主人公がどんなふうに困難を乗り越えるのか話せる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751529126"
+  },
+  "bug-journey": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "d003907",
+      "d025442",
+      "grass-mail"
+    ],
+    "selected": [
+      "d003907",
+      "d025442",
+      "isbn-9784909749222"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、くさむらゆうびんきょくと比較してのぼるを選定。のぼる動きを繰り返す短い言葉とテントウムシの絵。止まったり進んだりする小さな虫の行方を追い、絵を見ながら親子で次の動きを想像したい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749222"
+  },
+  "food-friends": {
+    "reviewed": "2026-12-27",
+    "previous": [
+      "sweetpotato",
+      "kombu",
+      "chikuwa"
+    ],
+    "selected": [
+      "sweetpotato",
+      "kombu",
+      "isbn-9784909926159"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ちくわのわーさんと比較しておさんぽスシトレインを選定。えび、いくら、たまごなどが小さな乗りものになって出かける。湯のみのトンネルやしょうゆの池を見つけながら、見慣れた食べものを登場人物にした遊びを広げられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926159"
+  },
+  "sharing": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "share",
+      "longbread",
+      "oshikura"
+    ],
+    "selected": [
+      "share",
+      "longbread",
+      "isbn-9784032213706"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、おしくら・まんじゅうと比較してぞろぞろ ぞろぞろを選定。こいぬがクッキーを持っておばあちゃんの家へ向かうと、欲しがる友達が次々についてくる。いくつあればみんなで食べられるか、3歳ころから親子で考えながら読むのも楽しい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032213706"
+  },
+  "crossing-road": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "crossing",
+      "norimono",
+      "k-driver"
+    ],
+    "selected": [
+      "crossing",
+      "norimono",
+      "isbn-9784032222203"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、こぐまちゃんのうんてんしゅと比較してたんけんハンドル くるまを選定。ハンドルを握ってジャングルの道を進む体験型絵本。横断歩道のルールは「わたりましょ」で確認し、こちらでは運転席から見える景色を想像してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032222203"
+  },
+  "strawberry": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001897",
+      "d001873",
+      "d001866"
+    ],
+    "selected": [
+      "d001897",
+      "isbn-9784031029407",
+      "d001866"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、りんごくんがね‥と比較していちごちゃんを選定。小さないちごたちが集まり、ぐるっと動く様子をやさしい水彩と短い言葉で楽しむ。いちご狩りの前に、実物と形や色を見比べたり、呼びかけをまねしたりしたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031029407"
+  },
+  "hats": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93554",
+      "b93301",
+      "e069"
+    ],
+    "selected": [
+      "b93554",
+      "isbn-9784031271103",
+      "e069"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、さあ おでかけと比較しておめんですを選定。きつねや鬼のお面をめくると、中には意外な動物が。帽子をかぶって変身する遊びから、お面を作って別の役になってみるごっこ遊びに広げられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031271103"
+  },
+  "hug": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "holdme",
+      "babykiss",
+      "kuttsuita"
+    ],
+    "selected": [
+      "holdme",
+      "isbn-9784909044389",
+      "kuttsuita"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、あかちゃんと ちゅと比較しててくてく とことこを選定。指でとことこ歩くまねをしながら冒険し、最後はお母さんのもとに戻って抱っこされる。遊びに夢中になったあと、親子でぎゅっとするひとときにつなげよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044389"
+  },
+  "same-different": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "same",
+      "summer-match",
+      "mine"
+    ],
+    "selected": [
+      "same",
+      "summer-match",
+      "isbn-9784864121163"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、わたしのと比較してレッド あかくてあおいクレヨンのはなしを選定。赤いラベルを付けたクレヨンのレッドは、実は青い色を描く。おそろいがうれしい気持ちと、違う色や得意なことを認め合う楽しさを、4〜6歳の子とお話しできる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864121163"
+  },
+  "garden-food": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001651",
+      "d001620",
+      "veggie-grow"
+    ],
+    "selected": [
+      "d001651",
+      "d001620",
+      "isbn-9784908683299"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、やさい ぐぐぐんと比較しておいしいまほうのたび あさごはんのたねを選定。野菜の種を育てながら畑や田んぼを旅する絵本。トマトやなすの絵本と並べ、店で見た野菜がどこで育つのか、絵を見て話を広げたい。3歳ころからゆっくり読んでみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683299"
+  },
+  "bakery-morning": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d015528",
+      "b95398",
+      "jackie-bread"
+    ],
+    "selected": [
+      "d015528",
+      "b95398",
+      "isbn-9784909623133"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ジャッキーのパンやさんと比較してパンやのポポさんを選定。パンやのポポさんが動物たちにパンを配る。開店前にパンが動くお話、パンをつくるお話に続けて、お客さんに「どうぞ」と渡す場面を親子でまねしてみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909623133"
+  },
+  "root-veg": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001880",
+      "carrots",
+      "d001682"
+    ],
+    "selected": [
+      "d001880",
+      "isbn-9784990951634",
+      "d001682"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、なぎちゃんがなんでにんじんのこしたかと比較してやさいだいすきだワニを選定。農家の人に見つけられた赤ちゃんワニは、畑の野菜を食べて大きくなる。おいもとたまねぎのお話に続けて、絵の畑に描かれた葉や根を探し、土の中にどんな野菜があるか想像したい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784990951634"
+  },
+  "train-trip": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "penguin-train",
+      "gatagoto",
+      "crayon-vehicles"
+    ],
+    "selected": [
+      "penguin-train",
+      "gatagoto",
+      "isbn-9784909926159"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、くろくんとふしぎなともだちと比較しておさんぽスシトレインを選定。エビやいくらなどのおすしが列車になって、列をつくって出かけていく。実際の電車旅行の絵本と合わせて、おもちゃの列車を並べ、自分たちの行き先を決めて発車ごっこを楽しみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926159"
+  },
+  "halloween": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b96760",
+      "yokai-town",
+      "e051"
+    ],
+    "selected": [
+      "b96760",
+      "yokai-town",
+      "isbn-9784031271103"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、妖怪遊園地と比較しておめんですを選定。お面をめくって、その下に隠れた動物の顔を見つけるしかけ絵本。おばけの物語を読んだあと、4〜6歳なら自分で好きなお面を描いて、ハロウィンの仮装を考えてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031271103"
+  },
+  "small-carry": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d008445",
+      "d008438",
+      "egg-pocket"
+    ],
+    "selected": [
+      "isbn-9784904188866",
+      "d008438",
+      "egg-pocket"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、おでかけ版　みんな　とぶよ！と比較してボードブック いろいろばあを選定。14センチ角の厚紙の絵本。絵の具が色や形を変えるたびに「ばあ」と声をかけ、待ち時間にも親子で短く楽しめる。花とたまごのしかけ絵本とは違う、丈夫で繰り返しめくれる一冊。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188866"
+  },
+  "threes": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e012",
+      "e122",
+      "b93882"
+    ],
+    "selected": [
+      "e012",
+      "e122",
+      "isbn-9784032213706"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、まんまるジャッキーと比較してぞろぞろ ぞろぞろを選定。こいぬが持っているクッキーを欲しがる友達が次々についてくる。お話をゆっくり読みながら、三つずつクッキーや仲間を指さして数えてみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032213706"
+  },
+  "thanks": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "k-thanks",
+      "share",
+      "birthday-mako"
+    ],
+    "selected": [
+      "k-thanks",
+      "share",
+      "isbn-9784031311700"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、まこちゃんのおたんじょうびと比較してありがとうできるかなを選定。贈り物をもらったり、ボールを拾ってもらったりする場面を描く。2歳ごろから親子でまねし、年上の子は自分ならどんな時にお礼を伝えるか話してみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031311700"
+  },
+  "lineup": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "lined",
+      "linedup",
+      "pileup"
+    ],
+    "selected": [
+      "lined",
+      "linedup",
+      "isbn-9784031251907"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、のせのせ せーの！と比較してぜんぶで10を選定。うさぎや鳥などが十ずつ並ぶ、色鮮やかな探し絵。数えられないうちは気に入った動物を指さし、2〜3歳ならおもちゃの列と見比べて数えてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031251907"
+  },
+  "forgetful-outing": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d014590",
+      "d007868",
+      "board-day"
+    ],
+    "selected": [
+      "d014590",
+      "d007868",
+      "isbn-9784751530924"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、たのしい いちにちと比較してこっちとこっち どっち？を選定。おでかけするうさぴょんが、帽子やTシャツ、カバン、靴を選ぶ。出かける前に親子で今日使うものを指さし、どれを持っていくか考えてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751530924"
+  },
+  "mushroom-walk": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d025572",
+      "leaf-market",
+      "garden"
+    ],
+    "selected": [
+      "d025572",
+      "leaf-market",
+      "isbn-9784902528305"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ふしぎなガーデン 知りたがりやの少年と庭と比較してきのこの絵本 ちいさな森のいのちを選定。色や傘の形が異なる120種余のきのこを原寸で描いた絵本。森で見かけたきのこは手に取らず、大人と写真や本で形を比べて観察したい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784902528305"
+  },
+  "airplane": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "penguin-plane",
+      "amelia",
+      "lindbergh"
+    ],
+    "selected": [
+      "penguin-plane",
+      "isbn-9784909749154",
+      "lindbergh"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、アメリア 空飛ぶ野ネズミの世界一周と比較してわたしのかみひこうきを選定。紙ひこうきの競争に挑む少女の物語。実際の飛行機に乗る話や飛行機をつくる冒険とともに、紙を折って飛ばし、空を飛ぶ仕組みに興味を広げたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749154"
+  },
+  "balloons": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "k-balloon",
+      "k-ball",
+      "goldfish"
+    ],
+    "selected": [
+      "k-balloon",
+      "isbn-9784909926258",
+      "goldfish"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、こぐまちゃんとぼーると比較してぷかぷかメンダコを選定。空から海へ落ちたメンダコが、クラゲなどさまざまな仲間と出会う。風船や雲が空に浮かぶ様子と比べながら、水中を漂う生き物を指で追ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909926258"
+  },
+  "word-jokes": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "crocodile",
+      "wordplay",
+      "palindrome"
+    ],
+    "selected": [
+      "crocodile",
+      "isbn-9784251095169",
+      "palindrome"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、わらうことば あそぶことばと比較してだじゃれデカを選定。だじゃれデカとかえるデカが、かけことばで事件に挑む。4〜6歳なら、大人が声に出して読み、言葉の二つの意味を絵から見つける遊びに。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251095169"
+  },
+  "backwards-words": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e422",
+      "palindrome",
+      "b96036"
+    ],
+    "selected": [
+      "e422",
+      "palindrome",
+      "isbn-9784033521602"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ほんとはスイカと比較してよるよを選定。いぬ、くま、ねこが夜の虹に乗って出会う。回文だけで物語が進むので、4歳ごろから短い響きを口ずさみ、文字に慣れたら逆からも読んでみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784033521602"
+  },
+  "pocket-peek": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d007554",
+      "d001767",
+      "d007707"
+    ],
+    "selected": [
+      "d007554",
+      "isbn-9784907542924",
+      "d007707"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、だーれかな　だーれかなと比較していないいない だーれだ？を選定。三角形のページの裏から動物の鳴き声が聞こえてくる。0〜1歳の子には音をまねしてからページを開き、隠れていた動物と対面する遊びを。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
+  },
+  "thunder-cloud": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d003457",
+      "d015597",
+      "e161"
+    ],
+    "selected": [
+      "isbn-9784867821374",
+      "d015597",
+      "e161"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、かぜ　びゅんびゅんと比較してカエルの あまやどりを選定。どしゃぶりの日、カエルが雨宿りに誘い、雨が上がると虹が現れる。2〜3歳なら雷の物語のあとに、雨のあとの景色にも目を向けてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784867821374"
+  },
+  "farm-pumpkin": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001668",
+      "b94636",
+      "d001682"
+    ],
+    "selected": [
+      "d001668",
+      "b94636",
+      "isbn-9784990951634"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ごろりん　たまねぎと比較してやさいだいすきだワニを選定。おひゃくしょうさんと赤ちゃんワニが畑で過ごし、ワニは野菜を食べて育つ。かぼちゃのつるを描く本とともに、2〜3歳の子と色鮮やかな畑や土を眺めよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784990951634"
+  },
+  "small-animal-friend": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e121",
+      "e120",
+      "elephant"
+    ],
+    "selected": [
+      "e121",
+      "e120",
+      "isbn-9784751528341"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ぞうさんと比較してサイモンは、ねこである。を選定。子猫のサイモンが、トラやライオンと自分の共通点を探す。2〜3歳の子には絵を指しながら、耳やしっぽなど知っている動物の形を見比べて楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751528341"
+  },
+  "eggs": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "egg",
+      "egg-new",
+      "hotcake"
+    ],
+    "selected": [
+      "egg",
+      "egg-new",
+      "isbn-9784251000644"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、しろくまちゃんのほっとけーきと比較しておおきな たまごを選定。小さなたまごを地面に埋めると木が生えて花が咲き、大きなたまごが実る。4〜6歳なら「次は何が実る？」と想像しながら、不思議な展開を楽しもう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251000644"
+  },
+  "baby-roll-over": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "apple-roll",
+      "curl-lines",
+      "daruma"
+    ],
+    "selected": [
+      "apple-roll",
+      "curl-lines",
+      "isbn-9784031031400"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、だるまさんがと比較してごろごろかいじゅうさんを選定。かいじゅうさんが布団から草の上、雲の上へと転がっていく。0〜1歳なら絵を目で追い、親子でゆっくり「ごろごろ」と声をかけてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031031400"
+  },
+  "rolling": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "apple-roll",
+      "momon-roll",
+      "rabbit-jump"
+    ],
+    "selected": [
+      "apple-roll",
+      "momon-roll",
+      "isbn-9784031031400"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、こうさぎ ぽーんと比較してごろごろかいじゅうさんを選定。かいじゅうさんが転がり続けると次々に景色が変わる。2〜3歳なら次にどこへ行くか考えたり、安全な場所で寝転ぶまねをしたりしてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031031400"
+  },
+  "hands-before-meal": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d014293",
+      "b93318",
+      "little-spoon"
+    ],
+    "selected": [
+      "d014293",
+      "isbn-9784031311502",
+      "little-spoon"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、おいしいよと比較しててあらいできるかなを選定。ねこのミケやこいぬのコロが手を洗い、かいじゅうさんは指も洗う。0〜1歳では手を動かす大人のまねを楽しみ、食事前の手洗いとあいさつにつなげたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031311502"
+  },
+  "jump": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "rabbit-jump",
+      "trampoline",
+      "animal-zoo"
+    ],
+    "selected": [
+      "rabbit-jump",
+      "trampoline",
+      "isbn-9784909044389"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、パタパタどうぶつえんと比較しててくてく とことこを選定。二本の指を足に見立て、絵本の中の道を歩いたり、ぴょーんと跳んだりする参加型絵本。2〜3歳の子が体を使って跳ぶ遊びと、指だけで跳ねる遊びの両方を楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044389"
+  },
+  "join-parts": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d022601",
+      "b93882",
+      "linedup"
+    ],
+    "selected": [
+      "d022601",
+      "b93882",
+      "isbn-9784904188866"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ならびましたと比較してボードブック いろいろばあを選定。赤・青・黄色の絵の具がくっつくと別の色になる。0〜1歳の子と丈夫なページをめくり、二つの色が合わさって変わる様子をゆっくり見つめてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188866"
+  },
+  "baby-animals": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d002382",
+      "e361",
+      "b94551"
+    ],
+    "selected": [
+      "d002382",
+      "e361",
+      "isbn-9784251000637"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、てんとうむし ぱっと比較してだれの たまごかなを選定。木の下で見つかった卵の持ち主を、からすやだちょうなどの動物に尋ねていく。0〜1歳なら卵の絵と動物の姿を指さし、名前を声にして一緒に楽しもう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251000637"
+  },
+  "dressing-items": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93554",
+      "b93301",
+      "socks"
+    ],
+    "selected": [
+      "b93554",
+      "isbn-9784251000620",
+      "socks"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、さあ おでかけと比較してふたごの たまごを選定。ふたごのひよこは同じ着物を着て、同じ靴を履く。0〜1歳なら服や靴の絵を指さし、着替えのときに「同じだね」と話しかけてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251000620"
+  },
+  "first-counting": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e012",
+      "linedup",
+      "k-ball"
+    ],
+    "selected": [
+      "e012",
+      "linedup",
+      "isbn-9784031271905"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、こぐまちゃんとぼーると比較してすうじのかくれんぼを選定。数字の仕掛けをめくると、いちごが一つ、にわとりが二羽というように絵が現れる。まだ数がわからない0〜1歳も、めくる楽しさと数字の響きを味わえる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031271905"
+  },
+  "baby-train-sounds": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "momon-train",
+      "ride-on",
+      "norimono"
+    ],
+    "selected": [
+      "momon-train",
+      "isbn-9784031271004",
+      "norimono"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、のせてのせてと比較してとびだす・ひろがる！でんしゃえほんを選定。くまおくんたちが電車で出かけると機関車や新幹線に出会う。1歳ごろから大人が仕掛けを広げ、機関車が走る音や長い車両を一緒に楽しみたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031271004"
+  },
+  "hug-family": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001484",
+      "b93295",
+      "holdme"
+    ],
+    "selected": [
+      "d001484",
+      "isbn-9784031242004",
+      "holdme"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ママといっしょと比較してぎゅうってだいすきを選定。コロやミケたちが順番に抱きしめ合う仕掛け絵本。0〜1歳の子と親子でページをめくり、心地よい様子なら、読みながらそっと抱っこしてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031242004"
+  },
+  "dad-play": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "gorilladad",
+      "piggyback",
+      "gorilla"
+    ],
+    "selected": [
+      "gorilladad",
+      "piggyback",
+      "isbn-9784031241908"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ふんがふんがと比較してこちょこちょあそびを選定。ゆうちゃんが動物たちをくすぐると、くすぐりっこが広がる。2〜3歳なら声や動きのまね、4〜6歳なら役を替えて、お父さんと子が嫌がらない範囲で遊べる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031241908"
+  },
+  "sky-sounds": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d008377",
+      "d008445",
+      "b94551"
+    ],
+    "selected": [
+      "d008377",
+      "d008445",
+      "isbn-9784031024402"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、てんとうむし ぱっと比較してじゃあじゃあびりびりを選定。飛行機など身近な音を、簡潔な絵とリズミカルな言葉で紹介する赤ちゃん絵本。0〜1歳の子が空を見上げたら、絵本の音を親子でまねしてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031024402"
+  },
+  "summer-sounds": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "cicada",
+      "k-water",
+      "wordplay"
+    ],
+    "selected": [
+      "cicada",
+      "k-water",
+      "isbn-9784750514871"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、わらうことば あそぶことばと比較してかぜを選定。マチルデとマーチンが風を追いかけると、風もピューピューとうたいだす。3歳ごろから、セミや水の音に加え、夏の木陰や野原を吹く風の音にも耳をすませてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784750514871"
+  },
+  "noodle": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "udon",
+      "noodles",
+      "book-dance"
+    ],
+    "selected": [
+      "udon",
+      "noodles",
+      "isbn-9784251098931"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、どんめくりと比較してやきそばばんばんを選定。おばあさんが焼きそばをつくっていると、次々にやってくる人が具材を加えていく。3歳ごろから、うどんやそばとは違う麺料理の色や音を楽しみ、どんな具を入れたいか話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251098931"
+  },
+  "sports": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "jackie-sports",
+      "sports-yokai",
+      "sumo"
+    ],
+    "selected": [
+      "jackie-sports",
+      "sports-yokai",
+      "isbn-9784903908564"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、のこったのこったと比較してネコリンピックを選定。よーいどんで走らなくてもよいという、ネコたちのちょっと変わった大会。4〜6歳の子と、運動会では速さや順位だけでなく自分なりに参加する楽しさもあることを話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784903908564"
+  },
+  "bicycle-trip": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b92977",
+      "b93288",
+      "d014590"
+    ],
+    "selected": [
+      "b92977",
+      "isbn-9784903908748",
+      "d014590"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、おでかけジャッキーと比較してわたしのじてんしゃを選定。ページをめくると、ベッドやおふろ、ブランコまで自転車に加わっていく。2〜3歳なら絵を見ながら何が増えたか指さして、どんな自転車に乗ってみたいか想像を広げよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784903908748"
+  },
+  "christmas": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "christmas-present",
+      "santa-song",
+      "jackie-xmas"
+    ],
+    "selected": [
+      "christmas-present",
+      "santa-song",
+      "isbn-9784910387260"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、ジャッキーのクリスマスと比較して12月のあかちゃんを選定。師走の大人たちが忙しく走り回るなか、赤ちゃんはのんびりと生まれてすやすや眠る。窓の外にはサンタさん。2〜3歳なら絵や言葉のリズム、4〜6歳ならクリスマスを待つ家族のひとときにも目を向けたい。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910387260"
+  },
+  "ouch-comfort": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e156",
+      "k-hurt",
+      "please-hug"
+    ],
+    "selected": [
+      "e156",
+      "k-hurt",
+      "isbn-9784031242004"
+    ],
+    "decision": "既存の2冊のテーマ・年齢への適合性を確認して残し、だっこしてと比較してぎゅうってだいすきを選定。動物たちがかわるがわる抱きしめ合う仕掛け絵本。2〜3歳の子が転んで泣いたあと、抱っこしてほしい様子なら、ページをめくりながらそっと抱きしめて気持ちが落ち着くのを待とう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031242004"
+  },
+  "baby-swing-and-float": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "momon-sway",
+      "momon-flap",
+      "k-balloon"
+    ],
+    "selected": [
+      "momon-sway",
+      "isbn-9784031031004",
+      "k-balloon"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、ぱたぱた ももんちゃんと比較してぐにゃぐにゃ わんわんを選定。ぐにゃぐにゃした線がぴんと伸びて、犬などの絵に変わるボードブック。風船やぶらんこの揺れを楽しんだあと、声の調子を変えながら線の動きを指で追ってみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031031004"
+  },
+  "speed-car": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d008360",
+      "d022601",
+      "board-car"
+    ],
+    "selected": [
+      "d008360",
+      "d022601",
+      "norimono"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、じどうしゃと比較してのりもの いっぱいを選定。柳原良平のはっきりした色と形で、車や電車、船など身近な乗りものに出会う。絵を指さしながら、大人が車は速く、別の乗りものはゆっくりと音をまねして、動きの違いを声で楽しもう。",
+    "source": "https://www.kogumasha.co.jp/product/206/"
+  },
+  "gift-nursery-entry": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "k-begin",
+      "d015412",
+      "d014590"
+    ],
+    "selected": [
+      "k-begin",
+      "d015412",
+      "isbn-9784031311502"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、いそいでおでかけと比較しててあらいできるかなを選定。ねこのミケやこいぬのコロ、かいじゅうさんも手を洗う。園での遊びを想像する絵本と一緒に、家でも食事前や外遊びのあとに手を洗うしぐさをまねできる、入園祝いに添えたい一冊。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031311502"
+  },
+  "corn-summer": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d003761",
+      "d001668",
+      "vegetable"
+    ],
+    "selected": [
+      "d003761",
+      "isbn-9784990951634",
+      "vegetable"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、どででん　かぼちゃと比較してやさいだいすきだワニを選定。赤ちゃんワニが農家の人と暮らし、畑で育つ野菜を食べて大きくなる。とうもろこしの粒や皮を触ったあと、ほかの野菜がどんな葉や土の中で育つか絵を見ながら話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784990951634"
+  },
+  "magic-tricks": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e133",
+      "e451",
+      "ninja"
+    ],
+    "selected": [
+      "e133",
+      "e451",
+      "isbn-9784031271103"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、にんじゃ つばめ丸と比較しておめんですを選定。きつねや鬼のお面をめくると、その下に隠れていた動物が現れる。魔法使いのお話を読んだあと、お面で姿を変える手品を想像し、好きな動物のお面を作って遊んでみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031271103"
+  },
+  "farm-animals": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001958",
+      "d001972",
+      "board-animal"
+    ],
+    "selected": [
+      "d001958",
+      "d001972",
+      "isbn-9784251000620"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、どうぶつと比較してふたごの たまごを選定。たまごからかえったふたごのひよこが同じ着物や靴を身につけるお話。牛やキジの絵本と並べ、鳥の赤ちゃんの姿を楽しみながら、牧場で見かけた動物の親子を思い出そう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251000620"
+  },
+  "first-hair": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "nap-hair",
+      "my-hair",
+      "nugenai"
+    ],
+    "selected": [
+      "nap-hair",
+      "my-hair",
+      "isbn-9784911326015"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、もう ぬげないと比較してひつじ と けを選定。ひつじと人の髪の毛の写真を組み合わせたコラージュ絵本。髪の形が変わる不思議さを眺め、鏡の前で自分の髪がどんな形に見えるか、髪をとかすことを楽しい遊びにしてみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784911326015"
+  },
+  "boat-window": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d008391",
+      "ship",
+      "b95077"
+    ],
+    "selected": [
+      "d008391",
+      "ship",
+      "norimono"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、魚がすいすいと比較してのりもの いっぱいを選定。柳原良平の絵本には船や車、飛行機など、人の顔を思わせる目のついた乗りものが登場する。船の絵を指さし、ほかの乗りものと見比べながら、水の上を進む船の音や動きをまねしてみよう。",
+    "source": "https://www.kogumasha.co.jp/product/206/"
+  },
+  "bag-outing": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d007868",
+      "b93288",
+      "b93301"
+    ],
+    "selected": [
+      "d007868",
+      "isbn-9784909044389",
+      "b93301"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、おでかけジャッキーと比較しててくてく とことこを選定。二本の指を足に見立て、絵の中の道をとことこ歩く参加型絵本。リュックに持ち物を入れ、着替えがすんだら、絵本の中でもお出かけしてみよう。赤ちゃんには大人が指で歩く姿を見せて楽しめる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909044389"
+  },
+  "sunlight": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e397",
+      "d008414",
+      "d007851"
+    ],
+    "selected": [
+      "e397",
+      "d008414",
+      "sunlaugh"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、まくらちゃんです。と比較しておひさまあははを選定。お日さまや動物たちの明るい笑顔に親しむ、短い言葉が心地よい絵本。朝カーテンを開けて光が入ってきたら、大人も「あはは」と笑って赤ちゃんに話しかけてみよう。",
+    "source": "https://kogumasha.co.jp/product/58/"
+  },
+  "summer": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "summer-match",
+      "cicada",
+      "watermelon-seed"
+    ],
+    "selected": [
+      "summer-match",
+      "cicada",
+      "isbn-9784750514871"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、すいかのたねと比較してかぜを選定。マチルデとマーチンが風を追いかけるうち、風まで歌い出す。3歳ごろから、夏の木陰や野原を吹く風にも耳をすませ、葉っぱや服が風で動く様子を見つけよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784750514871"
+  },
+  "handmade-gift": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93882",
+      "crayon-classic",
+      "b92663"
+    ],
+    "selected": [
+      "isbn-9784909749246",
+      "crayon-classic",
+      "b92663"
+    ],
+    "decision": "既存の2冊をテーマ・年齢に適合するため残し、まんまるジャッキーと比較してナマケモノテーラーを選定。散歩を終えたナマケモノが仕立て屋で仕事を始める一日を、銅版画の細かな絵で描く。3歳ごろならミシンやはさみ、ボタンを絵の中で探しながら、大切な人にどんなものを作ってあげたいか話してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749246"
+  },
+  "banana": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d003778",
+      "d015412",
+      "fruit"
+    ],
+    "selected": [
+      "d003778",
+      "d015412",
+      "fruit"
+    ],
+    "decision": "文化出版局「バナナです」、ひさかたチャイルド「バナナのおやこ」、国土社「みてみて バナナ」、ひかりのくに「バナナいつたべる？」と比較。個別書影利用許諾・連絡不要と同版紙新品販売の両方を確認できた代替がなかった。既存3冊はいずれもテーマの2〜3歳に合い、果物を主役にしたお話、園での遊び、果物の名前を広げる視点が別々で、3冊すべて同版紙新品Amazon直販を今回確認したため選書を保持し、理由を具体化。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784337029033"
+  },
+  "baby-first-spoon": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "little-spoon",
+      "spoon",
+      "momon-eat"
+    ],
+    "selected": [
+      "little-spoon",
+      "spoon",
+      "isbn-9784904188477"
+    ],
+    "decision": "既存の2冊をテーマと対象年齢に適合するため残し、ももんちゃん あーんと比較してあーんを選定。動物たちが「あーん」と口を開け、「ぱくっ」と食べるリズムを楽しめる食育絵本。離乳食のスプーンを口元へ運ぶ前に、ぬいぐるみや大人の口をまねして遊んでみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904188477"
+  },
+  "anger-parent": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d016259",
+      "d016242",
+      "angry"
+    ],
+    "selected": [
+      "d016259",
+      "d016242",
+      "isbn-9784866001050"
+    ],
+    "decision": "既存の2冊をテーマと対象年齢に適合するため残し、ころべばいいのにと比較してぼくがおこるとおこることを選定。しっぽを踏まれた黒猫が怒って家を飛び出し、ぼくも怒ったときのことを考える。親に叱られて腹が立つことも、誰かに怒りをぶつけた後のことも、猫の行動を通して話し合える。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784866001050"
+  },
+  "hamburger-day": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "hamburger",
+      "ketchup",
+      "mayo"
+    ],
+    "selected": [
+      "hamburger",
+      "ketchup",
+      "isbn-9784032325607"
+    ],
+    "decision": "既存の2冊をテーマと対象年齢に適合するため残し、ケチャップマン2 せんべいやのマヨネエと比較してワタナベさんを選定。ひとつの鍋で店を切り盛りするワタナベさんにナポリタンの注文が入る。ハンバーガー屋さんごっこでも、作る人と注文する人に分かれ、具材や料理を工夫する遊びにつなげられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784032325607"
+  },
+  "tanabata": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d014606",
+      "b96906",
+      "e135"
+    ],
+    "selected": [
+      "d014606",
+      "b96906",
+      "isbn-9784033521602"
+    ],
+    "decision": "既存の2冊をテーマと対象年齢に適合するため残し、ムッシュ・ムニエルとおつきさまと比較してよるよを選定。海から星が昇り、夜空に虹がかかる不思議な夜。犬やクマや猫の冒険と回文を楽しみ、七夕の夜に星を見上げたらどんなものが見えるか想像してみよう。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784033521602"
+  },
+  "rules": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "neko-bag",
+      "birthday-cake",
+      "crossing"
+    ],
+    "selected": [
+      "neko-bag",
+      "isbn-9784909749154",
+      "crossing"
+    ],
+    "decision": "既存の2冊をテーマと対象年齢に適合するため残し、おたんじょうびケーキと比較してわたしのかみひこうきを選定。紙飛行機の勝負で、女の子がお兄ちゃんの大切な紙を勝手に使ってしまう。勝ちたい気持ちと、ほかの人の物を使う前に確かめる約束を一緒に考えられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749154"
+  },
+  "dandelions": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001965",
+      "d008438",
+      "d001972"
+    ],
+    "selected": [
+      "d001965",
+      "d008438",
+      "d001972"
+    ],
+    "decision": "代替候補「ふきのとう」は別の植物が中心で、たんぽぽを見つけるテーマとは焦点が異なる。既存3冊には散歩中の花探し、花の成長、草原の生き物という別々の視点があり、対象2〜3歳でも親子で楽しめる。3冊とも今回同版の紙新品Amazon直販を確認し理由を具体化した。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784991408601"
+  },
+  "circus-play": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d002672",
+      "e091",
+      "b97538"
+    ],
+    "selected": [
+      "d002672",
+      "e091",
+      "b97538"
+    ],
+    "decision": "既存3冊は虫・不思議なショー・食べものの技という異なる題材で、読み聞かせの後に身体を動かす遊びへつなげやすい。3冊とも今回同版の紙新品Amazon直販を確認し、2〜3歳向けの理由を具体化して保持した。",
+    "source": "https://www.doshinsha.co.jp/copyright/"
+  },
+  "construction-sand": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "bulldozer",
+      "mole",
+      "treehouse"
+    ],
+    "selected": [
+      "bulldozer",
+      "mole",
+      "isbn-9784540231605"
+    ],
+    "decision": "既存の重機と工事の2冊を残し、木の上の建物を作る「ツリーハウスがほしいなら」と比べ、砂場の土を積む・崩す遊びから自然の山の変化を考える本に変更。4〜6歳なら絵を一緒に眺めながら科学への興味につなげられる。山を高くする力や、雨や風などが山の形を変えていく様子を絵で知る科学絵本。砂場で山を作ったり崩したりする遊びから、身近な形の変化と本物の山の違いを親子で考えられる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784540231605"
+  },
+  "laundry": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "jackie-wash",
+      "socks",
+      "wanpiece"
+    ],
+    "selected": [
+      "jackie-wash",
+      "socks",
+      "wanpiece"
+    ],
+    "decision": "「せんたくかあちゃん」は個別書影利用可否不明。現行3冊の洗濯の物語、ペア探し、布の模様という異なる視点を維持。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784834008975"
+  },
+  "mud": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "k-mud",
+      "bulldozer",
+      "neko-mud"
+    ],
+    "selected": [
+      "k-mud",
+      "d001460",
+      "neko-mud"
+    ],
+    "decision": "「どろんこ！どろんこ！」は個別利用可否不明。砂場の重機よりも雨上がりの泥という題材に直接合う童心社のももんちゃんを選択。年少の子から年長まで楽しめる。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001460"
+  },
+  "bear-family": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "bear-school",
+      "k-begin",
+      "bear-winter"
+    ],
+    "selected": [
+      "bear-school",
+      "k-begin",
+      "bear-winter"
+    ],
+    "decision": "「くまのこポーロ」は個別許諾不明、「くまとかきのみ」は災害と支え合いを主題とする。現行3冊は集団生活、幼児の日常、野生の母子と視点が異なりテーマに適する。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784074564095"
+  },
+  "baby-sing-together": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "baby-song",
+      "elephant",
+      "opens"
+    ],
+    "selected": [
+      "baby-song",
+      "elephant",
+      "opens"
+    ],
+    "decision": "歌の絵本を比較。実際に親が歌える童謡・子守唄・わらべうたという視点を維持し、0〜1歳でも声と動きを楽しめる理由へ具体化。",
+    "source": "https://www.kogumasha.co.jp/product/216/"
+  },
+  "turn-wind": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d003457",
+      "oshaberi",
+      "d007875"
+    ],
+    "selected": [
+      "d003457",
+      "oshaberi",
+      "d007875"
+    ],
+    "decision": "亜紀書房「かぜ」は長い物語を読む年齢層向けであり、このテーマでは風の力、身近な音、傘の形を短い繰返しで楽しめる現行3冊を保持。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494003457"
+  },
+  "flowers-first": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d008438",
+      "b94551",
+      "butterfly"
+    ],
+    "selected": [
+      "d008438",
+      "b94551",
+      "butterfly"
+    ],
+    "decision": "花を開くしかけ、実際の虫の写真、ちょうちょうの動きという異なる表現で0〜1歳が楽しめる。散歩で花を見つけるきっかけを具体化し維持。",
+    "source": "https://www.bronze.co.jp/books/9784893094551/"
+  },
+  "winter-white": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d015573",
+      "snow",
+      "d003457"
+    ],
+    "selected": [
+      "d015573",
+      "snow",
+      "d003457"
+    ],
+    "decision": "雪を題材にした絵本と比較し、雪玉の形、舞い落ちる白い雪、季節の風の違いを選んだ。長めの「ゆきがふる」は0〜1歳には絵と音を中心に読むと明記。",
+    "source": "https://www.bronze.co.jp/books/9784893095749/"
+  },
+  "play-house-first": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93325",
+      "board-day",
+      "home-friends"
+    ],
+    "selected": [
+      "b93325",
+      "isbn-9784031028608",
+      "home-friends"
+    ],
+    "decision": "一日の道具を見る絵本よりも、実際に絵本を呼び出す見立て遊びができる赤ちゃん向け「ほんだな」を新規採用。偕成社の個別許諾・連絡不要、同版の新品入手可能を確認。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784031028608"
+  },
+  "fireworks-light": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001774",
+      "round",
+      "makkakka"
+    ],
+    "selected": [
+      "d001774",
+      "round",
+      "makkakka"
+    ],
+    "decision": "長い夜の物語よりも花火、丸い輪郭、鮮明な色の三つの視覚的観点は0〜1歳向き。短い言葉と色で楽しむ現行選書を維持。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494001774"
+  },
+  "stack-and-build": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93882",
+      "pileup",
+      "d015573"
+    ],
+    "selected": [
+      "b93882",
+      "pileup",
+      "d015573"
+    ],
+    "decision": "金の星社「つみき」の個別利用可否不明。形を見立てる、ページを重ねる、雪玉で遊ぶ現行絵本を短い読み聞かせ向けに具体化。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784323039039"
+  },
+  "nursery-reluctance": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d007585",
+      "d015412",
+      "daycare"
+    ],
+    "selected": [
+      "d007585",
+      "d015412",
+      "daycare"
+    ],
+    "decision": "登園前の不安、先生との遊び、園の一日の具体像という三つの役割から現行3冊を維持。「ばななせんせい」は今回取得不完全のため同日の前回同版直販証跡を再検証。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494007585"
+  },
+  "watermelon-cut": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d001866",
+      "e188",
+      "watermelon-seed"
+    ],
+    "selected": [
+      "d001866",
+      "e188",
+      "watermelon-seed"
+    ],
+    "decision": "すいかを切る行為、食べものの旅、切った後の種探しと異なる楽しみがあり、特に新しい「すいかのたね」は絵探しに適するため維持。",
+    "source": "https://www.bronze.co.jp/books/9784893097446/"
+  },
+  "pattern-stripes": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b93806",
+      "b93875",
+      "wanpiece"
+    ],
+    "selected": [
+      "b93806",
+      "b93875",
+      "wanpiece"
+    ],
+    "decision": "新刊「ナマケモノテーラー」は仕立ての物語で模様探しそのものが中心ではない。しまの観察、色の識別、服の模様の変化が手軽な現行3冊を選定。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909749246"
+  },
+  "night-sounds": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "b96906",
+      "d015603",
+      "e539"
+    ],
+    "selected": [
+      "b96906",
+      "d015603",
+      "isbn-9784001112443"
+    ],
+    "decision": "「ねすがたはいけん」と比較して、動物の実際の眠り方を知る岩波書店の許諾済み絵本を採用。空の不思議、風と夢、動物観察の異なる視点に整理。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784001112443"
+  },
+  "funny-pants": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "e144",
+      "pants",
+      "nezumi"
+    ],
+    "selected": [
+      "e144",
+      "pants",
+      "nezumi"
+    ],
+    "decision": "同じ作者のしかけ絵本2冊は仕掛けと絵柄の発見が異なり、身近な家族のパンツを描く絵本館の作品と合わせて着替えの遊びに直結する。現行3冊を維持。",
+    "source": "https://www.bronze.co.jp/books/9784893097101/"
+  },
+  "bird-migration": {
+    "reviewed": "2026-12-28",
+    "previous": [
+      "d010004",
+      "d001972",
+      "b94407"
+    ],
+    "selected": [
+      "d010004",
+      "d001972",
+      "b94407"
+    ],
+    "decision": "渡りをするツバメ、草原の鳥の子育て、渡り鳥が旅を語る物語の3冊は異なる視点。現行選書を保持し、きじは同日の前回直販証跡も再検証。",
+    "source": "https://www.bronze.co.jp/books/9784893094407/"
+  },
+  "library-discovery": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784251099976",
+      "isbn-9784001127195",
+      "isbn-9784909809704"
+    ],
+    "decision": "既存の本棚ごっこ（play-house-first）とは異なり、自分で本を選ぶ公共の図書館体験を主題に新設。許諾不明の「たぬはらさんのどこでもとしょかん」、直販条件未確認の「あいぼうはどこへ？」は除外。新刊2冊と既存許諾済み1冊を比較して採用。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251099976"
+  },
+  "coastal-life-observation": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784773502961",
+      "isbn-9784903175935",
+      "isbn-9784251099518"
+    ],
+    "decision": "既存の「海の底には何があるんだろう」（sea-depth）は深海の探検であり、今回は藻場・サンゴ・沿岸の産卵場所の観察をテーマに新設。写真中心で親と楽しむ年長向け、3社の未掲載ISBNを採用。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773502961"
+  },
+  "different-ways-to-communicate": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784034253700",
+      "isbn-9784751532232",
+      "isbn-9784909809643"
+    ],
+    "decision": "既存「言葉にならない気持ちを聞く」（listening）は気持ちへの共感が主題。今回は吃音・目で見る手話・聞こえ方という多様なコミュニケーションを中心に、3社3冊を新規採用。6歳頃に大人と読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784034253700"
+  },
+  "food-and-body": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784494009220",
+      "isbn-9784251002525",
+      "isbn-9784990951627"
+    ],
+    "decision": "既存の朝ごはん・偏食・料理テーマに対し、食事が体の中を通って成長を支えるしくみを中心に新設。「りっぱなうんち」は今回紙版直販在庫未確認なので含めず、科学絵本2冊と食事を通じた成長の物語を選んだ。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494009220"
+  },
+  "first-loose-tooth": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784751529560",
+      "isbn-9784907542573",
+      "isbn-9784494005857"
+    ],
+    "decision": "既存歯みがき習慣とは異なる乳歯の変化を主題に新設。生えかわりを扱う2冊、成長を祝う定番1冊。許諾不明のフレーベル館「はがぬけたらどうするの？」等は対象外。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751529560"
+  },
+  "instrument-playing": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784909809513",
+      "isbn-9784034351802",
+      "drum"
+    ],
+    "decision": "既存の歌・踊りは体で楽しむリズムが主題。この新設は楽器ごとの奏法と出会いを中心に弦・鍵盤・打楽器を比較できる3冊。6歳頃に長い物語は大人と読む。「オーケストラをつくろう」は個別権利未確認のため除外。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809513"
+  },
+  "animals-through-winter": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784494006274",
+      "isbn-9784494015856",
+      "isbn-9784772102353"
+    ],
+    "decision": "既存冬の散歩・くまの家族テーマと異なり、寒い季節を越す生活の違いを主題に新設。ねずみの冬の物語、ホッキョクグマの出産と春、冬眠明けのくまの詩を選定。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494006274"
+  },
+  "color-experiments": {
+    "reviewed": "2026-12-28",
+    "previous": [],
+    "selected": [
+      "isbn-9784904188866",
+      "isbn-9784871100090",
+      "isbn-9784909809506"
+    ],
+    "decision": "既存のお絵かき・赤ちゃんの色形は自由な描画や視覚刺激が主題。今回は混色、色の選択、顔料の発見という色そのものに注目する新テーマ。顔料の実験は絵本の歴史として読むのみ、家庭では安全な市販の絵の具を使う。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809506"
+  },
+  "hospital-care": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784910543192",
+      "isbn-9784032213409",
+      "isbn-9784860697358"
+    ],
+    "decision": "既存の体調・仕事テーマとは異なり医療を受ける側の経験を主題にする。日常診察、緊急搬送、手術をそれぞれ描く。医療判断は絵本で行わず担当医の説明に従う。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784860697358"
+  },
+  "moon-phase-observation": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784032324501",
+      "isbn-9784908683435",
+      "isbn-9784751526958"
+    ],
+    "decision": "月宇宙テーマは想像の宇宙旅行を中心とするが新テーマは実地観察と月の形の変化を主題とする。満月の情景、月の変化を楽しむ短い絵本、仕組みの図解の3段階。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784908683435"
+  },
+  "fruit-life-cycle": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784773503418",
+      "isbn-9784540041662",
+      "isbn-9784751529614"
+    ],
+    "decision": "芽生えや野菜の栽培と別に花から果実への変化と熟した果実の経時変化を観察する。科学新版、絵入り植物解説、写真観察の組合せ。カビの実物実験は勧めない。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773503418"
+  },
+  "foods-around-world": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784910985046",
+      "isbn-9784540241536",
+      "isbn-9784540171611"
+    ],
+    "decision": "既存の台所遊び・地図テーマと異なり、料理を通じて世界の歴史や地域と食材を知るテーマ。新刊の世界食文化絵本を入口に、ピザとカレーの科学・文化絵本を6歳頃の大人との図を読む選書として採用。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910985046"
+  },
+  "poems-everyday-discovery": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784991408601",
+      "isbn-9784033484006",
+      "isbn-9784883443222"
+    ],
+    "decision": "季節の散歩やダジャレ、音のまねとは別に、短い詩のことばと絵・形の表現を読む。ふきのとうは版元記載の4〜7歳、季節の詩集・具象詩は6歳頃に大人と一編ずつ楽しむ。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784991408601"
+  },
+  "constellation-stories": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784864120555",
+      "isbn-9784751528136",
+      "isbn-9784864124669"
+    ],
+    "decision": "月の満ち欠けや宇宙旅行のテーマとは異なり、星の並びと、それに結びついた伝説・文学の想像を楽しむ。科学観察・神話・版画絵本を6歳頃に大人と読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864120555"
+  },
+  "food-processing-changes": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784251009500",
+      "isbn-9784540041617",
+      "isbn-9784540051999"
+    ],
+    "decision": "既存の果実の成長・調理ごっこ・世界の食文化は原料や料理を中心にするが、このテーマは保存と加工による食材の変化を主題とする。乾燥、糖を用いた加工、発酵という異なる方法を選定し、6歳頃に大人と写真・絵で理解を深める。実際の加工作業は大人が行う。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784251009500"
+  },
+  "personal-treasures": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784909819185",
+      "isbn-9784903908298",
+      "isbn-9784910543079"
+    ],
+    "decision": "落とし物や他者との比較ではなく、自分の大切なものを見つけて他の人と共有することを主題にする。箱の物語、自分の力を描く絵本、宝物を描く参加型絵本で具体的な遊びへつなげる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784910543079"
+  },
+  "garbage-journey": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784032213102",
+      "isbn-9784759222883",
+      "isbn-9784867060391"
+    ],
+    "decision": "既存の乗り物や職業に関するテーマと異なり、家庭から出るごみの行き先、運ぶ人の仕事、資源として使い直す仕組みを一続きにする。後二冊は小学校低学年向けのため6歳頃に大人と抜粋して楽しむ。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784759222883"
+  },
+  "different-senses-world": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784033482705",
+      "isbn-9784032261608",
+      "isbn-9784990951610"
+    ],
+    "decision": "既存の色・音・動作のまねとは別に、異なる感覚を通した世界の捉え方を主題とする。斜視の実体験、触読できる立体印刷、日常の嗅覚経験を組み合わせ、障害のある人を同じ見方に押し込めない。",
+    "source": "https://www.kaiseisha.co.jp/books/9784033482705"
+  },
+  "mountain-summit": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784540231605",
+      "isbn-9784001126907",
+      "isbn-9784001126983"
+    ],
+    "decision": "既存の散歩・宇宙・一般的な冒険とは異なり、山の形ができる自然現象と高い山への登頂をテーマにする。地学、実在のエベレスト、火星への空想の冒険をつなぐ。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784001126983"
+  },
+  "plant-edible-parts": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784540071140",
+      "isbn-9784540071164",
+      "isbn-9784540022319"
+    ],
+    "decision": "既存の野菜の成長や食材加工ではなく、植物の葉・地下茎・果実という食べる部位の違いを主題にする。三冊とも栽培を図で扱うため6歳頃に大人と関連する頁を開いて読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784540071164"
+  },
+  "rice-field-seasons": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784251098740",
+      "isbn-9784908683299",
+      "isbn-9784540251061"
+    ],
+    "decision": "既存のごはん調理・和食テーマと区別し、稲作の季節変化と田んぼの役割に焦点を当てる。",
+    "source": "https://www.akaneshobo.co.jp/search/info.php?isbn=9784251098740"
+  },
+  "rakugo-punchline": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784867610404",
+      "isbn-9784867610138",
+      "isbn-9784867610107"
+    ],
+    "decision": "既存のだじゃれ・なぞなぞ・昔話とは異なる口演芸能。語りとオチの構造を味わう3つの落語絵本。",
+    "source": "https://www.rokurin.jp/sp-rakugo"
+  },
+  "dream-story-night": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784434274541",
+      "isbn-9784864122290",
+      "isbn-9784867610343"
+    ],
+    "decision": "寝かしつけ・夜の動物ではなく、眠りの中で見る夢そのものを物語にした選書。怖い夢・夢の贈り物・夢を語るユーモアの3方向。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784864122290"
+  },
+  "miyazawa-kenji-woodcut": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784901330756",
+      "isbn-9784864120975",
+      "isbn-9784901330763"
+    ],
+    "decision": "昔話一般ではなく、宮沢賢治の異なる童話3編を同じ版画作家の画風で味わう。6歳頃に大人が一緒に読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784901330756"
+  },
+  "satoyama-neighbors": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784866001203",
+      "isbn-9784860697846",
+      "isbn-9784251098740"
+    ],
+    "decision": "散歩・一般的な自然観察・稲作のテーマと異なり、人の生活圏と多様な生き物の共存に絞る。103頁の画文集は6歳頃に絵を見ながら抜粋して読む。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784866001203"
+  },
+  "ocean-to-table": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784773503050",
+      "isbn-9784251099518",
+      "isbn-9784910592350"
+    ],
+    "decision": "既存の海辺観察や水の遊びとは異なり、身近な食べものの海での生態と人の食卓をつなげる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773503050"
+  },
+  "adults-living-alone": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784910592350",
+      "isbn-9784769205111",
+      "isbn-9784902385472"
+    ],
+    "decision": "子ども自身の寂しさや祖父母との交流ではなく、異なる大人の暮らし方と日常への理解を広げる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784769205111"
+  },
+  "helping-living-things": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784909809520",
+      "isbn-9784751531242",
+      "isbn-9784910543192"
+    ],
+    "decision": "生き物の観察や病院の一般的な紹介とは別に、困っている生き物を助ける気持ちと行動に焦点を当てる。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784751531242"
+  },
+  "old-fashioned-making": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784540191695",
+      "isbn-9784540212314",
+      "isbn-9784540051975"
+    ],
+    "decision": "既存の食べものの加工テーマとは異なり、食以外ののりや台所の道具も含め、昔の生活技術と現代の暮らしを見比べる。6歳頃からの大人との部分読みを想定。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784540212314"
+  },
+  "wanting-too-much": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784907474065",
+      "isbn-9784867610480",
+      "isbn-9784867610473"
+    ],
+    "decision": "既存の分け合い・嫉妬・落語のオチとは異なり、手に入れる量や勝ち負けへの執着が招くことを主題にする。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784907474065"
+  },
+  "artists-eyes": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784910029023",
+      "isbn-9784910956039",
+      "isbn-9784773815030"
+    ],
+    "decision": "美術館の訪問や色の知識そのものとは別に、表現者が日常や自分の人生・場所を作品にする方法の違いに焦点を置く。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773815030"
+  },
+  "nonhuman-everyday-life": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784033501802",
+      "isbn-9784494005703",
+      "isbn-9784750514864"
+    ],
+    "decision": "既存の「もしも」は仮説や見立て、食べものの冒険は食材の擬人化。このテーマは生きものや道具が具体的に人間の習慣・場所を利用する際の工夫と視点の違いに焦点を置く。",
+    "source": "https://www.kaiseisha.co.jp/books/9784033501802"
+  },
+  "unexpected-next-page": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784494008810",
+      "isbn-9784494009442",
+      "isbn-9784904933077"
+    ],
+    "decision": "既存の冒険テーマは不安と勇気、もしもテーマは見立て。ここではページをめくる前後の予測と意外性に注目し、声や色、無言の絵という異なる表現で楽しむ。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784904933077"
+  },
+  "family-roles-began": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784494008599",
+      "isbn-9784494008971",
+      "isbn-9784494025633"
+    ],
+    "decision": "既存のきょうだいの誕生テーマは上の子の心理、出産祝いは赤ちゃん向け。このテーマは子どもの誕生によって大人の呼び名や立場が変わることを、同シリーズの3冊で比較する。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494008971"
+  },
+  "not-ready-for-bed": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784909809667",
+      "isbn-9784910543000",
+      "isbn-9784904933077"
+    ],
+    "decision": "既存のねるまえは乳幼児の静かな読み聞かせ、夢は夢の中の物語。本テーマは寝たくない子の理由を聞き、眠りに入ることへの期待や安心をつくる読書へ焦点を限定する。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784909809667"
+  },
+  "not-trying-to-please-everyone": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784251011015",
+      "isbn-9784251011060",
+      "isbn-9784910188362"
+    ],
+    "decision": "既存の個性・嫉妬・友だちテーマは違いや比較、仲良くなる場面。ここでは好かれたい・喜ばせたいあまり自分の希望を見失う経験に焦点を置く。あかね書房の2冊は63頁の絵童話なので6歳頃の大人との部分読みに明記する。",
+    "source": "https://www.akaneshobo.co.jp/search/info.php?isbn=9784251011060"
+  },
+  "moon-phase-versus-eclipse": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784032324501",
+      "isbn-9784864120517",
+      "isbn-9784864120524"
+    ],
+    "decision": "既存の月の満ち欠けテーマは日々の観察が中心。ここは満月の通常像を基準に、普通の月相と特別な天体現象を区別する問いで、日食・月食の科学絵本を核に据える。6歳頃からの部分読みと太陽直視しない注意を明記。",
+    "source": "https://www.comirai.jp/view/item/000000000035"
+  },
+  "unexpected-journey-to-home": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784494004331",
+      "isbn-9784494016235",
+      "isbn-9784033503103"
+    ],
+    "decision": "迷子のテーマは不安と安全に焦点。本テーマは家へ向かう過程の物語性と身近な風景の不思議を読む。最初の二冊は出版社4・5歳～、第三冊は偕成社5歳からを確認。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494016235"
+  },
+  "seaweed-forest": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784773503050",
+      "isbn-9784773503227",
+      "isbn-9784773503388"
+    ],
+    "decision": "海辺の生き物は個別の観察、海の恵みは食卓までの過程。本テーマでは海藻を生き物の生息地ととらえ、ウニとの関係・まくさの上の動物まで同じシリーズで比較する。難しい科学の記述は6歳頃に大人と部分読み。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784773503227"
+  },
+  "presence-is-a-gift": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784909809605",
+      "isbn-9784905194620",
+      "isbn-9784909809155"
+    ],
+    "decision": "既存のさびしさ、困った生き物の援助などではなく、仲間の存在が自分の毎日や気持ちを変えることを読み比べる。第三冊は歌詞を引用せず絵本の表現とテーマを紹介。かいじゅうは公式小学校低学年向けのため6歳頃から大人と読む。",
+    "source": "https://www.fuzambo-intl.com/i-161/"
+  },
+  "close-but-different-wishes": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784751529515",
+      "isbn-9784251099891",
+      "isbn-9784251099594"
+    ],
+    "decision": "既存きょうだいテーマは誕生・邪魔に感じるとき、けんかテーマは仲直りが中心。近しい相手だからといって同じことを望む必要はないという違いと自立を扱う。新規の二冊は公式4歳〜と就学前から。",
+    "source": "https://www.asunaroshobo.co.jp/home/search/info.php?isbn=9784751529515"
+  },
+  "saying-no-or-silly-words": {
+    "reviewed": "2026-12-29",
+    "previous": [],
+    "selected": [
+      "isbn-9784494003877",
+      "isbn-9784751525470",
+      "isbn-9784909809667"
+    ],
+    "decision": "既存の寝る前テーマは眠りへの不安と期待、本テーマは返事の仕方・言葉遊び・その奥の気持ち。童心社2歳～、あすなろ書房4歳〜。絵本の決まり文句を叱る教材にしない。",
+    "source": "https://www.doshinsha.co.jp/search/info.php?isbn=9784494003877"
+  }
+}
