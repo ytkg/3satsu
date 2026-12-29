@@ -2,11 +2,11 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "vitest";
 import { Layout } from "../components/Layout.tsx";
 import {
-  legacyMetadata,
-  legacyStructuredData,
+  readPageMetadata,
+  readStructuredData,
   amazonDestinations,
   visibleSelectionCards,
-} from "../../scripts/legacy-metadata.ts";
+} from "../../scripts/html-audit.ts";
 import { BookCard } from "../components/BookCard.tsx";
 import { ThemeCard } from "../components/ThemeCard.tsx";
 import { Filter } from "../components/Filter.tsx";
@@ -53,7 +53,7 @@ test("production only indexes explicitly indexable pages", () => {
 });
 
 test("legacy titles, descriptions and theme color survive the domain migration", () => {
-  const legacy = legacyMetadata(
+  const legacy = readPageMetadata(
     '<head><title>本 &amp; 問い | 旧サイト</title><meta name="description" content="&quot;本&quot;と&#x27;問い&#x27;"><meta property="og:title" content="旧タイトル"><meta name="theme-color" content="#fff9ec"></head>',
   );
   const html = renderToStaticMarkup(
@@ -61,46 +61,37 @@ test("legacy titles, descriptions and theme color survive the domain migration",
       <h1>新しい見出し</h1>
     </Layout>,
   );
-  expect(legacyMetadata(html)).toMatchObject({ ...legacy, ogDescription: legacy.description });
+  expect(readPageMetadata(html)).toMatchObject({ ...legacy, ogDescription: legacy.description });
   expect(html).toContain('href="https://ehon.3satsu.com/books/example/"');
   expect(html).toContain('name="robots" content="noindex,nofollow"');
 });
 
-test("legacy JSON-LD graphs retain all fields and only migrate Toi URLs", () => {
+test("preserved JSON-LD graphs retain all fields and safely escape content", () => {
   const original = [
     {
       "@type": "Book",
-      "@id": "https://3satsu.com/books/a/#book",
+      "@id": "https://toi.3satsu.com/books/a/#book",
       sameAs: "https://publisher.example/a",
       name: "本 <3",
     },
-    {
-      "@graph": [{ "@type": "BreadcrumbList", itemListElement: [{ item: "https://3satsu.com/" }] }],
-    },
-  ];
-  const oldHtml = original
-    .map((value) => '<script type="application/ld+json">' + JSON.stringify(value) + "</script>")
-    .join("");
-  const schema = legacyStructuredData(oldHtml, "https://3satsu.com", "https://toi.3satsu.com");
-  const html = renderToStaticMarkup(
-    <Layout
-      site="toi"
-      path="/books/a/"
-      title="本"
-      legacySchema={schema}
-      structured={{ "@type": "Book" }}
-    >
-      <h1>本</h1>
-    </Layout>,
-  );
-  expect(legacyStructuredData(html)).toEqual([
-    { ...original[0], "@id": "https://toi.3satsu.com/books/a/#book" },
     {
       "@graph": [
         { "@type": "BreadcrumbList", itemListElement: [{ item: "https://toi.3satsu.com/" }] },
       ],
     },
-  ]);
+  ];
+  const html = renderToStaticMarkup(
+    <Layout
+      site="toi"
+      path="/books/a/"
+      title="本"
+      legacySchema={original}
+      structured={{ "@type": "Book" }}
+    >
+      <h1>本</h1>
+    </Layout>,
+  );
+  expect(readStructuredData(html)).toEqual(original);
   expect(html).not.toContain("本 <3");
 });
 

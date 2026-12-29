@@ -1,7 +1,7 @@
 import type { SiteConfig } from "../types.ts";
 
 export const config: SiteConfig = {
-  enabled: true,
+  affiliate: true,
   clientScript: "staging-nayami.js",
   name: "その悩みに、3冊。",
   host: "nayami.3satsu.com",

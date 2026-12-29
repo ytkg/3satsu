@@ -54,7 +54,7 @@ export function About({ data }: { data: SiteData }) {
       )}
       <h2 className={sectionHeading}>アフィリエイトについて</h2>
       <p>
-        {(siteInfo[data.site].affiliate ?? siteInfo[data.site].enabled)
+        {siteInfo[data.site].affiliate
           ? "Amazonへの紹介リンクを掲載しています。リンクを経由して商品を購入されると、紹介料を受け取る場合があります。"
           : "掲載中のAmazonリンクには紹介料が発生しません。"}
       </p>

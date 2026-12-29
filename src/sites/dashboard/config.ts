@@ -1,7 +1,7 @@
 import type { SiteConfig } from "../types.ts";
 
 export const config: SiteConfig = {
-  enabled: true,
+  affiliate: false,
   name: "3冊。ダッシュボード",
   host: "dashboard.3satsu.com",
   label: "公開選書データ",

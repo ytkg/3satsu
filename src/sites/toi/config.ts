@@ -2,7 +2,7 @@ import { categoryPage, recommendQuestions } from "./lib/recommendations.ts";
 import type { SiteConfig } from "../types.ts";
 
 export const config: SiteConfig = {
-  enabled: true,
+  affiliate: true,
   categoryPage,
   recommendThemes: recommendQuestions,
   name: "その問いに、3冊。",

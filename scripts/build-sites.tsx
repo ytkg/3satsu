@@ -15,7 +15,7 @@ import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import type { ReactNode } from "react";
-import { assertSnapshotMatchesSources, importSnapshots } from "./import-snapshots.ts";
+import { assertCatalogUnchanged, loadCatalogSnapshot } from "./catalog-snapshot.ts";
 import type { LegacyMetadata } from "../src/lib/metadata.ts";
 import {
   adaptSite,
@@ -26,7 +26,7 @@ import {
 } from "../src/lib/model.ts";
 import {
   siteInfo,
-  siteKeys,
+  importedSiteKeys,
   linkedSiteKeys,
   standaloneSiteKeys,
   type SiteKey,
@@ -41,11 +41,12 @@ import { About } from "../src/sites/shared/pages/About.tsx";
 import { sites } from "../src/sites/index.ts";
 import { authorsOf } from "../src/sites/toi/lib/authors.ts";
 import {
-  legacyMetadata,
-  legacyStructuredData,
+  readPageMetadata,
+  readStructuredData,
   amazonDestinations,
   visibleSelectionCards,
-} from "./legacy-metadata.ts";
+  isLocalRedirect,
+} from "./html-audit.ts";
 import type { CatalogSiteId, SiteId } from "../src/lib/snapshot.ts";
 import { authorData } from "../src/sites/author/lib/catalog.ts";
 import { Home as AuthorHome } from "../src/sites/author/pages/Home.tsx";
@@ -65,7 +66,7 @@ export function buildSites(
   const { toi } = roots;
   assert.equal(snapshot.schemaVersion, 1);
   const revisions = Object.fromEntries(
-    siteKeys.map((site) => [
+    importedSiteKeys.map((site) => [
       site,
       execFileSync("git", ["-C", roots[site], "log", "-1", "--format=%H", "--", "data"], {
         encoding: "utf8",
@@ -73,7 +74,7 @@ export function buildSites(
     ]),
   );
   const manifests = Object.fromEntries(
-    siteKeys.map((site) => [
+    importedSiteKeys.map((site) => [
       site,
       JSON.parse(readFileSync(join(roots[site], "legacy-routes.json"), "utf8")),
     ]),
@@ -100,7 +101,7 @@ export function buildSites(
   rmSync(outRoot, { recursive: true, force: true });
   mkdirSync(outRoot, { recursive: true });
   const all = Object.fromEntries(
-    siteKeys.map((site) => [site, adaptSite(snapshot, site)]),
+    importedSiteKeys.map((site) => [site, adaptSite(snapshot, site)]),
   ) as Record<SiteId, SiteData>;
   const routeManifest: Record<string, string[]> = {};
   const legacyCoverPaths: Record<SiteId, Set<string>> = {
@@ -348,7 +349,7 @@ export function buildSites(
     };
   }
 
-  for (const site of siteKeys) {
+  for (const site of importedSiteKeys) {
     const data = all[site];
     baseAssets(site);
     copyCovers(site, data);
@@ -386,6 +387,7 @@ export function buildSites(
     });
     if (site === "toi") {
       for (const [path, aliasTarget] of Object.entries(manifests.toi.redirects)) {
+        assert.ok(isLocalRedirect(path, aliasTarget), "Invalid legacy redirect " + path);
         if (existsSync(outputFile(site, path))) continue;
         assert.ok(
           existsSync(outputFile(site, aliasTarget)),
@@ -432,7 +434,7 @@ export function buildSites(
     for (const path of routes) {
       const saved = retained.get(site + path);
       const newHtml = readFileSync(outputFile(site, path), "utf8");
-      const newMeta = legacyMetadata(newHtml);
+      const newMeta = readPageMetadata(newHtml);
       const theme = data.themes.find((theme) => theme.path === path);
       const detailBook = data.books.find((book) => path === "/books/" + book.id + "/");
       if (theme || detailBook) {
@@ -478,7 +480,7 @@ export function buildSites(
       }
       if (saved) {
         assert.deepEqual(
-          legacyStructuredData(newHtml),
+          readStructuredData(newHtml),
           saved.schema,
           "Schema changed " + site + path,
         );
@@ -577,7 +579,10 @@ export function buildSites(
     <Apex
       counts={{
         ...Object.fromEntries(
-          siteKeys.map((s) => [s, { themes: all[s].themes.length, books: all[s].books.length }]),
+          importedSiteKeys.map((s) => [
+            s,
+            { themes: all[s].themes.length, books: all[s].books.length },
+          ]),
         ),
         author: { themes: author.themes.length, books: author.books.length },
         city: { themes: city.themes.length, books: city.books.length },
@@ -621,7 +626,9 @@ export function buildSites(
   writeFileSync(
     join(outRoot, "legacy-cover-manifest.json"),
     JSON.stringify(
-      Object.fromEntries(siteKeys.map((site) => [site, [...legacyCoverPaths[site]].sort()])),
+      Object.fromEntries(
+        importedSiteKeys.map((site) => [site, [...legacyCoverPaths[site]].sort()]),
+      ),
       null,
       2,
     ) + "\n",
@@ -629,7 +636,7 @@ export function buildSites(
 
   console.log(
     "Legacy cover aliases:",
-    siteKeys.map((site) => site + " " + legacyCoverPaths[site].size).join(", "),
+    importedSiteKeys.map((site) => site + " " + legacyCoverPaths[site].size).join(", "),
   );
   let checkedLinks = 0;
   for (const { site, file, indexable } of renderedPages) {
@@ -662,59 +669,61 @@ export function buildSites(
       checkedLinks +
       " local links and assets verified",
   );
-  const inventory = [...siteKeys, ...standaloneSiteKeys, "apex", "dashboard"].map((site) => {
-    const dir = join(outRoot, site);
-    const files = readdirSync(dir, { recursive: true, encoding: "utf8" })
-      .map((name) => statSync(join(dir, name)))
-      .filter((entry) => entry.isFile());
-    const maxBytes = Math.max(...files.map((entry) => entry.size));
-    // Conservative Free-plan limits; count even the two special configuration files.
-    assert.ok(
-      files.length <= 20_000 && maxBytes <= 25 * 1024 * 1024,
-      "Free-plan asset limit exceeded for " + site,
-    );
-    writeFileSync(
-      join(outRoot, "wrangler." + site + ".json"),
-      JSON.stringify(
-        {
-          // Keep the existing author Worker attached to its custom domain during promotion.
-          name:
-            site === "author"
-              ? production
-                ? "3satsu-stage-author"
-                : "3satsu-preview-author"
-              : "3satsu-" + (production ? "" : "stage-") + site,
-          compatibility_date: "2026-10-19",
-          workers_dev: site === "author" && !production,
-          preview_urls: false,
-          ...(production
-            ? {
-                routes: (site === "apex"
-                  ? ["3satsu.com", "www.3satsu.com"]
-                  : [siteInfo[site as SiteKey].host]
-                ).map((pattern) => ({ pattern, custom_domain: true })),
-              }
-            : {}),
-          assets: {
-            directory: "./" + site,
-            html_handling: "auto-trailing-slash",
-            not_found_handling: "404-page",
+  const inventory = [...importedSiteKeys, ...standaloneSiteKeys, "apex", "dashboard"].map(
+    (site) => {
+      const dir = join(outRoot, site);
+      const files = readdirSync(dir, { recursive: true, encoding: "utf8" })
+        .map((name) => statSync(join(dir, name)))
+        .filter((entry) => entry.isFile());
+      const maxBytes = Math.max(...files.map((entry) => entry.size));
+      // Conservative Free-plan limits; count even the two special configuration files.
+      assert.ok(
+        files.length <= 20_000 && maxBytes <= 25 * 1024 * 1024,
+        "Free-plan asset limit exceeded for " + site,
+      );
+      writeFileSync(
+        join(outRoot, "wrangler." + site + ".json"),
+        JSON.stringify(
+          {
+            // Keep the existing author Worker attached to its custom domain during promotion.
+            name:
+              site === "author"
+                ? production
+                  ? "3satsu-stage-author"
+                  : "3satsu-preview-author"
+                : "3satsu-" + (production ? "" : "stage-") + site,
+            compatibility_date: "2026-10-19",
+            workers_dev: site === "author" && !production,
+            preview_urls: false,
+            ...(production
+              ? {
+                  routes: (site === "apex"
+                    ? ["3satsu.com", "www.3satsu.com"]
+                    : [siteInfo[site as SiteKey].host]
+                  ).map((pattern) => ({ pattern, custom_domain: true })),
+                }
+              : {}),
+            assets: {
+              directory: "./" + site,
+              html_handling: "auto-trailing-slash",
+              not_found_handling: "404-page",
+            },
           },
-        },
-        null,
-        2,
-      ) + "\n",
-    );
-    return {
-      site,
-      files: files.length,
-      maxBytes,
-      totalBytes: files.reduce((bytes, entry) => bytes + entry.size, 0),
-    };
-  });
+          null,
+          2,
+        ) + "\n",
+      );
+      return {
+        site,
+        files: files.length,
+        maxBytes,
+        totalBytes: files.reduce((bytes, entry) => bytes + entry.size, 0),
+      };
+    },
+  );
   writeFileSync(join(outRoot, "asset-inventory.json"), JSON.stringify(inventory, null, 2) + "\n");
   console.log("Cloudflare Free-plan asset inventory:", inventory);
-  assertSnapshotMatchesSources(snapshot, roots);
+  assertCatalogUnchanged(snapshot, roots);
   writeFileSync(
     join(outRoot, "migration-preflight.json"),
     JSON.stringify(
@@ -763,5 +772,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
     ehon: resolve("catalog/ehon"),
     nayami: resolve("catalog/nayami"),
   };
-  buildSites(importSnapshots(roots), roots, args[0] === "--production");
+  buildSites(loadCatalogSnapshot(roots), roots, args[0] === "--production");
 }

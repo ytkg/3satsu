@@ -6,7 +6,7 @@
 - 絵本: `catalog/ehon/data/`
 - 悩み: `catalog/nayami/data/`
 
-選書・書誌・書影許諾はこのリポジトリで管理する。書影は [移行データの構成](../catalog/README.md) に従い、原本と必要な公開互換用画像を保持する。取り込みは `scripts/import-snapshots.ts`、共通データ型は `src/lib/snapshot.ts`。共通書誌マスターはビルド時に生成し、サイトごとの書誌表記と権利情報を保持する。
+選書・書誌・書影許諾はこのリポジトリで管理する。書影は [移行データの構成](../catalog/README.md) に従い、原本と必要な公開互換用画像を保持する。取り込みは `scripts/catalog-snapshot.ts`、共通データ型は `src/lib/snapshot.ts`。共通書誌マスターはビルド時に生成し、サイトごとの書誌表記と権利情報を保持する。
 
 ## 公開条件
 

@@ -133,8 +133,6 @@ export interface MetadataConflict {
 
 interface SnapshotSite {
   bookIdMap: Record<string, string>;
-  legacyOrigin: string;
-  route: string;
   selectionReview: unknown;
 }
 export interface Snapshot {

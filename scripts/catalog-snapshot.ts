@@ -1,7 +1,6 @@
-/** Read existing content without modifying it. Output is staging data, never production. */
-import { readFileSync, mkdirSync, writeFileSync } from "node:fs";
+/** Read the versioned catalog without modifying source data. */
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
-import { fileURLToPath } from "node:url";
 import { strict as assert } from "node:assert";
 import type {
   BookMetadata,
@@ -39,7 +38,7 @@ const normalizeText = (v: unknown) =>
   typeof v === "string" ? v.normalize("NFKC").replace(/\s+/gu, "").trim() : v;
 const compare = (a: unknown, b: unknown) => normalizeText(a) === normalizeText(b);
 
-export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>): Snapshot {
+export function loadCatalogSnapshot({ toi, ehon, nayami }: Record<SiteId, string>): Snapshot {
   const books: Record<string, Edition> = {};
   const conflicts: MetadataConflict[] = [];
   function add(
@@ -118,8 +117,6 @@ export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>): 
       tags: read(toi, "tags"),
       recent: read(toi, "recent-questions"),
       selectionReview: read(toi, "selection-review"),
-      legacyOrigin: "https://toi.3satsu.com",
-      route: "/questions/",
     };
     assert.equal(
       groups.flatMap((g) => g.questions).filter((q) => q.selection).length,
@@ -160,8 +157,6 @@ export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>): 
       collections,
       coverPolicy: read(ehon, "cover-policy"),
       selectionReview: read(ehon, "selection-review"),
-      legacyOrigin: "https://ehon.3satsu.com",
-      route: "/sets/",
     };
   })();
   const nayamiSite = (() => {
@@ -194,8 +189,6 @@ export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>): 
       coverPolicy: read(nayami, "cover-policy"),
       selectionReview: read(nayami, "selection-review"),
       reviewedSelections: read(nayami, "reviewed-selections"),
-      legacyOrigin: "https://nayami.3satsu.com",
-      route: "/themes/",
     };
   })();
   return {
@@ -205,34 +198,10 @@ export function importSnapshots({ toi, ehon, nayami }: Record<SiteId, string>): 
     conflicts,
   };
 }
-export function assertSnapshotMatchesSources(snapshot: Snapshot, roots: Record<SiteId, string>) {
+export function assertCatalogUnchanged(snapshot: Snapshot, roots: Record<SiteId, string>) {
   assert.deepEqual(
     snapshot,
-    importSnapshots(roots),
-    "Snapshot is stale: import the source repositories again",
-  );
-}
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const [toi, ehon, nayami, out] = process.argv.slice(2);
-  if (!toi || !ehon || !nayami || !out)
-    throw Error("Usage: node --import tsx scripts/import-snapshots.ts TOI EHON NAYAMI OUTPUT_DIR");
-  const stage = importSnapshots({ toi, ehon, nayami });
-  mkdirSync(out, { recursive: true });
-  for (const [key, value] of Object.entries(stage))
-    writeFileSync(join(out, key + ".json"), JSON.stringify(value, null, 2) + "\n");
-  const { sites, books, conflicts } = stage;
-  console.log(
-    JSON.stringify(
-      {
-        isbnEditions: Object.keys(books).length,
-        toiQuestions: sites.toi.groups.flatMap((g) => g.questions).filter((q) => q.selection)
-          .length,
-        ehonThemes: sites.ehon.collections.length,
-        nayamiThemes: sites.nayami.publication.length,
-        metadataConflicts: conflicts.length,
-      },
-      null,
-      2,
-    ),
+    loadCatalogSnapshot(roots),
+    "Snapshot is stale: catalog data changed during the build",
   );
 }
