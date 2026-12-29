@@ -1727,6 +1727,54 @@
       "pages": 688,
       "format": "ちくま文庫",
       "amazon": "https://www.amazon.co.jp/dp/4480021671"
+    },
+    {
+      "isbn": "9784101062617",
+      "title": "皆のあらばしり",
+      "author": "乗代雄介",
+      "publisher": "新潮社",
+      "cover": "9784101062617.jpg",
+      "credit": "乗代雄介『皆のあらばしり』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/106261/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/106261/106261_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4ffdab64d156aa98456357a54b862ccc8da8ad38f8164608a0034e0c6d035557",
+      "published": "2025-07-29",
+      "pages": 176,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101062617"
+    },
+    {
+      "isbn": "9784101369181",
+      "title": "火車",
+      "author": "宮部みゆき",
+      "publisher": "新潮社",
+      "cover": "9784101369181.jpg",
+      "credit": "宮部みゆき『火車』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/136918/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136918/136918_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "c152d84d78739742b276caaaf7acd1abe692ce71fedccc17c183adc9a99b3573",
+      "published": "1998-01-30",
+      "pages": 704,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101369186"
+    },
+    {
+      "isbn": "9784909045843",
+      "title": "宇都宮LRT物語 ～ライトレールPhotos＆Novels～",
+      "author": "長谷川美緒 著・大岡和摩 著・熨斗克信 著・川島彩 著・齋藤圭介 著・栗山直樹 著",
+      "publisher": "虹色社",
+      "cover": "9784909045843.jpg",
+      "credit": "長谷川美緒 著・大岡和摩 著・熨斗克信 著・川島彩 著・齋藤圭介 著・栗山直樹 著『宇都宮LRT物語 ～ライトレールPhotos＆Novels～』（虹色社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909045843",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909045843_600.jpg?lastupdated=2026-06-16T17%3A21%3A57%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784909045843",
+      "sha256": "7215ed228585618d26bb3c5df8d33f9b9f8709b52cd4c78f0a37e80614af8889",
+      "published": "2025-12-21",
+      "pages": 260,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4909045848"
     }
   ],
   "cities": [
@@ -2999,6 +3047,38 @@
           "reason": "収録長編「行人」では、家族が和歌の浦を旅するなか、兄の依頼を受けた弟と兄嫁の関係が揺れ動く。遊覧地として開発が進んだ明治末期の海辺の風景を通して、家族であっても互いの心を知ることが難しいという漱石の問いに触れられます。",
           "settingEvidence": "和歌山県の歴史文化案内が「行人」に和歌の浦の風景や二郎と兄嫁の宿泊が描かれると紹介。筑摩書房公式の収録作品表で同作を確認。",
           "settingSource": "https://wakayama-rekishi100.jp/story/090.html"
+        }
+      ]
+    },
+    {
+      "id": "tochigi",
+      "name": "栃木県",
+      "prefecture": "栃木県",
+      "scope": "都道府県",
+      "subregion": "栃木県全域",
+      "intro": "栃木市の古城跡で幻の書物を探す高校生、失踪事件の手がかりを追って宇都宮を訪れる刑事、ライトレール沿線の暮らしを描いた六つの短編。歴史の名残と現在の生活を重ねて県内を巡る三冊です。",
+      "aliases": ["とちぎ", "栃木", "栃木市", "皆川城址", "宇都宮", "ライトレール", "LRT", "芳賀"],
+      "picks": [
+        {
+          "isbn": "9784101062617",
+          "label": "栃木市・皆川城址周辺",
+          "reason": "歴史研究部の高校生が、古城跡で出会った見知らぬ男と一緒に、古い書物の行方を追い始める。身近な土地に残る言い伝えや記録を調べることで、歩き慣れた街が新しい顔を見せる物語です。",
+          "settingEvidence": "新潮編集長が栃木市の古城跡周辺を舞台とし、地元高校生が史料を調べる中篇と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/shincho/backnumber/20210907/"
+        },
+        {
+          "isbn": "9784101369181",
+          "label": "宇都宮市",
+          "reason": "姿を消した婚約者の行方を探す刑事の本間は、その女性の身元と過去を追うなかで宇都宮にも足を運ぶ。人々の証言を手がかりに、消費社会の陰で人生が変わってしまった人の足跡をたどるミステリーです。",
+          "settingEvidence": "宇都宮市立図書館が「舞台の中心が宇都宮」の作品一覧に『火車』を掲載。出版社の作品紹介が刑事による女性の失踪調査を物語の中心と明記。",
+          "settingSource": "https://www.lib-utsunomiya.jp/home/aboututsunomiya/page_20230922161138/page_20230922161153"
+        },
+        {
+          "isbn": "9784909045843",
+          "label": "宇都宮・芳賀ライトレール沿線",
+          "reason": "宇都宮の街を走るライトレールの沿線を題材に六人の作家が書き下ろした小説集。収録された写真とあわせて読むと、普段の通勤や通学で通り過ぎる車窓の向こうにも、それぞれの日常や物語があることを思い描けます。",
+          "settingEvidence": "版元提供の紹介が宇都宮ライトレールの沿線を舞台にした六人の作家の書き下ろし小説と写真を収録すると明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784909045843"
         }
       ]
     }
