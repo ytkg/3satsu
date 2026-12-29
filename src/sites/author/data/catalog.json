@@ -5063,6 +5063,30 @@
           "reason": "エチオピアのデラシャ人の食生活を取材したノンフィクション。旅の出来事を通じ、私たちが当たり前だと思う食事の形を考える。"
         }
       ]
+    },
+    {
+      "id": "hashimoto-osamu",
+      "name": "橋本治",
+      "reading": "はしもとおさむ",
+      "category": "教養・評論",
+      "intro": "小説、評論、古典の現代語訳など、多様な仕事を手がけた橋本治。物事の考え方、国家の成り立ち、古典文学という三つのテーマで、身近な疑問から思考を広げる著者の方法を知る。",
+      "picks": [
+        {
+          "isbn": "9784480440938",
+          "label": "わからないことから考え始める",
+          "reason": "知っていると思い込まず、自分がどこでつまずいているかに目を向ける。日常で出会う疑問を、新しい発見につなげるための一冊。"
+        },
+        {
+          "isbn": "9784480689610",
+          "label": "国家が成り立つ過程を考える",
+          "reason": "日本の歴史をたどり、国家や政治を考えることが難しいのはなぜかを探る。身の回りの社会を自分の頭で考える入り口になる。"
+        },
+        {
+          "isbn": "9784480689207",
+          "label": "古典を親しみやすく読む",
+          "reason": "昔話や古典作品が持つ意外な面白さを、時代や文章の違いに触れながら解き明かす。堅苦しいイメージを離れて古典に出会う一冊。"
+        }
+      ]
     }
   ],
   "books": [
@@ -15193,6 +15217,54 @@
       "pages": 280,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4860114957"
+    },
+    {
+      "isbn": "9784480440938",
+      "title": "「わからない」という方法",
+      "author": "橋本治 著／武田砂鉄 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480440938.jpg",
+      "credit": "橋本治 著／武田砂鉄 解説『「わからない」という方法』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440938/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440938.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "478a2119f03faa4f82ca549daf0b85832e7c72ee77cc3393fcc67562ba347f50",
+      "published": "2026-04-09",
+      "pages": 288,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480440933"
+    },
+    {
+      "isbn": "9784480689610",
+      "title": "国家を考えてみよう",
+      "author": "橋本治",
+      "publisher": "筑摩書房",
+      "cover": "9784480689610.jpg",
+      "credit": "橋本治『国家を考えてみよう』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689610/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689610.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "fd9924f22ca200da902cb2bff1f74507885576758bc59620db6d8a6b5bb48570",
+      "published": "2016-06-06",
+      "pages": 192,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480689613"
+    },
+    {
+      "isbn": "9784480689207",
+      "title": "古典を読んでみましょう",
+      "author": "橋本治",
+      "publisher": "筑摩書房",
+      "cover": "9784480689207.jpg",
+      "credit": "橋本治『古典を読んでみましょう』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480689207/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480689207.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "b33694217ff5d66e7fc7a4470f83d7fe5c90f55ee653e425396fcedfb9bd9764",
+      "published": "2014-07-07",
+      "pages": 240,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480689206"
     }
   ]
 }
