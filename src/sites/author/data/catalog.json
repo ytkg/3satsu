@@ -4823,6 +4823,126 @@
           "reason": "病の診断を受けた作家が、夫との暮らしや書くことへの思いを日記に残した。小説とは異なる形で、日常と人生を見つめる文章に触れる。"
         }
       ]
+    },
+    {
+      "id": "shishi-bunroku",
+      "name": "獅子文六",
+      "reading": "ししぶんろく",
+      "category": "小説",
+      "intro": "昭和の暮らしにユーモアを見いだした小説家。テレビ時代の恋愛喜劇、父と息子をめぐる自伝的作品、戦後の地方を舞台にした小説から、その幅広い語り口を知る。",
+      "picks": [
+        {
+          "isbn": "9784480430496",
+          "label": "コーヒーから始まる恋愛喜劇",
+          "reason": "コーヒーを淹れるのが得意な人気女優のモエ子。恋人との暮らしが急変し、友人たちも巻き込む騒動が始まる。昭和の人間模様を軽快に楽しめる。"
+        },
+        {
+          "isbn": "9784480439963",
+          "label": "父と息子の時間",
+          "reason": "幼い頃に父を亡くした記憶と、晩年に息子を育てた経験を描く自伝的作品。家族を見つめる獅子文六の別の面に触れる。"
+        },
+        {
+          "isbn": "9784480431554",
+          "label": "戦後の四国で起こる騒動",
+          "reason": "戦争直後、会社から身を隠すように命じられた男が四国へ向かう。東京とは異なる土地の人々との交流を、笑いを交えて描く。"
+        }
+      ]
+    },
+    {
+      "id": "ito-emi",
+      "name": "伊藤絵美",
+      "reading": "いとうえみ",
+      "category": "教養・評論",
+      "intro": "認知行動療法を専門とする伊藤絵美。自分への接し方を考える入門書、身近なセルフケアの実践書、支援者向けの問題解決法を通して、心を扱う方法の幅を知る。",
+      "picks": [
+        {
+          "isbn": "9784480685155",
+          "label": "自分を責めずに向き合う",
+          "reason": "休むことに罪悪感があったり、人に助けを求めづらかったりする人に、自分への接し方を考える機会を与えてくれる入門書。"
+        },
+        {
+          "isbn": "9784794971814",
+          "label": "日常のセルフケアを知る",
+          "reason": "絵を交えながら、日々のストレスに気づき、心をいたわるためのさまざまな実践を紹介する。自分に合う方法を探す手がかりになる。"
+        },
+        {
+          "isbn": "9784866161532",
+          "label": "支援の現場で考える問題解決",
+          "reason": "認知行動療法における問題解決法の考え方と手順を扱う専門書。入門書で触れた考え方が支援の現場でどう使われるかを学ぶ。"
+        }
+      ]
+    },
+    {
+      "id": "tanizaki-junichiro",
+      "name": "谷崎潤一郎",
+      "reading": "たにざきじゅんいちろう",
+      "category": "小説・随筆",
+      "intro": "人間の欲望と日本の美意識を独特の文体で描いた作家。古い伝承を題材にした小説、近代の男女の物語、文章と美を論じる随筆から作品世界に入る。",
+      "picks": [
+        {
+          "isbn": "9784101005065",
+          "label": "古い物語と記憶を訪ねる",
+          "reason": "吉野の旅を通じて母や過去を思う「吉野葛」と、戦国時代を背景にした「盲目物語」。歴史と伝承に向き合う谷崎の文体を味わう。"
+        },
+        {
+          "isbn": "9784101005010",
+          "label": "近代の恋愛と執着",
+          "reason": "会社員の河合譲治とナオミの関係を描いた長編。人を自分の思いどおりにしようとする欲望と、揺らぐ関係を見つめる。"
+        },
+        {
+          "isbn": "9784101005164",
+          "label": "美意識と文章の工夫",
+          "reason": "日本の住まいにおける光と影の美しさを扱う随筆と、文章についての考察を収録する。創作の背後にある谷崎の美意識に触れる。"
+        }
+      ]
+    },
+    {
+      "id": "genji-keita",
+      "name": "源氏鶏太",
+      "reading": "げんじけいた",
+      "category": "小説",
+      "intro": "会社員の経験をもとに仕事と暮らしをユーモラスに描いた作家。定年後の家族、若い会社員の恋と仕事、少女の成長という三つの物語を楽しむ。",
+      "picks": [
+        {
+          "isbn": "9784480434777",
+          "label": "退職金から始まる家族劇",
+          "reason": "定年を迎えた父が貯金を五人の娘と分け合ったことから、それぞれの使い道をめぐって一家に騒動が起こる。お金に表れる人柄が面白い。"
+        },
+        {
+          "isbn": "9784480437181",
+          "label": "昭和の会社員たち",
+          "reason": "総務課で働く桜井大伍と同期の山吹桃子を中心に、職場や恋愛の騒動を描く十三編の連作短編。仕事小説のユーモアを楽しめる。"
+        },
+        {
+          "isbn": "9784480433237",
+          "label": "希望を失わない少女",
+          "reason": "祖母を亡くして東京へ出た有子は、家族の事情に直面しながら実母を探す。彼女の誠実さと周囲の人々の温かさを描く物語。"
+        }
+      ]
+    },
+    {
+      "id": "nakajima-yoshimichi",
+      "name": "中島義道",
+      "reading": "なかじまよしみち",
+      "category": "哲学・思想",
+      "intro": "日常で自明と思われていることを問い直す哲学者。世間との距離の取り方、時間と死の問題、ウィーンの歴史をたどる文章を通して、思索の幅に触れる。",
+      "picks": [
+        {
+          "isbn": "9784480424129",
+          "label": "世間との距離を考える",
+          "reason": "著者自身の経験を通して、社会の期待にすべて応えようとはしない生き方を論じる。懐疑と批判の精神から暮らしを考え直す。"
+        },
+        {
+          "isbn": "9784480512451",
+          "label": "時間を哲学する",
+          "reason": "過去・現在・未来を言葉と存在の問題から見つめ直し、自分の死とは何かという問いに向き合う。著者の哲学的な問題意識をたどれる。"
+        },
+        {
+          "isbn": "9784480432438",
+          "label": "都市の歴史と思想を考える",
+          "reason": "ウィーンの街を歩き、文化と反ユダヤ主義が同居した歴史を批判的に考察する。抽象的な哲学とは異なる形で歴史と社会を見つめる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -14473,6 +14593,246 @@
       "pages": 192,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101360642"
+    },
+    {
+      "isbn": "9784480430496",
+      "title": "コーヒーと恋愛",
+      "author": "獅子文六",
+      "publisher": "筑摩書房",
+      "cover": "9784480430496.jpg",
+      "credit": "獅子文六『コーヒーと恋愛』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480430496/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430496.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "12c54629603cea833c1286e570c4cbee9889867ab032e99fbff7870885ef4973",
+      "published": "2013-04-10",
+      "pages": 400,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480430490"
+    },
+    {
+      "isbn": "9784480439963",
+      "title": "父の乳",
+      "author": "獅子文六 著／岩田敦夫 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480439963.jpg",
+      "credit": "獅子文六 著／岩田敦夫 解説『父の乳』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439963/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439963.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "8bf07f59b03d9fb3548b59e34c9bb451ec14de3f7bf3061c4beaa0b553417cf2",
+      "published": "2024-12-10",
+      "pages": 672,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448043996X"
+    },
+    {
+      "isbn": "9784480431554",
+      "title": "てんやわんや",
+      "author": "獅子文六",
+      "publisher": "筑摩書房",
+      "cover": "9784480431554.jpg",
+      "credit": "獅子文六『てんやわんや』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480431554/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480431554.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "7d00ec12ec8244bb30185950b33032faca6d97152e44fe7be1dcabcf892ae661",
+      "published": "2014-04-09",
+      "pages": 352,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480431551"
+    },
+    {
+      "isbn": "9784480685155",
+      "title": "自分にやさしくする生き方",
+      "author": "伊藤絵美",
+      "publisher": "筑摩書房",
+      "cover": "9784480685155.jpg",
+      "credit": "伊藤絵美『自分にやさしくする生き方』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480685155/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480685155.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "bb33d1478df6589ca733d108c7b0f71b1f354e15db14da82670faa3ae901a604",
+      "published": "2025-03-06",
+      "pages": 240,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480685154"
+    },
+    {
+      "isbn": "9784794971814",
+      "title": "セルフケアの道具箱",
+      "author": "伊藤絵美 著／細川貂々 絵",
+      "publisher": "晶文社",
+      "cover": "9784794971814.jpg",
+      "credit": "伊藤絵美 著／細川貂々 絵『セルフケアの道具箱』（晶文社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784794971814",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784794971814_600.jpg?lastupdated=2021-12-08T11%3A44%3A37%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "315701357f35cb8aa0f8b3ae80821fae20f6e156ae90d7f20377bbbf8f2c77e4",
+      "published": "2020-07-03",
+      "pages": 304,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4794971818"
+    },
+    {
+      "isbn": "9784866161532",
+      "title": "世界一隅々まで書いた認知行動療法・問題解決法の本",
+      "author": "伊藤絵美",
+      "publisher": "遠見書房",
+      "cover": "9784866161532.jpg",
+      "credit": "伊藤絵美『世界一隅々まで書いた認知行動療法・問題解決法の本』（遠見書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784866161532",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784866161532_600.jpg?lastupdated=2022-12-22T12%3A00%3A52%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "c355567ef9e2dcec5a7225c38eb429d7cf97f8fc90d72520f85849df8f0d879d",
+      "published": "2022-10-03",
+      "pages": 144,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4866161531"
+    },
+    {
+      "isbn": "9784101005065",
+      "title": "吉野葛・盲目物語",
+      "author": "谷崎潤一郎",
+      "publisher": "新潮社",
+      "cover": "9784101005065.jpg",
+      "credit": "谷崎潤一郎『吉野葛・盲目物語』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100506/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100506/100506_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0901830d18dfa50f9e2e727cb23357934cf57b5128fa57213754263ea7ee6b4a",
+      "published": "1951-08-14",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101005060"
+    },
+    {
+      "isbn": "9784101005010",
+      "title": "痴人の愛",
+      "author": "谷崎潤一郎",
+      "publisher": "新潮社",
+      "cover": "9784101005010.jpg",
+      "credit": "谷崎潤一郎『痴人の愛』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100501/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100501/100501_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "82ea256b968d91cfe5fe6f1f8ddc0659efe1f761fdb5cfbc63fecbc9a8aed8e1",
+      "published": "1947-11-12",
+      "pages": 464,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410100501X"
+    },
+    {
+      "isbn": "9784101005164",
+      "title": "陰翳礼讃・文章読本",
+      "author": "谷崎潤一郎 著／筒井康隆 解説",
+      "publisher": "新潮社",
+      "cover": "9784101005164.jpg",
+      "credit": "谷崎潤一郎 著／筒井康隆 解説『陰翳礼讃・文章読本』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100516/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100516/100516_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "2e98a8950066448421101933bff5c305eea63f4dff72dd0a47ed0cc04f520f55",
+      "published": "2016-07-28",
+      "pages": 352,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101005168"
+    },
+    {
+      "isbn": "9784480434777",
+      "title": "家庭の事情",
+      "author": "源氏鶏太",
+      "publisher": "筑摩書房",
+      "cover": "9784480434777.jpg",
+      "credit": "源氏鶏太『家庭の事情』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480434777/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480434777.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "0c45f82a1c0e1033aa02f9aa3a6d6840ef518102b7e7da44be6cae09643e2a33",
+      "published": "2017-11-08",
+      "pages": 384,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480434771"
+    },
+    {
+      "isbn": "9784480437181",
+      "title": "明日は日曜日",
+      "author": "源氏鶏太",
+      "publisher": "筑摩書房",
+      "cover": "9784480437181.jpg",
+      "credit": "源氏鶏太『明日は日曜日』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437181/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437181.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "9b88949fd65140955c66c68bbdf8c88583d7638219e319fed4e1243107095f78",
+      "published": "2021-02-10",
+      "pages": 352,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437185"
+    },
+    {
+      "isbn": "9784480433237",
+      "title": "青空娘",
+      "author": "源氏鶏太",
+      "publisher": "筑摩書房",
+      "cover": "9784480433237.jpg",
+      "credit": "源氏鶏太『青空娘』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480433237/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480433237.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "dfbdfe235b7abd86b5eaef5845cb2b93a3a6d00189c0298243d7aef587639295",
+      "published": "2016-02-09",
+      "pages": 352,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480433236"
+    },
+    {
+      "isbn": "9784480424129",
+      "title": "人生を〈半分〉降りる",
+      "author": "中島義道 著／中野翠 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480424129.jpg",
+      "credit": "中島義道 著／中野翠 解説『人生を〈半分〉降りる』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480424129/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/extra/9784480424129.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6d420569e2258f9d89b3a29a5c938895edf4308da92caff191cb83128217b24c",
+      "published": "2008-01-09",
+      "pages": 288,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480424121"
+    },
+    {
+      "isbn": "9784480512451",
+      "title": "時間と死",
+      "author": "中島義道",
+      "publisher": "筑摩書房",
+      "cover": "9784480512451.jpg",
+      "credit": "中島義道『時間と死』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480512451/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480512451.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "e0218fa8024d1814193676c8ea13d98d7bbd4ce80fb3a08391cd7eda86bde870",
+      "published": "2024-06-06",
+      "pages": 224,
+      "format": "ちくま学芸文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480512454"
+    },
+    {
+      "isbn": "9784480432438",
+      "title": "ヒトラーのウィーン",
+      "author": "中島義道",
+      "publisher": "筑摩書房",
+      "cover": "9784480432438.jpg",
+      "credit": "中島義道『ヒトラーのウィーン』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480432438/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480432438.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "c134dcd71c5af61679eb7b86a96e41a98930fc8893bdf9130a27fc809970a752",
+      "published": "2015-01-07",
+      "pages": 272,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480432434"
     }
   ]
 }
