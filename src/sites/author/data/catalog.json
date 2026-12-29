@@ -4247,6 +4247,126 @@
           "reason": "ジョバンニの銀河を巡る旅を、佐藤の木版画と土屋裕美が要約・再編成した文章で辿る。木目で表された空や水、墨色の夜と大胆な銀河の構図を見比べると、版画ならではの奥行きが伝わる。"
         }
       ]
+    },
+    {
+      "id": "david-walker",
+      "name": "デイヴィッド・ウォーカー",
+      "reading": "でいゔぃっどうぉーかー",
+      "category": "絵本",
+      "intro": "動物たちの丸みのある造形で、子どもの気持ちを表現するアメリカの絵本作家。自ら文と絵を手がけた二冊と、歌を絵本にする画家としての仕事を比べる。",
+      "picks": [
+        {
+          "isbn": "9784909809520",
+          "label": "小さな勇気",
+          "reason": "大きなライオンたちとは遊べずにいた小さなライオンが、鳥の友達を助けに行く。怖さと勇気が同居する主人公の様子を、動物たちの表情と一緒に追いたい。"
+        },
+        {
+          "isbn": "9784909809667",
+          "label": "寝る前の親子",
+          "reason": "寝たくない子パンダと、どうして眠れないのかを考える家族。やさしい動物の造形が、寝かしつけをめぐる親子の小さなすれ違いを伝えてくれる。"
+        },
+        {
+          "isbn": "9784909809155",
+          "label": "歌の情景を描く",
+          "reason": "ボブ・ディランの歌をドリアン助川が訳し、ウォーカーが絵を手がけた一冊。自分の文章ではないことばにどんな動物の世界を与えたか、画家の仕事として味わいたい。"
+        }
+      ]
+    },
+    {
+      "id": "aoki-masakazu",
+      "name": "青木優和",
+      "reading": "あおきまさかず",
+      "category": "科学絵本",
+      "intro": "海の生態を研究する科学者。身近な海藻や小さな生き物の暮らしを物語と精密な図解で伝える三冊から、見慣れた海の中にある豊かなつながりを知る。",
+      "picks": [
+        {
+          "isbn": "9784773502961",
+          "label": "小さな生き物を発見",
+          "reason": "海藻の森で暮らす小さなワレカラを主人公に、体の特徴や藻場の環境を知る。付録にはいくつもの種類や観察の手がかりもあり、研究者の目で海を見るきっかけになる。"
+        },
+        {
+          "isbn": "9784773503050",
+          "label": "身近な食材の生態",
+          "reason": "食事でおなじみのわかめが、海の中でどのように育ち、次の世代を残すのか。観察や養殖の解説もあり、食卓と海の生態をつないで読める。"
+        },
+        {
+          "isbn": "9784773503227",
+          "label": "海藻と動物の関係",
+          "reason": "南三陸を訪ねた子どもがウニの生態を知る話。ウニの増え方や海藻の森との関係を通して、一つの生き物を観察するだけでは見えない海の変化を学べる。"
+        }
+      ]
+    },
+    {
+      "id": "sekiguchi-shun",
+      "name": "関口シュン",
+      "reading": "せきぐちしゅん",
+      "category": "科学絵本",
+      "intro": "漫画と絵本で表現してきた作家が、子どもたちの日常の疑問から天体への好奇心を育てる。月の観察、日食と月食、星座へと視野を広げる三冊。",
+      "picks": [
+        {
+          "isbn": "9784864120517",
+          "label": "月を毎日見る",
+          "reason": "サツキとヨウスケがおばあちゃんとの会話から一か月の月の観察を始める。暮らしの出来事と暦を結びつける描き方で、夜空を見る楽しみが増える。"
+        },
+        {
+          "isbn": "9784864120524",
+          "label": "天体現象のしくみ",
+          "reason": "月と太陽が欠けるのはなぜなのか。日食や月食を身近な会話から考え、天体現象と人々の暮らしが結びついていることを知る科学絵本。"
+        },
+        {
+          "isbn": "9784864120555",
+          "label": "夜空を広く見渡す",
+          "reason": "夏休みに一家で星座キャンプをするサツキたち。月の観察からさらに夜空全体へ視野を広げ、星座を見つける各人の楽しみ方を読める。"
+        }
+      ]
+    },
+    {
+      "id": "tendo-arata",
+      "name": "天童荒太",
+      "reading": "てんどうあらた",
+      "category": "小説・随筆",
+      "intro": "人の心の痛みを、物語と若い読者への語りかけの両方で考える小説家。包帯クラブの始まり、その先にある大人たちの姿、十代への直接のメッセージを三冊で辿る。",
+      "picks": [
+        {
+          "isbn": "9784480430151",
+          "label": "傷に寄り添う物語",
+          "reason": "町に暮らす高校生たちが、傷ついた人の気持ちを守るために活動を始める。戦わない方法で他人の痛みに向き合う物語から、作家の問題意識に触れる。"
+        },
+        {
+          "isbn": "9784480440327",
+          "label": "成長した仲間のその後",
+          "reason": "高校生だった六人が大人となり、さまざまな場所で活動を続けていく。前作の志を持ち続けることの難しさや、他人の痛みに気づく方法を考える続編。"
+        },
+        {
+          "isbn": "9784480684431",
+          "label": "若い読者への言葉",
+          "reason": "高校生との対話や問いへの答えを通じて、生き延びることや人に頼ることについて考える。小説とは異なる直接の語りかけから、作家の考え方を知ることができる。"
+        }
+      ]
+    },
+    {
+      "id": "yamamoto-shugoro",
+      "name": "山本周五郎",
+      "reading": "やまもとしゅうごろう",
+      "category": "小説",
+      "intro": "市井の人々の心と暮らしを深く見つめた小説家。江戸の職人を描く人情小説、漁師町の自伝的小説、甲州の怪奇幻想譚という違う舞台から、作品世界の広さに触れる。",
+      "picks": [
+        {
+          "isbn": "9784101134109",
+          "label": "友情を描く時代小説",
+          "reason": "冤罪を負った表具職人の栄二と、その友人さぶの物語。人への信頼を失った青年が他者との関係を通して変わっていく過程を味わう。"
+        },
+        {
+          "isbn": "9784101134840",
+          "label": "漁師町の暮らし",
+          "reason": "小さな舟を買わされ、漁師町の住人たちと交流していく「私」。貧しさも狡猾さも笑いもある町の日々を、時代小説とは違う自伝的筆致で描く。"
+        },
+        {
+          "isbn": "9784101134260",
+          "label": "幻想と歴史の世界",
+          "reason": "甲州で失踪した叔父の遺品から武田家の財宝の謎に近づく江戸の青年。土地の歴史と雄大な自然、怪奇幻想が交わるロマンを味わえる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -12745,6 +12865,246 @@
       "pages": 52,
       "format": "絵本",
       "amazon": "https://www.amazon.co.jp/dp/4864124663"
+    },
+    {
+      "isbn": "9784909809520",
+      "title": "ちっちゃくたって",
+      "author": "デイヴィッド・ウォーカー 文・絵・ギョウ・ヤマグチ 訳",
+      "publisher": "イマジネイション・プラス",
+      "cover": "9784909809520.jpg",
+      "credit": "デイヴィッド・ウォーカー 文・絵・ギョウ・ヤマグチ 訳『ちっちゃくたって』（イマジネイション・プラス刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909809520",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909809520_600.jpg?lastupdated=2023-11-13T09%3A58%3A41%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "f5aa543a91f7f880eb9225077f4d5b56550cf0d8326e96899f2f127f208383a2",
+      "published": "2023-11-16",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/490980952X"
+    },
+    {
+      "isbn": "9784909809667",
+      "title": "ねたくない ちっちゃな パンダ",
+      "author": "デイヴィッド・ウォーカー 文・絵・ギョウ・ヤマグチ 訳",
+      "publisher": "イマジネイション・プラス",
+      "cover": "9784909809667.jpg",
+      "credit": "デイヴィッド・ウォーカー 文・絵・ギョウ・ヤマグチ 訳『ねたくない ちっちゃな パンダ』（イマジネイション・プラス刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909809667",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909809667_600.jpg?lastupdated=2025-07-08T13%3A19%3A42%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "33414baf87d3d54f6d078d9897dd6b4ba42a0a93c5534eb4e07a39bf5d6221eb",
+      "published": "2025-06-30",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/490980966X"
+    },
+    {
+      "isbn": "9784909809155",
+      "title": "きみがいないと",
+      "author": "ボブ・ディラン 著・デイヴィッド・ウォーカー 絵・ドリアン助川 訳",
+      "publisher": "イマジネイション・プラス",
+      "cover": "9784909809155.jpg",
+      "credit": "ボブ・ディラン 著・デイヴィッド・ウォーカー 絵・ドリアン助川 訳『きみがいないと』（イマジネイション・プラス刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784909809155",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784909809155_600.jpg?lastupdated=2026-05-12T16%3A51%3A30%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "28b15057e9bbf3c167178a4c913fc1b5bfe27c8dce3f3eda8cfa2b4496b1404c",
+      "published": "2019-11-21",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4909809155"
+    },
+    {
+      "isbn": "9784773502961",
+      "title": "われから",
+      "author": "青木優和 文・畑中富美子 絵",
+      "publisher": "仮説社",
+      "cover": "9784773502961.jpg",
+      "credit": "青木優和 文・畑中富美子 絵『われから』（仮説社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784773502961",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784773502961_600.jpg?lastupdated=2022-06-14T10%3A22%3A08%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "5d6c84a74bc26d2b045f6332098000f94f9baeda6a3d3b5a271293db95a2523c",
+      "published": "2019-04-05",
+      "pages": 42,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4773502967"
+    },
+    {
+      "isbn": "9784773503050",
+      "title": "わかめ",
+      "author": "青木優和 文・畑中富美子 絵・田中次郎 監修",
+      "publisher": "仮説社",
+      "cover": "9784773503050.jpg",
+      "credit": "青木優和 文・畑中富美子 絵・田中次郎 監修『わかめ』（仮説社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784773503050",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784773503050_600.jpg?lastupdated=2022-08-25T12%3A37%3A09%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "19fd2ad17c4200cdeac89a167206c81658a76f00d99222f53e59e0b1c6e572b1",
+      "published": "2020-12-18",
+      "pages": 42,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/477350305X"
+    },
+    {
+      "isbn": "9784773503227",
+      "title": "うに",
+      "author": "吾妻行雄・青木優和 文・畑中富美子 絵",
+      "publisher": "仮説社",
+      "cover": "9784773503227.jpg",
+      "credit": "吾妻行雄・青木優和 文・畑中富美子 絵『うに』（仮説社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784773503227",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784773503227_600.jpg?lastupdated=2022-10-07T17%3A07%3A47%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "edb2dcd5e27b87525e220c48b85010c767f283c5715f0ae12b32390e9e50b767",
+      "published": "2022-10-14",
+      "pages": 54,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/477350322X"
+    },
+    {
+      "isbn": "9784864120517",
+      "title": "月の満ち欠けのひみつ",
+      "author": "関口シュン 絵・文・木村直人 監修",
+      "publisher": "子どもの未来社",
+      "cover": "9784864120517.jpg",
+      "credit": "関口シュン 絵・文・木村直人 監修『月の満ち欠けのひみつ』（子どもの未来社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784864120517",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784864120517_600.jpg?lastupdated=2017-03-18T15%3A23%3A36%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "5f49a7e408f54c0c0141537136468d789cfa3f1d5e1a4e79cb1f3bd61c1ee2f2",
+      "published": "2013-03-15",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/486412051X"
+    },
+    {
+      "isbn": "9784864120524",
+      "title": "日食・月食のひみつ",
+      "author": "関口シュン 絵・文・木村直人 監修",
+      "publisher": "子どもの未来社",
+      "cover": "9784864120524.jpg",
+      "credit": "関口シュン 絵・文・木村直人 監修『日食・月食のひみつ』（子どもの未来社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784864120524",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784864120524_600.jpg?lastupdated=2022-08-30T09%3A56%3A56%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "8c1a42e314e6977d45aae076a5ad49bf1a9210e1aa9f50d79caabf29714aaaf8",
+      "published": "2013-04-15",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4864120528"
+    },
+    {
+      "isbn": "9784864120555",
+      "title": "星座のひみつ",
+      "author": "関口シュン 絵・文・木村直人 監修",
+      "publisher": "子どもの未来社",
+      "cover": "9784864120555.jpg",
+      "credit": "関口シュン 絵・文・木村直人 監修『星座のひみつ』（子どもの未来社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784864120555",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784864120555_600.jpg?lastupdated=2016-09-16T11%3A25%3A18%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "ce0cecb319b3766c9e12d95c4c9e42e54c8bab60a8cabf875778ae5825f63005",
+      "published": "2014-02-07",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4864120552"
+    },
+    {
+      "isbn": "9784480430151",
+      "title": "包帯クラブ",
+      "author": "天童荒太",
+      "publisher": "筑摩書房",
+      "cover": "9784480430151.jpg",
+      "credit": "天童荒太『包帯クラブ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480430151/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480430151.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "27586fe1df69202609af1c5543888a51ba5d922245eddee66a21ae2e28fa0f7c",
+      "published": "2013-06-10",
+      "pages": 240,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480430156"
+    },
+    {
+      "isbn": "9784480440327",
+      "title": "包帯クラブ ルック・アット・ミー！",
+      "author": "天童荒太",
+      "publisher": "筑摩書房",
+      "cover": "9784480440327.jpg",
+      "credit": "天童荒太『包帯クラブ ルック・アット・ミー！』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440327/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440327.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6b4db61555db8a3700fba360c5659090cccbfa9b65f9630fcf31c3de757f1f70",
+      "published": "2025-10-09",
+      "pages": 336,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480440321"
+    },
+    {
+      "isbn": "9784480684431",
+      "title": "君たちが生き延びるために",
+      "author": "天童荒太",
+      "publisher": "筑摩書房",
+      "cover": "9784480684431.jpg",
+      "credit": "天童荒太『君たちが生き延びるために』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684431/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684431.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "51701a1a7f8352f2ca29d958c8873e6f813aba8f9b923b83b2cb727816e5b51f",
+      "published": "2022-12-06",
+      "pages": 224,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480684433"
+    },
+    {
+      "isbn": "9784101134109",
+      "title": "さぶ",
+      "author": "山本周五郎",
+      "publisher": "新潮社",
+      "cover": "9784101134109.jpg",
+      "credit": "山本周五郎『さぶ』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113410/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113410/113410_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "929810e4b449c256edb2ccf083e31e5608c3300555b21952a9e0231989c03b22",
+      "published": "1965-12-28",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101134103"
+    },
+    {
+      "isbn": "9784101134840",
+      "title": "青べか物語",
+      "author": "山本周五郎",
+      "publisher": "新潮社",
+      "cover": "9784101134840.jpg",
+      "credit": "山本周五郎『青べか物語』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113484/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113484/113484_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4b9fead356bf85f8d42044af2c06aa144ed7f41c55117e31b862b8cd63a729e5",
+      "published": "2018-12-22",
+      "pages": 400,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101134847"
+    },
+    {
+      "isbn": "9784101134260",
+      "title": "山彦乙女",
+      "author": "山本周五郎",
+      "publisher": "新潮社",
+      "cover": "9784101134260.jpg",
+      "credit": "山本周五郎『山彦乙女』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113426/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113426/113426_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a6b8c9434ea5ca6ba198e19e2389617c25c85ef59422d9a466021e0883bbabd6",
+      "published": "1974-10-22",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410113426X"
     }
   ]
 }
