@@ -15,7 +15,8 @@ import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import type { ReactNode } from "react";
-import { assertSnapshotMatchesSources } from "./import-snapshots.ts";
+import { assertSnapshotMatchesSources, importSnapshots } from "./import-snapshots.ts";
+import type { LegacyMetadata } from "../src/lib/metadata.ts";
 import {
   adaptSite,
   type Snapshot,
@@ -44,7 +45,6 @@ import {
   legacyStructuredData,
   amazonDestinations,
   visibleSelectionCards,
-  legacyLocalRedirect,
 } from "./legacy-metadata.ts";
 import type { CatalogSiteId, SiteId } from "../src/lib/snapshot.ts";
 import { authorData } from "../src/sites/author/lib/catalog.ts";
@@ -64,22 +64,39 @@ export function buildSites(
 ) {
   const { toi } = roots;
   assert.equal(snapshot.schemaVersion, 1);
-  function sourceRevisions() {
-    return Object.fromEntries(
-      siteKeys.map((site) => {
-        const git = (...args: string[]) =>
-          execFileSync("git", ["-C", roots[site], ...args], { encoding: "utf8" }).trim();
-        assert.equal(
-          git("status", "--porcelain", "--untracked-files=no"),
-          "",
-          "Uncommitted source changes: " + site,
-        );
-        return [site, git("rev-parse", "HEAD")];
-      }),
-    );
-  }
-  const revisions = sourceRevisions();
-  assertSnapshotMatchesSources(snapshot, roots);
+  const revisions = Object.fromEntries(
+    siteKeys.map((site) => [
+      site,
+      execFileSync("git", ["-C", roots[site], "log", "-1", "--format=%H", "--", "data"], {
+        encoding: "utf8",
+      }).trim(),
+    ]),
+  );
+  const manifests = Object.fromEntries(
+    siteKeys.map((site) => [
+      site,
+      JSON.parse(readFileSync(join(roots[site], "legacy-routes.json"), "utf8")),
+    ]),
+  ) as Record<
+    SiteId,
+    {
+      paths: string[];
+      pages: Record<
+        string,
+        { fingerprint: string; metadata: LegacyMetadata; schema: unknown[]; amazon: string[] }
+      >;
+      redirects: Record<string, string>;
+      retired: string[];
+    }
+  >;
+  const legacyPage = (site: SiteId, path: string, structured?: unknown) => {
+    const page = manifests[site].pages[path];
+    const signature = createHash("sha256")
+      .update(JSON.stringify(structured ?? null))
+      .digest("hex");
+    return page?.fingerprint === signature ? page : undefined;
+  };
+  const retained = new Map<string, NonNullable<ReturnType<typeof legacyPage>>>();
   rmSync(outRoot, { recursive: true, force: true });
   mkdirSync(outRoot, { recursive: true });
   const all = Object.fromEntries(
@@ -114,38 +131,13 @@ export function buildSites(
     const file = outputFile(site, path);
     assert.ok(!existsSync(file), "Duplicate route " + site + path);
     mkdirSync(dirname(file), { recursive: true });
-    const oldFile =
-      site === "apex" ||
-      site === "author" ||
-      site === "city" ||
-      site === "job" ||
-      site === "dashboard"
-        ? undefined
-        : join(
-            roots[site],
-            site === "toi" ? "" : "docs",
-            path.slice(1),
-            ...(path.endsWith("/") ? ["index.html"] : []),
-          );
-    const oldHtml = oldFile && existsSync(oldFile) ? readFileSync(oldFile, "utf8") : undefined;
-    const legacy = oldHtml ? legacyMetadata(oldHtml) : undefined;
-    const legacySchema = oldHtml
-      ? legacyStructuredData(
-          oldHtml,
-          site === "toi" ? "https://toi.3satsu.com" : undefined,
-          site === "toi" ? "https://toi.3satsu.com" : undefined,
-        )
-      : [];
-    if (
-      site !== "apex" &&
-      site !== "author" &&
-      site !== "city" &&
-      site !== "job" &&
-      site !== "dashboard" &&
-      indexable
-    ) {
-      assert.ok(legacy?.title && legacy.description, "Missing legacy metadata " + site + path);
-    }
+    const saved =
+      site === "toi" || site === "ehon" || site === "nayami"
+        ? legacyPage(site, path, structured)
+        : undefined;
+    if (saved) retained.set(site + path, saved);
+    const legacy = saved?.metadata;
+    const legacySchema = saved?.schema ?? [];
     writeFileSync(
       file,
       "<!doctype html>" +
@@ -393,48 +385,37 @@ export function buildSites(
       routeExists: (path) => existsSync(outputFile(site, path)),
     });
     if (site === "toi") {
-      for (const dir of ["questions", "books", "authors", "tags", "about"]) {
-        for (const file of readdirSync(join(toi, dir), { recursive: true, encoding: "utf8" })) {
-          if (!file.endsWith("index.html")) continue;
-          const path = "/" + join(dir, file).replace(/index\.html$/, "");
-          if (existsSync(outputFile(site, path))) continue;
-          const oldHtml = readFileSync(join(toi, dir, file), "utf8");
-          const aliasTarget = legacyLocalRedirect(oldHtml, path, "https://toi.3satsu.com");
-          if (aliasTarget) {
-            assert.ok(
-              existsSync(outputFile(site, aliasTarget)),
-              "Legacy redirect target missing " + path,
-            );
-            const file = outputFile(site, path);
-            mkdirSync(dirname(file), { recursive: true });
-            const canonical = "https://" + siteInfo[site].host + aliasTarget;
-            writeFileSync(
-              file,
-              `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0;url=${aliasTarget}"><title>ページを移動しました</title></head><body><a href="${aliasTarget}">新しいページへ</a></body></html>\n`,
-            );
-            renderedPages.push({ site, file, indexable: false });
-            continue;
-          }
-          assert.ok(
-            oldHtml.includes("この問いの選書を見直し中です。") &&
-              oldHtml.includes('name="robots" content="noindex"'),
-            "Missing legacy page " + path,
-          );
-          writePage(
-            site,
-            path,
-            "選書を見直し中",
-            <>
-              <h1 className="text-2xl font-bold">この問いの選書を見直し中です。</h1>
-              <p className="my-4">現在とり上げている問いは、問い一覧からご覧ください。</p>
-              <a href="/questions/" className="underline">
-                問い一覧へ戻る
-              </a>
-            </>,
-            undefined,
-            false,
-          );
-        }
+      for (const [path, aliasTarget] of Object.entries(manifests.toi.redirects)) {
+        if (existsSync(outputFile(site, path))) continue;
+        assert.ok(
+          existsSync(outputFile(site, aliasTarget)),
+          "Legacy redirect target missing " + path,
+        );
+        const file = outputFile(site, path);
+        mkdirSync(dirname(file), { recursive: true });
+        const canonical = "https://" + siteInfo[site].host + aliasTarget;
+        writeFileSync(
+          file,
+          `<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><link rel="canonical" href="${canonical}"><meta http-equiv="refresh" content="0;url=${aliasTarget}"><title>ページを移動しました</title></head><body><a href="${aliasTarget}">新しいページへ</a></body></html>\n`,
+        );
+        renderedPages.push({ site, file, indexable: false });
+      }
+      for (const path of manifests.toi.retired) {
+        if (existsSync(outputFile(site, path))) continue;
+        writePage(
+          site,
+          path,
+          "選書を見直し中",
+          <>
+            <h1 className="text-2xl font-bold">この問いの選書を見直し中です。</h1>
+            <p className="my-4">現在とり上げている問いは、問い一覧からご覧ください。</p>
+            <a href="/questions/" className="underline">
+              問い一覧へ戻る
+            </a>
+          </>,
+          undefined,
+          false,
+        );
       }
     }
     const routes = routeManifest[site],
@@ -445,29 +426,29 @@ export function buildSites(
         routes.map((p) => "<url><loc>" + xml(origin + p) + "</loc></url>").join("") +
         "</urlset>",
     );
-    const old = readFileSync(
-      join(roots[site], site === "toi" ? "sitemap.xml" : "docs/sitemap.xml"),
-      "utf8",
-    );
-    const previous = [...old.matchAll(/<loc>([^<]+)<\/loc>/g)].map((x) => new URL(x[1]).pathname);
-    const missing = previous.filter((p) => !routes.includes(p)),
-      extra = routes.filter((p) => !previous.includes(p));
-    if (missing.length || extra.length)
-      throw new Error(site + " route mismatch " + JSON.stringify({ missing, extra }));
-    const publicRoot = site === "toi" ? roots[site] : join(roots[site], "docs");
-    const oldHost = siteInfo[site].host;
-    for (const path of previous) {
-      const file = join(publicRoot, path.slice(1), ...(path.endsWith("/") ? ["index.html"] : []));
-      const html = readFileSync(file, "utf8");
-      const oldMeta = legacyMetadata(html);
+    const previous = manifests[site].paths;
+    const missing = previous.filter((path) => !routes.includes(path));
+    assert.deepEqual(missing, [], site + " missing previous routes");
+    for (const path of routes) {
+      const saved = retained.get(site + path);
       const newHtml = readFileSync(outputFile(site, path), "utf8");
       const newMeta = legacyMetadata(newHtml);
       const theme = data.themes.find((theme) => theme.path === path);
       const detailBook = data.books.find((book) => path === "/books/" + book.id + "/");
       if (theme || detailBook) {
+        const expectedAmazon = [
+          ...new Set(
+            (theme
+              ? theme.sets.flatMap((set) =>
+                  set.picks.map((pick) => data.bookById.get(pick.legacyId)!.amazon),
+                )
+              : [detailBook?.amazon]
+            ).filter((url): url is string => !!url),
+          ),
+        ].sort();
         assert.deepEqual(
           amazonDestinations(newHtml),
-          amazonDestinations(html),
+          expectedAmazon,
           "Amazon destinations changed " + site + path,
         );
         checkedPurchasePages++;
@@ -495,30 +476,17 @@ export function buildSites(
           checkedSelectionCards++;
         }
       }
-      const expectedSchema = legacyStructuredData(html, "https://" + oldHost, origin);
-      if (expectedSchema.length)
+      if (saved) {
         assert.deepEqual(
           legacyStructuredData(newHtml),
-          expectedSchema,
+          saved.schema,
           "Schema changed " + site + path,
         );
-      assert.equal(newMeta.title, oldMeta.title, "Title changed " + site + path);
-      assert.equal(newMeta.description, oldMeta.description, "Description changed " + site + path);
-      if (oldMeta.ogTitle) assert.equal(newMeta.ogTitle, oldMeta.ogTitle);
-      if (oldMeta.ogDescription) assert.equal(newMeta.ogDescription, oldMeta.ogDescription);
-      if (oldMeta.themeColor) assert.equal(newMeta.themeColor, oldMeta.themeColor);
-      for (const match of html.matchAll(/(?:src|srcset|href|content)="([^"]*covers\/[^"]*)"/g)) {
-        for (const candidate of match[1].split(",")) {
-          const url = new URL(candidate.trim().split(/\s+/)[0], "https://" + oldHost + path);
-          if (
-            url.host === oldHost &&
-            (url.pathname.startsWith("/covers/") || url.pathname.startsWith("/assets/covers/"))
-          )
-            assert.ok(
-              legacyCoverPaths[site].has(url.pathname),
-              "Missing legacy cover " + site + url.pathname,
-            );
-        }
+        assert.deepEqual(
+          JSON.parse(JSON.stringify(newMeta)),
+          saved.metadata,
+          "Metadata changed " + site + path,
+        );
       }
     }
     console.log(
@@ -746,7 +714,6 @@ export function buildSites(
   });
   writeFileSync(join(outRoot, "asset-inventory.json"), JSON.stringify(inventory, null, 2) + "\n");
   console.log("Cloudflare Free-plan asset inventory:", inventory);
-  assert.deepEqual(sourceRevisions(), revisions, "Source repositories changed during the build");
   assertSnapshotMatchesSources(snapshot, roots);
   writeFileSync(
     join(outRoot, "migration-preflight.json"),
@@ -787,20 +754,14 @@ export function buildSites(
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
-  const production = args[0] === "--production";
-  const [snapshotDir, toi, ehon, nayami] = production ? args.slice(1) : args;
-  if (!snapshotDir || !toi || !ehon || !nayami)
-    throw new Error("Usage: npm run build:staging -- SNAPSHOT_DIR TOI_REPO EHON_REPO NAYAMI_REPO");
-  const read = <K extends keyof Snapshot>(name: K): Snapshot[K] =>
-    JSON.parse(readFileSync(join(snapshotDir, name + ".json"), "utf8")) as Snapshot[K];
-  buildSites(
-    {
-      schemaVersion: read("schemaVersion"),
-      books: read("books"),
-      sites: read("sites"),
-      conflicts: read("conflicts"),
-    },
-    { toi, ehon, nayami },
-    production,
+  assert.ok(
+    args.length === 0 || (args.length === 1 && args[0] === "--production"),
+    "Usage: npm run build:staging or npm run build:production",
   );
+  const roots = {
+    toi: resolve("catalog/toi"),
+    ehon: resolve("catalog/ehon"),
+    nayami: resolve("catalog/nayami"),
+  };
+  buildSites(importSnapshots(roots), roots, args[0] === "--production");
 }

@@ -813,3 +813,5 @@ body.site-job .editorial-kicker {
 .dashboard-site-job {
   --accent: #596e86;
 }
+
+@source not "../catalog";

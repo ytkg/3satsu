@@ -1,16 +1,16 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { siteInfo, catalogSites } from "../src/sites/config.ts";
-import { deploymentTargets, sourceRevision, type ProductionSite as Site } from "./sync-plan.ts";
+import { siteInfo } from "../src/sites/config.ts";
+import { deploymentTargets, type ProductionSite as Site } from "./sync-plan.ts";
 import { verifyLive } from "./verify-live.ts";
 
-const [toi, ehon, nayami, deployFlag] = process.argv.slice(2);
-assert.ok(
-  toi && ehon && nayami,
-  "Usage: npm run sync:production -- TOI EHON NAYAMI [--deploy=toi,ehon,nayami,author,city,job,apex,dashboard]",
+const [deployFlag, ...extra] = process.argv.slice(2);
+assert.equal(
+  extra.length,
+  0,
+  "Usage: npm run sync:production -- [--deploy=toi,ehon,nayami,author,city,job,apex,dashboard]",
 );
 const deploy = deploymentTargets(deployFlag);
 const wrangler = process.env.WRANGLER_BIN;
@@ -27,73 +27,34 @@ assert.equal(
   "Unified repository has uncommitted changes",
 );
 const code = git(".", "rev-parse", "HEAD");
-const root = mkdtempSync(join(tmpdir(), "3satsu-production-"));
-const inputs = { toi: resolve(toi), ehon: resolve(ehon), nayami: resolve(nayami) };
-const sourceNames = { toi: "toi-to-3satsu", ehon: "ehon-3satsu", nayami: "nayami-3satsu" };
-const checkouts: Partial<Record<(typeof catalogSites)[number], string>> = {};
-const revisions: Record<string, string> = {};
 const statePath = resolve(".wrangler/production-sync.json");
 const state: Partial<Record<Site, { code: string; source: string }>> = existsSync(statePath)
   ? JSON.parse(readFileSync(statePath, "utf8"))
   : {};
-try {
-  for (const site of catalogSites) {
-    const repo = inputs[site];
-    const remote = git(repo, "remote", "get-url", "origin");
-    assert.ok(
-      [
-        `https://github.com/ytkg/${sourceNames[site]}`,
-        `git@github.com:ytkg/${sourceNames[site]}`,
-      ].includes(remote.replace(/\.git$/, "")),
-      "Unexpected source repository " + site,
-    );
-    git(repo, "fetch", "origin", "main");
-    revisions[site] = git(repo, "rev-parse", "FETCH_HEAD");
-  }
-  const sourceFor = (site: Site) => sourceRevision(site, revisions, code);
-  const pending = deploy.filter(
-    (site) => state[site]?.code !== code || state[site]?.source !== sourceFor(site),
+const pending = deploy.filter((site) => state[site]?.code !== code);
+if (deploy.length && !pending.length) {
+  console.log("All requested production sites are already synchronized.");
+} else {
+  execFileSync("npm", ["run", "build:production"], { stdio: "inherit" });
+  assert.equal(git(".", "rev-parse", "HEAD"), code, "Unified revision changed during build");
+  assert.equal(
+    git(".", "status", "--porcelain", "--untracked-files=no"),
+    "",
+    "Unified repository changed during build",
   );
-  if (deploy.length && !pending.length) {
-    console.log("All requested production sites are already synchronized.");
-  } else {
-    for (const site of catalogSites) {
-      const path = join(root, site);
-      git(inputs[site], "worktree", "add", "--detach", path, revisions[site]);
-      checkouts[site] = path;
-    }
-    const sources = catalogSites.map((s) => checkouts[s]!);
-    const snapshot = join(root, "snapshot");
-    execFileSync(
-      process.execPath,
-      ["--import", "tsx", "scripts/import-snapshots.ts", ...sources, snapshot],
-      { stdio: "inherit" },
-    );
-    execFileSync("npm", ["run", "build:production", "--", snapshot, ...sources], {
-      stdio: "inherit",
-    });
-    assert.equal(git(".", "rev-parse", "HEAD"), code, "Unified revision changed during build");
-    const preflight = JSON.parse(readFileSync("dist/production/migration-preflight.json", "utf8"));
-    assert.equal(preflight.mode, "production");
-    assert.deepEqual(preflight.sourceRevisions, revisions);
-    assert.ok(preflight.productionReady);
-    for (const site of pending) {
-      const config = resolve("dist/production/wrangler." + site + ".json");
-      execFileSync(wrangler!, ["deploy", "--config", config], { stdio: "inherit" });
-      await verifyProduction(site);
-      state[site] = { code, source: sourceFor(site) };
-      mkdirSync(resolve(".wrangler"), { recursive: true });
-      const temp = statePath + ".tmp";
-      writeFileSync(temp, JSON.stringify(state, null, 2) + "\n");
-      // Only mark a revision after the live verification succeeds.
-      execFileSync("mv", [temp, statePath]);
-    }
+  const preflight = JSON.parse(readFileSync("dist/production/migration-preflight.json", "utf8"));
+  assert.equal(preflight.mode, "production");
+  assert.ok(preflight.productionReady);
+  for (const site of pending) {
+    const config = resolve("dist/production/wrangler." + site + ".json");
+    execFileSync(wrangler!, ["deploy", "--config", config], { stdio: "inherit" });
+    await verifyProduction(site);
+    state[site] = { code, source: code };
+    mkdirSync(resolve(".wrangler"), { recursive: true });
+    const temp = statePath + ".tmp";
+    writeFileSync(temp, JSON.stringify(state, null, 2) + "\n");
+    execFileSync("mv", [temp, statePath]);
   }
-} finally {
-  for (const site of catalogSites) {
-    if (checkouts[site]) git(inputs[site], "worktree", "remove", checkouts[site]!);
-  }
-  rmSync(root, { recursive: true, force: true });
 }
 
 async function verifyProduction(site: Site) {
