@@ -4223,6 +4223,30 @@
           "reason": "戦争や環境汚染などのニュースを前に、教授と助手が世の中を変えようとする物語。漫画ではなく改稿した物語を中心に、発明と社会への問いを結びつけるもう一つの表現が読める。"
         }
       ]
+    },
+    {
+      "id": "sato-kunio",
+      "name": "佐藤国男",
+      "reading": "さとうくにお",
+      "category": "絵本",
+      "intro": "宮沢賢治の物語を木版画で表現してきた版画家・絵本作家。大工を経て版画家として独立した佐藤国男の絵を、賢治の異なる三つの童話で鑑賞する。原作の文章と版画の表現が出会う森、雪原、星空を見比べたい。",
+      "picks": [
+        {
+          "isbn": "9784901330756",
+          "label": "木目と森の表情",
+          "reason": "どんぐりたちの騒がしい裁判を描いた宮沢賢治の童話を、佐藤が色鮮やかな版画にした一冊。木目が自然の風景に溶け込む表現や、どんぐりの一粒ずつの個性に目を向けて読みたい。"
+        },
+        {
+          "isbn": "9784864120975",
+          "label": "雪原のいきもの",
+          "reason": "雪の中で子ぎつねたちと出会う子どもたちを、佐藤の温かみのある木版画で見る。森の裁判とは異なる冬の世界で、白い雪と動物たちの姿がつくる生命感を味わう。"
+        },
+        {
+          "isbn": "9784864124669",
+          "label": "夜空を描く構図",
+          "reason": "ジョバンニの銀河を巡る旅を、佐藤の木版画と土屋裕美が要約・再編成した文章で辿る。木目で表された空や水、墨色の夜と大胆な銀河の構図を見比べると、版画ならではの奥行きが伝わる。"
+        }
+      ]
     }
   ],
   "books": [
@@ -12673,6 +12697,54 @@
       "pages": 80,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4990064550"
+    },
+    {
+      "isbn": "9784901330756",
+      "title": "どんぐりと山猫",
+      "author": "宮沢賢治 文・佐藤国男 画",
+      "publisher": "子どもの未来社",
+      "cover": "9784901330756.jpg",
+      "credit": "宮沢賢治 文・佐藤国男 画『どんぐりと山猫』（子どもの未来社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784901330756",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784901330756_600.jpg?lastupdated=2019-10-30T11%3A47%3A59%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "1f1a626bd0bcf4327915ec6827dcc84beb6f7ac6a29f3010037847eeb7ca7baa",
+      "published": "2010-02-10",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4901330756"
+    },
+    {
+      "isbn": "9784864120975",
+      "title": "版画絵本 宮沢賢治 雪渡り",
+      "author": "宮沢賢治 文・佐藤国男 画",
+      "publisher": "子どもの未来社",
+      "cover": "9784864120975.jpg",
+      "credit": "宮沢賢治 文・佐藤国男 画『版画絵本 宮沢賢治 雪渡り』（子どもの未来社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784864120975",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784864120975_600.jpg?lastupdated=2022-03-25T16%3A26%3A52%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "d7fbebdfcfdcfe8e1514973a5ba340dc76307627938908ea9a447f1ba0c8ca07",
+      "published": "2017-03-13",
+      "pages": 40,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4864120978"
+    },
+    {
+      "isbn": "9784864124669",
+      "title": "版画絵本 宮沢賢治 銀河鉄道の夜",
+      "author": "宮沢賢治 原著・佐藤国男 絵・土屋裕美 編",
+      "publisher": "子どもの未来社",
+      "cover": "9784864124669.jpg",
+      "credit": "宮沢賢治 原著・佐藤国男 絵・土屋裕美 編『版画絵本 宮沢賢治 銀河鉄道の夜』（子どもの未来社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784864124669",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784864124669_600.jpg?lastupdated=2026-11-24T13%3A12%3A58%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "c34caf6eda8d6053e789c2cca5bb7ccb7e3e0297e8f2da63f0db8e94698fd342",
+      "published": "2026-10-30",
+      "pages": 52,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4864124663"
     }
   ]
 }
