@@ -4607,6 +4607,102 @@
           "reason": "海外に出るとはどういうことか、事実をどう学ぶか、支援をどう考えるか。若い読者への問い答えから、著者の取材姿勢が見えてくる。"
         }
       ]
+    },
+    {
+      "id": "kodemari-rui",
+      "name": "小手鞠るい",
+      "reading": "こでまりるい",
+      "category": "小説・児童文学",
+      "intro": "子どもにも大人にも、言葉を交わすことの大切さを物語で伝える作家。友情を育む童話、過去の歴史を議論する青春小説、年月を経た友情と恋を描く小説を読む。",
+      "picks": [
+        {
+          "isbn": "9784910815596",
+          "label": "手紙から育つ友情",
+          "reason": "落としたノートをきっかけに、みずうみと弦太は手紙を交わすようになる。相手に言葉を届ける楽しさと想像の世界を味わいたい。"
+        },
+        {
+          "isbn": "9784036432004",
+          "label": "異なる歴史の見方",
+          "reason": "アメリカの高校生八人が原爆投下の是非を議論する。多様な背景を持つ若者の考えを通じ、複雑な歴史に向き合う青春小説。"
+        },
+        {
+          "isbn": "9784751532669",
+          "label": "年月を経た友情と旅",
+          "reason": "中学の読書クラブで出会った友人を振り返る主人公。大切な人から受け取った言葉を胸に旅へ出る姿から、記憶と生き方を見つめる。"
+        }
+      ]
+    },
+    {
+      "id": "okuno-katsumi",
+      "name": "奥野克巳",
+      "reading": "おくのかつみ",
+      "category": "教養・評論",
+      "intro": "長く東南アジアでフィールドワークを行ってきた文化人類学者。現地の暮らしを描く体験記、複数の生物の関係を考える専門的な本、身近な学校や働き方を問い直す入門書をたどる。",
+      "picks": [
+        {
+          "isbn": "9784750517780",
+          "label": "森で暮らす体験記",
+          "reason": "ボルネオの森でプナンの人々と過ごす研究者K。時間や所有についての価値観の違いに出会うフィールドワークを追体験する。"
+        },
+        {
+          "isbn": "9784750517247",
+          "label": "人間以外の生命と世界",
+          "reason": "狩猟や森での生活から出発し、複数の生物と人間との関係を考える人類学の論考。人間中心ではない世界観を探る。"
+        },
+        {
+          "isbn": "9784480684912",
+          "label": "日常の常識を問い直す",
+          "reason": "教育や貧富の差、心の病などを他の社会の考え方と比較する。身近な問題の前提を問い直す人類学の使い方を学べる。"
+        }
+      ]
+    },
+    {
+      "id": "shiga-naoya",
+      "name": "志賀直哉",
+      "reading": "しがなおや",
+      "category": "小説",
+      "intro": "白樺派の小説家。家族との葛藤に向き合う中編、日常の出来事を鋭く見つめる短編集、人間の生き方を大きな時間の中で描く長編という三つの形から、その文体の魅力を味わう。",
+      "picks": [
+        {
+          "isbn": "9784101030012",
+          "label": "父と子の葛藤",
+          "reason": "父との不和を抱え、娘を失った順吉の心の変化を描く中編。家族への思いがゆっくり変わっていく過程に注目したい。"
+        },
+        {
+          "isbn": "9784101030050",
+          "label": "短編で味わう観察眼",
+          "reason": "小さな日常の出来事や、療養中に目にした生き物の姿を描く短編を収める。簡潔な文章が細かな心の動きを伝える。"
+        },
+        {
+          "isbn": "9784101030074",
+          "label": "長編で読む生の探求",
+          "reason": "出生や家族にまつわる苦しみを背負う謙作が、自らの生き方を見いだそうとする長編。心の葛藤を大きな時間の流れで追う。"
+        }
+      ]
+    },
+    {
+      "id": "ibuse-masuji",
+      "name": "井伏鱒二",
+      "reading": "いぶせますじ",
+      "category": "小説",
+      "intro": "ユーモアと静かな観察を生かし、日常から歴史、戦争までを描いた井伏鱒二。短編、歴史上の人物を描く物語、被爆後の暮らしを伝える長編を読み比べる。",
+      "picks": [
+        {
+          "isbn": "9784101034027",
+          "label": "短編のユーモア",
+          "reason": "岩屋から出られなくなった山椒魚など、初期の短編十二作。おかしさの中に生き物の孤独や人間の弱さを感じ取れる。"
+        },
+        {
+          "isbn": "9784101034072",
+          "label": "歴史を生きる人々",
+          "reason": "平家の衰亡を若者の日記で描く歴史小説と、遭難から異国へ渡った万次郎の物語などを収録。異なる時代の人の営みを見る。"
+        },
+        {
+          "isbn": "9784101034065",
+          "label": "日常の中に刻む戦争",
+          "reason": "広島で被爆した人々が日々の暮らしを続けようとする姿を、静かな語り口で描く。戦争が人の生活に残すものを考える長編。"
+        }
+      ]
     }
   ],
   "books": [
@@ -13825,6 +13921,198 @@
       "pages": 224,
       "format": "ちくまプリマー新書",
       "amazon": "https://www.amazon.co.jp/dp/4480689001"
+    },
+    {
+      "isbn": "9784910815596",
+      "title": "まほうの絵本屋さん 七色の手紙",
+      "author": "小手鞠るい 著／たかすかずみ 絵",
+      "publisher": "出版ワークス",
+      "cover": "9784910815596.jpg",
+      "credit": "小手鞠るい 著／たかすかずみ 絵『まほうの絵本屋さん 七色の手紙』（出版ワークス刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784910815596",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784910815596_600.jpg?lastupdated=2025-01-29T10%3A26%3A30%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "46730705d1cf340135e5389c6e2f39225cfa7ebc7fd1debc6104512d6e222785",
+      "published": "2025-01-30",
+      "pages": 80,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4910815597"
+    },
+    {
+      "isbn": "9784036432004",
+      "title": "ある晴れた夏の朝",
+      "author": "小手鞠るい",
+      "publisher": "偕成社",
+      "cover": "9784036432004.jpg",
+      "credit": "小手鞠るい『ある晴れた夏の朝』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784036432004",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784036432004_600.jpg?lastupdated=2024-04-07T05%3A01%3A03%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "4b327dae30649b4a41e786e9431b7c536c172cc34a5cfcf86f57ce5cc357f43e",
+      "published": "2018-07-12",
+      "pages": 206,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4036432001"
+    },
+    {
+      "isbn": "9784751532669",
+      "title": "タンザナイトの石言葉",
+      "author": "小手鞠るい",
+      "publisher": "あすなろ書房",
+      "cover": "9784751532669.jpg",
+      "credit": "小手鞠るい『タンザナイトの石言葉』（あすなろ書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784751532669",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784751532669_600.jpg?lastupdated=2026-06-24T12%3A15%3A27%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "9ff55b14f8506ae5ee8c893482a7a1091e45b19536b61d8c2f57dff1515b7a7f",
+      "published": "2026-04-09",
+      "pages": 200,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4751532669"
+    },
+    {
+      "isbn": "9784750517780",
+      "title": "人類学者K",
+      "author": "奥野克巳",
+      "publisher": "亜紀書房",
+      "cover": "9784750517780.jpg",
+      "credit": "奥野克巳『人類学者K』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517780",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750517780_600.jpg?lastupdated=2023-10-25T08%3A52%3A04%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "538f3e80ea67976d42a06be9379cac671dfe461905165d91f888ed9dd5467654",
+      "published": "2022-12-20",
+      "pages": 220,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/475051778X"
+    },
+    {
+      "isbn": "9784750517247",
+      "title": "絡まり合う生命",
+      "author": "奥野克巳",
+      "publisher": "亜紀書房",
+      "cover": "9784750517247.jpg",
+      "credit": "奥野克巳『絡まり合う生命』（亜紀書房刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784750517247",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784750517247_600.jpg?lastupdated=2023-10-25T10%3A39%3A58%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "52064f0b0fbccdef4c70ded3f7193c491d946883bb271f5d711360de789c9d61",
+      "published": "2021-12-23",
+      "pages": 376,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4750517240"
+    },
+    {
+      "isbn": "9784480684912",
+      "title": "ひっくり返す人類学",
+      "author": "奥野克巳",
+      "publisher": "筑摩書房",
+      "cover": "9784480684912.jpg",
+      "credit": "奥野克巳『ひっくり返す人類学』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684912/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684912.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "69094709a5519de259d6824e245e7a7fc7faf4a6642fed54f567b8aaadc08de7",
+      "published": "2024-08-06",
+      "pages": 208,
+      "format": "ちくまプリマー新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480684913"
+    },
+    {
+      "isbn": "9784101030012",
+      "title": "和解",
+      "author": "志賀直哉",
+      "publisher": "新潮社",
+      "cover": "9784101030012.jpg",
+      "credit": "志賀直哉『和解』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103001/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103001/103001_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "739522cb2d7217103aa687acdea6d865db3738ae405337f260b7084ed5c09680",
+      "published": "1949-12-07",
+      "pages": 176,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101030014"
+    },
+    {
+      "isbn": "9784101030050",
+      "title": "小僧の神様・城の崎にて",
+      "author": "志賀直哉 著／阿川弘之・高田瑞穂 解説",
+      "publisher": "新潮社",
+      "cover": "9784101030050.jpg",
+      "credit": "志賀直哉 著／阿川弘之・高田瑞穂 解説『小僧の神様・城の崎にて』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103005/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103005/103005_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4837791966ec87590365360c07a94fc5fb7b2f5472751f5be4809d411c5b85a6",
+      "published": "1968-08-01",
+      "pages": 336,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101030057"
+    },
+    {
+      "isbn": "9784101030074",
+      "title": "暗夜行路",
+      "author": "志賀直哉",
+      "publisher": "新潮社",
+      "cover": "9784101030074.jpg",
+      "credit": "志賀直哉『暗夜行路』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103007/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103007/103007_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "791000d07b1e9eec369e23050386bb5daed946525bedae2782c4c6256e0cc953",
+      "published": "1990-03-19",
+      "pages": 640,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101030073"
+    },
+    {
+      "isbn": "9784101034027",
+      "title": "山椒魚",
+      "author": "井伏鱒二 著／河盛好蔵・亀井勝一郎 解説",
+      "publisher": "新潮社",
+      "cover": "9784101034027.jpg",
+      "credit": "井伏鱒二 著／河盛好蔵・亀井勝一郎 解説『山椒魚』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103402/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103402/103402_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "2dd2653fb015a46c2deeb3f04df03c432c6520bef8a6488d683adde1841ad7d7",
+      "published": "1948-01-19",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101034028"
+    },
+    {
+      "isbn": "9784101034072",
+      "title": "さざなみ軍記・ジョン万次郎漂流記",
+      "author": "井伏鱒二 著／河盛好蔵 解説",
+      "publisher": "新潮社",
+      "cover": "9784101034072.jpg",
+      "credit": "井伏鱒二 著／河盛好蔵 解説『さざなみ軍記・ジョン万次郎漂流記』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103407/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103407/103407_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8e0deb5008a4c3ab164ff032d3c1e4a3dd5390b7a3479b55b1ad039adc586c3e",
+      "published": "1986-09-29",
+      "pages": 320,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101034079"
+    },
+    {
+      "isbn": "9784101034065",
+      "title": "黒い雨",
+      "author": "井伏鱒二",
+      "publisher": "新潮社",
+      "cover": "9784101034065.jpg",
+      "credit": "井伏鱒二『黒い雨』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/103406/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/103406/103406_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "b15d1560507d4171a4ab26e194c838c2ed3ad5c211d95213d42cf89369ae59f2",
+      "published": "1970-06-29",
+      "pages": 416,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101034060"
     }
   ]
 }
