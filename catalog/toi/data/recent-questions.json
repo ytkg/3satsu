@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "ids": [
+    "friendship-beyond-shared-hobby",
     "language-switch-changes-distance",
     "bookshop-handwritten-recommendation",
     "wildlife-behind-vegetables",
@@ -9,8 +10,7 @@
     "plain-language-notice",
     "shop-in-old-photo",
     "last-piece-on-the-plate",
-    "cafe-between-songs",
-    "library-next-shelf"
+    "cafe-between-songs"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -110,11 +110,12 @@
     "different-diaries-same-date": "2026-12-26",
     "wildlife-behind-vegetables": "2026-12-27",
     "bookshop-handwritten-recommendation": "2026-12-28",
-    "language-switch-changes-distance": "2026-12-29"
+    "language-switch-changes-distance": "2026-12-29",
+    "friendship-beyond-shared-hobby": "2026-12-30"
   },
   "featured": {
-    "forQuestion": "language-switch-changes-distance",
-    "id": "025",
-    "teaser": "近い人にほど、言葉にしたあとの関係を想像してしまう。恋の短篇、社会心理学、親子が違う世界を生きる記録から、親しさと言いづらさを考える3冊です。"
+    "forQuestion": "friendship-beyond-shared-hobby",
+    "id": "019",
+    "teaser": "手間を省くことは、いつも仕事をよくするのだろうか。出版の仕事、AI時代の労働、茶の湯の習慣から、手を動かすことで得ていたものを考える3冊です。"
   }
 }

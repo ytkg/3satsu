@@ -3406,5 +3406,24 @@
     ],
     "reason": "昔の道具で郷土ごはんも比較したが、道具を変えずに暮らしを変える問いでは、既存の道具との付き合い方の変化、工藝店の思想の変化、食材を干して保存する新しい習慣の3つの具体的な経路を示す現行3冊がより適切。",
     "reviewed": "2026-12-30"
+  },
+  "friendship-beyond-shared-hobby": {
+    "before": [],
+    "after": [
+      "friend",
+      "isbn-9784480440327",
+      "isbn-9784326299430"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480687807/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480687807/",
+      "https://www.chikumashobo.co.jp/product/9784480440327/",
+      "https://www.hanmoto.com/bd/isbn/9784326299430"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/134922/"
+    ],
+    "reason": "既存の031は別々の暮らしを始めた二人が共有し続けるもの、friendship-unequal-addressは集団と二人きりの関係の違い。新着は共通の活動がきっかけだった相手を、活動と関係ない場にも誘いたくなる変化に焦点を置く。友人への期待を見直す社会学、活動を越えたつながりを描く小説、対話の場についての研究を組み合わせた。『きみの友だち』も比較したが既に5問で使用されており、共通活動のある物語を優先。2026-12-29の既存同版書誌・書影許諾・購入確認の証跡を再利用し、書影SHA256一致を確認した。現在の在庫は再確認していない。",
+    "reviewed": "2026-12-30"
   }
 }

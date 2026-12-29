@@ -456,6 +456,10 @@
       {
         "id": "who-gets-to-name-household",
         "text": "家族じゃない人と一緒に暮らすとき、最初に決めておくことは何？"
+      },
+      {
+        "id": "friendship-beyond-shared-hobby",
+        "text": "趣味の集まりで知り合った人を、その趣味とは関係ない用事にも誘いたくなるのはどんなとき？"
       }
     ]
   },
