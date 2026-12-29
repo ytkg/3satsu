@@ -1679,6 +1679,54 @@
       "pages": 290,
       "format": "サニーサイドブックス",
       "amazon": "https://www.amazon.co.jp/dp/4338287101"
+    },
+    {
+      "isbn": "9784101132013",
+      "title": "紀ノ川",
+      "author": "有吉佐和子",
+      "publisher": "新潮社",
+      "cover": "9784101132013.jpg",
+      "credit": "有吉佐和子『紀ノ川』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113201/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113201/113201_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "1f32f5aeb8807c6de89156babba14df9ce071a8dd1417ff8de458775b57381d3",
+      "published": "1964-07-02",
+      "pages": 368,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101132011"
+    },
+    {
+      "isbn": "9784101132068",
+      "title": "華岡青洲の妻",
+      "author": "有吉佐和子",
+      "publisher": "新潮社",
+      "cover": "9784101132068.jpg",
+      "credit": "有吉佐和子『華岡青洲の妻』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113206/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113206/113206_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8a47dcae0683029d3561f5ebd6e477c05683212f9e22a8475d5ad4e9a1e6ff8e",
+      "published": "1970-02-03",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101132062"
+    },
+    {
+      "isbn": "9784480021670",
+      "title": "夏目漱石全集 7",
+      "author": "夏目漱石",
+      "publisher": "筑摩書房",
+      "cover": "9784480021670.jpg",
+      "credit": "夏目漱石『夏目漱石全集 7』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480021670/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480021670.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "bcf4763cd6611500cdd20ac01d42570852a3619838388f88874db953f0302380",
+      "published": "1988-04-26",
+      "pages": 688,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480021671"
     }
   ],
   "cities": [
@@ -2909,6 +2957,48 @@
           "reason": "震災から五年後の福島で、フラダンス愛好会に集まった男子高校生たちが大会を目指す。練習や仲間とのやりとりを通して、震災の記憶を抱えながら新しい日々を築く地域の若者たちに出会えます。",
           "settingEvidence": "福島県立図書館の文学リストがいわき市で開催されるフラガールズ甲子園に挑む男子高校生たちを描く小説と紹介。小峰書店公式も震災5年後の福島を舞台と明記。",
           "settingSource": "https://www.library.fcs.ed.jp/assets/pdf/guidepost-fukushima-literature-rev.pdf"
+        }
+      ]
+    },
+    {
+      "id": "wakayama",
+      "name": "和歌山県",
+      "prefecture": "和歌山県",
+      "scope": "都道府県",
+      "subregion": "和歌山県全域",
+      "intro": "紀の川沿いで時代を生き抜いた三代の女性たち、紀州那賀で医学の発展を支えた家族、和歌の浦を訪れた兄弟とその家族。土地に刻まれた家族の暮らしと、それぞれの時代に生まれた葛藤を読む三冊です。",
+      "aliases": [
+        "わかやま",
+        "和歌山",
+        "紀州",
+        "紀ノ川",
+        "紀の川",
+        "那賀",
+        "和歌の浦",
+        "和歌浦",
+        "紀三井寺"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101132013",
+          "label": "紀の川流域",
+          "reason": "明治の花、大正の文緒、戦後の華子という三代の女性たちの人生を描く。川の上流から下流へ嫁ぐ花が眺める景色や、時代とともに移りゆく家のあり方を通じて、紀の川流域で培われた暮らしと女性の生き方を読み取れます。",
+          "settingEvidence": "新潮社が紀州和歌山の旧家を舞台とする三世代の年代記と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/113201/"
+        },
+        {
+          "isbn": "9784101132068",
+          "label": "紀の川市・紀州那賀",
+          "reason": "紀州の医師・華岡青洲が医学研究に打ち込むなかで、母と妻のそれぞれの思いがぶつかりあう。功績を記す史話とは異なり、医師の暮らす家の内側に目を向け、江戸時代の紀州で家と女性がどう結びついていたかを考えさせる一冊です。",
+          "settingEvidence": "和歌山県公式観光サイトが江戸時代の紀州那賀地方を舞台とする小説であると明記。",
+          "settingSource": "https://www.wakayama-kanko.or.jp/features/detail_889.html"
+        },
+        {
+          "isbn": "9784480021670",
+          "label": "和歌山市・和歌の浦",
+          "reason": "収録長編「行人」では、家族が和歌の浦を旅するなか、兄の依頼を受けた弟と兄嫁の関係が揺れ動く。遊覧地として開発が進んだ明治末期の海辺の風景を通して、家族であっても互いの心を知ることが難しいという漱石の問いに触れられます。",
+          "settingEvidence": "和歌山県の歴史文化案内が「行人」に和歌の浦の風景や二郎と兄嫁の宿泊が描かれると紹介。筑摩書房公式の収録作品表で同作を確認。",
+          "settingSource": "https://wakayama-rekishi100.jp/story/090.html"
         }
       ]
     }
