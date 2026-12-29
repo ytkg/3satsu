@@ -1439,6 +1439,54 @@
       "pages": 272,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101109494"
+    },
+    {
+      "isbn": "9784101054018",
+      "title": "土",
+      "author": "長塚節",
+      "publisher": "新潮社",
+      "cover": "9784101054018.jpg",
+      "credit": "長塚節『土』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/105401/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/105401/105401_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "3292f885595222addaf8052fd21f522b9b839e5d2a720df78402e911b6daed90",
+      "published": "1950-06-13",
+      "pages": 464,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101054010"
+    },
+    {
+      "isbn": "9784101360638",
+      "title": "自転しながら公転する",
+      "author": "山本文緒",
+      "publisher": "新潮社",
+      "cover": "9784101360638.jpg",
+      "credit": "山本文緒『自転しながら公転する』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/136063/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/136063/136063_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "a766579f13afeb682a5601ecb39026f2ae6d10098bfebe835e60311a681ad46a",
+      "published": "2022-10-28",
+      "pages": 672,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101360634"
+    },
+    {
+      "isbn": "9784101001500",
+      "title": "神の子どもたちはみな踊る",
+      "author": "村上春樹",
+      "publisher": "新潮社",
+      "cover": "9784101001500.jpg",
+      "credit": "村上春樹『神の子どもたちはみな踊る』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/100150/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/100150/100150_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "19740c8dda7e955495ca7d5fee96ae6ff19fafe405c0d5e2fca630c2af7e4670",
+      "published": "2002-02-28",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101001502"
     }
   ],
   "cities": [
@@ -2499,6 +2547,38 @@
           "reason": "収録作「百円硬貨」では、愛する人を求めた主人公の運命が小さなきっかけで変わります。倉吉や関金の地名を手がかりに、人の情念から町を読む一冊です。",
           "settingEvidence": "鳥取県立図書館「鳥取県が舞台となった文学作品」が、収録作「百円硬貨」の舞台を倉吉、関金（p.115–133）と記載。",
           "settingSource": "https://www.library.pref.tottori.jp/information/cat4/5iQsDPU6NDdtBkZsqpgNd082ZfjwBK7prgNOPPoU.html"
+        }
+      ]
+    },
+    {
+      "id": "ibaraki",
+      "name": "茨城県",
+      "prefecture": "茨城県",
+      "scope": "都道府県",
+      "subregion": "茨城県全域",
+      "intro": "かつての農村で土と向き合う一家、今の郊外で働く女性、海辺の小さな町で焚き火を囲む人々。茨城の風景とそこで営まれる暮らしを、時代も作風も異なる小説でたどります。",
+      "aliases": ["いばらき", "茨城", "牛久", "鹿島灘", "農村", "アウトレット"],
+      "picks": [
+        {
+          "isbn": "9784101054018",
+          "label": "明治の農村",
+          "reason": "明治後期の小作農・勘次と家族の暮らしを、農作業や季節の行事とともに描く長編。土地に根ざす暮らしの厳しさを知ることで、今の茨城に広がる田園の景色にも違う時間の厚みが感じられます。",
+          "settingEvidence": "新潮社の作品紹介が、茨城県地方の貧農・勘次一家の暮らしを中心に描いた作品と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/105401/"
+        },
+        {
+          "isbn": "9784101360638",
+          "label": "牛久周辺の郊外",
+          "reason": "母の看病のため茨城の実家に戻り、アウトレットモールで働く都。職場と家族、恋愛のすべてが思うようにはいかない生活を追うと、郊外の商業施設や住宅地が誰かの毎日を支える場所だと見えてきます。",
+          "settingEvidence": "新潮社公式作品ページの書評が、牛久大仏を望む茨城県内のアウトレットモールを作品の舞台と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/136063/"
+        },
+        {
+          "isbn": "9784101001500",
+          "label": "鹿島灘",
+          "reason": "収録作「アイロンのある風景」は、鹿島灘に面した町で暮らす順子と、海岸で焚き火をする三宅を描く短編。遠く離れた震災の記憶をはらむ静かな会話と、冬の浜辺の情景が重なり合います。",
+          "settingEvidence": "神栖市立図書館のティーンズ向け図書館便りで、この収録作の茨城県・鹿島灘を舞台とする本文を紹介。",
+          "settingSource": "https://www.kamisu-tosho.jp/manage/contents/upload/6639957146241.pdf"
         }
       ]
     }
