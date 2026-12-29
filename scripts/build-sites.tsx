@@ -16,7 +16,7 @@ import { execFileSync } from "node:child_process";
 import assert from "node:assert/strict";
 import type { ReactNode } from "react";
 import { assertCatalogUnchanged, loadCatalogSnapshot } from "./catalog-snapshot.ts";
-import type { LegacyMetadata } from "../src/lib/metadata.ts";
+import { themeSearchTitle, type LegacyMetadata } from "../src/lib/metadata.ts";
 import {
   adaptSite,
   type Snapshot,
@@ -128,6 +128,7 @@ export function buildSites(
     content: ReactNode,
     structured?: Record<string, unknown>,
     indexable = true,
+    searchTitle?: string,
   ) {
     const file = outputFile(site, path);
     assert.ok(!existsSync(file), "Duplicate route " + site + path);
@@ -147,6 +148,7 @@ export function buildSites(
             site={site}
             path={path}
             title={title}
+            searchTitle={searchTitle}
             legacy={legacy}
             legacySchema={legacySchema}
             indexable={production && indexable}
@@ -363,7 +365,15 @@ export function buildSites(
     writePage(site, siteInfo[site].aboutPath!, "このサイトについて", <About data={data} />);
     writePage(site, "/books/", siteInfo[site].bookListLabel, <Books data={data} />);
     for (const t of data.themes)
-      writePage(site, t.path, t.title, <ThemeDetail data={data} theme={t} />, themeSchema(data, t));
+      writePage(
+        site,
+        t.path,
+        t.title,
+        <ThemeDetail data={data} theme={t} />,
+        themeSchema(data, t),
+        true,
+        themeSearchTitle(site, t),
+      );
     for (const b of data.books)
       writePage(
         site,
@@ -450,6 +460,7 @@ export function buildSites(
         checkedPurchasePages++;
       }
       if (theme) {
+        assert.equal(newMeta.title, themeSearchTitle(site, theme) + "｜" + siteInfo[site].name);
         const cards = visibleSelectionCards(newHtml);
         const picks = theme.sets.flatMap((set) => set.picks);
         assert.equal(cards.length, picks.length, "Selection card count changed " + site + path);
@@ -480,7 +491,12 @@ export function buildSites(
         );
         assert.deepEqual(
           JSON.parse(JSON.stringify(newMeta)),
-          saved.metadata,
+          theme
+            ? {
+                ...saved.metadata,
+                title: themeSearchTitle(site, theme) + "｜" + siteInfo[site].name,
+              }
+            : saved.metadata,
           "Metadata changed " + site + path,
         );
       }
@@ -524,8 +540,14 @@ export function buildSites(
               : "の仕事を知る3冊"),
         <SharedThemeDetail data={data} theme={t} />,
         themeSchema(data, t),
+        true,
+        themeSearchTitle(site, t),
       );
       const html = readFileSync(outputFile(site, t.path), "utf8");
+      assert.equal(
+        readPageMetadata(html).title,
+        themeSearchTitle(site, t) + "｜" + siteInfo[site].name,
+      );
       const cards = visibleSelectionCards(html);
       assert.deepEqual(
         amazonDestinations(html),

@@ -1,6 +1,7 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { expect, test } from "vitest";
 import { Layout } from "../components/Layout.tsx";
+import { themeSearchTitle } from "../lib/metadata.ts";
 import {
   readPageMetadata,
   readStructuredData,
@@ -64,6 +65,80 @@ test("legacy titles, descriptions and theme color survive the domain migration",
   expect(readPageMetadata(html)).toMatchObject({ ...legacy, ogDescription: legacy.description });
   expect(html).toContain('href="https://ehon.3satsu.com/books/example/"');
   expect(html).toContain('name="robots" content="noindex,nofollow"');
+});
+
+test("theme titles convey search intent without misrepresenting the collection", () => {
+  const theme: Theme = {
+    id: "sample",
+    title: "見出し",
+    path: "/sample/",
+    category: "分類",
+    sets: [{ picks: [] }],
+  };
+  expect(themeSearchTitle("toi", { ...theme, title: "なぜ同じ山を登る？" })).toBe(
+    "なぜ同じ山を登る？ 考えるための本3冊",
+  );
+  expect(
+    themeSearchTitle("ehon", { ...theme, title: "おやすみの時間", ages: ["0〜1歳", "2〜3歳"] }),
+  ).toBe("おやすみの時間｜おすすめの絵本3冊（0〜1歳・2〜3歳）");
+  expect(
+    themeSearchTitle("ehon", {
+      ...theme,
+      title: "6歳の誕生日に、ことばで遊ぶ3冊",
+      ages: ["4〜6歳"],
+    }),
+  ).toBe("6歳の誕生日に、ことばで遊ぶ絵本3冊");
+  expect(themeSearchTitle("ehon", { ...theme, title: "絵本3冊を贈ろう" })).toBe("絵本3冊を贈ろう");
+  expect(themeSearchTitle("ehon", { ...theme, title: "はじめての絵本" })).toBe("はじめての絵本3冊");
+  expect(themeSearchTitle("ehon", { ...theme, title: "絵本を贈る日" })).toBe(
+    "絵本を贈る日｜おすすめ3冊",
+  );
+  expect(themeSearchTitle("nayami", { ...theme, title: "自分に自信がない" })).toBe(
+    "自分に自信がない｜読みたい本3冊",
+  );
+  expect(themeSearchTitle("nayami", { ...theme, sets: [{ picks: [] }, { picks: [] }] })).toBe(
+    "見出し｜目的別に選ぶ本3冊",
+  );
+  expect(themeSearchTitle("author", { ...theme, title: "綿矢りさ" })).toBe(
+    "綿矢りさのおすすめ作品3冊",
+  );
+  expect(themeSearchTitle("city", { ...theme, title: "伊豆・天城" })).toBe(
+    "伊豆・天城を舞台にした小説3冊",
+  );
+  expect(themeSearchTitle("job", { ...theme, title: "介護士" })).toBe(
+    "介護士の仕事を知るための本3冊",
+  );
+});
+
+test("the search title changes only the title tag, even with legacy metadata", () => {
+  const props = {
+    site: "ehon" as const,
+    path: "/themes/example/",
+    title: "元の見出し",
+    legacy: {
+      title: "旧タイトル",
+      description: "旧説明",
+      ogTitle: "旧OG",
+      ogDescription: "旧説明",
+    },
+    indexable: true,
+  };
+  const before = renderToStaticMarkup(
+    <Layout {...props}>
+      <h1>元の見出し</h1>
+    </Layout>,
+  );
+  const after = renderToStaticMarkup(
+    <Layout {...props} searchTitle="子ども向けの絵本3冊">
+      <h1>元の見出し</h1>
+    </Layout>,
+  );
+  expect(after).toBe(
+    before.replace(
+      "<title>旧タイトル</title>",
+      "<title>子ども向けの絵本3冊｜その子に、3冊。</title>",
+    ),
+  );
 });
 
 test("preserved JSON-LD graphs retain all fields and safely escape content", () => {

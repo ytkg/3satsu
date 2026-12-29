@@ -10,6 +10,7 @@ export function Layout({
   site,
   path,
   title,
+  searchTitle,
   description,
   children,
   structured,
@@ -20,6 +21,7 @@ export function Layout({
   site: SiteKey;
   path: string;
   title?: string;
+  searchTitle?: string;
   description?: string;
   children: ReactNode;
   structured?: unknown;
@@ -64,7 +66,7 @@ export function Layout({
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content={indexable ? "index,follow" : "noindex,nofollow"} />
-        <title>{full}</title>
+        <title>{searchTitle ? searchTitle + "｜" + config.name : full}</title>
         <meta name="description" content={summary} />
         {legacy?.themeColor && <meta name="theme-color" content={legacy.themeColor} />}
         <link rel="canonical" href={canonical} />
