@@ -238,7 +238,7 @@ test("Toi masthead keeps two primary destinations and brand mark, without favori
 test("shared footer uses a plain series heading and opens sister sites in separate tabs", () => {
   for (const site of ["apex", "toi", "ehon", "nayami", "author", "city", "job"] as const) {
     const html = renderToStaticMarkup(<Footer site={site} />);
-    expect(html).toContain('<p class="font-semibold">3冊シリーズ</p>');
+    expect(html).toContain('<p class="col-span-full font-semibold">3冊シリーズ</p>');
     expect(html).not.toContain('href="https://3satsu.com/"');
     const links = [
       ...html.matchAll(
