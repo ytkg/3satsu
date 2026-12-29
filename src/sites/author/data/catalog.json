@@ -4943,6 +4943,126 @@
           "reason": "ウィーンの街を歩き、文化と反ユダヤ主義が同居した歴史を批判的に考察する。抽象的な哲学とは異なる形で歴史と社会を見つめる。"
         }
       ]
+    },
+    {
+      "id": "koizumi-takeo",
+      "name": "小泉武夫",
+      "reading": "こいずみたけお",
+      "category": "教養・評論",
+      "intro": "発酵学と食文化の研究者であり、食べることを題材にした小説も書く小泉武夫。世界の食べもの、日本の食料問題、里山料理の物語から食の豊かさと課題を知る。",
+      "picks": [
+        {
+          "isbn": "9784480251183",
+          "label": "発酵食の不思議を知る",
+          "reason": "世界各地に伝わる強いにおいをもつ食べものを取り上げ、その背景にある発酵の仕組みと食文化について考える。"
+        },
+        {
+          "isbn": "9784480251411",
+          "label": "食料を生産する仕組み",
+          "reason": "食品ロスの問題を研究する井出留美との共著。食料自給率や生産、流通を話題に、食卓へ食べものが届くまでを考える。"
+        },
+        {
+          "isbn": "9784480438973",
+          "label": "里山の恵みを小説で味わう",
+          "reason": "飛騨の料理茶屋を舞台に、川魚や山菜など身近な食材を生かした料理が次々と登場する。研究書とは違う形で食文化に触れられる。"
+        }
+      ]
+    },
+    {
+      "id": "nandaro-ayashige",
+      "name": "南陀楼綾繁",
+      "reading": "なんだろうあやしげ",
+      "category": "評論・エッセイ",
+      "intro": "古本と出版の世界で活動を続けるライター・編集者。書庫を支える人、古本探しを趣味にする人、独自の収集に情熱を注ぐ人を訪ねる三冊から、本のある生活の広がりを知る。",
+      "picks": [
+        {
+          "isbn": "9784774408408",
+          "label": "資料を未来につなぐ人たち",
+          "reason": "普段は入れない図書館や資料館の書庫を訪ね、資料の保存と活用に携わる館員に話を聞く。地域の歴史を支える仕事が見えてくる。"
+        },
+        {
+          "isbn": "9784774407500",
+          "label": "古本のある多彩な暮らし",
+          "reason": "古本を集めたり、古い資料から調べものをしたりする人々へのインタビュー集。興味や仕事から本に出会うさまざまな道筋を楽しむ。"
+        },
+        {
+          "isbn": "9784774406589",
+          "label": "収集家のこだわりを知る",
+          "reason": "書物雑誌のインタビューを中心に構成された一冊。古書店主や独自の研究を続ける収集家たちを通じ、その情熱が生まれるところを探る。"
+        }
+      ]
+    },
+    {
+      "id": "sakuragi-shino",
+      "name": "桜木紫乃",
+      "reading": "さくらぎしの",
+      "category": "小説",
+      "intro": "北海道を舞台にした小説で人々の葛藤や人生を描く桜木紫乃。家族の秘密をめぐるミステリー、才能と嫉妬を描く心理劇、自分らしさを貫く人物の長編を読む。",
+      "picks": [
+        {
+          "isbn": "9784101254821",
+          "label": "家族の秘密をめぐる物語",
+          "reason": "釧路で暮らす節子は、夫の事故をきっかけに周囲の人々が抱える秘密と向き合う。人間関係と謎が交錯する長編。"
+        },
+        {
+          "isbn": "9784101254838",
+          "label": "才能を前にした人々の葛藤",
+          "reason": "書道に秀でた純香が兄の住む釧路に移り、書道教室で働き始める。彼女の才能が、それまで隠れていた人々の感情を浮かび上がらせる。"
+        },
+        {
+          "isbn": "9784101254852",
+          "label": "自分らしく生きる道を切り開く",
+          "reason": "周囲の価値観に苦しみながら芸能界へと進む主人公の半生を描く。世間の期待に屈しない生き方を見つめる。"
+        }
+      ]
+    },
+    {
+      "id": "yamaguchi-hitomi",
+      "name": "山口瞳",
+      "reading": "やまぐちひとみ",
+      "category": "小説・随筆",
+      "intro": "昭和の会社員の生活と街で出会う人々を観察し、文章に残した山口瞳。会社員小説、社会や暮らしを扱う随筆、酒場を題材にした連作エッセイから作家の文体を知る。",
+      "picks": [
+        {
+          "isbn": "9784480426567",
+          "label": "昭和の会社員の日常",
+          "reason": "会社員の江分利満氏を通して、戦前から高度成長期へと移る時代の暮らしを描く。働く人々の喜びや寂しさを小説で味わう。"
+        },
+        {
+          "isbn": "9784480435002",
+          "label": "社会と日々の生活を見つめる",
+          "reason": "会社や人間関係から老い、死まで、多様なテーマを扱った随筆集。身近な出来事から社会を捉え直す著者の観察眼を知る。"
+        },
+        {
+          "isbn": "9784480427687",
+          "label": "酒場の人間模様",
+          "reason": "酒場で出会う人々や昔の記憶を素材にした随筆集。酒の勧めとしてではなく、街と人の文化を記録した文章として読む。"
+        }
+      ]
+    },
+    {
+      "id": "takano-hideyuki",
+      "name": "高野秀行",
+      "reading": "たかのひでゆき",
+      "category": "紀行・ノンフィクション",
+      "intro": "食やことばの不思議をきっかけに世界を歩く探検作家。アジアの納豆、アフリカの納豆、エチオピアの食文化をめぐる三つの旅から、自分の常識を問い直す面白さを知る。",
+      "picks": [
+        {
+          "isbn": "9784101021515",
+          "label": "身近な食材を世界から考える",
+          "reason": "ミャンマーで出会った納豆をきっかけにアジア各地と日本をめぐる。土地ごとの製法や食べ方に触れ、食文化の広がりを探る旅の記録。"
+        },
+        {
+          "isbn": "9784101021522",
+          "label": "別の大陸で出会う発酵食",
+          "reason": "西アフリカを中心に、豆や植物を用いた納豆に似る食品を調べる探検記。日本の食卓とは異なる食の知恵を追う。"
+        },
+        {
+          "isbn": "9784860114954",
+          "label": "食文化の常識を問い直す",
+          "reason": "エチオピアのデラシャ人の食生活を取材したノンフィクション。旅の出来事を通じ、私たちが当たり前だと思う食事の形を考える。"
+        }
+      ]
     }
   ],
   "books": [
@@ -14833,6 +14953,246 @@
       "pages": 272,
       "format": "ちくま文庫",
       "amazon": "https://www.amazon.co.jp/dp/4480432434"
+    },
+    {
+      "isbn": "9784480251183",
+      "title": "世界一くさい食べもの",
+      "author": "小泉武夫",
+      "publisher": "筑摩書房",
+      "cover": "9784480251183.jpg",
+      "credit": "小泉武夫『世界一くさい食べもの』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480251183/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480251183.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "323e517ac57444c79650e47cb8eb7e19eccead34833ce87d1eb2c41e02c80e79",
+      "published": "2021-11-18",
+      "pages": 128,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480251189"
+    },
+    {
+      "isbn": "9784480251411",
+      "title": "いちばん大切な食べものの話",
+      "author": "小泉武夫・井出留美 著",
+      "publisher": "筑摩書房",
+      "cover": "9784480251411.jpg",
+      "credit": "小泉武夫・井出留美 著『いちばん大切な食べものの話』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480251411/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480251411.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "c6fa17321a2fa586d5973ca48d8c026c85800d27d28e440c0c39ca29f981e628",
+      "published": "2022-11-15",
+      "pages": 112,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4480251413"
+    },
+    {
+      "isbn": "9784480438973",
+      "title": "熊の肉には飴があう",
+      "author": "小泉武夫",
+      "publisher": "筑摩書房",
+      "cover": "9784480438973.jpg",
+      "credit": "小泉武夫『熊の肉には飴があう』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480438973/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480438973.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "04234800ad91c52cc245f660d9dd91d64ac6fa8362152a9161152f148da1a24e",
+      "published": "2023-07-06",
+      "pages": 288,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480438971"
+    },
+    {
+      "isbn": "9784774408408",
+      "title": "書庫をあるく",
+      "author": "南陀楼綾繁",
+      "publisher": "皓星社",
+      "cover": "9784774408408.jpg",
+      "credit": "南陀楼綾繁『書庫をあるく』（皓星社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784774408408",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784774408408_600.jpg?lastupdated=2025-01-16T08%3A54%3A02%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "9a2160751aa88bb31d700e925874c17423474e27bb95b7aef23443a2d9dfed75",
+      "published": "2024-12-13",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4774408409"
+    },
+    {
+      "isbn": "9784774407500",
+      "title": "古本マニア採集帖",
+      "author": "南陀楼綾繁",
+      "publisher": "皓星社",
+      "cover": "9784774407500.jpg",
+      "credit": "南陀楼綾繁『古本マニア採集帖』（皓星社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784774407500",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784774407500_600.jpg?lastupdated=2022-07-22T06%3A12%3A11%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "1a7ea469402671fc2b9df8bb6ee494f16d41e1600de2621998d801622a4e5bdf",
+      "published": "2021-11-30",
+      "pages": 272,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/477440750X"
+    },
+    {
+      "isbn": "9784774406589",
+      "title": "蒐める人",
+      "author": "南陀楼綾繁 著／金井真紀 イラスト",
+      "publisher": "皓星社",
+      "cover": "9784774406589.jpg",
+      "credit": "南陀楼綾繁 著／金井真紀 イラスト『蒐める人』（皓星社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784774406589",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784774406589_600.jpg?lastupdated=2022-08-05T08%3A07%3A28%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "82c6e324ef48cd945acb15c1ba3955b5cd09b5e0484bb68c277ae57eb0804472",
+      "published": "2018-08-01",
+      "pages": 264,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4774406589"
+    },
+    {
+      "isbn": "9784101254821",
+      "title": "硝子の葦",
+      "author": "桜木紫乃",
+      "publisher": "新潮社",
+      "cover": "9784101254821.jpg",
+      "credit": "桜木紫乃『硝子の葦』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/125482/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125482/125482_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "76617a8d6fac10d366372472e6b03526b7b11cbd9bcff0f38e79f607571f2c8e",
+      "published": "2014-05-28",
+      "pages": 304,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101254826"
+    },
+    {
+      "isbn": "9784101254838",
+      "title": "無垢の領域",
+      "author": "桜木紫乃",
+      "publisher": "新潮社",
+      "cover": "9784101254838.jpg",
+      "credit": "桜木紫乃『無垢の領域』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/125483/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125483/125483_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d4b925fc0dbb89536aac5ec0b8120f5e9fc40b075748086a4cc00b2074c52a62",
+      "published": "2016-01-28",
+      "pages": 384,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101254834"
+    },
+    {
+      "isbn": "9784101254852",
+      "title": "緋の河",
+      "author": "桜木紫乃 著／仲野徹 解説",
+      "publisher": "新潮社",
+      "cover": "9784101254852.jpg",
+      "credit": "桜木紫乃 著／仲野徹 解説『緋の河』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/125485/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125485/125485_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "bc9eacd2b6d4ca126f7563df8087f45b0f783c7cd63cff513cc86a1ce23c21c4",
+      "published": "2022-03-28",
+      "pages": 640,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101254850"
+    },
+    {
+      "isbn": "9784480426567",
+      "title": "江分利満氏の優雅な生活",
+      "author": "山口瞳 著／小玉武 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480426567.jpg",
+      "credit": "山口瞳 著／小玉武 解説『江分利満氏の優雅な生活』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480426567/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480426567.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "ce45484cd54729e78f8d606bf7ab63b6b2a0a0615b87dbe961a2d9fa4e9468a5",
+      "published": "2009-11-10",
+      "pages": 256,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480426566"
+    },
+    {
+      "isbn": "9784480435002",
+      "title": "山口瞳ベスト・エッセイ",
+      "author": "山口瞳 著／小玉武 編",
+      "publisher": "筑摩書房",
+      "cover": "9784480435002.jpg",
+      "credit": "山口瞳 著／小玉武 編『山口瞳ベスト・エッセイ』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480435002/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480435002.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "ad4de04becd740fef3daadc597c8ce1b3598e4a0e3ddfa32cb161a9d4f6ddbf7",
+      "published": "2018-03-06",
+      "pages": 416,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/448043500X"
+    },
+    {
+      "isbn": "9784480427687",
+      "title": "酒呑みの自己弁護",
+      "author": "山口瞳 著／山藤章二 イラスト／大村彦次郎 解説",
+      "publisher": "筑摩書房",
+      "cover": "9784480427687.jpg",
+      "credit": "山口瞳 著／山藤章二 イラスト／大村彦次郎 解説『酒呑みの自己弁護』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480427687/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480427687.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "9497de222d2b0734e6b756b09a2ae204b5b9a583cd498e6a384bfbf5c61cac36",
+      "published": "2010-10-06",
+      "pages": 480,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480427686"
+    },
+    {
+      "isbn": "9784101021515",
+      "title": "謎のアジア納豆―そして帰ってきた〈日本納豆〉―",
+      "author": "高野秀行 著／小倉ヒラク 解説",
+      "publisher": "新潮社",
+      "cover": "9784101021515.jpg",
+      "credit": "高野秀行 著／小倉ヒラク 解説『謎のアジア納豆―そして帰ってきた〈日本納豆〉―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/102151/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/102151/102151_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4fd315d0a463a048b9736065ebd28c2982f28034ea76cb0d6b42f94a468ccd57",
+      "published": "2020-05-28",
+      "pages": 520,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101021511"
+    },
+    {
+      "isbn": "9784101021522",
+      "title": "幻のアフリカ納豆を追え！─そして現れた〈サピエンス納豆〉─",
+      "author": "高野秀行 著／中山誠二 解説",
+      "publisher": "新潮社",
+      "cover": "9784101021522.jpg",
+      "credit": "高野秀行 著／中山誠二 解説『幻のアフリカ納豆を追え！─そして現れた〈サピエンス納豆〉─』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/102152/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/102152/102152_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "869812c2712786b3f5ee696416f5a39208157cbe66d8fd9befe3bb29632c9e16",
+      "published": "2026-07-29",
+      "pages": 528,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/410102152X"
+    },
+    {
+      "isbn": "9784860114954",
+      "title": "酒を主食とする人々",
+      "author": "高野秀行",
+      "publisher": "本の雑誌社",
+      "cover": "9784860114954.jpg",
+      "credit": "高野秀行『酒を主食とする人々』（本の雑誌社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784860114954",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784860114954_600.jpg?lastupdated=2025-01-17T11%3A31%3A14%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "e76fbf0610d97d7cad7d24d2a8288b0e7c0e064ccc1280b2d4da9e473745395e",
+      "published": "2025-01-22",
+      "pages": 280,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4860114957"
     }
   ]
 }
