@@ -1487,6 +1487,54 @@
       "pages": 240,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101001502"
+    },
+    {
+      "isbn": "9784101801827",
+      "title": "青ノ果テ―花巻農芸高校地学部の夏―",
+      "author": "伊与原新",
+      "publisher": "新潮社",
+      "cover": "9784101801827.jpg",
+      "credit": "伊与原新『青ノ果テ―花巻農芸高校地学部の夏―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/180182/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/180182/180182_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "f76aa8e183194c45010b9277a476c03ab72a1fdfc6faf0cde7b7c8f7e19296a1",
+      "published": "2020-01-29",
+      "pages": 288,
+      "format": "新潮文庫nex",
+      "amazon": "https://www.amazon.co.jp/dp/4101801827"
+    },
+    {
+      "isbn": "9784101168074",
+      "title": "新釈遠野物語",
+      "author": "井上ひさし",
+      "publisher": "新潮社",
+      "cover": "9784101168074.jpg",
+      "credit": "井上ひさし『新釈遠野物語』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/116807/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/116807/116807_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "99765a496a3720fa98ddaa0f574882ab83723898f032b860108f40371b95908b",
+      "published": "1980-10-28",
+      "pages": 288,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101168075"
+    },
+    {
+      "isbn": "9784901602815",
+      "title": "前九年の風 畏怖・厨川次郎伝",
+      "author": "筒井繁行",
+      "publisher": "イー・ピックス",
+      "cover": "9784901602815.jpg",
+      "credit": "筒井繁行『前九年の風 畏怖・厨川次郎伝』（イー・ピックス刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784901602815",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784901602815_600.jpg?lastupdated=2024-03-19T17%3A11%3A56%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784901602815",
+      "sha256": "99b58be82a0e79a9faa6f9729c08d1bb209bf66addda8d94496f61942da8b7e8",
+      "published": "2023-12-13",
+      "pages": 564,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4901602810"
     }
   ],
   "cities": [
@@ -2579,6 +2627,38 @@
           "reason": "収録作「アイロンのある風景」は、鹿島灘に面した町で暮らす順子と、海岸で焚き火をする三宅を描く短編。遠く離れた震災の記憶をはらむ静かな会話と、冬の浜辺の情景が重なり合います。",
           "settingEvidence": "神栖市立図書館のティーンズ向け図書館便りで、この収録作の茨城県・鹿島灘を舞台とする本文を紹介。",
           "settingSource": "https://www.kamisu-tosho.jp/manage/contents/upload/6639957146241.pdf"
+        }
+      ]
+    },
+    {
+      "id": "iwate",
+      "name": "岩手県",
+      "prefecture": "岩手県",
+      "scope": "都道府県",
+      "subregion": "岩手県全域",
+      "intro": "早池峰山を巡る高校生たち、遠野で奇妙な話を語る老人、前九年の役の時代に生きる人々。岩手の山や町に受け継がれる風土を、青春小説、怪異譚、歴史小説で読み分けます。",
+      "aliases": ["いわて", "岩手", "花巻", "遠野", "盛岡", "早池峰山", "三陸", "八幡平", "厨川"],
+      "picks": [
+        {
+          "isbn": "9784101801827",
+          "label": "花巻・早池峰山",
+          "reason": "鹿踊り部の活動から離れた壮多は、仲間と宮沢賢治ゆかりの地を自転車で旅する。岩手の山々から三陸の海へと移る風景が、少年たちの心の揺れと重なっていきます。",
+          "settingEvidence": "新潮社公式紹介は花巻から早池峰山、種山高原を経て三陸、岩手山、八幡平まで旅する高校生の物語と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/180182/"
+        },
+        {
+          "isbn": "9784101168074",
+          "label": "遠野の山里",
+          "reason": "遠野の山の中で老人が語る話を聞くうちに、日常の向こう側にある不思議な世界がのぞきます。民間伝承をそのまま紹介するのでなく、ユーモアのある新たな怪異譚として楽しめる一冊です。",
+          "settingEvidence": "新潮社公式紹介が遠野山中に暮らす犬伏老人の語る怪異譚であると明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/116807/"
+        },
+        {
+          "isbn": "9784901602815",
+          "label": "盛岡・厨川",
+          "reason": "陸奥の人々の暮らしを守ろうとした安倍貞任を中心に、遠い時代の岩手を描く歴史長編。物語を通じて、今も盛岡の街に残る厨川や安倍館という地名を、歴史の跡として読み直せます。",
+          "settingEvidence": "版元提供の紹介・前書きが、前九年の役と盛岡に残る厨川・安倍館などの地名を結ぶ歴史長編小説と示す。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784901602815"
         }
       ]
     }
