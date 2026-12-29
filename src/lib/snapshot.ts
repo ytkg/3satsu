@@ -1,5 +1,5 @@
 export type SiteId = "toi" | "ehon" | "nayami";
-export type CatalogSiteId = SiteId | "author" | "city";
+export type CatalogSiteId = SiteId | "author" | "city" | "job";
 export type Goal = "change" | "understand" | "rest";
 export type LegacyFields = Record<string, unknown>;
 

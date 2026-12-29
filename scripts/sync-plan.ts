@@ -26,7 +26,7 @@ export function sourceRevision(
   revisions: Record<string, string>,
   code: string,
 ) {
-  return site === "author" || site === "city"
+  return site === "author" || site === "city" || site === "job"
     ? code
     : site === "apex" || site === "dashboard"
       ? catalogSites.map((catalog) => revisions[catalog]).join(":")

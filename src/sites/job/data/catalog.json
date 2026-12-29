@@ -1,0 +1,411 @@
+{
+  "jobs": [
+    {
+      "id": "care-worker",
+      "name": "介護士",
+      "category": "医療・福祉",
+      "intro": "一人ひとりの生活に寄り添う仕事。利用者との向き合い方から、現場を支える仕組みまで。",
+      "aliases": ["介護職", "介護福祉士", "ケアワーカー"],
+      "picks": [
+        {
+          "isbn": "9784434340031",
+          "reason": "希望していなかった仕事に就いた主人公の視点が、介護への先入観と現場で出会う人々との距離を考えさせる。",
+          "genre": "小説",
+          "occupationEvidence": "有料老人ホームで働き始めた介護士の主人公が、自分と同僚の仕事への向き合い方を問い直す職業小説。",
+          "occupationSource": "https://www.hanmoto.com/bd/isbn/9784434340031"
+        },
+        {
+          "isbn": "9784480076489",
+          "reason": "家族の目に映る施設介護を知ると、職員が利用者の行動や安心できる環境をどう捉えるかが見えてくる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "介護事業運営者と認知症の心理学研究者が、施設での対応や家族との連携、看取りなどを具体的に解説する。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480076489/"
+        },
+        {
+          "isbn": "9784763407535",
+          "reason": "職員個人の努力だけでは解決できない課題を、施設の運営や制度の背景まで含めて知る一冊。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "介護職と福祉法人管理職を経験した著者が、高齢者住宅の労働環境と施設運営の問題を扱う。",
+          "occupationSource": "https://www.hanmoto.com/bd/isbn/9784763407535"
+        }
+      ]
+    },
+    {
+      "id": "architect",
+      "name": "建築家",
+      "category": "ものづくり・技術",
+      "intro": "間取りをつくるだけではなく、そこで暮らす人を想像する設計の仕事。住まいの具体例から、その考え方をたどる。",
+      "aliases": ["建築士", "住宅設計", "設計士"],
+      "picks": [
+        {
+          "isbn": "9784480874122",
+          "reason": "取材を通して、設計者が暮らしの要求を読み解き、間取りや高さ、動線に具体化する過程がわかる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "住宅設計を手がける建築家への取材を通じ、住まいのさまざまな条件を形にする設計の実例を紹介する。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480874122/"
+        },
+        {
+          "isbn": "9784480437051",
+          "reason": "日常生活の小さな不便や習慣を、建築家がどのように設計に生かすのかを自分の住まいと照らして読める。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "住宅設計を専門とする中村好文が、暮らしや家づくりについて手がけた住宅などの実例を通して述べる。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480437051/"
+        },
+        {
+          "isbn": "9784104350032",
+          "reason": "素材や居心地、住まいの細部を観察する視点から、建築家が住宅の価値を判断するものさしを知る。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "建築家が住宅に必要な要素や実際に見聞きした住まいを紹介し、設計や暮らしの視点を説明する。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/435003/"
+        }
+      ]
+    },
+    {
+      "id": "writer",
+      "name": "小説家",
+      "category": "文化・表現",
+      "intro": "経験を言葉にし、物語へと組み立て、読者へ届ける仕事。創作の技術と作家として生きる現実を知る。",
+      "aliases": ["作家", "文筆家", "物語作家"],
+      "picks": [
+        {
+          "isbn": "9784101159355",
+          "reason": "原稿を書き続ける日々やデビューからの経験を本人が語るので、作家という肩書の裏にある生活の実感が伝わる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "群ようこが作家名の誕生、エッセイの出版、原稿を書く仕事と作家生活を振り返る自伝的エッセイ。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/115935/"
+        },
+        {
+          "isbn": "9784845920334",
+          "reason": "文章の音や語り手の視点などに注目する実践的な課題を通して、物語を直す手の動きを知る。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "小説家アーシュラ・K・ル＝グウィンによる創作技法の読本で、語りの声、視点、文章の練習を扱う。",
+          "occupationSource": "https://www.hanmoto.com/bd/isbn/9784845920334"
+        },
+        {
+          "isbn": "9784004321385",
+          "reason": "自分の人生の出来事を物語に変えてきた作家の仕事を、時代や作品の変遷とともに追う評伝。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "文芸評論家が宇野千代のデビュー、出版活動、自伝的小説とその創作過程をたどる評伝。",
+          "occupationSource": "https://www.hanmoto.com/bd/isbn/9784004321385"
+        }
+      ]
+    },
+    {
+      "id": "translator",
+      "name": "翻訳家",
+      "category": "文化・表現",
+      "intro": "言葉を置き換えるだけでなく、文体や文化を別の言語の読者に届ける仕事。原文を読むことから訳文を選ぶことまで。",
+      "aliases": ["翻訳者", "文芸翻訳家", "文学翻訳者"],
+      "picks": [
+        {
+          "isbn": "9784480437143",
+          "reason": "ひとつの英文をどう日本語にするかを考える講義を読みながら、訳者の迷いや文体への判断を追体験できる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "文芸翻訳家の鴻巣友季子が、翻訳の講義をもとに原文の読解と日本語表現の選択を解説する。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480437143/"
+        },
+        {
+          "isbn": "9784865281002",
+          "reason": "同じ名作も訳す人が違うとどう響くのか。二人の競訳を比べ、翻訳に唯一の正解がないことを実感する。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "片岡義男と鴻巣友季子が英語の名作をそれぞれ訳し、用語や文章表現の選択をめぐって対話する。",
+          "occupationSource": "https://www.hanmoto.com/bd/isbn/9784865281002"
+        },
+        {
+          "isbn": "9784781624167",
+          "reason": "訳文の向こうにある歴史や社会を理解し、日本の読者へ作品を紹介する翻訳者の文化的な役割に触れられる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "韓国文学の翻訳家が翻訳と読書を通じて得た視点から、作品と朝鮮半島の歴史、日本との関係を読み解く。",
+          "occupationSource": "https://www.eastpress.co.jp/goods/detail/9784781624167"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "name": "医師",
+      "category": "医療・福祉",
+      "intro": "病気を診るだけでなく、患者の生活と倫理に向き合う仕事。医学が人に何をもたらすのかを考える三冊。",
+      "aliases": ["医者", "ドクター"],
+      "picks": [
+        {
+          "isbn": "9784101123028",
+          "reason": "戦時中の医療現場を舞台に、医師が組織のなかで自分の判断と倫理をどう守れるのかを考えさせる。",
+          "genre": "小説",
+          "occupationEvidence": "戦時中の大学病院を舞台に、医学者や医師が行った人体実験とその倫理的な葛藤を描く小説。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/112302/"
+        },
+        {
+          "isbn": "9784101132068",
+          "reason": "医療技術の発展を支えた家族の犠牲に目を向けると、先駆的な外科医の業績にも別の側面が見えてくる。",
+          "genre": "小説",
+          "occupationEvidence": "外科医華岡青洲の全身麻酔の研究と、研究を支えた妻や母の関係を中心に描く歴史小説。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/113206/"
+        },
+        {
+          "isbn": "9784106109690",
+          "reason": "依存症の患者と医師のやりとりを通じて、症状だけでなく生活習慣や人間関係も含めて診療する視点を知る。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "依存症を専門とする精神科医が実際の診療で出会った患者の事例を基に依存の仕組みと治療を解説する。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/610969/"
+        }
+      ]
+    }
+  ],
+  "books": [
+    {
+      "isbn": "9784434340031",
+      "title": "ハートレス・ケア",
+      "author": "小原瑞樹 著",
+      "publisher": "opsol book",
+      "cover": "9784434340031.jpg",
+      "credit": "小原瑞樹 著『ハートレス・ケア』（opsol book刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784434340031",
+      "coverSource": "https://cover.openbd.jp/9784434340031.jpg",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "0521767081eebd2ee63c6bd8f10132b6f003c3deb76cda8c79f4efebc81047d6",
+      "published": "2024-09-03",
+      "pages": 328,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4434340034",
+      "genre": "小説"
+    },
+    {
+      "isbn": "9784480076489",
+      "title": "マンガ認知症【施設介護編】",
+      "author": "ニコ・ニコルソン／佐藤眞一／小島美里",
+      "publisher": "筑摩書房",
+      "cover": "9784480076489.jpg",
+      "credit": "ニコ・ニコルソン／佐藤眞一／小島美里『マンガ認知症【施設介護編】』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480076489/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480076489.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "4fa7f282c9ec4f2744c624fc8b48b3cb43ff37115ae2781723ad4d415c7a23ab",
+      "published": "2024-09-09",
+      "pages": 288,
+      "format": "新書判",
+      "amazon": "https://www.amazon.co.jp/dp/4480076484",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784763407535",
+      "title": "高齢者住宅があぶない 介護の現場でいま何が起こっているのか",
+      "author": "濱田孝一 著",
+      "publisher": "花伝社",
+      "cover": "9784763407535.jpg",
+      "credit": "濱田孝一 著『高齢者住宅があぶない 介護の現場でいま何が起こっているのか』（花伝社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784763407535",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784763407535_600.jpg?lastupdated=2015-09-16T18%3A16%3A22%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "8c67bef56a8ea21353283094da5a0432b1eed9e1411dfffce3a8f1930c966f44",
+      "published": "2015-09-11",
+      "pages": 192,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4763407538",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784480874122",
+      "title": "建築家は住まいの何を設計しているのか",
+      "author": "藤山和久",
+      "publisher": "筑摩書房",
+      "cover": "9784480874122.jpg",
+      "credit": "藤山和久『建築家は住まいの何を設計しているのか』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480874122/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480874122.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "92af7dacc4d71ab2ab2dd68f0a0eb3fce97957768d0a95a5fc0a53d8fb2d954d",
+      "published": "2022-12-15",
+      "pages": 240,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/4480874127",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784480437051",
+      "title": "普段着の住宅術",
+      "author": "中村好文",
+      "publisher": "筑摩書房",
+      "cover": "9784480437051.jpg",
+      "credit": "中村好文『普段着の住宅術』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437051/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437051.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "c841decb9bb6f40145fa2f10be9163cef17e25bddac98c40c063d9aaf0151020",
+      "published": "2020-12-10",
+      "pages": 304,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437053",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784104350032",
+      "title": "住宅読本",
+      "author": "中村好文",
+      "publisher": "新潮社",
+      "cover": "9784104350032.jpg",
+      "credit": "中村好文『住宅読本』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/435003/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/435003/435003_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "42eba83728786fee6219c2413d97528af740e1eb0ee9f6c715a843dff4a5fbae",
+      "published": "2004-06-20",
+      "pages": 128,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4104350036",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784101159355",
+      "title": "こんな感じで書いてます",
+      "author": "群ようこ",
+      "publisher": "新潮社",
+      "cover": "9784101159355.jpg",
+      "credit": "群ようこ『こんな感じで書いてます』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/115935/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/115935/115935_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "0d2c8962be3d103744868c08a85879b41e06f234f1c0504c9f7c4abfb2a43a06",
+      "published": "2026-02-28",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101159351",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784845920334",
+      "title": "文体の舵をとれ",
+      "author": "アーシュラ・K・ル＝グウィン 著・大久保ゆう 訳",
+      "publisher": "フィルムアート社",
+      "cover": "9784845920334.jpg",
+      "credit": "アーシュラ・K・ル＝グウィン 著・大久保ゆう 訳『文体の舵をとれ』（フィルムアート社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784845920334",
+      "coverSource": "https://cover.openbd.jp/9784845920334.jpg",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784845920334",
+      "sha256": "b28434b2376ccf58053398310aeedb2e176b34ffb3c2a39e666566f774001686",
+      "published": "2021-08-03",
+      "pages": 256,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4845920336",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784004321385",
+      "title": "宇野千代 闇と光を走る",
+      "author": "尾形明子 著",
+      "publisher": "岩波書店",
+      "cover": "9784004321385.jpg",
+      "credit": "尾形明子 著『宇野千代 闇と光を走る』（岩波書店刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784004321385",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784004321385_600.jpg?lastupdated=2026-11-12T11%3A16%3A52%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "88f3f1a80944fa4d9ccf14fa7892581703c0f11df7ddc890605260c6e29e7a31",
+      "published": "2026-11-25",
+      "pages": 238,
+      "format": "新書",
+      "amazon": "https://www.amazon.co.jp/dp/4004321387",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784480437143",
+      "title": "翻訳教室",
+      "author": "鴻巣友季子",
+      "publisher": "筑摩書房",
+      "cover": "9784480437143.jpg",
+      "credit": "鴻巣友季子『翻訳教室』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480437143/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480437143.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "6e238edb188d993169a55d963e757c623a8496eda8cbe761c496423ff0c27ed5",
+      "published": "2021-02-10",
+      "pages": 224,
+      "format": "ちくま文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4480437142",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784865281002",
+      "title": "翻訳問答",
+      "author": "片岡義男・鴻巣友季子 著",
+      "publisher": "左右社",
+      "cover": "9784865281002.jpg",
+      "credit": "片岡義男・鴻巣友季子 著『翻訳問答』（左右社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784865281002",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784865281002_600.jpg?lastupdated=2014-07-14T10%3A54%3A32%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "1d2db6c76a84fa15908636764f8d40ac828a95b44f9b4cb09e3ec5301d447062",
+      "published": "2014-07-15",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4865281002",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784781624167",
+      "title": "増補新版 韓国文学の中心にあるもの",
+      "author": "斎藤真理子",
+      "publisher": "イースト・プレス",
+      "cover": "9784781624167.jpg",
+      "credit": "斎藤真理子『増補新版 韓国文学の中心にあるもの』（イースト・プレス刊）",
+      "source": "https://www.eastpress.co.jp/goods/detail/9784781624167",
+      "coverSource": "https://www.eastpress.co.jp:443/img/cover_image_download/9784781624167.jpg",
+      "rights": "https://www.eastpress.co.jp/copyrights",
+      "sha256": "03e47e4ff4a7dacc53ca77c7f74b45bb4633c99dee76d7b1bdf15df75079d0da",
+      "published": "2025-01-17",
+      "pages": 368,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4781624162",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784101123028",
+      "title": "海と毒薬",
+      "author": "遠藤周作",
+      "publisher": "新潮社",
+      "cover": "9784101123028.jpg",
+      "credit": "遠藤周作『海と毒薬』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/112302/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/112302/112302_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "eb0628833e64989f9d9558f53f72f7b2400eadbb77a276dd2f4ea04d75eb7e47",
+      "published": "1960-07-19",
+      "pages": 224,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101123020",
+      "genre": "小説"
+    },
+    {
+      "isbn": "9784101132068",
+      "title": "華岡青洲の妻",
+      "author": "有吉佐和子",
+      "publisher": "新潮社",
+      "cover": "9784101132068.jpg",
+      "credit": "有吉佐和子『華岡青洲の妻』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/113206/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/113206/113206_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "8a47dcae0683029d3561f5ebd6e477c05683212f9e22a8475d5ad4e9a1e6ff8e",
+      "published": "1970-02-03",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101132062",
+      "genre": "小説"
+    },
+    {
+      "isbn": "9784106109690",
+      "title": "ドーパミン中毒",
+      "author": "アンナ・レンブケ 著・恩蔵絢子 訳",
+      "publisher": "新潮社",
+      "cover": "9784106109690.jpg",
+      "credit": "アンナ・レンブケ 著・恩蔵絢子 訳『ドーパミン中毒』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/610969/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/610969/610969_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "4c9eb671ad02f0595e58714a97e9b5c92286294d7e2a2ace8893b98d54ba0948",
+      "published": "2022-10-15",
+      "pages": 320,
+      "format": "新潮新書",
+      "amazon": "https://www.amazon.co.jp/dp/4106109697",
+      "genre": "ノンフィクション"
+    }
+  ]
+}

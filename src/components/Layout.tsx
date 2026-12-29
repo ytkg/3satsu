@@ -40,7 +40,9 @@ export function Layout({
           ? ["問いを探す", "/questions/"]
           : path.startsWith("/cities/")
             ? ["街を探す", "/#find"]
-            : undefined;
+            : path.startsWith("/jobs/")
+              ? ["仕事を探す", "/#find"]
+              : undefined;
   const breadcrumbs =
     title && path !== "/"
       ? {

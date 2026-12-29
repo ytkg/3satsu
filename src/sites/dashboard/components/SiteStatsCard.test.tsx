@@ -8,6 +8,7 @@ test.each([
   ["nayami", 4, 9, "44.4%"],
   ["author", 3, 3, "100.0%"],
   ["city", 9, 9, "100.0%"],
+  ["job", 6, 9, "66.7%"],
 ] as const)("shows the unique ISBN rate for %s", (site, books, slots, rate) => {
   const html = renderToStaticMarkup(
     <SiteStatsCard

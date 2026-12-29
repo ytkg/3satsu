@@ -19,7 +19,8 @@
     "preview:city": "vite preview --outDir dist/staging/city",
     "preview:dashboard": "vite preview --outDir dist/staging/dashboard",
     "test:coverage": "vitest run --coverage",
-    "coverage:badge": "node --import tsx scripts/coverage-badge.ts"
+    "coverage:badge": "node --import tsx scripts/coverage-badge.ts",
+    "preview:job": "vite preview --outDir dist/staging/job"
   },
   "devDependencies": {
     "@tailwindcss/vite": "4.3.5",

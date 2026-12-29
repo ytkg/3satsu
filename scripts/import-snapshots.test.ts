@@ -12,6 +12,7 @@ import { registerRoutes } from "../src/sites/toi/lib/routes.tsx";
 import { buildSites } from "./build-staging.tsx";
 import { siteInfo } from "../src/sites/config.ts";
 import { cityData } from "../src/sites/city/lib/catalog.ts";
+import { jobData } from "../src/sites/job/lib/catalog.ts";
 import { authorData } from "../src/sites/author/lib/catalog.ts";
 import type { SiteId } from "../src/lib/snapshot.ts";
 
@@ -269,7 +270,7 @@ test("Toi archive registers pagination, author and tag routes without exposing u
   }
 });
 
-test("site build preflight preserves all five catalog sites, legacy routes, affiliates and indexing", () => {
+test("site build preflight preserves all six catalog sites, legacy routes, affiliates and indexing", () => {
   const f = fixture();
   try {
     const snapshot = importSnapshots(f.roots);
@@ -365,9 +366,10 @@ test("site build preflight preserves all five catalog sites, legacy routes, affi
     assert.equal(preflight.productionReady, true);
     const writerData = authorData();
     const placeData = cityData();
+    const workData = jobData();
     assert.equal(
       preflight.checkedSelectionCards,
-      9 + (writerData.themes.length + placeData.themes.length) * 3,
+      9 + (writerData.themes.length + placeData.themes.length + workData.themes.length) * 3,
     );
     assert.equal(
       preflight.checkedPurchasePages,
@@ -375,7 +377,9 @@ test("site build preflight preserves all five catalog sites, legacy routes, affi
         writerData.themes.length +
         writerData.books.length +
         placeData.themes.length +
-        placeData.books.length,
+        placeData.books.length +
+        workData.themes.length +
+        workData.books.length,
     );
     assert.match(file("author/authors/wataya-risa/index.html"), /tag=ytkg04-22/);
     assert.match(file("author/robots.txt"), /Allow: \//);
@@ -407,6 +411,23 @@ test("site build preflight preserves all five catalog sites, legacy routes, affi
     assert.match(file("apex/index.html"), /https:\/\/city\.3satsu\.com\//);
     assert.match(file("toi/index.html"), /https:\/\/city\.3satsu\.com\//);
     assert.match(file("dashboard/index.html"), /dashboard-site-city/);
+    const jobConfig = JSON.parse(file("wrangler.job.json"));
+    assert.equal(jobConfig.name, "3satsu-job");
+    assert.deepEqual(jobConfig.routes, [{ pattern: "job.3satsu.com", custom_domain: true }]);
+    assert.equal(jobConfig.workers_dev, false);
+    const jobTheme = workData.themes[0];
+    const jobHtml = file("job" + jobTheme.path + "index.html");
+    assert.match(jobHtml, /index,follow/);
+    assert.match(jobHtml, /"@type":"CollectionPage"/);
+    assert.doesNotMatch(jobHtml, /tag=ytkg04-22|Amazonのアソシエイトとして/);
+    assert.ok(file("job/sitemap.xml").includes("https://job.3satsu.com" + jobTheme.path));
+    assert.equal(
+      (file("job/sitemap.xml").match(/<url>/g) ?? []).length,
+      3 + workData.themes.length + workData.books.length,
+    );
+    assert.match(file("apex/index.html"), /https:\/\/job\.3satsu\.com\//);
+    assert.match(file("toi/index.html"), /https:\/\/job\.3satsu\.com\//);
+    assert.match(file("dashboard/index.html"), /dashboard-site-job/);
     assert.match(file("toi/questions/q/index.html"), /旧タイトル/);
     assert.match(file("toi/books/old/index.html"), /0;url=\/books\/a\//);
     assert.match(file("toi/questions/draft/index.html"), /noindex,nofollow/);
@@ -443,6 +464,10 @@ test("site build preflight preserves all five catalog sites, legacy routes, affi
     const stageCity = JSON.parse(file("wrangler.city.json"));
     assert.equal(stageCity.routes, undefined);
     assert.equal(stageCity.name, "3satsu-stage-city");
+    assert.match(file("job/robots.txt"), /Disallow: \//);
+    assert.match(file("job/index.html"), /noindex,nofollow/);
+    assert.equal(JSON.parse(file("wrangler.job.json")).routes, undefined);
+    assert.equal(JSON.parse(file("wrangler.job.json")).name, "3satsu-stage-job");
   } finally {
     f.cleanup();
   }

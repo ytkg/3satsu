@@ -115,7 +115,9 @@ export function BookDetail({
                 ? "この本を選んだ作家"
                 : data.site === "city"
                   ? "この小説の舞台"
-                  : "この絵本を紹介しているテーマ"}
+                  : data.site === "job"
+                    ? "この本で知る仕事"
+                    : "この絵本を紹介しているテーマ"}
         </h2>
         {data.site === "ehon" ? (
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

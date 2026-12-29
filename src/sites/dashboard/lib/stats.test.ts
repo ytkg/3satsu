@@ -40,6 +40,7 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
     nayami: data("nayami"),
     author: data("author"),
     city: data("city"),
+    job: data("job"),
   };
   const dashboard = buildDashboard(
     catalog,
@@ -54,19 +55,21 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
       nayami: "2026-12-27",
       author: "2026-12-27",
       city: "2026-12-28",
+      job: "2026-12-29",
     },
   );
-  expect(dashboard.books).toBe(10);
+  expect(dashboard.books).toBe(12);
   expect(dashboard.uniqueBooks).toBe(2);
-  expect(dashboard.slots).toBe(15);
+  expect(dashboard.slots).toBe(18);
   expect(dashboard.publishers).toEqual(
     expect.arrayContaining([
-      { publisher: "新潮社", count: 5 },
-      { publisher: "岩波書店", count: 5 },
+      { publisher: "新潮社", count: 6 },
+      { publisher: "岩波書店", count: 6 },
     ]),
   );
   expect(dashboard.publishers).toHaveLength(2);
   expect(dashboard.sites.map((site) => [site.books, site.slots])).toEqual([
+    [2, 3],
     [2, 3],
     [2, 3],
     [2, 3],
@@ -85,6 +88,7 @@ test("aggregates only public selections, distinct ISBNs and normalized publisher
     ],
     [{ label: "作家追加", count: 1, total: 500, unit: "人" }],
     [{ label: "地域追加", count: 1, total: 100, unit: "地域" }],
+    [{ label: "職業追加", count: 1, total: 100, unit: "職業" }],
   ]);
   expect(percentage(2, 3)).toBeCloseTo(66.67);
   expect(percentage(0, 0)).toBe(0);

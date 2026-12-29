@@ -6,6 +6,7 @@ test("dashboard follows every opted-in production update, but never deploys from
   expect(deploymentTargets("--deploy=toi")).toEqual(["toi", "dashboard"]);
   expect(deploymentTargets("--deploy=author,apex")).toEqual(["author", "apex", "dashboard"]);
   expect(deploymentTargets("--deploy=city,apex")).toEqual(["city", "apex", "dashboard"]);
+  expect(deploymentTargets("--deploy=job,apex")).toEqual(["job", "apex", "dashboard"]);
   expect(deploymentTargets("--deploy=dashboard")).toEqual(["dashboard"]);
   expect(() => deploymentTargets("--deploy=unknown")).toThrow("Invalid deployment target");
   expect(() => deploymentTargets("--deploy=toi,toi")).toThrow("Duplicate target");
@@ -18,5 +19,6 @@ test("dashboard tracks changes in every source, while standalone Worker revision
   expect(sourceRevision("apex", revisions, "code")).toBe("a:b:c");
   expect(sourceRevision("author", revisions, "code")).toBe("code");
   expect(sourceRevision("city", revisions, "code")).toBe("code");
+  expect(sourceRevision("job", revisions, "code")).toBe("code");
   expect(sourceRevision("toi", revisions, "code")).toBe("a");
 });

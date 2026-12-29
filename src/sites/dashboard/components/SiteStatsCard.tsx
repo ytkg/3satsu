@@ -35,7 +35,9 @@ export function SiteStatsCard({ stats }: { stats: SiteStats }) {
                 ? "作家"
                 : info.themeUnit === "地域"
                   ? "地域"
-                  : "テーマ"}
+                  : info.themeUnit === "職業"
+                    ? "職業"
+                    : "テーマ"}
           </dt>
           <dd>
             {stats.themes.toLocaleString("ja-JP")}

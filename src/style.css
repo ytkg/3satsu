@@ -798,3 +798,18 @@ body.site-city .editorial-kicker {
 .dashboard-site-city {
   --accent: #47695b;
 }
+
+body.site-job {
+  --paper: #f5f2eb;
+  --ink: #353f50;
+  --muted: #66635e;
+  --accent: #596e86;
+  --line: #d6cbbb;
+  --panel: #fffdfa;
+}
+body.site-job .editorial-kicker {
+  color: var(--accent);
+}
+.dashboard-site-job {
+  --accent: #596e86;
+}

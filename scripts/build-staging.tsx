@@ -51,6 +51,8 @@ import { authorData } from "../src/sites/author/lib/catalog.ts";
 import { Home as AuthorHome } from "../src/sites/author/pages/Home.tsx";
 import { cityData } from "../src/sites/city/lib/catalog.ts";
 import { Home as CityHome } from "../src/sites/city/pages/Home.tsx";
+import { jobData } from "../src/sites/job/lib/catalog.ts";
+import { Home as JobHome } from "../src/sites/job/pages/Home.tsx";
 import { Authors } from "../src/sites/author/pages/Authors.tsx";
 import { ThemeDetail as SharedThemeDetail } from "../src/sites/shared/pages/ThemeDetail.tsx";
 
@@ -113,7 +115,11 @@ export function buildSites(
     assert.ok(!existsSync(file), "Duplicate route " + site + path);
     mkdirSync(dirname(file), { recursive: true });
     const oldFile =
-      site === "apex" || site === "author" || site === "city" || site === "dashboard"
+      site === "apex" ||
+      site === "author" ||
+      site === "city" ||
+      site === "job" ||
+      site === "dashboard"
         ? undefined
         : join(
             roots[site],
@@ -134,6 +140,7 @@ export function buildSites(
       site !== "apex" &&
       site !== "author" &&
       site !== "city" &&
+      site !== "job" &&
       site !== "dashboard" &&
       indexable
     ) {
@@ -324,13 +331,17 @@ export function buildSites(
       "@type": "Book",
       "@id": base + "/books/" + b.id + "/#book",
       ...credits,
-      ...(site === "nayami" || site === "author" || site === "city" ? { author: b.author } : {}),
+      ...(site === "nayami" || site === "author" || site === "city" || site === "job"
+        ? { author: b.author }
+        : {}),
       name: b.title,
       description: [
         b.title,
         b.author,
         b.publisher,
-        site === "author" || site === "city" ? undefined : all[site].introductions?.[b.id],
+        site === "author" || site === "city" || site === "job"
+          ? undefined
+          : all[site].introductions?.[b.id],
       ]
         .filter(Boolean)
         .join("。"),
@@ -519,7 +530,9 @@ export function buildSites(
   }
   const author = authorData(production);
   const city = cityData();
-  const standalone = { author, city };
+  const job = jobData();
+  const standalone = { author, city, job };
+  const standaloneHome = { author: AuthorHome, city: CityHome, job: JobHome };
   for (const site of standaloneSiteKeys) {
     const data = standalone[site];
     baseAssets(site);
@@ -530,12 +543,8 @@ export function buildSites(
       assert.equal(createHash("sha256").update(bytes).digest("hex"), b.raw.cover.sha256);
       copyFileSync(path, join(outRoot, site, b.cover.slice(1)));
     }
-    writePage(
-      site,
-      "/",
-      undefined,
-      site === "author" ? <AuthorHome data={data} /> : <CityHome data={data} />,
-    );
+    const Home = standaloneHome[site];
+    writePage(site, "/", undefined, <Home data={data} />);
     if (site === "author") writePage(site, "/authors/", "作家の一覧", <Authors data={data} />);
     writePage(site, "/books/", "本の一覧", <Books data={data} />);
     writePage(site, "/about/", "このサイトについて", <About data={data} />);
@@ -543,7 +552,12 @@ export function buildSites(
       writePage(
         site,
         t.path,
-        t.title + (site === "author" ? "のおすすめ3冊" : "を舞台にした3冊"),
+        t.title +
+          (site === "author"
+            ? "のおすすめ3冊"
+            : site === "city"
+              ? "を舞台にした3冊"
+              : "の仕事を知る3冊"),
         <SharedThemeDetail data={data} theme={t} />,
         themeSchema(data, t),
       );
@@ -599,6 +613,7 @@ export function buildSites(
         ),
         author: { themes: author.themes.length, books: author.books.length },
         city: { themes: city.themes.length, books: city.books.length },
+        job: { themes: job.themes.length, books: job.books.length },
       }}
     />,
   );
@@ -613,12 +628,13 @@ export function buildSites(
     execFileSync("git", ["-C", root, "log", "-1", "--format=%cs", "--", path], {
       encoding: "utf8",
     }).trim();
-  const dashboard = buildDashboard({ ...all, author, city }, snapshotReviews(snapshot), {
+  const dashboard = buildDashboard({ ...all, author, city, job }, snapshotReviews(snapshot), {
     toi: updateDate(roots.toi, "data"),
     ehon: updateDate(roots.ehon, "data"),
     nayami: updateDate(roots.nayami, "data"),
     author: updateDate(".", "src/sites/author/data/catalog.json"),
     city: updateDate(".", "src/sites/city/data/catalog.json"),
+    job: updateDate(".", "src/sites/job/data/catalog.json"),
   });
   writePage("dashboard", "/", "選書ダッシュボード", <DashboardHome dashboard={dashboard} />, {
     "@context": "https://schema.org",

@@ -63,7 +63,7 @@ export function buildDashboard(
     }
     allPublishers.push(...books.values());
     const progress: Progress[] = [];
-    if (site !== "author" && site !== "city") {
+    if (site !== "author" && site !== "city" && site !== "job") {
       progress.push({
         label: "選書の見直し",
         count: reviewProgress(data, reviews[site] as Review),
@@ -73,10 +73,18 @@ export function buildDashboard(
     }
     if (site !== "toi") {
       progress.push({
-        label: site === "author" ? "作家追加" : site === "city" ? "地域追加" : "テーマ追加",
+        label:
+          site === "author"
+            ? "作家追加"
+            : site === "city"
+              ? "地域追加"
+              : site === "job"
+                ? "職業追加"
+                : "テーマ追加",
         count: data.themes.length,
-        total: site === "nayami" ? 1000 : site === "city" ? 100 : 500,
-        unit: site === "author" ? "人" : site === "city" ? "地域" : "テーマ",
+        total: site === "nayami" ? 1000 : site === "city" || site === "job" ? 100 : 500,
+        unit:
+          site === "author" ? "人" : site === "city" ? "地域" : site === "job" ? "職業" : "テーマ",
       });
     }
     return {

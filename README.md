@@ -2,7 +2,7 @@
 
 [![Line coverage](https://ytkg.github.io/3satsu/coverage.svg)](https://github.com/ytkg/3satsu/actions/workflows/ci.yml)
 
-1つのReact・TypeScriptのコードベースから、7つの独立した静的サイトを生成する選書シリーズです。
+1つのReact・TypeScriptのコードベースから、8つの独立した静的サイトを生成する選書シリーズです。
 
 - [3冊。](https://3satsu.com/) — シリーズの入口
 - [その問いに、3冊。](https://toi.3satsu.com/) — 日々の問い
@@ -10,6 +10,7 @@
 - [その悩みに、3冊。](https://nayami.3satsu.com/) — 悩みと読書の目的
 - [その作家を、3冊で。](https://author.3satsu.com/) — 作家への入口
 - [その街を、3冊で。](https://city.3satsu.com/) — 小説の舞台
+- [その仕事を、3冊で。](https://job.3satsu.com/) — 職業を描く小説・ノンフィクション
 - [3冊。ダッシュボード](https://dashboard.3satsu.com/) — 公開選書の各種集計・進捗
 
 ## 開発
