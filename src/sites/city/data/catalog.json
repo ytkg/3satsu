@@ -1823,6 +1823,38 @@
       "pages": 736,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101134812"
+    },
+    {
+      "isbn": "9784101043524",
+      "title": "月桃夜",
+      "author": "遠田潤子",
+      "publisher": "新潮社",
+      "cover": "9784101043524.jpg",
+      "credit": "遠田潤子『月桃夜』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/104352/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/104352/104352_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "da78fe7aa18e02c639e973b0765524154ae2e5a4bc55f38d3055f9062703a70b",
+      "published": "2022-11-28",
+      "pages": 384,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101043523"
+    },
+    {
+      "isbn": "9784991361623",
+      "title": "えなも おどっちゃうけん！ 1 はじまりのとき",
+      "author": "金子あつし",
+      "publisher": "読書日和",
+      "cover": "9784991361623.jpg",
+      "credit": "金子あつし『えなも おどっちゃうけん！ 1 はじまりのとき』（読書日和刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784991361623",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784991361623_600.jpg?lastupdated=2024-11-01T11%3A52%3A43%2B09%3A00",
+      "rights": "https://www.hanmoto.com/bd/isbn/9784991361623",
+      "sha256": "f0686434293c9841dcbe23964821bc4e7918d80a50bdb009285a5a3ef9c6bd00",
+      "published": "2024-10-18",
+      "pages": 106,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4991361621"
     }
   ],
   "cities": [
@@ -3159,6 +3191,38 @@
           "reason": "収録作の「箭竹」では、幼子を連れたみよが、仕える水野家の移封に伴って吉田と岡崎へ移り住む。「墨丸」では、家臣の娘・お石が養家で成長し、琴の修業を志す。三河の城下町で、武家のしきたりの中に生きた女性たちの日々に視点を移せる一冊です。",
           "settingEvidence": "名古屋文理大学図書情報センターの紹介が「箭竹」「墨丸」を愛知県の岡崎藩にまつわる作品と明記。「箭竹」に豊橋・岡崎への移動が登場し、新潮社の現行文庫に両編が収録される。",
           "settingSource": "https://www.nagoya-bunri.ac.jp/wp/wp-content/uploads/2022/05/booksletter200804.pdf"
+        }
+      ]
+    },
+    {
+      "id": "amami-oshima",
+      "name": "奄美大島",
+      "prefecture": "鹿児島県",
+      "scope": "地域",
+      "subregion": "奄美大島",
+      "intro": "薩摩支配の記憶、現代の宇検村に飛び込む中学生、神や死者を身近に感じる島の暮らし。奄美大島の歴史と自然に加え、人が島で居場所を見つける姿を描いた三冊です。",
+      "aliases": ["あまみおおしま", "奄美", "奄美大島", "奄美市", "宇検村", "うけんそん", "南島"],
+      "picks": [
+        {
+          "isbn": "9784101043524",
+          "label": "薩摩藩支配下の奄美大島",
+          "reason": "身分に縛られ砂糖作りに従事するフィエクサとサネン。孤児の二人は兄妹として生きることを誓うが、薩摩の役人の思惑に巻き込まれる。島の神々が生きる幻想と、支配の歴史が人々に刻んだ苦しみが交差する長編です。",
+          "settingEvidence": "新潮社の紹介・書評が、薩摩藩支配下の奄美大島を舞台に兄妹を描く歴史ファンタジーの長編と明記。",
+          "settingSource": "https://www.shinchosha.co.jp/book/104352/"
+        },
+        {
+          "isbn": "9784991361623",
+          "label": "宇検村",
+          "reason": "自分の世界を変えたいと思う中学生のえんが、浜松から海を越えて宇検村へ向かうシリーズ小説の第一作。世界自然遺産の近くにある高校との出会いを通して、観光客としてだけではなく、自分の生活の場として島を見る視点が生まれます。",
+          "settingEvidence": "版元提供の紹介が奄美大島の宇検村を中学生えんが訪れる物語と明記。国立国会図書館書誌ID 033735777でも日本文学の小説（NDC 913.6）、紙の図書として分類。",
+          "settingSource": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784991361623"
+        },
+        {
+          "isbn": "9784876160679",
+          "label": "島の集落と祭り",
+          "reason": "海で父が行方不明になった孝太は言葉を閉ざしてしまう。シマの暮らしのなかで、人々の信仰や祭り、海と死者を結ぶ物語に触れるうちに少しずつ生きる力を取り戻す。島の民俗が、人を支える日常の一部であることが伝わります。",
+          "settingEvidence": "海風社公式が奄美を舞台に少年の心の再生を描き、奄美大島の伝統的な祭祀が日常に描かれると明記。",
+          "settingSource": "https://www.kaifusha.co.jp/bookguidelist/1156/"
         }
       ]
     }
