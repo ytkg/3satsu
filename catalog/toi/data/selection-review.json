@@ -3425,5 +3425,97 @@
     ],
     "reason": "既存の031は別々の暮らしを始めた二人が共有し続けるもの、friendship-unequal-addressは集団と二人きりの関係の違い。新着は共通の活動がきっかけだった相手を、活動と関係ない場にも誘いたくなる変化に焦点を置く。友人への期待を見直す社会学、活動を越えたつながりを描く小説、対話の場についての研究を組み合わせた。『きみの友だち』も比較したが既に5問で使用されており、共通活動のある物語を優先。2026-12-29の既存同版書誌・書影許諾・購入確認の証跡を再利用し、書影SHA256一致を確認した。現在の在庫は再確認していない。",
     "reviewed": "2026-12-30"
+  },
+  "085": {
+    "before": [
+      "b-mathplay",
+      "stargazing",
+      "isbn-9784863114616"
+    ],
+    "after": [
+      "b-mathplay",
+      "isbn-9784845918010",
+      "isbn-9784863114616"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480099983/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480099983/",
+      "https://www.hanmoto.com/bd/isbn/9784845918010",
+      "https://www.hanmoto.com/bd/isbn/9784863114616"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480069719/"
+    ],
+    "reason": "星空入門は観察する対象を変える例だが、自分でルールを置くと日常が遊びになる仕組みを考えるならシカールの遊び心の哲学が直接的。数学の規則を試す面白さと岡田悠の街歩きの実例を残し、三つの観点を分けた。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2026-12-31"
+  },
+  "why-same-painting-again": {
+    "before": [
+      "isbn-9784005010196",
+      "isbn-9784480076243",
+      "isbn-9784480513397"
+    ],
+    "after": [
+      "isbn-9784005010196",
+      "isbn-9784480076243",
+      "museum"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784005010196",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784005010196",
+      "https://www.chikumashobo.co.jp/product/9784480076243/",
+      "https://www.chikumashobo.co.jp/product/9784480076977/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480513397/"
+    ],
+    "reason": "ロウソクの観察を絵の鑑賞にたとえるより、学芸員の美術館での鑑賞ガイドのほうが問いに近い。ターナーの風景を通して見ることを問う本と、作品が生まれた都市の歴史を知る本の間に、実際に鑑賞する視点を置く。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2026-12-31"
+  },
+  "086": {
+    "before": [
+      "isbn-9784845921454",
+      "isbn-9784845918010",
+      "errors"
+    ],
+    "after": [
+      "isbn-9784845921454",
+      "isbn-9784845918010",
+      "errors"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845921454",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784845921454",
+      "https://www.hanmoto.com/bd/isbn/9784845918010",
+      "https://www.chikumashobo.co.jp/product/9784480022073/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480684660/"
+    ],
+    "reason": "ルールの設計を論じる『ルールはそもそもなんのためにあるのか』も候補として比較したが、負けたあとにも遊び続けたいという問いでは、ゲームから返る反応と文化、目的から離れた遊び心、間違いを許す人生論の三つがより直接的。現行3冊を維持。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2026-12-31"
+  },
+  "bookshop-handwritten-recommendation": {
+    "before": [
+      "isbn-9784860116125",
+      "isbn-9784910108117",
+      "isbn-9784004317951"
+    ],
+    "after": [
+      "isbn-9784860116125",
+      "isbn-9784910108117",
+      "isbn-9784004317951"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784860116125",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784860116125",
+      "https://www.hanmoto.com/bd/isbn/9784910108117",
+      "https://www.hanmoto.com/bd/isbn/9784004317951"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440679/"
+    ],
+    "reason": "『本に狂う』の書物への愛情も候補だが、ランキングと手書き推薦という二種類の選択の手がかりを考えるためには、書店と読者の関係、書評で他者の読み方に出会う経験、同調や選択を説明する行動経済学を組み合わせた現行3冊が明確。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2026-12-31"
   }
 }
