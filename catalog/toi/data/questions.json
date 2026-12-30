@@ -1264,6 +1264,10 @@
       {
         "id": "different-diaries-same-date",
         "text": "同じ日付の日記を何人分も読むと、その日はどんな一日だったと思うだろう？"
+      },
+      {
+        "id": "year-end-things-no-longer-needed",
+        "text": "一年を振り返るとき、できたことだけでなく、やらなくてよくなったことを数えると何が見える？"
       }
     ]
   },

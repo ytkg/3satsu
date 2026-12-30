@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "ids": [
+    "year-end-things-no-longer-needed",
     "friendship-beyond-shared-hobby",
     "language-switch-changes-distance",
     "bookshop-handwritten-recommendation",
@@ -9,8 +10,7 @@
     "time-in-a-burning-candle",
     "plain-language-notice",
     "shop-in-old-photo",
-    "last-piece-on-the-plate",
-    "cafe-between-songs"
+    "last-piece-on-the-plate"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -111,11 +111,12 @@
     "wildlife-behind-vegetables": "2026-12-27",
     "bookshop-handwritten-recommendation": "2026-12-28",
     "language-switch-changes-distance": "2026-12-29",
-    "friendship-beyond-shared-hobby": "2026-12-30"
+    "friendship-beyond-shared-hobby": "2026-12-30",
+    "year-end-things-no-longer-needed": "2026-12-31"
   },
   "featured": {
-    "forQuestion": "friendship-beyond-shared-hobby",
-    "id": "019",
-    "teaser": "手間を省くことは、いつも仕事をよくするのだろうか。出版の仕事、AI時代の労働、茶の湯の習慣から、手を動かすことで得ていたものを考える3冊です。"
+    "forQuestion": "year-end-things-no-longer-needed",
+    "id": "about-last-time",
+    "teaser": "毎年の行事がいつの間にか最後になっていた。子ども時代を描く短編集、別れや成長を振り返る随筆、四季の植物を知る本から、過ぎた時間にあとから気づく不思議を考える3冊です。"
   }
 }
