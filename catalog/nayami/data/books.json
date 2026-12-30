@@ -29029,5 +29029,89 @@
       "pages": 264,
       "pages_source": "https://www.hanmoto.com/bd/isbn/9784759221770"
     }
+  },
+  "isbn-9784408556444": {
+    "title": "駒音高く",
+    "author": "佐川光晴 著・杉本昌隆 解説",
+    "url": "https://www.j-n.co.jp/books/978-4-408-55644-4/",
+    "amazon": "https://www.amazon.co.jp/dp/4408556440",
+    "cover": {
+      "credit": "佐川光晴 著・杉本昌隆 解説『駒音高く』（実業之日本社刊）",
+      "evidence": "https://www.j-n.co.jp/faq/",
+      "file": "9784408556444.jpg",
+      "image": "https://www.j-n.co.jp/wp/wp-content/uploads/2021/01/R978-4-408-55644-4.jpg",
+      "publisher": "実業之日本社",
+      "source": "https://www.j-n.co.jp/books/978-4-408-55644-4/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-27",
+      "rights_url": "https://www.j-n.co.jp/faq/",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "2fe0b74d894f61bce2034dba02e7f529dd3f31be9003d8fe08c950ec528375ca",
+      "width": 500,
+      "height": 719
+    },
+    "metadata": {
+      "isbn": "9784408556444",
+      "format": "実業之日本社文庫",
+      "published": "2021-02-05",
+      "pages": 288,
+      "pages_source": "https://www.j-n.co.jp/books/978-4-408-55644-4/"
+    }
+  },
+  "isbn-9784101061412": {
+    "title": "成瀬は天下を取りにいく",
+    "author": "宮島未奈",
+    "url": "https://www.shinchosha.co.jp/book/106141/",
+    "amazon": "https://www.amazon.co.jp/dp/4101061416",
+    "cover": {
+      "credit": "宮島未奈『成瀬は天下を取りにいく』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101061412.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/106141/106141_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/106141/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "289c9d849870f6d7590a65e2716bee14d4321934d8a9c78d38737ce624ef4140",
+      "width": 421,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101061412",
+      "format": "新潮文庫",
+      "published": "2025-06-25",
+      "pages": 288,
+      "pages_source": "https://www.shinchosha.co.jp/book/106141/"
+    }
+  },
+  "isbn-9784480440532": {
+    "title": "自分以外全員他人",
+    "author": "西村亨 著",
+    "url": "https://www.chikumashobo.co.jp/product/9784480440532/",
+    "amazon": "https://www.amazon.co.jp/dp/4480440534",
+    "cover": {
+      "credit": "西村亨 著『自分以外全員他人』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480440532.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480440532.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480440532/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "d920feb105fdbc6c6b0bae53bda4f3ec4f5d3242341c2d4cb8680c49f8b6e800",
+      "width": 852,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480440532",
+      "format": "ちくま文庫",
+      "published": "2025-09-10",
+      "pages": 160,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480440532/"
+    }
   }
 }
