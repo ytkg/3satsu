@@ -149,6 +149,36 @@
           "occupationSource": "https://www.shinchosha.co.jp/book/610969/"
         }
       ]
+    },
+    {
+      "id": "bookseller",
+      "name": "書店員",
+      "category": "販売・サービス",
+      "intro": "本を選び、読者に手渡し、街に本屋を残していく仕事。店に集う人や商いの現実から、その役割を知る。",
+      "aliases": ["本屋", "書店", "書店主", "本屋さん", "書店スタッフ"],
+      "picks": [
+        {
+          "isbn": "9784480439215",
+          "reason": "本を売るだけでなく、客の話に耳を傾け、町の人が立ち寄れる場所をつくるという書店の仕事の奥行きが伝わってくる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "熊本の書店兼喫茶店の店主が、客や作家との交流、店での朗読会など、日々の営みを記した随筆集。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480439215/"
+        },
+        {
+          "isbn": "9784860116125",
+          "reason": "親子二代で街の本屋を営んだ記録から、店を続けること、引き継ぐこと、閉じることの重みを具体的に考えられる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "東京・中井の伊野尾書店を父から継いだ著者が、開店から閉店までの家族と店舗の仕事を振り返る。",
+          "occupationSource": "https://www.webdoku.jp/kanko/page/9784860116125.html"
+        },
+        {
+          "isbn": "9784860114770",
+          "reason": "独立書店を始めた人々の多様な実例を比べることで、同じ書店の仕事でも店のつくり方や商いの形が違うことがわかる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "新たに本屋を開いた22人が、開業の背景と個々の書店の商いについて記した寄稿集。",
+          "occupationSource": "https://www.webdoku.jp/kanko/page/9784860114770.html"
+        }
+      ]
     }
   ],
   "books": [
@@ -405,6 +435,57 @@
       "pages": 320,
       "format": "新潮新書",
       "amazon": "https://www.amazon.co.jp/dp/4106109697",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784480439215",
+      "title": "橙書店にて",
+      "author": "田尻久子",
+      "publisher": "筑摩書房",
+      "cover": "9784480439215.jpg",
+      "credit": "田尻久子『橙書店にて』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480439215/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480439215.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "eeb2122ecc8e6b646d836c7ee7b21c69ac690d0ace4b8f06f17b61bd742fc8d7",
+      "published": "2023-11-09",
+      "pages": 304,
+      "format": "文庫判",
+      "amazon": "https://www.amazon.co.jp/dp/4480439218",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784860116125",
+      "title": "本屋の人生",
+      "author": "伊野尾宏之",
+      "publisher": "本の雑誌社",
+      "cover": "9784860116125.jpg",
+      "credit": "伊野尾宏之『本屋の人生』（本の雑誌社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784860116125",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784860116125_600.jpg?lastupdated=2025-12-16T11%3A26%3A48%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "acbb54794a0b99d1312c9d6f84bfa1b0ea8d49f71476dff7f36ee76d89577a56",
+      "published": "2026-01-23",
+      "pages": 224,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4860116127",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784860114770",
+      "title": "本屋、ひらく",
+      "author": "本の雑誌編集部 編",
+      "publisher": "本の雑誌社",
+      "cover": "9784860114770.jpg",
+      "credit": "本の雑誌編集部 編『本屋、ひらく』（本の雑誌社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784860114770",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784860114770_600.jpg?lastupdated=2023-05-02T10%3A05%3A51%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "086616f84d8d250799df783d3b88b473c4c3c0d8e38efeded5aab2aac925d969",
+      "published": "2023-05-25",
+      "pages": 280,
+      "format": "単行本",
+      "amazon": "https://www.amazon.co.jp/dp/4860114779",
       "genre": "ノンフィクション"
     }
   ]
