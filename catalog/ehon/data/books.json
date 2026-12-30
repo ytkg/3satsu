@@ -11581,5 +11581,25 @@
     "metadata_checked": "2026-12-28",
     "isbn13": "9784772100601",
     "isbn_checked": "2026-12-28"
+  },
+  {
+    "id": "isbn-9784781415956",
+    "title": "はいくのえほん",
+    "credit": "左近葉子 俳句・文章・俳画",
+    "publisher": "ふらんす堂",
+    "source": "https://www.hanmoto.com/bd/isbn/9784781415956",
+    "cover": "covers/isbn-9784781415956.jpg",
+    "cover_source": "https://img.hanmoto.com/bd/img/9784781415956_600.jpg?lastupdated=2023-10-31T11%3A18%3A12%2B09%3A00",
+    "cover_rights": "https://www.hanmoto.com/bd/isbn/9784781415956",
+    "cover_checked": "2026-12-31",
+    "cover_width": 600,
+    "cover_height": 641,
+    "cover_sha256": "bc7e31d476e1eff7e7ee64fdb7cd3c636ea987d01a505374979ac1698e02b7df",
+    "price_yen": 1650,
+    "pages": 32,
+    "published": "2023-11-04",
+    "metadata_checked": "2026-12-31",
+    "isbn13": "9784781415956",
+    "isbn_checked": "2026-12-31"
   }
 ]

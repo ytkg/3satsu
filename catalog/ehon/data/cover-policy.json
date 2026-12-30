@@ -294,5 +294,9 @@
     "url": "https://www.hanmoto.com/use_bibliographic_information",
     "scope": "版元ドットコムの当該ISBN詳細で書影利用可・連絡不要を確認した表紙に限定。紹介・販促目的、無加工、書名・全著訳者・出版社名を併記。追加の注意書きを確認。",
     "agreement": "https://www.hanmoto.com/permission-for-use/agreement"
+  },
+  "ふらんす堂": {
+    "url": "https://www.hanmoto.com/bd/isbn/9784781415956",
+    "scope": "版元ドットコム個別ISBN 9784781415956 の書影利用可（連絡不要）の表示を確認。許諾された原画像を無加工で使用し、書名・著者・出版社を明記。"
   }
 }
