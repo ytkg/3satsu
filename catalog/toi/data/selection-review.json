@@ -3536,5 +3536,97 @@
     ],
     "reason": "既存のrest-no-tallyは休息を採点してしまうこと、094は続けるかやめるかの判断が中心。今回は年末の回顧で、すでに必要なくなった行動まで変化として捉える問い。自己改善を促す社会の言葉、役割を減らす哲学、身近な暮らしを選び直す随筆という三つの読み口を組み合わせた。自省のすすめも候補にしたが、暮らしの具体的な変化を振り返る本を優先。2026-12-29の既存同版書誌・書影許諾・紙版購入確認の証跡を再利用し、原書影のSHA256一致を確認。現在の在庫は再確認していない。",
     "reviewed": "2026-12-31"
+  },
+  "first-recipe": {
+    "before": [
+      "a-soup-road",
+      "isbn-9784903063577",
+      "pa-table-night"
+    ],
+    "after": [
+      "isbn-9784594102876",
+      "isbn-9784903063577",
+      "pa-table-night"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784594102876",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784594102876",
+      "https://www.hanmoto.com/bd/isbn/9784903063577",
+      "https://www.shinchosha.co.jp/book/105839/"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/610950/"
+    ],
+    "reason": "土井善晴の家庭料理論も候補に残したが、手順を覚えた後に変える判断の具体性では料理上手への取材がより直接的。食品科学で手順の理由を、家族のレシピを継ぐ小説で受け継ぎ方を読み、三つの読み口を保つ。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-01"
+  },
+  "repair-spot-light": {
+    "before": [
+      "ua-utensils",
+      "isbn-9784909910370",
+      "ub-toyota-shopfloor"
+    ],
+    "after": [
+      "ua-utensils",
+      "isbn-9784909910370",
+      "isbn-9784844137948"
+    ],
+    "source": "https://www.shinchosha.co.jp/book/602197/",
+    "sources": [
+      "https://www.shinchosha.co.jp/book/602197/",
+      "https://www.hanmoto.com/bd/isbn/9784909910370",
+      "https://www.hanmoto.com/bd/isbn/9784844137948"
+    ],
+    "compared": [
+      "https://www.shinchosha.co.jp/book/610768/"
+    ],
+    "reason": "工場の仕事の記録は現場の気づきを教えてくれるが、家庭で道具の動きの変化を認識する問いには物理の本が直接的。台所道具の使い方、手仕事と繕いの意味、道具の働く原理を組み合わせる。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-01"
+  },
+  "052": {
+    "before": [
+      "consumption",
+      "ua-happy-price",
+      "isbn-9784911226278"
+    ],
+    "after": [
+      "consumption",
+      "ua-happy-price",
+      "isbn-9784004317951"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480075338/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480075338/",
+      "https://www.shinchosha.co.jp/book/105825/",
+      "https://www.hanmoto.com/bd/isbn/9784004317951"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784911226278"
+    ],
+    "reason": "地域経済とお金を扱う雑誌も候補だが、安い商品を選ぶ判断と家計全体の節約のずれには行動経済学がより直接的。消費社会論で買い方の背景を、角田光代の随筆で金額と満足の差を読み、心理的会計と組み合わせる。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-01"
+  },
+  "one-person-portion": {
+    "before": [
+      "isbn-9784540201141",
+      "isbn-9784480440853",
+      "pa-unbuyable"
+    ],
+    "after": [
+      "isbn-9784540201141",
+      "isbn-9784480440853",
+      "pa-unbuyable"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784540201141",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784540201141",
+      "https://www.chikumashobo.co.jp/product/9784480440853/",
+      "https://www.chikumashobo.co.jp/product/9784480427830/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784766002386"
+    ],
+    "reason": "有元葉子の季節の料理も比較したが、一人分にかける手間の意味には、枝元なほみの料理と生活の記録、石垣りんの一人暮らしの随筆、平松洋子の日常の味をめぐる随筆の現行3冊が具体的。季節の献立よりも自分だけの食事の楽しみを考えられる三冊を維持。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-01"
   }
 }
