@@ -29113,5 +29113,89 @@
       "pages": 160,
       "pages_source": "https://www.chikumashobo.co.jp/product/9784480440532/"
     }
+  },
+  "isbn-9784101360614": {
+    "title": "アカペラ",
+    "author": "山本文緒",
+    "url": "https://www.shinchosha.co.jp/book/136061/",
+    "amazon": "https://www.amazon.co.jp/dp/4101360618",
+    "cover": {
+      "credit": "山本文緒『アカペラ』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101360614.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/136061/136061_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/136061/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "e91181b60949c96a49d33960c88b8718a92b59373becd500e1a9478a2933b695",
+      "width": 351,
+      "height": 500
+    },
+    "metadata": {
+      "isbn": "9784101360614",
+      "format": "新潮文庫",
+      "published": "2011-07-28",
+      "pages": 320,
+      "pages_source": "https://www.shinchosha.co.jp/book/136061/"
+    }
+  },
+  "isbn-9784101005126": {
+    "title": "細雪〔上〕",
+    "author": "谷崎潤一郎",
+    "url": "https://www.shinchosha.co.jp/book/100512/",
+    "amazon": "https://www.amazon.co.jp/dp/4101005125",
+    "cover": {
+      "credit": "谷崎潤一郎『細雪〔上〕』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101005126.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/100512/100512_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/100512/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "8c48c2788a042fcb2e7a77b46267b2b1b2018186e4333f663656e10c7127b254",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101005126",
+      "format": "新潮文庫",
+      "published": "1955-11-01",
+      "pages": 352,
+      "pages_source": "https://www.shinchosha.co.jp/book/100512/"
+    }
+  },
+  "isbn-9784101030012": {
+    "title": "和解",
+    "author": "志賀直哉",
+    "url": "https://www.shinchosha.co.jp/book/103001/",
+    "amazon": "https://www.amazon.co.jp/dp/4101030014",
+    "cover": {
+      "credit": "志賀直哉『和解』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101030012.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/103001/103001_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/103001/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-29",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "739522cb2d7217103aa687acdea6d865db3738ae405337f260b7084ed5c09680",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101030012",
+      "format": "新潮文庫",
+      "published": "1949-12-07",
+      "pages": 176,
+      "pages_source": "https://www.shinchosha.co.jp/book/103001/"
+    }
   }
 }
