@@ -105,19 +105,19 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784032371109"
   },
   "gift-second-birthday": {
-    "reviewed": "2026-12-26",
+    "reviewed": "2027-01-01",
     "previous": [
-      "rabbit-jump",
-      "e068",
-      "e160"
-    ],
-    "selected": [
       "rabbit-jump",
       "e068",
       "isbn-9784251100009"
     ],
-    "decision": "跳ねる楽しさと走る掛け声に、言葉が生まれる楽しさを加え、声を出す異なる遊びを揃える。",
-    "source": "https://www.hanmoto.com/bd/isbn/9784251100009"
+    "selected": [
+      "rabbit-jump",
+      "isbn-9784893094704",
+      "isbn-9784251100009"
+    ],
+    "decision": "跳ねる遊びと言葉の響きを残し、走る掛け声と重なる1冊を、声と体の遊びを組み合わせた定番に見直す。",
+    "source": "https://www.bronze.co.jp/books/9784893094704/"
   },
   "gift-school-entry": {
     "reviewed": "2026-12-26",
@@ -1140,19 +1140,19 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784907542924"
   },
   "fight": {
-    "reviewed": "2026-12-26",
+    "reviewed": "2027-01-01",
     "previous": [
-      "sorry",
-      "treasure",
-      "angry"
-    ],
-    "selected": [
       "sorry",
       "treasure",
       "isbn-9784251099594"
     ],
-    "decision": "既存の2冊のテーマへの適合性を見直して残し、ころべばいいのにと比較してじぶんのきもち みんなのきもちを選定。転校生に向けた質問から、クラスの一人ひとりが自分の気持ちを伝え始める。友だちと違う思いを持っていても、相手の話を聞くきっかけになる。",
-    "source": "https://www.hanmoto.com/bd/isbn/9784251099594"
+    "selected": [
+      "sorry",
+      "treasure",
+      "isbn-9784893096609"
+    ],
+    "decision": "仲直りとけんか後の物語を残し、自分の負の感情を扱う視点を加える。",
+    "source": "https://www.bronze.co.jp/books/9784893096609/"
   },
   "dance-music": {
     "reviewed": "2026-12-26",
