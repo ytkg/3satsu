@@ -1919,6 +1919,22 @@
       "pages": 204,
       "format": "単行本",
       "amazon": "https://www.amazon.co.jp/dp/4867820709"
+    },
+    {
+      "isbn": "9784101250236",
+      "title": "重力ピエロ",
+      "author": "伊坂幸太郎",
+      "publisher": "新潮社",
+      "cover": "9784101250236.jpg",
+      "credit": "伊坂幸太郎『重力ピエロ』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/125023/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/125023/125023_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "b081abfb7192804631f5f956ea21386ea3d1d56f26efc0e2631127894defd375",
+      "published": "2006-06-28",
+      "pages": 496,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101250235"
     }
   ],
   "cities": [
@@ -3351,6 +3367,44 @@
           "reason": "鎌倉と藤沢を結ぶ江ノ電沿線を舞台とした六つの小説を収録。駅の周辺写真と物語を読み比べると、観光客として通り過ぎる風景にも、そこに暮らす人の視点が生まれます。",
           "settingEvidence": "虹色社提供の紹介が藤沢から鎌倉までの江ノ電沿線を舞台にした六編の書き下ろし小説を収録すると明記。",
           "settingSource": "https://www.hanmoto.com/bd/isbn/9784909045621"
+        }
+      ]
+    },
+    {
+      "id": "sendai",
+      "name": "仙台市",
+      "prefecture": "宮城県",
+      "scope": "市町村",
+      "subregion": "仙台市内",
+      "intro": "市街を逃げる男、街の落書きから謎を追う兄弟、山中の事件に向き合う刑事。杜の都の日常と、その裏側を描く三つの小説です。",
+      "aliases": [
+        "せんだい",
+        "仙台",
+        "杜の都",
+        "仙台市",
+        "宮城県警"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101250267",
+          "label": "仙台市街・逃走劇",
+          "reason": "首相のパレードをきっかけに、突然追われる身になった青柳雅春。街を駆ける彼を支える旧友や知り合いとの関係が、仙台という都市の風景に重なります。",
+          "settingEvidence": "同作品の新潮社単行本公式紹介が事件の起点を仙台の凱旋パレードと明記。文庫は同作品。",
+          "settingSource": "https://www.shinchosha.co.jp/book/459603/"
+        },
+        {
+          "isbn": "9784101250236",
+          "label": "仙台市街・兄弟の謎解き",
+          "reason": "仙台で起きた事件を追う兄弟、泉水と春。街に残された落書きの謎を解いていくうちに、家族の過去と向き合うことになります。日常の街並みに潜む謎と、家族の絆を描いた小説です。",
+          "settingEvidence": "丸森町の小斎まちづくりセンター図書案内が、伊坂幸太郎の「重力ピエロ」は仙台を舞台とする小説と明記。新潮社の現行文庫紹介で兄弟と事件のあらすじを確認。",
+          "settingSource": "https://www.town.marumori.miyagi.jp/common/img/news/news_20250731_155821.pdf#page=7"
+        },
+        {
+          "isbn": "9784846025304",
+          "label": "仙台の山中・宮城県警",
+          "reason": "仙台の山中で見つかった遺体をきっかけに、地元の刑事が事件の背後を探る警察小説。繁華街だけではない、山や自然が身近にある仙台の一面を感じられます。",
+          "settingEvidence": "論創社提供の版元ドットコム紹介が宮城県警捜査一課の主人公、仙台の山中での遺体発見、仙台を走る捜査を明記。",
+          "settingSource": "https://www.hanmoto.com/bd/isbn/9784846025304"
         }
       ]
     }
