@@ -1935,6 +1935,54 @@
       "pages": 496,
       "format": "新潮文庫",
       "amazon": "https://www.amazon.co.jp/dp/4101250235"
+    },
+    {
+      "isbn": "9784101079028",
+      "title": "田舎教師",
+      "author": "田山花袋",
+      "publisher": "新潮社",
+      "cover": "9784101079028.jpg",
+      "credit": "田山花袋『田舎教師』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/107902/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/107902/107902_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "71dd9d7a340762549b157f70c99d8e1919df94a854f37c048573b33fc5aec118",
+      "published": "1952-08-19",
+      "pages": 368,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101079021"
+    },
+    {
+      "isbn": "9784101801476",
+      "title": "君と漕ぐ―ながとろ高校カヌー部―",
+      "author": "武田綾乃",
+      "publisher": "新潮社",
+      "cover": "9784101801476.jpg",
+      "credit": "武田綾乃『君と漕ぐ―ながとろ高校カヌー部―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/180147/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/180147/180147_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "236e1aa94555bf230e05084395ce81b8b77110282453081a1467a907d3b9b52a",
+      "published": "2019-01-29",
+      "pages": 336,
+      "format": "新潮文庫nex",
+      "amazon": "https://www.amazon.co.jp/dp/4101801479"
+    },
+    {
+      "isbn": "9784591150412",
+      "title": "活版印刷三日月堂　星たちの栞",
+      "author": "ほしおさなえ",
+      "publisher": "ポプラ社",
+      "cover": "9784591150412.jpg",
+      "credit": "ほしおさなえ『活版印刷三日月堂　星たちの栞』（ポプラ社刊）",
+      "source": "https://www.poplar.co.jp/book/search/result/archive/8101304.html",
+      "coverSource": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-15041-2.jpg",
+      "rights": "https://www.poplar.co.jp/copyright/",
+      "sha256": "5894a68bc2034a630e99eb5520fa38a066a877e5e66873ad905860456e776405",
+      "published": "2016-06-03",
+      "pages": 313,
+      "format": "ポプラ文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4591150410"
     }
   ],
   "cities": [
@@ -3405,6 +3453,49 @@
           "reason": "仙台の山中で見つかった遺体をきっかけに、地元の刑事が事件の背後を探る警察小説。繁華街だけではない、山や自然が身近にある仙台の一面を感じられます。",
           "settingEvidence": "論創社提供の版元ドットコム紹介が宮城県警捜査一課の主人公、仙台の山中での遺体発見、仙台を走る捜査を明記。",
           "settingSource": "https://www.hanmoto.com/bd/isbn/9784846025304"
+        }
+      ]
+    },
+    {
+      "id": "saitama",
+      "name": "埼玉県",
+      "prefecture": "埼玉県",
+      "scope": "都道府県",
+      "subregion": "埼玉県全域",
+      "intro": "明治の羽生で教壇に立つ青年、長瀞の川で競技に打ち込む高校生、川越で印刷所を営む女性。時代も風景も異なる埼玉の暮らしを読む3冊です。",
+      "aliases": [
+        "さいたま",
+        "羽生",
+        "羽生市",
+        "行田",
+        "長瀞",
+        "ながとろ",
+        "寄居",
+        "荒川",
+        "川越",
+        "小江戸"
+      ],
+      "picks": [
+        {
+          "isbn": "9784101079028",
+          "label": "羽生・明治の村",
+          "reason": "文学への憧れを抱きながら、地元の学校で教師となる林清三。羽生の田畑や町並み、通勤の長い道のりを背景に、都会へ向かう夢と身近な生活の間で揺れる青年を描きます。",
+          "settingEvidence": "羽生市が小説の舞台であること、明治期の羽生の自然・風物・人物を描くことを公式に紹介。",
+          "settingSource": "https://www.city.hanyu.lg.jp/docs/2012040300130/"
+        },
+        {
+          "isbn": "9784101801476",
+          "label": "長瀞・寄居・荒川",
+          "reason": "引っ越してきた舞奈がカヌーに出会い、仲間と競技に取り組み始める青春小説。荒川の流れと川沿いの道、秩父鉄道沿線の風景が、部活に励む少女たちの毎日を形づくります。",
+          "settingEvidence": "出版社掲載の著者インタビューで埼玉県長瀞を舞台に設定したと明記。冒頭の試し読みでも寄居町・荒川沿いの生活が描かれる。",
+          "settingSource": "https://www.shinchosha.co.jp/book/180147/"
+        },
+        {
+          "isbn": "9784591150412",
+          "label": "川越・小さな印刷所",
+          "reason": "祖父が営んでいた川越の印刷所を弓子が再開し、手作業で活字を組みながら依頼人の想いに向き合う連作短編集。古い仕事が受け継がれる街を、人とことばのつながりから眺められます。",
+          "settingEvidence": "ポプラ社の書籍紹介が川越の印刷所を連作短編の舞台と明記。",
+          "settingSource": "https://www.poplar.co.jp/book/search/result/archive/8101304.html"
         }
       ]
     }
