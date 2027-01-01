@@ -5087,6 +5087,30 @@
           "reason": "昔話や古典作品が持つ意外な面白さを、時代や文章の違いに触れながら解き明かす。堅苦しいイメージを離れて古典に出会う一冊。"
         }
       ]
+    },
+    {
+      "id": "shiotani-mamiko",
+      "name": "しおたにまみこ",
+      "reading": "しおたにまみこ",
+      "category": "絵本・児童文学",
+      "intro": "繊細な鉛筆画と、日常の中で意外なことを考えている生きものたちが印象的な絵本作家。目を覚ましたたまご、陸の学校へ通う魚、詩を書くたまごの3冊から、想像の世界とそこで暮らす人物の気持ちを味わう。",
+      "picks": [
+        {
+          "isbn": "9784893096838",
+          "label": "不思議な世界への入口",
+          "reason": "目を覚ましたたまごがマシュマロと出会い、台所の外へ向かう3つのお話。ありふれた物を主人公にした絵と、初めての出来事をじっくり考える話し方から、しおたにまみこの独特の世界に入っていける。"
+        },
+        {
+          "isbn": "9784033501802",
+          "label": "日常の中にある別の世界",
+          "reason": "水を入れたヘルメットをかぶり、地上の学校へ通うさかなくん。体育が苦手な彼の準備や学校生活を追うと、身近な暮らしでも、一人ひとりが違う工夫をしているという視点が浮かぶ。"
+        },
+        {
+          "isbn": "9784893097552",
+          "label": "成長したたまごの気持ち",
+          "reason": "詩を書いて披露したたまごは、聞き手から思いがけない感想を受け取る。最初の絵童話では外の世界を探検していたたまごが、今度は自分の心や他者の評価に向き合うところに注目したい。"
+        }
+      ]
     }
   ],
   "books": [
@@ -15265,6 +15289,54 @@
       "pages": 240,
       "format": "ちくまプリマー新書",
       "amazon": "https://www.amazon.co.jp/dp/4480689206"
+    },
+    {
+      "isbn": "9784893096838",
+      "title": "たまごのはなし",
+      "author": "しおたにまみこ",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893096838.jpg",
+      "credit": "しおたにまみこ『たまごのはなし』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893096838/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893096838-730x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "29178ea3ac71e3e0155980b751be1567c5180ddb233ffd348e871d6dfd3520d1",
+      "published": "2021-02-19",
+      "pages": 48,
+      "format": "絵童話",
+      "amazon": "https://www.amazon.co.jp/dp/4893096834"
+    },
+    {
+      "isbn": "9784033501802",
+      "title": "さかなくん",
+      "author": "しおたにまみこ 作・絵",
+      "publisher": "偕成社",
+      "cover": "9784033501802.jpg",
+      "credit": "しおたにまみこ 作・絵『さかなくん』（偕成社刊）",
+      "source": "https://www.hanmoto.com/bd/isbn/9784033501802",
+      "coverSource": "https://img.hanmoto.com/bd/img/9784033501802_600.jpg?lastupdated=2024-03-28T18%3A37%3A01%2B09%3A00",
+      "rights": "https://www.hanmoto.com/use_bibliographic_information",
+      "sha256": "d18c9b2fe58aa74c7d5462f43389e80834aac86889ebd56ea27894b8d046b98f",
+      "published": "2022-05-11",
+      "pages": 32,
+      "format": "絵本",
+      "amazon": "https://www.amazon.co.jp/dp/4033501800"
+    },
+    {
+      "isbn": "9784893097552",
+      "title": "たまごのないしょばなし",
+      "author": "しおたにまみこ",
+      "publisher": "ブロンズ新社",
+      "cover": "9784893097552.jpg",
+      "credit": "しおたにまみこ『たまごのないしょばなし』（ブロンズ新社刊）",
+      "source": "https://www.bronze.co.jp/books/9784893097552/",
+      "coverSource": "https://www.bronze.co.jp/wp-content/uploads/2026/01/9784893097552-730x1024.jpg",
+      "rights": "https://www.bronze.co.jp/copyright/",
+      "sha256": "2228fa70c5870baa63d20855b52fdcd7209b1baccd54a8b14b8276290cd1bd2d",
+      "published": "2026-06-15",
+      "pages": 48,
+      "format": "絵童話",
+      "amazon": "https://www.amazon.co.jp/dp/4893097555"
     }
   ]
 }
