@@ -3648,5 +3648,97 @@
     ],
     "reason": "既存のsharing-choice-with-futureは将来の選び直し、048は新しい言葉によって感情が変わることが中心。今回はおみくじという具体的な行為から、未来への予測と今の心への言葉を区別して考える。日本の神々を扱う本も候補としたが、信仰や由来を説明するより、短編の言葉、希望の社会科学、不確かさへの哲学という三つの読み口を選んだ。既存同版の書誌・許諾・原書影を再利用し、過去の紙版購入証跡2冊と岩波書店の紙版在庫表示を確認。Amazonの現在の在庫は確認していない。",
     "reviewed": "2027-01-01"
+  },
+  "034": {
+    "before": [
+      "isbn-9784860116125",
+      "isbn-9784480076083",
+      "isbn-9784480440990"
+    ],
+    "after": [
+      "isbn-9784860116125",
+      "isbn-9784480076083",
+      "isbn-9784480440990"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784860116125",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784860116125",
+      "https://www.chikumashobo.co.jp/product/9784480076083/",
+      "https://www.chikumashobo.co.jp/product/9784480440990/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480075529/"
+    ],
+    "reason": "書店の閉店までを記録した具体的な商い、商店街の人の往来をつくる場所としての機能、駅前ビルの日常を記した観察記録の三つがすでに役割を分けている。『東京史』は都市全体の変化を俯瞰する良書だが、店一軒の閉店が日常の導線と人の関係に及ぼす変化を問う今回は現在の三冊を維持。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-02"
+  },
+  "053": {
+    "before": [
+      "isbn-9784004317951",
+      "under",
+      "today"
+    ],
+    "after": [
+      "isbn-9784004317951",
+      "under",
+      "today"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784004317951",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784004317951",
+      "https://www.hanmoto.com/bd/isbn/9784004320012",
+      "https://www.hanmoto.com/bd/isbn/978-4-903908-94-6"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480091994/"
+    ],
+    "reason": "モースの贈与論は贈与と返礼の関係を理論的に捉える候補。現在のセットは社会的選好の経済学、損得だけで測れないケア、具体的な日常の出来事を残す漫画エッセイという三つの方法で金額以外の価値を考えられる。理論を重ねすぎず、現在の三冊を維持した。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-02"
+  },
+  "065": {
+    "before": [
+      "isbn-9784491044040",
+      "e-poplar",
+      "e-what-time"
+    ],
+    "after": [
+      "isbn-9784491044040",
+      "e-poplar",
+      "isbn-9784762826146"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784491044040",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784491044040",
+      "https://www.shinchosha.co.jp/book/131512/",
+      "https://www.hanmoto.com/bd/isbn/9784762826146"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480440570/"
+    ],
+    "reason": "物理学を軸にした時間論と時間感覚の科学は視点が重なる。実際の経験をどう記憶し、現在の自分との関係で思い出すかを研究する心理学に一冊を替え、時間感覚の科学、小説による回想、自伝的記憶の研究を組み合わせた。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-02"
+  },
+  "082": {
+    "before": [
+      "ub-evening-drink",
+      "stargazing",
+      "isbn-9784794974754"
+    ],
+    "after": [
+      "isbn-9784845918010",
+      "stargazing",
+      "isbn-9784794974754"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784845918010",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784845918010",
+      "https://www.chikumashobo.co.jp/product/9784480069719/",
+      "https://www.hanmoto.com/bd/isbn/9784794974754"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480512161/"
+    ],
+    "reason": "晩酌の歴史は余暇を過ごす具体例だが、夜空の観察と阿川佐和子の趣味の随筆がすでに実例を担う。遊びが目的を持たなくても成り立つ理由を正面から考えるシカールの哲学に入れ替え、理論・観察・生活の三つの観点を揃えた。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-02"
   }
 }
