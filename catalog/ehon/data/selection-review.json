@@ -525,19 +525,19 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784907542320"
   },
   "imagination": {
-    "reviewed": "2026-12-26",
+    "reviewed": "2027-01-02",
     "previous": [
       "ringo",
-      "nugenai",
+      "isbn-9784907542559",
       "wanpiece"
     ],
     "selected": [
       "ringo",
       "isbn-9784907542559",
-      "wanpiece"
+      "isbn-9784769205128"
     ],
-    "decision": "従来の2冊はテーマへの適合性を確認して残し、もう ぬげないと比較して新たな1冊を選定。おなじみの赤ずきんの物語で、おばあさんをのみ込んだ後のオオカミに注目する。知っている話でも、登場人物の別の視点から見ると新しい物語が生まれる。",
-    "source": "https://www.hanmoto.com/bd/isbn/9784907542559"
+    "decision": "ものの見方を変える絵本と物語の視点を変える絵本を維持。模様の変化と重なる発想の1冊を、年長児が将来の自分を想像する詩的な絵本に変更。出版社の年齢目安6、7歳からを選定理由に反映。作家サイトの確認済み同版表紙を再使用。",
+    "source": "https://sankyu-book.com/sankyus_picturebook/1104/"
   },
   "cats": {
     "reviewed": "2026-12-26",

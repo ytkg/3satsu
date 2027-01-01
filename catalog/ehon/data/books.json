@@ -11641,5 +11641,25 @@
     "metadata_checked": "2027-01-01",
     "isbn13": "9784893094704",
     "isbn_checked": "2027-01-01"
+  },
+  {
+    "id": "isbn-9784769205128",
+    "title": "おかあさん、いいこと おしえてあげる",
+    "credit": "シャーロット・ゾロトウ 文・ジュリー・モースタッド 絵・福本友美子 訳・クレセント・ドラゴンワゴン 解説",
+    "publisher": "工学図書",
+    "source": "https://sankyu-book.com/sankyus_picturebook/1104/",
+    "cover": "covers/isbn-9784769205128.jpg",
+    "cover_source": "https://cover.openbd.jp/9784769205128.jpg",
+    "cover_rights": "https://www.hanmoto.com/bd/isbn/9784769205128",
+    "cover_checked": "2027-01-02",
+    "cover_width": 200,
+    "cover_height": 172,
+    "cover_sha256": "678f71a619e356099fcf9a7b9e6887736d7d2d3074303b5100e1fc78ce9b8ae7",
+    "price_yen": 1980,
+    "pages": 28,
+    "published": "2025-03-11",
+    "metadata_checked": "2027-01-02",
+    "isbn13": "9784769205128",
+    "isbn_checked": "2027-01-02"
   }
 ]
