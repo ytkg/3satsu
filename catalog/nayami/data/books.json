@@ -29197,5 +29197,89 @@
       "pages": 176,
       "pages_source": "https://www.shinchosha.co.jp/book/103001/"
     }
+  },
+  "isbn-9784480433237": {
+    "title": "青空娘",
+    "author": "源氏鶏太 著・山内マリコ 解説",
+    "url": "https://www.chikumashobo.co.jp/product/9784480433237/",
+    "amazon": "https://www.amazon.co.jp/dp/4480433236",
+    "cover": {
+      "credit": "源氏鶏太 著・山内マリコ 解説『青空娘』（筑摩書房刊）",
+      "evidence": "https://www.chikumashobo.co.jp/contact/",
+      "file": "9784480433237.jpg",
+      "image": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480433237.jpg",
+      "publisher": "筑摩書房",
+      "source": "https://www.chikumashobo.co.jp/product/9784480433237/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.chikumashobo.co.jp/contact/",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "dfbdfe235b7abd86b5eaef5845cb2b93a3a6d00189c0298243d7aef587639295",
+      "width": 842,
+      "height": 1200
+    },
+    "metadata": {
+      "isbn": "9784480433237",
+      "format": "ちくま文庫",
+      "published": "2016-02-09",
+      "pages": 352,
+      "pages_source": "https://www.chikumashobo.co.jp/product/9784480433237/"
+    }
+  },
+  "isbn-9784101030074": {
+    "title": "暗夜行路",
+    "author": "志賀直哉",
+    "url": "https://www.shinchosha.co.jp/book/103007/",
+    "amazon": "https://www.amazon.co.jp/dp/4101030073",
+    "cover": {
+      "credit": "志賀直哉『暗夜行路』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101030074.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/103007/103007_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/103007/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "791000d07b1e9eec369e23050386bb5daed946525bedae2782c4c6256e0cc953",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101030074",
+      "format": "新潮文庫",
+      "published": "1990-03-19",
+      "pages": 640,
+      "pages_source": "https://www.shinchosha.co.jp/book/103007/"
+    }
+  },
+  "isbn-9784101132013": {
+    "title": "紀ノ川",
+    "author": "有吉佐和子",
+    "url": "https://www.shinchosha.co.jp/book/113201/",
+    "amazon": "https://www.amazon.co.jp/dp/4101132011",
+    "cover": {
+      "credit": "有吉佐和子『紀ノ川』（新潮社刊）",
+      "evidence": "https://www.shinchosha.co.jp/help/ask.html",
+      "file": "9784101132013.jpg",
+      "image": "https://www.shinchosha.co.jp/images_v2/book/cover/113201/113201_xl.jpg",
+      "publisher": "新潮社",
+      "source": "https://www.shinchosha.co.jp/book/113201/",
+      "review_status": "allowed-book-introduction",
+      "checked": "2026-12-24",
+      "rights_url": "https://www.shinchosha.co.jp/help/ask.html",
+      "conditions": "出版社公式の書籍紹介用書影。原画像無加工、書名・全著訳者名・出版社の出典を近接表示。",
+      "sha256": "1f32f5aeb8807c6de89156babba14df9ce071a8dd1417ff8de458775b57381d3",
+      "width": 422,
+      "height": 600
+    },
+    "metadata": {
+      "isbn": "9784101132013",
+      "format": "新潮文庫",
+      "published": "1964-07-02",
+      "pages": 368,
+      "pages_source": "https://www.shinchosha.co.jp/book/113201/"
+    }
   }
 }
