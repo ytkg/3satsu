@@ -1,6 +1,7 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "ids": [
+    "fortune-and-words",
     "year-end-things-no-longer-needed",
     "friendship-beyond-shared-hobby",
     "language-switch-changes-distance",
@@ -9,8 +10,7 @@
     "different-diaries-same-date",
     "time-in-a-burning-candle",
     "plain-language-notice",
-    "shop-in-old-photo",
-    "last-piece-on-the-plate"
+    "shop-in-old-photo"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -112,11 +112,12 @@
     "bookshop-handwritten-recommendation": "2026-12-28",
     "language-switch-changes-distance": "2026-12-29",
     "friendship-beyond-shared-hobby": "2026-12-30",
-    "year-end-things-no-longer-needed": "2026-12-31"
+    "year-end-things-no-longer-needed": "2026-12-31",
+    "fortune-and-words": "2027-01-01"
   },
   "featured": {
-    "forQuestion": "year-end-things-no-longer-needed",
-    "id": "about-last-time",
-    "teaser": "毎年の行事がいつの間にか最後になっていた。子ども時代を描く短編集、別れや成長を振り返る随筆、四季の植物を知る本から、過ぎた時間にあとから気づく不思議を考える3冊です。"
+    "forQuestion": "fortune-and-words",
+    "id": "079",
+    "teaser": "暦が新しくなった日、季節の変化はどこに見つかるだろう。毎日の俳句、四季の草木、旬の料理を通じて、日付とは別の季節の手がかりを知る3冊です。"
   }
 }
