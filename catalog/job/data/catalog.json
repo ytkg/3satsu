@@ -240,6 +240,41 @@
           "occupationSource": "https://www.chikumashobo.co.jp/product/9784480688354/"
         }
       ]
+    },
+    {
+      "id": "cook",
+      "name": "料理人",
+      "category": "販売・サービス",
+      "intro": "食材を選び、技術を磨き、目の前の人に一皿を届ける仕事。修業と日々の作業、料理を通じたもてなしを三冊から知る。",
+      "aliases": [
+        "調理師",
+        "シェフ",
+        "コック",
+        "板前"
+      ],
+      "picks": [
+        {
+          "isbn": "9784480684899",
+          "reason": "仕込みから接客、独立まで、料理をつくる以外の仕事にも目を向け、日々の積み重ねが技術になることを知る。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "現役の料理人が職業への入り方、修業、厨房とホールの仕事、手際、独立について具体的に語る。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480684899/"
+        },
+        {
+          "isbn": "9784106109508",
+          "reason": "フランス料理と日本料理の現場で修業した著者が家庭料理の研究へ進む道を読み、技術を身につけることと料理の目的を考える。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "土井善晴がスイスやフランス、日本の料理店での修業、料理学校で教える仕事、家庭料理研究への転機を振り返る。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/610950/"
+        },
+        {
+          "isbn": "9784591115015",
+          "reason": "一日一組だけの食堂を開く主人公の物語を通して、食べる相手を思い浮かべて献立を考える喜びを味わえる。",
+          "genre": "小説",
+          "occupationEvidence": "小川糸の小説。故郷に戻った倫子が決まったメニューのない小さな食堂を始め、一日一組の客をもてなす。",
+          "occupationSource": "https://www.poplar.co.jp/book/search/result/archive/8101102.html"
+        }
+      ]
     }
   ],
   "books": [
@@ -599,6 +634,57 @@
       "format": "新書判",
       "amazon": "https://www.amazon.co.jp/dp/4480688358",
       "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784480684899",
+      "title": "料理人という仕事",
+      "author": "稲田俊輔",
+      "publisher": "筑摩書房",
+      "cover": "9784480684899.jpg",
+      "credit": "稲田俊輔『料理人という仕事』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480684899/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480684899.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "b8a91609216b4505ff4c861708787b3400bce8a467f9b2ece5389216c3f4b659",
+      "published": "2024-07-08",
+      "pages": 208,
+      "format": "新書判",
+      "amazon": "https://www.amazon.co.jp/dp/4480684891",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784106109508",
+      "title": "一汁一菜でよいと至るまで",
+      "author": "土井善晴 著",
+      "publisher": "新潮社",
+      "cover": "9784106109508.jpg",
+      "credit": "土井善晴 著『一汁一菜でよいと至るまで』（新潮新書刊）",
+      "source": "https://www.shinchosha.co.jp/book/610950/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/610950/610950_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "645bb53e31762055ded2e2bd35f274f0c5a7fc802a3f1aa233c526ae4bf575a2",
+      "published": "2022-05-18",
+      "pages": 240,
+      "format": "新潮新書",
+      "amazon": "https://www.amazon.co.jp/dp/4106109506",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784591115015",
+      "title": "食堂かたつむり",
+      "author": "小川糸 著",
+      "publisher": "ポプラ社",
+      "cover": "9784591115015.jpg",
+      "credit": "小川糸 著『食堂かたつむり』（ポプラ社刊）",
+      "source": "https://www.poplar.co.jp/book/search/result/archive/8101102.html",
+      "coverSource": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-11501-5.jpg",
+      "rights": "https://www.poplar.co.jp/copyright/",
+      "sha256": "c5f043948093486167c1cc7a3557e45948890a2d4680cfa3d484c69f2fced658",
+      "published": "2010-01",
+      "pages": 290,
+      "format": "ポプラ文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4591115011",
+      "genre": "小説"
     }
   ]
 }
