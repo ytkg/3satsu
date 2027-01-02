@@ -3759,5 +3759,51 @@
     ],
     "reason": "dictionary-entry-exampleは語の使い方を用例から学ぶ問い、familiar-wordsは身近な言葉についての問い。今回は飲食店の注文という具体例から、文の字面とその場で伝わる意味の違いを考える。言語の保存を扱う吉岡乾の本より、言葉と心の働き、言語が使われる場面、身近な表現の随筆という三つの読み口を選んだ。既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
     "reviewed": "2027-01-02"
+  },
+  "039": {
+    "before": [
+      "isbn-9784909542250",
+      "e-map",
+      "isbn-9784480075529"
+    ],
+    "after": [
+      "isbn-9784909542250",
+      "e-map",
+      "train"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480816832/",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784909542250",
+      "https://www.chikumashobo.co.jp/product/9784480075178/",
+      "https://www.chikumashobo.co.jp/product/9784480816832/"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480075529/"
+    ],
+    "reason": "従来は三冊とも東京の歴史を扱っていた。歴史の現場を描く案内と地形から見る都市史は残し、もう一冊を住民の生活史に変更することで、過去の景色だけでなく同じ時代を生きる人の経験からも町を発見する選書にした。 既存の同版書誌・書影許諾・紙版購入確認を再利用した。",
+    "reviewed": "2027-01-03"
+  },
+  "040": {
+    "before": [
+      "isbn-9784909542250",
+      "e-map",
+      "uc-drains"
+    ],
+    "after": [
+      "isbn-9784480076083",
+      "e-map",
+      "uc-drains"
+    ],
+    "source": "https://www.chikumashobo.co.jp/product/9784480076083/",
+    "sources": [
+      "https://www.chikumashobo.co.jp/product/9784480076083/",
+      "https://www.chikumashobo.co.jp/product/9784480075178/",
+      "https://www.chikumashobo.co.jp/product/9784480434814/"
+    ],
+    "compared": [
+      "https://www.hanmoto.com/bd/isbn/9784909542250"
+    ],
+    "reason": "旧選書の歴史散歩ガイドと地形史は039と重複し、歴史の比重が大きかった。地形、暗渠の具体的な観察方法は残し、歩行者にとってのコミュニティ空間や交通政策を考える商店街の本に変更して、歩くことで見える現在の街にも視点を広げた。 既存の同版書誌・書影許諾・紙版購入確認を再利用した。",
+    "reviewed": "2027-01-03"
   }
 }
