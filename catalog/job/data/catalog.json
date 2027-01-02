@@ -309,6 +309,39 @@
           "occupationSource": "https://www.poplar.co.jp/book/search/result/archive/8101245.html"
         }
       ]
+    },
+    {
+      "id": "lawyer",
+      "name": "弁護士",
+      "category": "法律・行政",
+      "intro": "法律を根拠に人や組織の問題に向き合う仕事。企業や地域での役割、少年事件の付添人、刑事弁護を三冊から知る。",
+      "aliases": [
+        "法律家",
+        "弁護人"
+      ],
+      "picks": [
+        {
+          "isbn": "9784480077073",
+          "reason": "法廷だけでなく企業法務、地域の相談、国際取引など、弁護士の知識がさまざまな現場を支えることを知る。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "内田貴編著。企業内弁護士、地方の弁護士、企業経営、AIと法の仕事など法廷外の実務や法曹養成の課題を複数の執筆者が論じる。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480077073/"
+        },
+        {
+          "isbn": "9784591183205",
+          "reason": "子どもに向き合う付添人の物語を通して、言葉にならない気持ちを受け止め、依頼人に寄り添うことの難しさを感じられる。",
+          "genre": "小説",
+          "occupationEvidence": "少年事件の付添人を務める弁護士・朧太一が、心を閉ざした子どもたちと向き合う小説。",
+          "occupationSource": "https://www.poplar.co.jp/book/search/result/archive/8101498.html"
+        },
+        {
+          "isbn": "9784103544517",
+          "reason": "依頼人の供述が揺らぐなかで弁護を続ける難しさに触れ、刑事弁護の責任や司法制度の課題を考えられる。",
+          "genre": "小説",
+          "occupationEvidence": "刑事弁護人の持月凜子と西が事件の弁護を担当する過程を描き、司法制度や弁護士の葛藤を主題とする小説。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/354451/"
+        }
+      ]
     }
   ],
   "books": [
@@ -769,6 +802,57 @@
       "pages": 359,
       "format": "ポプラ文庫",
       "amazon": "https://www.amazon.co.jp/dp/4591140989",
+      "genre": "小説"
+    },
+    {
+      "isbn": "9784480077073",
+      "title": "弁護士不足 ——日本を支える法的インフラの危機",
+      "author": "内田貴 編著",
+      "publisher": "筑摩書房",
+      "cover": "9784480077073.jpg",
+      "credit": "内田貴 編著『弁護士不足 ——日本を支える法的インフラの危機』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480077073/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480077073.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "8e85b66789f537db0b5a5b3bd33f0d5c4234073a8d9d0eaa2f0784c2e8801ffc",
+      "published": "2025-09-09",
+      "pages": 272,
+      "format": "ちくま新書",
+      "amazon": "https://www.amazon.co.jp/dp/4480077073",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784591183205",
+      "title": "付き添うひと 子ども担当弁護士・朧太一",
+      "author": "岩井圭也",
+      "publisher": "ポプラ社",
+      "cover": "9784591183205.jpg",
+      "credit": "岩井圭也『付き添うひと 子ども担当弁護士・朧太一』（ポプラ社刊）",
+      "source": "https://www.poplar.co.jp/book/search/result/archive/8101498.html",
+      "coverSource": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-18320-5.jpg",
+      "rights": "https://www.poplar.co.jp/copyright/",
+      "sha256": "1221d9c7b2514eae0d60ee182e92d2de3320d2e23eb1ea37f9aea923ad86ba5a",
+      "published": "2024-09",
+      "pages": 287,
+      "format": "ポプラ文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4591183203",
+      "genre": "小説"
+    },
+    {
+      "isbn": "9784103544517",
+      "title": "刑事弁護人",
+      "author": "薬丸岳",
+      "publisher": "新潮社",
+      "cover": "9784103544517.jpg",
+      "credit": "薬丸岳『刑事弁護人』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/354451/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/354451/354451_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "09160837971f7a88a23c21a47768839ab17b2889e3591aa2146883a669ba1ccd",
+      "published": "2022-03-18",
+      "pages": 512,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/4103544511",
       "genre": "小説"
     }
   ]
