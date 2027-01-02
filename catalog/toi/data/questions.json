@@ -1020,6 +1020,10 @@
       {
         "id": "language-switch-changes-distance",
         "text": "伝える内容は同じでも、話す言語が変わると、相手との距離も変わる？"
+      },
+      {
+        "id": "ordering-without-the-verb",
+        "text": "飲食店で「私はカレー」と言っても、なぜ注文だとわかる？"
       }
     ]
   },

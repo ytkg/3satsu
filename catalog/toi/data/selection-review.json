@@ -3740,5 +3740,24 @@
     ],
     "reason": "晩酌の歴史は余暇を過ごす具体例だが、夜空の観察と阿川佐和子の趣味の随筆がすでに実例を担う。遊びが目的を持たなくても成り立つ理由を正面から考えるシカールの哲学に入れ替え、理論・観察・生活の三つの観点を揃えた。 既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
     "reviewed": "2027-01-02"
+  },
+  "ordering-without-the-verb": {
+    "before": [],
+    "after": [
+      "isbn-9784750323978",
+      "isbn-9784480513496",
+      "isbn-9784865280418"
+    ],
+    "source": "https://www.hanmoto.com/bd/isbn/9784750323978",
+    "sources": [
+      "https://www.hanmoto.com/bd/isbn/9784750323978",
+      "https://www.chikumashobo.co.jp/product/9784480513496/",
+      "https://www.hanmoto.com/bd/isbn/9784865280418"
+    ],
+    "compared": [
+      "https://www.chikumashobo.co.jp/product/9784480685582/"
+    ],
+    "reason": "dictionary-entry-exampleは語の使い方を用例から学ぶ問い、familiar-wordsは身近な言葉についての問い。今回は飲食店の注文という具体例から、文の字面とその場で伝わる意味の違いを考える。言語の保存を扱う吉岡乾の本より、言葉と心の働き、言語が使われる場面、身近な表現の随筆という三つの読み口を選んだ。既存の同版書誌・書影許諾・過去の紙版購入確認を再利用。現在の在庫は再確認していない。",
+    "reviewed": "2027-01-02"
   }
 }

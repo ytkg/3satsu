@@ -1,6 +1,7 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "ids": [
+    "ordering-without-the-verb",
     "fortune-and-words",
     "year-end-things-no-longer-needed",
     "friendship-beyond-shared-hobby",
@@ -9,8 +10,7 @@
     "wildlife-behind-vegetables",
     "different-diaries-same-date",
     "time-in-a-burning-candle",
-    "plain-language-notice",
-    "shop-in-old-photo"
+    "plain-language-notice"
   ],
   "dates": {
     "substitute-ingredient": "2026-12-16",
@@ -113,11 +113,12 @@
     "language-switch-changes-distance": "2026-12-29",
     "friendship-beyond-shared-hobby": "2026-12-30",
     "year-end-things-no-longer-needed": "2026-12-31",
-    "fortune-and-words": "2027-01-01"
+    "fortune-and-words": "2027-01-01",
+    "ordering-without-the-verb": "2027-01-02"
   },
   "featured": {
-    "forQuestion": "fortune-and-words",
-    "id": "079",
-    "teaser": "暦が新しくなった日、季節の変化はどこに見つかるだろう。毎日の俳句、四季の草木、旬の料理を通じて、日付とは別の季節の手がかりを知る3冊です。"
+    "forQuestion": "ordering-without-the-verb",
+    "id": "051",
+    "teaser": "同じ話を語り直したとき、前と少し違って見えるものは何だろう。東京の暮らしの聞き書き、父を描いた回想漫画、詩人の記憶の随筆から、語り直すことで確かめるものを考える3冊です。"
   }
 }
