@@ -5111,6 +5111,30 @@
           "reason": "詩を書いて披露したたまごは、聞き手から思いがけない感想を受け取る。最初の絵童話では外の世界を探検していたたまごが、今度は自分の心や他者の評価に向き合うところに注目したい。"
         }
       ]
+    },
+    {
+      "id": "yamasaki-toyoko",
+      "name": "山崎豊子",
+      "reading": "やまさきとよこ",
+      "category": "小説",
+      "intro": "大阪の商いを描いた初期作品から、組織や社会の仕組みに迫る長編まで手がけた作家。家業の再建、街に暮らす人々の短編、政治と組織の力をめぐる長編を通して、人間と社会を描く魅力を知る。",
+      "picks": [
+        {
+          "isbn": "9784101104010",
+          "label": "商いに生きる人を描く原点",
+          "reason": "店を築いた父と、戦後に家業を立て直そうとする息子の物語。親子の生き方と商売への信念を通じて、後の社会派小説につながる山崎豊子の視点を知る。"
+        },
+        {
+          "isbn": "9784101104058",
+          "label": "短編で人物の魅力を知る",
+          "reason": "金銭に執着する材木商や船場の暮らしに憧れる女性などを描く5編。長編とは異なる短い物語の中で、人物の欲や思いを鮮やかに描く筆致に触れられる。"
+        },
+        {
+          "isbn": "9784101104089",
+          "label": "組織を描く社会派の長編",
+          "reason": "勤労者の音楽鑑賞団体を舞台に、企画力のある主人公が組織の政治的な動きに直面する。個人の信念や欲望と、組織が持つ力が交差する物語へと視野を広げたい。"
+        }
+      ]
     }
   ],
   "books": [
@@ -15337,6 +15361,54 @@
       "pages": 48,
       "format": "絵童話",
       "amazon": "https://www.amazon.co.jp/dp/4893097555"
+    },
+    {
+      "isbn": "9784101104010",
+      "title": "暖簾",
+      "author": "山崎豊子",
+      "publisher": "新潮社",
+      "cover": "9784101104010.jpg",
+      "credit": "山崎豊子『暖簾』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/110401/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110401/110401_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "81e1f0a4d233d8968f9429169c938952ed4e62f995e022ce6f46861fc46c9500",
+      "published": "1960-07-19",
+      "pages": 256,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101104018"
+    },
+    {
+      "isbn": "9784101104058",
+      "title": "しぶちん",
+      "author": "山崎豊子",
+      "publisher": "新潮社",
+      "cover": "9784101104058.jpg",
+      "credit": "山崎豊子『しぶちん』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/110405/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110405/110405_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "d31cfb04e750b52502e60116d37e7c76a4642287377555abcf3c5263796eb838",
+      "published": "1965-04-13",
+      "pages": 240,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101104050"
+    },
+    {
+      "isbn": "9784101104089",
+      "title": "仮装集団",
+      "author": "山崎豊子",
+      "publisher": "新潮社",
+      "cover": "9784101104089.jpg",
+      "credit": "山崎豊子『仮装集団』（新潮文庫刊）",
+      "source": "https://www.shinchosha.co.jp/book/110408/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/110408/110408_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "6b2c4d6b71d664cb903028595aab9ab334851966efbc409494e40899f4acc3af",
+      "published": "1975-10-02",
+      "pages": 720,
+      "format": "新潮文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4101104085"
     }
   ]
 }
