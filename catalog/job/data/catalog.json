@@ -275,6 +275,40 @@
           "occupationSource": "https://www.poplar.co.jp/book/search/result/archive/8101102.html"
         }
       ]
+    },
+    {
+      "id": "editor",
+      "name": "編集者",
+      "category": "文化・表現",
+      "intro": "原稿を読み、著者と対話し、紙面や装丁を整えて読者に届ける仕事。編集の技術、選集を編む視点、書籍を世に送り出す過程をたどる。",
+      "aliases": [
+        "書籍編集者",
+        "文芸編集者",
+        "出版編集者"
+      ],
+      "picks": [
+        {
+          "isbn": "9784106103711",
+          "reason": "文字の組み方や紙、目次や索引を選ぶ細かな判断に触れ、本を読みやすい形に仕上げる編集の技術を知る。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "新潮社で長く書籍編集に携わった著者が、判型、文字、目次、紙、装丁など紙の本の制作工程を論じる。",
+          "occupationSource": "https://www.shinchosha.co.jp/book/610371/"
+        },
+        {
+          "isbn": "9784480816948",
+          "reason": "文学全集や選集を編んだ経験から、作品を選んで並べる創造性や、作家、装丁家との協働について考えられる。",
+          "genre": "ノンフィクション",
+          "occupationEvidence": "書籍編集者として多くの選集や新しいレーベルを手がけた著者が、企画、装丁、作家やデザイナーとの関わりを回顧する。",
+          "occupationSource": "https://www.chikumashobo.co.jp/product/9784480816948/"
+        },
+        {
+          "isbn": "9784591140987",
+          "reason": "魅力を感じた原稿を世に出そうと奮闘する編集者の物語から、作家への信頼と社内外の調整が本づくりを支えることを感じられる。",
+          "genre": "小説",
+          "occupationEvidence": "文芸編集者の彰彦が、かつて注目された作家の原稿を出版するため、社内の反対や作家との交渉に向き合う小説。",
+          "occupationSource": "https://www.poplar.co.jp/book/search/result/archive/8101245.html"
+        }
+      ]
     }
   ],
   "books": [
@@ -684,6 +718,57 @@
       "pages": 290,
       "format": "ポプラ文庫",
       "amazon": "https://www.amazon.co.jp/dp/4591115011",
+      "genre": "小説"
+    },
+    {
+      "isbn": "9784106103711",
+      "title": "編集者の仕事―本の魂は細部に宿る―",
+      "author": "柴田光滋",
+      "publisher": "新潮社",
+      "cover": "9784106103711.jpg",
+      "credit": "柴田光滋『編集者の仕事―本の魂は細部に宿る―』（新潮社刊）",
+      "source": "https://www.shinchosha.co.jp/book/610371/",
+      "coverSource": "https://www.shinchosha.co.jp/images_v2/book/cover/610371/610371_xl.jpg",
+      "rights": "https://www.shinchosha.co.jp/help/ask.html",
+      "sha256": "fd88b77b377674a4d2bed7a6af3e9795ee4f8f3db8f0ed3f0cf441ce763a622a",
+      "published": "2010-06-17",
+      "pages": 208,
+      "format": "新潮新書",
+      "amazon": "https://www.amazon.co.jp/dp/4106103710",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784480816948",
+      "title": "編集を愛して ——アンソロジストの優雅な日々",
+      "author": "松田哲夫",
+      "publisher": "筑摩書房",
+      "cover": "9784480816948.jpg",
+      "credit": "松田哲夫『編集を愛して ——アンソロジストの優雅な日々』（筑摩書房刊）",
+      "source": "https://www.chikumashobo.co.jp/product/9784480816948/",
+      "coverSource": "https://www.chikumashobo.co.jp/docs/images/book/big/9784480816948.jpg",
+      "rights": "https://www.chikumashobo.co.jp/contact/",
+      "sha256": "bce00791781aacaebb21deb67d55485979cd0be7599d42446f4d2d17d5371b39",
+      "published": "2024-10-03",
+      "pages": 256,
+      "format": "四六判",
+      "amazon": "https://www.amazon.co.jp/dp/4480816941",
+      "genre": "ノンフィクション"
+    },
+    {
+      "isbn": "9784591140987",
+      "title": "クローバー・レイン",
+      "author": "大崎梢",
+      "publisher": "ポプラ社",
+      "cover": "9784591140987.jpg",
+      "credit": "大崎梢『クローバー・レイン』（ポプラ社刊）",
+      "source": "https://www.poplar.co.jp/book/search/result/archive/8101245.html",
+      "coverSource": "https://www.poplar.co.jp/img/cms/book/original/978-4-591-14098-7.jpg",
+      "rights": "https://www.poplar.co.jp/copyright/",
+      "sha256": "395fe0539e500c3000bd6ebc5fafbb89d2fb88ebabb3df3baeea932baf85cb00",
+      "published": "2014-07",
+      "pages": 359,
+      "format": "ポプラ文庫",
+      "amazon": "https://www.amazon.co.jp/dp/4591140989",
       "genre": "小説"
     }
   ]
